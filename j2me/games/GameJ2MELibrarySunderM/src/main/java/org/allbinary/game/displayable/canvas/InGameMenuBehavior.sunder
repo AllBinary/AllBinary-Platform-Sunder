@@ -1,0 +1,124 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass InGameMenuBehavior extends BaseMenuBehavior
+var InGameMenuBehavior__sinit: s64 = 0s64;
+var InGameMenuBehavior__sv_instanceC: s64 = 0s64;
+func InGameMenuBehavior__sget_instanceC() s64 {
+    InGameMenuBehavior__clinit();
+    return InGameMenuBehavior__sv_instanceC;
+    return 0s64;
+}
+func InGameMenuBehavior__sset_instanceC(v: s64) s64 {
+    InGameMenuBehavior__clinit();
+    InGameMenuBehavior__sv_instanceC = v;
+    return v;
+    return 0s64;
+}
+func InGameMenuBehavior__clinit() s64 {
+    if (InGameMenuBehavior__sinit != 0s64) {
+        return 0s64;
+    }
+    InGameMenuBehavior__sinit = 1s64;
+    BaseMenuBehavior__clinit();
+    InGameMenuBehavior__sv_instanceC = InGameMenuBehavior__new_0();
+    return 0s64;
+    return 0s64;
+}
+func InGameMenuBehavior__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InGameMenuBehavior__init_0(this: s64) s64 {
+    BaseMenuBehavior__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return InGameMenuBehavior__initFields(this);
+    return 0s64;
+}
+func InGameMenuBehavior__new_0() s64 {
+    InGameMenuBehavior__clinit();
+    var this: s64 = jnew(jcid_InGameMenuBehavior, jsize_InGameMenuBehavior);
+    InGameMenuBehavior__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InGameMenuBehavior__s_getInstance_0() s64 {
+    InGameMenuBehavior__clinit();
+    return InGameMenuBehavior__sget_instanceC();
+    return 0s64;
+    return 0s64;
+}
+func InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this: s64, p_allBinaryGameCanvas: s64, p_displayChangeEvent: s64) s64 {
+    var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
+    var l_displayChangeEvent: s64 = p_displayChangeEvent;
+    jm_updateMenuFromEvent_1__hO(l_allBinaryGameCanvas, l_displayChangeEvent);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InGameMenuBehavior__m_initSpecialPaint_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+    var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
+    jm_setNonBotPaintableP_1__hO(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InGameMenuBehavior__m_initMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+    var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
+    jm_initMenu2_0(l_allBinaryGameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InGameMenuBehavior__m_updateMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+    var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
+    jm_initMenu2_0(l_allBinaryGameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InGameMenuBehavior__m_popupMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+    var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
+    jm_popupMenu2_0(l_allBinaryGameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InGameMenuBehavior__m_closeMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+    var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
+    jm_closeMenu2_0(l_allBinaryGameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

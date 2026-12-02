@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map
+# jclass SimpleGeographicMapCellPositionFactory extends Object implements GeographicMapCellPositionFactoryInterface
+var SimpleGeographicMapCellPositionFactory__sinit: s64 = 0s64;
+var SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION: s64 = 0s64;
+func SimpleGeographicMapCellPositionFactory__sget_NULL_GEOGRAPHIC_MAP_CELL_POSITION() s64 {
+    SimpleGeographicMapCellPositionFactory__clinit();
+    return SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION;
+    return 0s64;
+}
+func SimpleGeographicMapCellPositionFactory__sset_NULL_GEOGRAPHIC_MAP_CELL_POSITION(v: s64) s64 {
+    SimpleGeographicMapCellPositionFactory__clinit();
+    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = v;
+    return v;
+    return 0s64;
+}
+func SimpleGeographicMapCellPositionFactory__clinit() s64 {
+    if (SimpleGeographicMapCellPositionFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    SimpleGeographicMapCellPositionFactory__sinit = 1s64;
+    Object__clinit();
+    SimpleGeographicMapCellPositionFactory__sv_NULL_GEOGRAPHIC_MAP_CELL_POSITION = GeographicMapCellPosition__new_6(((-1s64)), ((-1s64)), ((-1s64)), ((-1s64)), ((-1s64)), ((-1s64)));
+    return 0s64;
+    return 0s64;
+}
+func SimpleGeographicMapCellPositionFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SimpleGeographicMapCellPositionFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return SimpleGeographicMapCellPositionFactory__initFields(this);
+    return 0s64;
+}
+func SimpleGeographicMapCellPositionFactory__new_0() s64 {
+    SimpleGeographicMapCellPositionFactory__clinit();
+    var this: s64 = jnew(jcid_SimpleGeographicMapCellPositionFactory, jsize_SimpleGeographicMapCellPositionFactory);
+    SimpleGeographicMapCellPositionFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SimpleGeographicMapCellPositionFactory__m_getInstance_7__pOIIIIII(this: s64, p_geographicMapInterface: s64, p_i_column: s64, p_i_row: s64, p_columns: s64, p_rows: s64, p_width: s64, p_height: s64) s64 {
+    var l_geographicMapInterface: s64 = p_geographicMapInterface;
+    var l_i_column: s64 = p_i_column;
+    var l_i_row: s64 = p_i_row;
+    var l_columns: s64 = p_columns;
+    var l_rows: s64 = p_rows;
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    return GeographicMapCellPosition__new_6(l_i_column, l_i_row, l_columns, l_rows, l_width, l_height);
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,182 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init
+# jclass WeblisketFinder extends Object
+# jfield WeblisketFinder logUtil commonStrings subDirectory
+var WeblisketFinder__sinit: s64 = 0s64;
+var WeblisketFinder__sv_instance: s64 = 0s64;
+func WeblisketFinder__sget_instance() s64 {
+    WeblisketFinder__clinit();
+    return WeblisketFinder__sv_instance;
+    return 0s64;
+}
+func WeblisketFinder__sset_instance(v: s64) s64 {
+    WeblisketFinder__clinit();
+    WeblisketFinder__sv_instance = v;
+    return v;
+    return 0s64;
+}
+var WeblisketFinder__sv_KEY: s64 = 0s64;
+func WeblisketFinder__sget_KEY() s64 {
+    WeblisketFinder__clinit();
+    return WeblisketFinder__sv_KEY;
+    return 0s64;
+}
+func WeblisketFinder__sset_KEY(v: s64) s64 {
+    WeblisketFinder__clinit();
+    WeblisketFinder__sv_KEY = v;
+    return v;
+    return 0s64;
+}
+func WeblisketFinder__clinit() s64 {
+    if (WeblisketFinder__sinit != 0s64) {
+        return 0s64;
+    }
+    WeblisketFinder__sinit = 1s64;
+    Object__clinit();
+    WeblisketFinder__sv_instance = WeblisketFinder__new_0();
+    WeblisketFinder__sv_KEY = jr_literal(&jls_298b11f1bd5a, startof("installerdata.dat\0"), 17s64);
+    return 0s64;
+    return 0s64;
+}
+func WeblisketFinder__initFields(this: s64) s64 {
+    WeblisketFinder__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeblisketFinder__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeblisketFinder__uset_subDirectory(this, SubDirectory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeblisketFinder__s_getInstance_0() s64 {
+    WeblisketFinder__clinit();
+    return WeblisketFinder__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func WeblisketFinder__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeblisketFinder__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func WeblisketFinder__new_0() s64 {
+    WeblisketFinder__clinit();
+    var this: s64 = jnew(jcid_WeblisketFinder, jsize_WeblisketFinder);
+    WeblisketFinder__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WeblisketFinder__m_findAll_1__pS(this: s64, p_path: s64) s64 {
+    var l_path: s64 = p_path;
+    for true {
+        jm_putF_3__hSOS(WeblisketFinder__uget_logUtil(this), jgetf_START(WeblisketFinder__uget_commonStrings(this)), this, jr_literal(&jls_3e08c04bfb69, startof("findAll\0"), 7s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_search_2__hSU(WeblisketFinder__uget_subDirectory(this), WeblisketFinder__sget_KEY(), AbFile__s_createAbFile_1__hS(l_path));
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(WeblisketFinder__uget_logUtil(this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(this)), this, jr_literal(&jls_3e08c04bfb69, startof("findAll\0"), 7s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WeblisketFinder__uget_logUtil(this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(this)), this, jr_literal(&jls_3e08c04bfb69, startof("findAll\0"), 7s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeblisketFinder__m_getInstallationPath_1__pO(this: s64, p_file: s64) s64 {
+    var l_file: s64 = p_file;
+    for true {
+        var l_filePath: s64 = jm_getPath_0(l_file);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_end: s64 = jm_indexOf_1__hS(l_filePath, WeblisketFinder__uget_KEY(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_end < 0s64))) {
+            return 0s64;
+        }
+        return jm_substring_2__hII(l_filePath, 0s64, l_end);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PRELOADERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(WeblisketFinder__uget_logUtil(this), jgetf_EXCEPTION(WeblisketFinder__uget_commonStrings(this)), this, jr_literal(&jls_26e10267e13e, startof("getInstallationPath\0"), 19s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeblisketFinder__s_main_1__pA(p_args: s64) s64 {
+    WeblisketFinder__clinit();
+    var l_args: s64 = p_args;
+    var l_stringUtil: s64 = StringUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vector: s64 = jm_findAll_1__hS(WeblisketFinder__s_getInstance_0(), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_println(jr_strOfLong(jm_size_0(l_vector)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_298b11f1bd5a: s64 = 0s64;
+var jls_3e08c04bfb69: s64 = 0s64;
+var jls_26e10267e13e: s64 = 0s64;
+

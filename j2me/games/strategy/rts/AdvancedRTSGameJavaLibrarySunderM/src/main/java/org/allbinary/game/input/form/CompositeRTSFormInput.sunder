@@ -1,0 +1,219 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass CompositeRTSFormInput extends RTSFormInput
+# jfield CompositeRTSFormInput rtsFormInputArray itemIndex isPrimaryWaypointCreator
+var CompositeRTSFormInput__sinit: s64 = 0s64;
+func CompositeRTSFormInput__clinit() s64 {
+    if (CompositeRTSFormInput__sinit != 0s64) {
+        return 0s64;
+    }
+    CompositeRTSFormInput__sinit = 1s64;
+    RTSFormInput__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__init_3(this: s64, p_groupInterface: s64, p_isPrimaryWaypointCreator: s64, p_itemIndex: s64) s64 {
+    var l_groupInterface: s64 = p_groupInterface;
+    var l_isPrimaryWaypointCreator: s64 = p_isPrimaryWaypointCreator;
+    var l_itemIndex: s64 = p_itemIndex;
+    RTSFormInput__init_1(this, l_groupInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompositeRTSFormInput__initFields(this);
+    CompositeRTSFormInput__uset_itemIndex(this, l_itemIndex);
+    CompositeRTSFormInput__uset_isPrimaryWaypointCreator(this, l_isPrimaryWaypointCreator);
+    CompositeRTSFormInput__uset_rtsFormInputArray(this, jr_newArray(2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64, WaypointRTSFormInput__new_2(CompositeRTSFormInput__uget_groupInterfaceArray(this), l_isPrimaryWaypointCreator));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(CompositeRTSFormInput__uget_rtsFormInputArray(this), 1s64, UnitRTSFormInput__new_1(CompositeRTSFormInput__uget_groupInterfaceArray(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__new_3(p_groupInterface: s64, p_isPrimaryWaypointCreator: s64, p_itemIndex: s64) s64 {
+    CompositeRTSFormInput__clinit();
+    var this: s64 = jnew(jcid_CompositeRTSFormInput, jsize_CompositeRTSFormInput);
+    CompositeRTSFormInput__init_3(this, p_groupInterface, p_isPrimaryWaypointCreator, p_itemIndex);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: s64, p_allBinaryGameLayerManager: s64) s64 {
+    var l_allBinaryGameLayerManager: s64 = p_allBinaryGameLayerManager;
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_geographicMapCompositeInterface: s64 = l_allBinaryGameLayerManager;
+    var l_geographicMapInterface: s64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(CompositeRTSFormInput__uget_rtsFormInputArray(this));
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N80912: bool = true;
+        for true {
+            if (not jfirst_N80912) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N80912 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jm_setAllBinaryGameLayerManager_1__hO(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), l_index), l_allBinaryGameLayerManager);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_processAtPoint_4__pOOOO(this: s64, p_associatedRtsLayer: s64, p_rtsPlayerLayerInterface: s64, p_layerManager: s64, p_point: s64) s64 {
+    var l_associatedRtsLayer: s64 = p_associatedRtsLayer;
+    var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
+    var l_layerManager: s64 = p_layerManager;
+    var l_point: s64 = p_point;
+    var l_scrollSelectionForm: s64 = jm_getCurrentScrollSelectionForm_0(l_rtsPlayerLayerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_index: s64 = jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jm_isStickyItemSelected_0(this)) and jt(jb((l_associatedRtsLayer == CollidableDestroyableDamageableLayer__s_getNullInstance_0())))))) {
+        if jt(jb((jm_getSelectedStickyItemIndex_0(this) <= jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0s64)))) {
+            jm_processAtPoint_4__hOOOO(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    } elif jt(jb((l_index > jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0s64)))) {
+        jm_processAtPoint_4__hOOOO(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 1s64), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_processGameSpecific_5__pOOOOI(this: s64, p_associatedRtsLayer: s64, p_rtsPlayerLayerInterface: s64, p_layerManager: s64, p_item: s64, p_index: s64) s64 {
+    var l_associatedRtsLayer: s64 = p_associatedRtsLayer;
+    var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
+    var l_layerManager: s64 = p_layerManager;
+    var l_item: s64 = p_item;
+    var l_index: s64 = p_index;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(CompositeRTSFormInput__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0()), jr_strOfLong(l_index)), jr_literal(&jls_fd4b9b7d95a7, startof(" > \0"), 3s64)), jr_strOfLong(jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0s64))), this, jgetf_PROCESS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jm_isStickyItemSelected_0(this)) and jt(jb((l_associatedRtsLayer == CollidableDestroyableDamageableLayer__s_getNullInstance_0())))))) {
+        if jt(jb((jm_getSelectedStickyItemIndex_0(this) <= jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0s64)))) {
+            jm_processGameSpecific_5__hOOOOI(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    } elif jt(jb((l_index > jr_aget(CompositeRTSFormInput__uget_itemIndex(this), 0s64)))) {
+        jm_processGameSpecific_5__hOOOOI(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 1s64), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_processSticky_4__pOOOO(this: s64, p_associatedRtsLayer: s64, p_rtsPlayerLayerInterface: s64, p_layerManager: s64, p_point: s64) s64 {
+    var l_associatedRtsLayer: s64 = p_associatedRtsLayer;
+    var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
+    var l_layerManager: s64 = p_layerManager;
+    var l_point: s64 = p_point;
+    return jm_processSticky_4__hOOOO(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_point);
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: s64, p_associatedRtsLayer: s64, p_rtsPlayerLayerInterface: s64, p_layerManager: s64, p_item: s64, p_index: s64) s64 {
+    var l_associatedRtsLayer: s64 = p_associatedRtsLayer;
+    var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
+    var l_layerManager: s64 = p_layerManager;
+    var l_item: s64 = p_item;
+    var l_index: s64 = p_index;
+    jm_processStickyGameSpecific_5__hOOOOI(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64), l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_getSelectedStickyItemIndex_0(this: s64) s64 {
+    return jm_getSelectedStickyItemIndex_0(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64));
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_isStickyItemSelected_0(this: s64) s64 {
+    return jm_isStickyItemSelected_0(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64));
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_setStickyItemSelected_1__pZ(this: s64, p_stickyItemSelected: s64) s64 {
+    var l_stickyItemSelected: s64 = p_stickyItemSelected;
+    jm_setStickyItemSelected_1__hZ(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64), l_stickyItemSelected);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_getSelectedStickyItem_0(this: s64) s64 {
+    return jm_getSelectedStickyItem_0(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64));
+    return 0s64;
+    return 0s64;
+}
+func CompositeRTSFormInput__m_setSelectedStickyItem_1__pO(this: s64, p_selectedStickyItem: s64) s64 {
+    var l_selectedStickyItem: s64 = p_selectedStickyItem;
+    jm_setSelectedStickyItem_1__hO(jr_aget(CompositeRTSFormInput__uget_rtsFormInputArray(this), 0s64), l_selectedStickyItem);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_fd4b9b7d95a7: s64 = 0s64;
+

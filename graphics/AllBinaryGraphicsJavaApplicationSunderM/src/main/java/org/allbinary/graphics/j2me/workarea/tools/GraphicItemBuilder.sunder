@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.tools
+# jclass GraphicItemBuilder extends Object
+var GraphicItemBuilder__sinit: s64 = 0s64;
+func GraphicItemBuilder__clinit() s64 {
+    if (GraphicItemBuilder__sinit != 0s64) {
+        return 0s64;
+    }
+    GraphicItemBuilder__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GraphicItemBuilder__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GraphicItemBuilder__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GraphicItemBuilder__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GraphicItemBuilder__new_0() s64 {
+    GraphicItemBuilder__clinit();
+    var this: s64 = jnew(jcid_GraphicItemBuilder, jsize_GraphicItemBuilder);
+    GraphicItemBuilder__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GraphicItemBuilder__s_getInstance_1__pO(p_node: s64) s64 {
+    GraphicItemBuilder__clinit();
+    var l_node: s64 = p_node;
+    var l_graphicItemName: s64 = jm_getNodeName_0(l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_compareTo_1__hS(l_graphicItemName, jgetf_LINES(PointsDomUtil__s_getInstance_0())) == 0s64))) {
+        return LinesGraphicItem__new_1(l_node);
+    } else {
+        jthrow(Exception__new_1(jr_concat(jr_literal(&jls_9642bf1ea82a, startof("Graphic Item Does Not Exist: \0"), 29s64), l_graphicItemName)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_9642bf1ea82a: s64 = 0s64;
+

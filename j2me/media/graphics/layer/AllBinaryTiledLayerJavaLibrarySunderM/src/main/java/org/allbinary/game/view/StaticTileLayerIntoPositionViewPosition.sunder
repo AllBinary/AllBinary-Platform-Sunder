@@ -1,0 +1,99 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.view
+# jclass StaticTileLayerIntoPositionViewPosition extends ViewPosition
+var StaticTileLayerIntoPositionViewPosition__sinit: s64 = 0s64;
+var StaticTileLayerIntoPositionViewPosition__sv_tiledLayer: s64 = 0s64;
+func StaticTileLayerIntoPositionViewPosition__sget_tiledLayer() s64 {
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    return StaticTileLayerIntoPositionViewPosition__sv_tiledLayer;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(v: s64) s64 {
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = v;
+    return v;
+    return 0s64;
+}
+var StaticTileLayerIntoPositionViewPosition__sv_layer: s64 = 0s64;
+func StaticTileLayerIntoPositionViewPosition__sget_layer() s64 {
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    return StaticTileLayerIntoPositionViewPosition__sv_layer;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__sset_layer(v: s64) s64 {
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    StaticTileLayerIntoPositionViewPosition__sv_layer = v;
+    return v;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__clinit() s64 {
+    if (StaticTileLayerIntoPositionViewPosition__sinit != 0s64) {
+        return 0s64;
+    }
+    StaticTileLayerIntoPositionViewPosition__sinit = 1s64;
+    ViewPosition__clinit();
+    StaticTileLayerIntoPositionViewPosition__sv_tiledLayer = NullLayer__s_getInstance_0();
+    StaticTileLayerIntoPositionViewPosition__sv_layer = AllBinaryLayer__sget_NULL_ALLBINARY_LAYER();
+    return 0s64;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__init_0(this: s64) s64 {
+    ViewPosition__init_3(this, 0s64, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StaticTileLayerIntoPositionViewPosition__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__new_0() s64 {
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    var this: s64 = jnew(jcid_StaticTileLayerIntoPositionViewPosition, jsize_StaticTileLayerIntoPositionViewPosition);
+    StaticTileLayerIntoPositionViewPosition__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__m_getX_0(this: s64) s64 {
+    return ji((ViewPosition__m_getX_0(this) -% jm_getXP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+    return 0s64;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__m_getY_0(this: s64) s64 {
+    return ji((ViewPosition__m_getY_0(this) -% jm_getYP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+    return 0s64;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__m_getZ_0(this: s64) s64 {
+    return ji((ViewPosition__m_getZ_0(this) -% jm_getZP_0(StaticTileLayerIntoPositionViewPosition__sget_tiledLayer())));
+    return 0s64;
+    return 0s64;
+}
+func StaticTileLayerIntoPositionViewPosition__s_setTiledLayer_1__pO(p_tiledLayer: s64) s64 {
+    StaticTileLayerIntoPositionViewPosition__clinit();
+    var l_tiledLayer: s64 = p_tiledLayer;
+    StaticTileLayerIntoPositionViewPosition__sset_tiledLayer(l_tiledLayer);
+    return 0s64;
+    return 0s64;
+}
+

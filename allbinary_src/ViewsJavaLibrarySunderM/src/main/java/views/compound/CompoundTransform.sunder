@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.compound
+# jclass CompoundTransform extends AbTransformer
+# jfield CompoundTransform logUtil abeClientInformation
+var CompoundTransform__sinit: s64 = 0s64;
+func CompoundTransform__clinit() s64 {
+    if (CompoundTransform__sinit != 0s64) {
+        return 0s64;
+    }
+    CompoundTransform__sinit = 1s64;
+    AbTransformer__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CompoundTransform__initFields(this: s64) s64 {
+    CompoundTransform__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompoundTransform__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompoundTransform__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    AbTransformer__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompoundTransform__initFields(this);
+    jm_setURIResolver_1__hO(this, StoreUriResolver__new_2(jm_getTransformInfoInterface_0(this), jm_getURIResolver_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_objectConfig: s64 = CompoundContextTransformInfoObjectConfig__new_3(CompoundTransform__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this), jm_toXmlDoc_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CompoundTransform__uget_logUtil(this), jr_concat(jr_literal(&jls_925d5837ee52, startof("\x0aObjectConfig: \x0a\0"), 16s64), jm_toString_0(l_objectConfig)), this, jgetf_CONSTRUCTOR(CompoundTransform__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_templateInputStream: s64 = jm_createInputStream_0(l_objectConfig);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setInputStream_1__hO(this, l_templateInputStream);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompoundTransform__new_1(p_transformInfoInterface: s64) s64 {
+    CompoundTransform__clinit();
+    var this: s64 = jnew(jcid_CompoundTransform, jsize_CompoundTransform);
+    CompoundTransform__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_925d5837ee52: s64 = 0s64;
+

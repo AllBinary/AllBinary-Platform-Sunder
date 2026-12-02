@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.order
+# jclass OrderHistoryFactory extends Object
+# jfield OrderHistoryFactory logUtil
+var OrderHistoryFactory__sinit: s64 = 0s64;
+func OrderHistoryFactory__clinit() s64 {
+    if (OrderHistoryFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    OrderHistoryFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func OrderHistoryFactory__initFields(this: s64) s64 {
+    OrderHistoryFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OrderHistoryFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OrderHistoryFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OrderHistoryFactory__new_0() s64 {
+    OrderHistoryFactory__clinit();
+    var this: s64 = jnew(jcid_OrderHistoryFactory, jsize_OrderHistoryFactory);
+    OrderHistoryFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OrderHistoryFactory__s_getInstance_1__pS(p_id: s64) s64 {
+    OrderHistoryFactory__clinit();
+    var l_id: s64 = p_id;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        var l_orderHistoryEntityInterface: s64 = OrderHistoryEntity__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_getOrder_1__hS(l_orderHistoryEntityInterface, l_id);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_literal(&jls_77df858e5c1e, startof("OrderHistoryFactory\0"), 19s64), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_77df858e5c1e: s64 = 0s64;
+

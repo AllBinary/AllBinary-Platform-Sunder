@@ -1,0 +1,520 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass PCKeyFactory extends Object
+# jfield PCKeyFactory UNKNOWN ENTER _A _B _C _D _E _F _G _H _I _J _K _L _M _N _O _P _Q _R _S _T _U _V _W _X _Y _Z a b c d e f g h i j k l m n o p q r s t u v w x y z ZERO ONE TWO THREE FOUR FIVE SIX SEVEN EIGHT NINE DPAD_UP DPAD_DOWN DPAD_LEFT DPAD_RIGHT DPAD_UP2 DPAD_DOWN2 DPAD_LEFT2 DPAD_RIGHT2 COMMA SPACE DEL STAR QUESTION PERIOD ESCAPE BACK_SPACE
+var PCKeyFactory__sinit: s64 = 0s64;
+var PCKeyFactory__sv_SINGLETON: s64 = 0s64;
+func PCKeyFactory__sget_SINGLETON() s64 {
+    PCKeyFactory__clinit();
+    return PCKeyFactory__sv_SINGLETON;
+    return 0s64;
+}
+func PCKeyFactory__sset_SINGLETON(v: s64) s64 {
+    PCKeyFactory__clinit();
+    PCKeyFactory__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func PCKeyFactory__clinit() s64 {
+    if (PCKeyFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__sinit = 1s64;
+    Object__clinit();
+    PCKeyFactory__sv_SINGLETON = PCKeyFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__initFields(this: s64) s64 {
+    PCKeyFactory__uset_UNKNOWN(this, PCGameKey__new_2(254s64, jr_literal(&jls_a68a9b11e909, startof("UNKNOWN\0"), 7s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_ENTER(this, PCGameKey__new_2(13s64, jr_literal(&jls_f02320a205ab, startof("Enter\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__A(this, PCGameKey__new_2(65s64, jr_literal(&jls_4f3cdc465895, startof("A\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__B(this, PCGameKey__new_2(66s64, jr_literal(&jls_b08cec4f22b3, startof("B\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__C(this, PCGameKey__new_2(67s64, jr_literal(&jls_5115c5f089f2, startof("C\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__D(this, PCGameKey__new_2(68s64, jr_literal(&jls_0a96e1548dcd, startof("D\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__E(this, PCGameKey__new_2(69s64, jr_literal(&jls_d6049264dc01, startof("E\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__F(this, PCGameKey__new_2(70s64, jr_literal(&jls_b2736eef78c6, startof("F\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__G(this, PCGameKey__new_2(71s64, jr_literal(&jls_9ede643da410, startof("G\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__H(this, PCGameKey__new_2(72s64, jr_literal(&jls_9c276a5ad237, startof("H\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__I(this, PCGameKey__new_2(73s64, jr_literal(&jls_9f40e5b382ed, startof("I\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__J(this, PCGameKey__new_2(74s64, jr_literal(&jls_44628e7dec5d, startof("J\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__K(this, PCGameKey__new_2(75s64, jr_literal(&jls_e16212c4e8b2, startof("K\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__L(this, PCGameKey__new_2(76s64, jr_literal(&jls_c5442990d68a, startof("L\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__M(this, PCGameKey__new_2(77s64, jr_literal(&jls_76d66ac7c9af, startof("M\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__N(this, PCGameKey__new_2(78s64, jr_literal(&jls_3556e0396ec7, startof("N\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__O(this, PCGameKey__new_2(79s64, jr_literal(&jls_246488ac35a2, startof("O\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__P(this, PCGameKey__new_2(80s64, jr_literal(&jls_072b09c6c762, startof("P\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__Q(this, PCGameKey__new_2(81s64, jr_literal(&jls_005a67c6ee41, startof("Q\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__R(this, PCGameKey__new_2(82s64, jr_literal(&jls_82a747fe5ce9, startof("R\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__S(this, PCGameKey__new_2(83s64, jr_literal(&jls_03f1b4fd5204, startof("S\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__T(this, PCGameKey__new_2(84s64, jr_literal(&jls_e9c7c731d49b, startof("T\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__U(this, PCGameKey__new_2(85s64, jr_literal(&jls_0253595022a9, startof("U\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__V(this, PCGameKey__new_2(86s64, jr_literal(&jls_649d7e5b7107, startof("V\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__W(this, PCGameKey__new_2(87s64, jr_literal(&jls_44d9665fe4d1, startof("W\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__X(this, PCGameKey__new_2(88s64, jr_literal(&jls_4e4d469d5b67, startof("X\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__Y(this, PCGameKey__new_2(89s64, jr_literal(&jls_d56c1e5f82c9, startof("Y\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset__Z(this, PCGameKey__new_2(90s64, jr_literal(&jls_5da9888f7bf7, startof("Z\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_a(this, PCGameKey__new_2(97s64, jr_literal(&jls_f89d97787c5c, startof("a\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_b(this, PCGameKey__new_2(98s64, jr_literal(&jls_cbe4e5276dc7, startof("b\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_c(this, PCGameKey__new_2(99s64, jr_literal(&jls_e1e55e855fd6, startof("c\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_d(this, PCGameKey__new_2(100s64, jr_literal(&jls_7c63209e9050, startof("d\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_e(this, PCGameKey__new_2(101s64, jr_literal(&jls_5f6172ad93c7, startof("e\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_f(this, PCGameKey__new_2(102s64, jr_literal(&jls_9267935e1207, startof("f\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_g(this, PCGameKey__new_2(103s64, jr_literal(&jls_e33f4ce22ddb, startof("g\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_h(this, PCGameKey__new_2(104s64, jr_literal(&jls_63a9df15a444, startof("h\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_i(this, PCGameKey__new_2(105s64, jr_literal(&jls_9112488dd7a0, startof("i\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_j(this, PCGameKey__new_2(106s64, jr_literal(&jls_32051c9898a8, startof("j\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_k(this, PCGameKey__new_2(107s64, jr_literal(&jls_e64cb2b028e3, startof("k\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_l(this, PCGameKey__new_2(108s64, jr_literal(&jls_323a7c0eec19, startof("l\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_m(this, PCGameKey__new_2(109s64, jr_literal(&jls_63418e41186b, startof("m\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_n(this, PCGameKey__new_2(110s64, jr_literal(&jls_758a451230ec, startof("n\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_o(this, PCGameKey__new_2(111s64, jr_literal(&jls_b13ade562e6f, startof("o\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_p(this, PCGameKey__new_2(112s64, jr_literal(&jls_215609855945, startof("p\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_q(this, PCGameKey__new_2(113s64, jr_literal(&jls_cd349e0a46c6, startof("q\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_r(this, PCGameKey__new_2(114s64, jr_literal(&jls_fcdb38a00f27, startof("r\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_s(this, PCGameKey__new_2(115s64, jr_literal(&jls_5c372748a229, startof("s\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_t(this, PCGameKey__new_2(116s64, jr_literal(&jls_cbbe2e109f9f, startof("t\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_u(this, PCGameKey__new_2(117s64, jr_literal(&jls_9ce83772916d, startof("u\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_v(this, PCGameKey__new_2(118s64, jr_literal(&jls_7259cf6a93de, startof("v\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_w(this, PCGameKey__new_2(119s64, jr_literal(&jls_8e2346cdbe0d, startof("w\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_x(this, PCGameKey__new_2(120s64, jgetf_X(PositionStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_y(this, PCGameKey__new_2(121s64, jgetf_Y(PositionStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_z(this, PCGameKey__new_2(122s64, jr_literal(&jls_87b2f33f62a8, startof("z\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_ZERO(this, PCGameKey__new_2(48s64, jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_ONE(this, PCGameKey__new_2(49s64, jgetf_ONE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_TWO(this, PCGameKey__new_2(50s64, jgetf_TWO(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_THREE(this, PCGameKey__new_2(51s64, jgetf_THREE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_FOUR(this, PCGameKey__new_2(52s64, jgetf_FOUR(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_FIVE(this, PCGameKey__new_2(53s64, jgetf_FIVE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_SIX(this, PCGameKey__new_2(54s64, jgetf_SIX(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_SEVEN(this, PCGameKey__new_2(55s64, jgetf_SEVEN(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_EIGHT(this, PCGameKey__new_2(56s64, jgetf_EIGHT(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_NINE(this, PCGameKey__new_2(57s64, jgetf_NINE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DPAD_UP(this, PCGameKey__new_2(38s64, jgetf_UP(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DPAD_DOWN(this, PCGameKey__new_2(40s64, jgetf_DOWN(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DPAD_LEFT(this, PCGameKey__new_2(37s64, jgetf_LEFT(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DPAD_RIGHT(this, PCGameKey__new_2(39s64, jgetf_RIGHT(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DPAD_UP2(this, PCKeyFactory__uget_DPAD_UP(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DPAD_DOWN2(this, PCKeyFactory__uget_DPAD_DOWN(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DPAD_LEFT2(this, PCKeyFactory__uget_DPAD_LEFT(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DPAD_RIGHT2(this, PCKeyFactory__uget_DPAD_RIGHT(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_COMMA(this, PCGameKey__new_2(44s64, jr_literal(&jls_d1b36152c866, startof("COMMA\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_SPACE(this, PCGameKey__new_2(32s64, jr_literal(&jls_0b4063e1635f, startof("SPACE\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_DEL(this, PCGameKey__new_2(46s64, jr_literal(&jls_389d785cb468, startof("DEL\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_STAR(this, PCGameKey__new_2(42s64, jgetf_STAR(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_QUESTION(this, PCGameKey__new_2(47s64, jr_literal(&jls_029ab45468f8, startof("?\0"), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_PERIOD(this, PCGameKey__new_2(46s64, jgetf_PERIOD(CommonSeps__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_ESCAPE(this, PCGameKey__new_2(27s64, jr_literal(&jls_e27808d40f45, startof("Esc\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__uset_BACK_SPACE(this, PCGameKey__new_2(8s64, jr_literal(&jls_434dedcf82e2, startof("Backspace\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PCKeyFactory__initFields(this);
+    return 0s64;
+}
+func PCKeyFactory__new_0() s64 {
+    PCKeyFactory__clinit();
+    var this: s64 = jnew(jcid_PCKeyFactory, jsize_PCKeyFactory);
+    PCKeyFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PCKeyFactory__s_getInstance_0() s64 {
+    PCKeyFactory__clinit();
+    return PCKeyFactory__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__m_isSubmission_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((l_input == PCKeyFactory__uget_ENTER(this)))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__m_isDelete_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((l_input == PCKeyFactory__uget_DEL(this)))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__m_isBackSpace_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((l_input == PCKeyFactory__uget_BACK_SPACE(this)))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__m_isUp_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_UP(this)))) or jt(jb((l_input == PCKeyFactory__uget_DPAD_UP2(this))))))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__m_isDown_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_DOWN(this)))) or jt(jb((l_input == PCKeyFactory__uget_DPAD_DOWN2(this))))))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__m_isLeft_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_LEFT(this)))) or jt(jb((l_input == PCKeyFactory__uget_DPAD_LEFT2(this))))))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__m_isRight_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_RIGHT(this)))) or jt(jb((l_input == PCKeyFactory__uget_DPAD_RIGHT2(this))))))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func PCKeyFactory__m_isEnter_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((l_input == PCKeyFactory__uget_ENTER(this)))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+var jls_a68a9b11e909: s64 = 0s64;
+var jls_f02320a205ab: s64 = 0s64;
+var jls_4f3cdc465895: s64 = 0s64;
+var jls_b08cec4f22b3: s64 = 0s64;
+var jls_5115c5f089f2: s64 = 0s64;
+var jls_0a96e1548dcd: s64 = 0s64;
+var jls_d6049264dc01: s64 = 0s64;
+var jls_b2736eef78c6: s64 = 0s64;
+var jls_9ede643da410: s64 = 0s64;
+var jls_9c276a5ad237: s64 = 0s64;
+var jls_9f40e5b382ed: s64 = 0s64;
+var jls_44628e7dec5d: s64 = 0s64;
+var jls_e16212c4e8b2: s64 = 0s64;
+var jls_c5442990d68a: s64 = 0s64;
+var jls_76d66ac7c9af: s64 = 0s64;
+var jls_3556e0396ec7: s64 = 0s64;
+var jls_246488ac35a2: s64 = 0s64;
+var jls_072b09c6c762: s64 = 0s64;
+var jls_005a67c6ee41: s64 = 0s64;
+var jls_82a747fe5ce9: s64 = 0s64;
+var jls_03f1b4fd5204: s64 = 0s64;
+var jls_e9c7c731d49b: s64 = 0s64;
+var jls_0253595022a9: s64 = 0s64;
+var jls_649d7e5b7107: s64 = 0s64;
+var jls_44d9665fe4d1: s64 = 0s64;
+var jls_4e4d469d5b67: s64 = 0s64;
+var jls_d56c1e5f82c9: s64 = 0s64;
+var jls_5da9888f7bf7: s64 = 0s64;
+var jls_f89d97787c5c: s64 = 0s64;
+var jls_cbe4e5276dc7: s64 = 0s64;
+var jls_e1e55e855fd6: s64 = 0s64;
+var jls_7c63209e9050: s64 = 0s64;
+var jls_5f6172ad93c7: s64 = 0s64;
+var jls_9267935e1207: s64 = 0s64;
+var jls_e33f4ce22ddb: s64 = 0s64;
+var jls_63a9df15a444: s64 = 0s64;
+var jls_9112488dd7a0: s64 = 0s64;
+var jls_32051c9898a8: s64 = 0s64;
+var jls_e64cb2b028e3: s64 = 0s64;
+var jls_323a7c0eec19: s64 = 0s64;
+var jls_63418e41186b: s64 = 0s64;
+var jls_758a451230ec: s64 = 0s64;
+var jls_b13ade562e6f: s64 = 0s64;
+var jls_215609855945: s64 = 0s64;
+var jls_cd349e0a46c6: s64 = 0s64;
+var jls_fcdb38a00f27: s64 = 0s64;
+var jls_5c372748a229: s64 = 0s64;
+var jls_cbbe2e109f9f: s64 = 0s64;
+var jls_9ce83772916d: s64 = 0s64;
+var jls_7259cf6a93de: s64 = 0s64;
+var jls_8e2346cdbe0d: s64 = 0s64;
+var jls_87b2f33f62a8: s64 = 0s64;
+var jls_d1b36152c866: s64 = 0s64;
+var jls_0b4063e1635f: s64 = 0s64;
+var jls_389d785cb468: s64 = 0s64;
+var jls_029ab45468f8: s64 = 0s64;
+var jls_e27808d40f45: s64 = 0s64;
+var jls_434dedcf82e2: s64 = 0s64;
+

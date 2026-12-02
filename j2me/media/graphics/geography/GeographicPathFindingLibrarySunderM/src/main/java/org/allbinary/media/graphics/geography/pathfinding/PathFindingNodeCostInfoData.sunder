@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.pathfinding
+# jclass PathFindingNodeCostInfoData extends Object
+# jfield PathFindingNodeCostInfoData MAX_TOTAL_COST MAX_NODE_COST
+var PathFindingNodeCostInfoData__sinit: s64 = 0s64;
+var PathFindingNodeCostInfoData__sv_instance: s64 = 0s64;
+func PathFindingNodeCostInfoData__sget_instance() s64 {
+    PathFindingNodeCostInfoData__clinit();
+    return PathFindingNodeCostInfoData__sv_instance;
+    return 0s64;
+}
+func PathFindingNodeCostInfoData__sset_instance(v: s64) s64 {
+    PathFindingNodeCostInfoData__clinit();
+    PathFindingNodeCostInfoData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PathFindingNodeCostInfoData__clinit() s64 {
+    if (PathFindingNodeCostInfoData__sinit != 0s64) {
+        return 0s64;
+    }
+    PathFindingNodeCostInfoData__sinit = 1s64;
+    Object__clinit();
+    PathFindingNodeCostInfoData__sv_instance = PathFindingNodeCostInfoData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PathFindingNodeCostInfoData__initFields(this: s64) s64 {
+    PathFindingNodeCostInfoData__uset_MAX_TOTAL_COST(this, Integer__sget_MAX_VALUE());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PathFindingNodeCostInfoData__uset_MAX_NODE_COST(this, jidiv(Integer__sget_MAX_VALUE(), 10000s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PathFindingNodeCostInfoData__s_getInstance_0() s64 {
+    PathFindingNodeCostInfoData__clinit();
+    return PathFindingNodeCostInfoData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func PathFindingNodeCostInfoData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PathFindingNodeCostInfoData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PathFindingNodeCostInfoData__new_0() s64 {
+    PathFindingNodeCostInfoData__clinit();
+    var this: s64 = jnew(jcid_PathFindingNodeCostInfoData, jsize_PathFindingNodeCostInfoData);
+    PathFindingNodeCostInfoData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

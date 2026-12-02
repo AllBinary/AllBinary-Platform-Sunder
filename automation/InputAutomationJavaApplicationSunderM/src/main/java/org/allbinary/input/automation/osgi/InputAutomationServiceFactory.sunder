@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.osgi
+# jclass InputAutomationServiceFactory extends Object implements ServiceFactory
+# jfield InputAutomationServiceFactory logUtil commonStrings
+var InputAutomationServiceFactory__sinit: s64 = 0s64;
+var InputAutomationServiceFactory__sv_inputAutomationServiceFactory: s64 = 0s64;
+func InputAutomationServiceFactory__sget_inputAutomationServiceFactory() s64 {
+    InputAutomationServiceFactory__clinit();
+    return InputAutomationServiceFactory__sv_inputAutomationServiceFactory;
+    return 0s64;
+}
+func InputAutomationServiceFactory__sset_inputAutomationServiceFactory(v: s64) s64 {
+    InputAutomationServiceFactory__clinit();
+    InputAutomationServiceFactory__sv_inputAutomationServiceFactory = v;
+    return v;
+    return 0s64;
+}
+func InputAutomationServiceFactory__clinit() s64 {
+    if (InputAutomationServiceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    InputAutomationServiceFactory__sinit = 1s64;
+    Object__clinit();
+    InputAutomationServiceFactory__sv_inputAutomationServiceFactory = InputAutomationServiceFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationServiceFactory__initFields(this: s64) s64 {
+    InputAutomationServiceFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationServiceFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationServiceFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationServiceFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationServiceFactory__new_0() s64 {
+    InputAutomationServiceFactory__clinit();
+    var this: s64 = jnew(jcid_InputAutomationServiceFactory, jsize_InputAutomationServiceFactory);
+    InputAutomationServiceFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationServiceFactory__s_getInstance_0() s64 {
+    InputAutomationServiceFactory__clinit();
+    return InputAutomationServiceFactory__sget_inputAutomationServiceFactory();
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationServiceFactory__m_getService_2__pOO(this: s64, p_bundle: s64, p_registration: s64) s64 {
+    var l_bundle: s64 = p_bundle;
+    var l_registration: s64 = p_registration;
+    jm_putF_3__hSOS(InputAutomationServiceFactory__uget_logUtil(this), jgetf_START(InputAutomationServiceFactory__uget_commonStrings(this)), this, jr_literal(&jls_060f9725ea78, startof("getService\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return InputAutomationJFrame__s_getInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationServiceFactory__m_ungetService_3__pOOO(this: s64, p_bundle: s64, p_registration: s64, p_service: s64) s64 {
+    var l_bundle: s64 = p_bundle;
+    var l_registration: s64 = p_registration;
+    var l_service: s64 = p_service;
+    return 0s64;
+    return 0s64;
+}
+var jls_060f9725ea78: s64 = 0s64;
+

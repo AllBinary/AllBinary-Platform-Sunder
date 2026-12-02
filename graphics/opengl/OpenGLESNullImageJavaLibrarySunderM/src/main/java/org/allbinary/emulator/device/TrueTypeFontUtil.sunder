@@ -1,0 +1,131 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# * 
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# * 
+# * Created By: Travis Berthelot 
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.emulator.device
+# jclass TrueTypeFontUtil extends TrueTypeFontUtilBase
+# jfield TrueTypeFontUtil fontImage
+var TrueTypeFontUtil__sinit: s64 = 0s64;
+var TrueTypeFontUtil__sv_instance: s64 = 0s64;
+func TrueTypeFontUtil__sget_instance() s64 {
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sv_instance;
+    return 0s64;
+}
+func TrueTypeFontUtil__sset_instance(v: s64) s64 {
+    TrueTypeFontUtil__clinit();
+    TrueTypeFontUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TrueTypeFontUtil__clinit() s64 {
+    if (TrueTypeFontUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtil__sinit = 1s64;
+    TrueTypeFontUtilBase__clinit();
+    TrueTypeFontUtil__sv_instance = TrueTypeFontUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__initFields(this: s64) s64 {
+    TrueTypeFontUtil__uset_fontImage(this, OpenGLESImage__sget_NULL_OPENGL_IMAGE());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__s_getInstance_0() s64 {
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__init_0(this: s64) s64 {
+    TrueTypeFontUtilBase__init_1(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__new_0() s64 {
+    TrueTypeFontUtil__clinit();
+    var this: s64 = jnew(jcid_TrueTypeFontUtil, jsize_TrueTypeFontUtil);
+    TrueTypeFontUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_getAsTextureSize_1__pI(this: s64, p_textureSize: s64) s64 {
+    var l_textureSize: s64 = p_textureSize;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_getCellSize_1__pI(this: s64, p_cellSize: s64) s64 {
+    var l_cellSize: s64 = p_cellSize;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_getFontBitmap_4__pSIIO(this: s64, p_filename: s64, p_fontSize: s64, p_cellSize: s64, p_basicColor: s64) s64 {
+    var l_filename: s64 = p_filename;
+    var l_fontSize: s64 = p_fontSize;
+    var l_cellSize: s64 = p_cellSize;
+    var l_basicColor: s64 = p_basicColor;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: s64, p_gl: s64, p_filename: s64, p_cellSize: s64, p_basicColor: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_filename: s64 = p_filename;
+    var l_cellSize: s64 = p_cellSize;
+    var l_basicColor: s64 = p_basicColor;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_getFontWidths_2__pSI(this: s64, p_filename: s64, p_fontSize: s64) s64 {
+    var l_filename: s64 = p_filename;
+    var l_fontSize: s64 = p_fontSize;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,78 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass PostGameCommandFactory extends Object
+var PostGameCommandFactory__sinit: s64 = 0s64;
+var PostGameCommandFactory__sv_instance: s64 = 0s64;
+func PostGameCommandFactory__sget_instance() s64 {
+    PostGameCommandFactory__clinit();
+    return PostGameCommandFactory__sv_instance;
+    return 0s64;
+}
+func PostGameCommandFactory__sset_instance(v: s64) s64 {
+    PostGameCommandFactory__clinit();
+    PostGameCommandFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PostGameCommandFactory__clinit() s64 {
+    if (PostGameCommandFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PostGameCommandFactory__sinit = 1s64;
+    Object__clinit();
+    PostGameCommandFactory__sv_instance = PostGameCommandFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PostGameCommandFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PostGameCommandFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PostGameCommandFactory__initFields(this);
+    return 0s64;
+}
+func PostGameCommandFactory__new_0() s64 {
+    PostGameCommandFactory__clinit();
+    var this: s64 = jnew(jcid_PostGameCommandFactory, jsize_PostGameCommandFactory);
+    PostGameCommandFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PostGameCommandFactory__s_getInstance_0() s64 {
+    PostGameCommandFactory__clinit();
+    return PostGameCommandFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func PostGameCommandFactory__m_addCommands_1__pO(this: s64, p_canvas: s64) s64 {
+    var l_canvas: s64 = p_canvas;
+    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

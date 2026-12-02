@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass InputTypeData extends Object
+# jfield InputTypeData NAME
+var InputTypeData__sinit: s64 = 0s64;
+var InputTypeData__sv_instance: s64 = 0s64;
+func InputTypeData__sget_instance() s64 {
+    InputTypeData__clinit();
+    return InputTypeData__sv_instance;
+    return 0s64;
+}
+func InputTypeData__sset_instance(v: s64) s64 {
+    InputTypeData__clinit();
+    InputTypeData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func InputTypeData__clinit() s64 {
+    if (InputTypeData__sinit != 0s64) {
+        return 0s64;
+    }
+    InputTypeData__sinit = 1s64;
+    Object__clinit();
+    InputTypeData__sv_instance = InputTypeData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func InputTypeData__initFields(this: s64) s64 {
+    InputTypeData__uset_NAME(this, jr_literal(&jls_ac81a9cdf731, startof("INPUT_TYPE_NAME\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputTypeData__s_getInstance_0() s64 {
+    InputTypeData__clinit();
+    return InputTypeData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func InputTypeData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputTypeData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func InputTypeData__new_0() s64 {
+    InputTypeData__clinit();
+    var this: s64 = jnew(jcid_InputTypeData, jsize_InputTypeData);
+    InputTypeData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_ac81a9cdf731: s64 = 0s64;
+

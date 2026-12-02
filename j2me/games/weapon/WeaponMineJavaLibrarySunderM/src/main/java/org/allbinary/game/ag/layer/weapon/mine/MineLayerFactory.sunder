@@ -1,0 +1,59 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.weapon.mine
+# jclass MineLayerFactory extends Object implements AllBinaryLayerFactoryInterface
+# jfield MineLayerFactory viewPositionFactoryInterface
+var MineLayerFactory__sinit: s64 = 0s64;
+func MineLayerFactory__clinit() s64 {
+    if (MineLayerFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    MineLayerFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func MineLayerFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func MineLayerFactory__init_1(this: s64, p_viewPositionFactoryInterface: s64) s64 {
+    var l_viewPositionFactoryInterface: s64 = p_viewPositionFactoryInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MineLayerFactory__initFields(this);
+    MineLayerFactory__uset_viewPositionFactoryInterface(this, l_viewPositionFactoryInterface);
+    return 0s64;
+    return 0s64;
+}
+func MineLayerFactory__new_1(p_viewPositionFactoryInterface: s64) s64 {
+    MineLayerFactory__clinit();
+    var this: s64 = jnew(jcid_MineLayerFactory, jsize_MineLayerFactory);
+    MineLayerFactory__init_1(this, p_viewPositionFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MineLayerFactory__m_getInstance_0(this: s64) s64 {
+    return MineLayer__new_1(jm_getInstance_0(MineLayerFactory__uget_viewPositionFactoryInterface(this)));
+    return 0s64;
+    return 0s64;
+}
+

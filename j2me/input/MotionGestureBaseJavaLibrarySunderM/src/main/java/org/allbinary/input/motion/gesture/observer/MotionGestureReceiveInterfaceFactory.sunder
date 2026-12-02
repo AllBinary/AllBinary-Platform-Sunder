@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture.observer
+# jclass MotionGestureReceiveInterfaceFactory extends Object
+var MotionGestureReceiveInterfaceFactory__sinit: s64 = 0s64;
+func MotionGestureReceiveInterfaceFactory__clinit() s64 {
+    if (MotionGestureReceiveInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    MotionGestureReceiveInterfaceFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func MotionGestureReceiveInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func MotionGestureReceiveInterfaceFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return MotionGestureReceiveInterfaceFactory__initFields(this);
+    return 0s64;
+}
+func MotionGestureReceiveInterfaceFactory__new_0() s64 {
+    MotionGestureReceiveInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_MotionGestureReceiveInterfaceFactory, jsize_MotionGestureReceiveInterfaceFactory);
+    MotionGestureReceiveInterfaceFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MotionGestureReceiveInterfaceFactory__s_getInstance_0() s64 {
+    MotionGestureReceiveInterfaceFactory__clinit();
+    var l_configuration: s64 = MotionGestureConfigurationFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jnot(jm_isExecutingActionsAllowed_0(l_configuration))) {
+        return NullCompleteMotionGestureReceiver__new_0();
+    } else {
+        return ResolveCompleteMotionGestureListener__new_0();
+    }
+    return 0s64;
+    return 0s64;
+}
+

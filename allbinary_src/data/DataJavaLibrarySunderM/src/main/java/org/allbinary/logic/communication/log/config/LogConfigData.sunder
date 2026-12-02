@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config
+# jclass LogConfigData extends Object
+# jfield LogConfigData NAME DESCRIPTION FILE
+var LogConfigData__sinit: s64 = 0s64;
+var LogConfigData__sv_instance: s64 = 0s64;
+func LogConfigData__sget_instance() s64 {
+    LogConfigData__clinit();
+    return LogConfigData__sv_instance;
+    return 0s64;
+}
+func LogConfigData__sset_instance(v: s64) s64 {
+    LogConfigData__clinit();
+    LogConfigData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func LogConfigData__clinit() s64 {
+    if (LogConfigData__sinit != 0s64) {
+        return 0s64;
+    }
+    LogConfigData__sinit = 1s64;
+    Object__clinit();
+    LogConfigData__sv_instance = LogConfigData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func LogConfigData__initFields(this: s64) s64 {
+    LogConfigData__uset_NAME(this, jr_literal(&jls_066802941468, startof("LOG_CONFIG_NAME\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogConfigData__uset_DESCRIPTION(this, jr_literal(&jls_955d68a1a1e8, startof("LOG_CONFIG_DESCRIPTION\0"), 22s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogConfigData__uset_FILE(this, jr_literal(&jls_3b5e808b1963, startof("LOG_CONFIG_FILE\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LogConfigData__s_getInstance_0() s64 {
+    LogConfigData__clinit();
+    return LogConfigData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func LogConfigData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogConfigData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func LogConfigData__new_0() s64 {
+    LogConfigData__clinit();
+    var this: s64 = jnew(jcid_LogConfigData, jsize_LogConfigData);
+    LogConfigData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_066802941468: s64 = 0s64;
+var jls_955d68a1a1e8: s64 = 0s64;
+var jls_3b5e808b1963: s64 = 0s64;
+

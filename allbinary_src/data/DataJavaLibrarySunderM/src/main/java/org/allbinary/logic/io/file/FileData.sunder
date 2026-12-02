@@ -1,0 +1,145 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileData extends Object
+# jfield FileData NAME ISFILE ISDIRECTORY ISHIDDEN ISABSOLUTE ROOT_NAME PATH ABSOLUTE_PATH CANONICAL_PATH PARENT MINLEN MAXLEN MAXIMAGEFILESIZE MINIMAGEFILESIZE MAXDOWNLOADABLEFILESIZE MINDOWNLOADABLEFILESIZE
+var FileData__sinit: s64 = 0s64;
+var FileData__sv_instance: s64 = 0s64;
+func FileData__sget_instance() s64 {
+    FileData__clinit();
+    return FileData__sv_instance;
+    return 0s64;
+}
+func FileData__sset_instance(v: s64) s64 {
+    FileData__clinit();
+    FileData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func FileData__clinit() s64 {
+    if (FileData__sinit != 0s64) {
+        return 0s64;
+    }
+    FileData__sinit = 1s64;
+    Object__clinit();
+    FileData__sv_instance = FileData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func FileData__initFields(this: s64) s64 {
+    FileData__uset_NAME(this, jr_literal(&jls_49d824f3073d, startof("FILE_NAME\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_ISFILE(this, jr_literal(&jls_a5d80d158ff0, startof("FILE_ISFILE\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_ISDIRECTORY(this, jr_literal(&jls_d1a23d5a5c45, startof("FILE_ISDIRECTORY\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_ISHIDDEN(this, jr_literal(&jls_1713e3b183dc, startof("FILE_ISHIDDEN\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_ISABSOLUTE(this, jr_literal(&jls_55f2832f5a8f, startof("FILE_ISABSOLUTE\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_ROOT_NAME(this, jr_literal(&jls_4f6ad9a08703, startof("FILE_ROOT_NAME\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_PATH(this, jr_literal(&jls_89d3b26ea6f5, startof("FILE_PATH\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_ABSOLUTE_PATH(this, jr_literal(&jls_bf8ec26fd212, startof("FILE_ABSOLUTE_PATH\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_CANONICAL_PATH(this, jr_literal(&jls_8f0e5f810973, startof("FILE_CANONICAL_PATH\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_PARENT(this, jr_literal(&jls_46b84ad4c078, startof("FILE_PARENT\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_MINLEN(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_MAXLEN(this, 120s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_MAXIMAGEFILESIZE(this, 1048576s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_MINIMAGEFILESIZE(this, 32s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_MAXDOWNLOADABLEFILESIZE(this, ji((1048576s64 *% 20s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__uset_MINDOWNLOADABLEFILESIZE(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileData__s_getInstance_0() s64 {
+    FileData__clinit();
+    return FileData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func FileData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FileData__new_0() s64 {
+    FileData__clinit();
+    var this: s64 = jnew(jcid_FileData, jsize_FileData);
+    FileData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_49d824f3073d: s64 = 0s64;
+var jls_a5d80d158ff0: s64 = 0s64;
+var jls_d1a23d5a5c45: s64 = 0s64;
+var jls_1713e3b183dc: s64 = 0s64;
+var jls_55f2832f5a8f: s64 = 0s64;
+var jls_4f6ad9a08703: s64 = 0s64;
+var jls_89d3b26ea6f5: s64 = 0s64;
+var jls_bf8ec26fd212: s64 = 0s64;
+var jls_8f0e5f810973: s64 = 0s64;
+var jls_46b84ad4c078: s64 = 0s64;
+

@@ -1,0 +1,519 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.osgi
+# jclass InputAutomationNewBundleRunnable extends Object implements RunnableInterface
+# jfield InputAutomationNewBundleRunnable logUtil commonStrings inputAutomationBundleActivator running fileBasicArrayList
+var InputAutomationNewBundleRunnable__sinit: s64 = 0s64;
+var InputAutomationNewBundleRunnable__sv_FILE: s64 = 0s64;
+func InputAutomationNewBundleRunnable__sget_FILE() s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    return InputAutomationNewBundleRunnable__sv_FILE;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__sset_FILE(v: s64) s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    InputAutomationNewBundleRunnable__sv_FILE = v;
+    return v;
+    return 0s64;
+}
+var InputAutomationNewBundleRunnable__sv_JAR_DIR_PROP: s64 = 0s64;
+func InputAutomationNewBundleRunnable__sget_JAR_DIR_PROP() s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    return InputAutomationNewBundleRunnable__sv_JAR_DIR_PROP;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__sset_JAR_DIR_PROP(v: s64) s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    InputAutomationNewBundleRunnable__sv_JAR_DIR_PROP = v;
+    return v;
+    return 0s64;
+}
+var InputAutomationNewBundleRunnable__sv_INPUT_AUTMATION_MODULE_BUNDLE_JAR_PATH: s64 = 0s64;
+func InputAutomationNewBundleRunnable__sget_INPUT_AUTMATION_MODULE_BUNDLE_JAR_PATH() s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    return InputAutomationNewBundleRunnable__sv_INPUT_AUTMATION_MODULE_BUNDLE_JAR_PATH;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__sset_INPUT_AUTMATION_MODULE_BUNDLE_JAR_PATH(v: s64) s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    InputAutomationNewBundleRunnable__sv_INPUT_AUTMATION_MODULE_BUNDLE_JAR_PATH = v;
+    return v;
+    return 0s64;
+}
+var InputAutomationNewBundleRunnable__sv_MODULES_START_LEVEL: s64 = 0s64;
+func InputAutomationNewBundleRunnable__sget_MODULES_START_LEVEL() s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    return InputAutomationNewBundleRunnable__sv_MODULES_START_LEVEL;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__sset_MODULES_START_LEVEL(v: s64) s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    InputAutomationNewBundleRunnable__sv_MODULES_START_LEVEL = v;
+    return v;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__clinit() s64 {
+    if (InputAutomationNewBundleRunnable__sinit != 0s64) {
+        return 0s64;
+    }
+    InputAutomationNewBundleRunnable__sinit = 1s64;
+    Object__clinit();
+    InputAutomationNewBundleRunnable__sv_FILE = jr_literal(&jls_fd1d830e6e49, startof("file:\0"), 5s64);
+    InputAutomationNewBundleRunnable__sv_JAR_DIR_PROP = jr_literal(&jls_835143ef2b10, startof("org.knopflerfish.gosg.jars\0"), 26s64);
+    InputAutomationNewBundleRunnable__sv_INPUT_AUTMATION_MODULE_BUNDLE_JAR_PATH = jr_literal(&jls_12007b611a54, startof("ia/auto\0"), 7s64);
+    InputAutomationNewBundleRunnable__sv_MODULES_START_LEVEL = 8s64;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__initFields(this: s64) s64 {
+    InputAutomationNewBundleRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationNewBundleRunnable__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__init_1(this: s64, p_inputAutomationBundleActivator: s64) s64 {
+    var l_inputAutomationBundleActivator: s64 = p_inputAutomationBundleActivator;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationNewBundleRunnable__initFields(this);
+    InputAutomationNewBundleRunnable__uset_inputAutomationBundleActivator(this, l_inputAutomationBundleActivator);
+    InputAutomationNewBundleRunnable__uset_fileBasicArrayList(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__new_1(p_inputAutomationBundleActivator: s64) s64 {
+    InputAutomationNewBundleRunnable__clinit();
+    var this: s64 = jnew(jcid_InputAutomationNewBundleRunnable, jsize_InputAutomationNewBundleRunnable);
+    InputAutomationNewBundleRunnable__init_1(this, p_inputAutomationBundleActivator);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_setThread_1__pO(this: s64, p_thread: s64) s64 {
+    var l_thread: s64 = p_thread;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_isRunning_0(this: s64) s64 {
+    return InputAutomationNewBundleRunnable__uget_running(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_setRunning_1__pZ(this: s64, p_running: s64) s64 {
+    var l_running: s64 = p_running;
+    InputAutomationNewBundleRunnable__uset_running(this, l_running);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_updateModules_0(this: s64) s64 {
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_literal(&jls_7e05db3d361e, startof("updateModules\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_list: s64 = jm_findNewModules_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bundle: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N73647: bool = true;
+        for true {
+            if (not jfirst_N73647) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N73647 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_bundle = jm_install_1__hO(this, jm_get_1__hI(l_list, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_bundle != 0s64))) {
+                jm_start_1__hI(l_bundle, InputAutomationNewBundleRunnable__sget_MODULES_START_LEVEL());
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_getAllJarSymbolicNameHashMap_0(this: s64) s64 {
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_literal(&jls_082c560f9402, startof("getAllJarSymbolicNameHashMap\0"), 28s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_jarFileBasicArrayList: s64 = jm_getJarModuleFileBasicArrayList_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_literal(&jls_911e3ed14361, startof("Jar Module Files: \0"), 18s64), jr_strOf(l_jarFileBasicArrayList)), this, jr_literal(&jls_082c560f9402, startof("getAllJarSymbolicNameHashMap\0"), 28s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_jarFileBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_file: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N74175: bool = true;
+        for true {
+            if (not jfirst_N74175) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N74175 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_file = jm_get_1__hI(l_jarFileBasicArrayList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jnot(jm_isDirectory_0(l_file))) {
+                var l_fileInputStream: s64 = FileInputStream__new_1(l_file);
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_jarInputStream: s64 = JarInputStream__new_1(l_fileInputStream);
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_manifest: s64 = jm_getManifest_0(l_jarInputStream);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((l_manifest == 0s64))) {
+                } else {
+                    var l_symbolicName: s64 = jm_getValue_1__hS(jm_getMainAttributes_0(l_manifest), Constants__sget_BUNDLE_SYMBOLICNAME());
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    if jt(jb((l_symbolicName != 0s64))) {
+                        jm_put_2__hSO(l_hashMap, l_symbolicName, URL__new_1(jr_concat(InputAutomationNewBundleRunnable__sget_FILE(), jm_getAbsolutePath_0(l_file))));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_getJarModuleFileBasicArrayList_0(this: s64) s64 {
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_literal(&jls_1206b2f8871e, startof("getJarModuleFileBasicArrayList\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_baseJarPath: s64 = System__s_getProperty_1__hS(InputAutomationNewBundleRunnable__uget_JAR_DIR_PROP(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_startsWith_1__hS(l_baseJarPath, InputAutomationNewBundleRunnable__sget_FILE())) {
+        l_baseJarPath = jm_substring_1__hI(l_baseJarPath, jm_length_0(InputAutomationNewBundleRunnable__sget_FILE()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_jarFileFilter: s64 = BasicFileFilterUtil__s_getInstance_1__hS(jr_literal(&jls_34ffbd4d93e7, startof(".jar\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_path: s64 = jr_concat(l_baseJarPath, InputAutomationNewBundleRunnable__sget_INPUT_AUTMATION_MODULE_BUNDLE_JAR_PATH());
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_literal(&jls_562d5fc9763e, startof("Path: \0"), 6s64), l_path), this, jr_literal(&jls_1206b2f8871e, startof("getJarModuleFileBasicArrayList\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_file: s64 = File__new_1(l_path);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_literal(&jls_8b17795665d3, startof("File: \0"), 6s64), jm_getAbsolutePath_0(l_file)), jr_literal(&jls_ddf99a25c445, startof(" isDirectory: \0"), 14s64)), jr_strOfBool(jm_isDirectory_0(l_file))), this, jr_literal(&jls_1206b2f8871e, startof("getJarModuleFileBasicArrayList\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_search_2__hOU(SubDirectory__s_getInstance_0(), l_jarFileFilter, FileWrapperUtil__s_wrapFile_1__hO(l_file));
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_getInstalledJarSymbolicNameBasicArrayList_0(this: s64) s64 {
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_literal(&jls_1405df0e24d8, startof("getInstalledJarSymbolicNameBasicArrayList\0"), 41s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bundleContext: s64 = InputAutomationBundleActivator__s_getBundleContext_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bundleArray: s64 = jm_getBundles_0(l_bundleContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_bundleArray != 0s64))) {
+        jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_literal(&jls_92a162cd54b5, startof("bundleArray: \0"), 13s64), jr_strOfLong(jr_alen(l_bundleArray))), this, jr_literal(&jls_5f77a1b27365, startof("getInputAutomationModuleServices\0"), 32s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N75623: bool = true;
+            for true {
+                if (not jfirst_N75623) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N75623 = false;
+                if (not jt(jb((l_index < jr_alen(l_bundleArray))))) {
+                    break;
+                }
+                var l_bundle: s64 = jr_aget(l_bundleArray, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_add_1__hS(l_vector, jm_getSymbolicName_0(l_bundle));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_vector;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_isInstalled_1__pS(this: s64, p_symbolicName: s64) s64 {
+    var l_symbolicName: s64 = p_symbolicName;
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_symbolicName), this, jr_literal(&jls_49da972a73e8, startof("isInstalled\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_list: s64 = jm_getInstalledJarSymbolicNameBasicArrayList_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nextSymbolicName: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N76035: bool = true;
+        for true {
+            if (not jfirst_N76035) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N76035 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_nextSymbolicName = jm_get_1__hI(l_list, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_compareTo_1__hS(l_nextSymbolicName, l_symbolicName) == 0s64))) {
+                return 1s64;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_findNewModules_0(this: s64) s64 {
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jr_literal(&jls_810048c8a51a, startof("findNewModules\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_hashMap: s64 = jm_getAllJarSymbolicNameHashMap_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jr_literal(&jls_8e1ab45b8e62, startof("All: \0"), 5s64), jr_strOf(l_hashMap)), this, jr_literal(&jls_810048c8a51a, startof("findNewModules\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_set: s64 = jm_keySet_0(l_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_symbolicNameArray: s64 = jm_toArray_0(l_set);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_symbolicNameArray);
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N76608: bool = true;
+        for true {
+            if (not jfirst_N76608) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N76608 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_symbolicName: s64 = jr_aget(l_symbolicNameArray, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jnot(jm_isInstalled_1__hS(this, l_symbolicName))) {
+                jm_add_1__hU(l_vector, jm_get_1__hS(l_hashMap, l_symbolicName));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_vector;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_install_1__pO(this: s64, p_url: s64) s64 {
+    var l_url: s64 = p_url;
+    jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOf(l_url)), this, jr_literal(&jls_10a6acd82284, startof("install\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bundleContext: s64 = InputAutomationBundleActivator__s_getBundleContext_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_installBundle_1__hS(l_bundleContext, jm_toString_0(l_url));
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationNewBundleRunnable__m_run_0(this: s64) s64 {
+    for true {
+        jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_START(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setRunning_1__hZ(this, 1s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_timeHelper: s64 = TimeDelayHelper__new_1(1000s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        for (jt(jm_isRunning_0(this))) {
+            jm_setStartTimeTNT_0(l_timeHelper);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jr_concat(jgetf_ELAPSED(CommonLabels__s_getInstance_0()), jr_strOfLong(jm_getElapsedTNT_0(l_timeHelper))), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_updateModules_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+            break;
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSOS(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_END(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationNewBundleRunnable__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationNewBundleRunnable__uget_commonStrings(this)), this, jgetf_RUN(InputAutomationNewBundleRunnable__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_fd1d830e6e49: s64 = 0s64;
+var jls_835143ef2b10: s64 = 0s64;
+var jls_12007b611a54: s64 = 0s64;
+var jls_7e05db3d361e: s64 = 0s64;
+var jls_082c560f9402: s64 = 0s64;
+var jls_911e3ed14361: s64 = 0s64;
+var jls_1206b2f8871e: s64 = 0s64;
+var jls_34ffbd4d93e7: s64 = 0s64;
+var jls_562d5fc9763e: s64 = 0s64;
+var jls_8b17795665d3: s64 = 0s64;
+var jls_ddf99a25c445: s64 = 0s64;
+var jls_1405df0e24d8: s64 = 0s64;
+var jls_92a162cd54b5: s64 = 0s64;
+var jls_5f77a1b27365: s64 = 0s64;
+var jls_49da972a73e8: s64 = 0s64;
+var jls_810048c8a51a: s64 = 0s64;
+var jls_8e1ab45b8e62: s64 = 0s64;
+var jls_10a6acd82284: s64 = 0s64;
+

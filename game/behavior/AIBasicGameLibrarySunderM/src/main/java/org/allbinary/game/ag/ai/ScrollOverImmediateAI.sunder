@@ -1,0 +1,114 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass ScrollOverImmediateAI extends BasicAI
+var ScrollOverImmediateAI__sinit: s64 = 0s64;
+func ScrollOverImmediateAI__clinit() s64 {
+    if (ScrollOverImmediateAI__sinit != 0s64) {
+        return 0s64;
+    }
+    ScrollOverImmediateAI__sinit = 1s64;
+    BasicAI__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ScrollOverImmediateAI__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ScrollOverImmediateAI__init_2(this: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
+    var l_gameInput: s64 = p_gameInput;
+    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ScrollOverImmediateAI__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ScrollOverImmediateAI__new_2(p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    ScrollOverImmediateAI__clinit();
+    var this: s64 = jnew(jcid_ScrollOverImmediateAI, jsize_ScrollOverImmediateAI);
+    ScrollOverImmediateAI__init_2(this, p_ownerLayerInterface, p_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ScrollOverImmediateAI__m_processAI_1__pO(this: s64, p_allBinaryLayerManager: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    var l_ownerLayerInterface: s64 = jm_getOwnerLayerInterface_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_x: s64 = jm_getXP_0(l_ownerLayerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_y: s64 = jm_getYP_0(l_ownerLayerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_x2: s64 = jm_getX2_0(l_ownerLayerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_y2: s64 = jm_getY2_0(l_ownerLayerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_width: s64 = jm_getWidth_0(l_ownerLayerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_height: s64 = jm_getHeight_0(l_ownerLayerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_displayInfo: s64 = DisplayInfoSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_x2 > jm_getLastWidth_0(l_displayInfo)))) {
+        jm_setPosition_3__hIII(l_ownerLayerInterface, 0s64, l_y, jm_getZP_0(l_ownerLayerInterface));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((l_y2 > jm_getLastHeight_0(l_displayInfo)))) {
+        jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, 0s64, jm_getZP_0(l_ownerLayerInterface));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((l_x < 0s64))) {
+        jm_setPosition_3__hIII(l_ownerLayerInterface, ji((jm_getLastWidth_0(l_displayInfo) -% l_width)), l_y, jm_getZP_0(l_ownerLayerInterface));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((l_y < 0s64))) {
+        jm_setPosition_3__hIII(l_ownerLayerInterface, l_x, ji((jm_getLastHeight_0(l_displayInfo) -% l_height)), jm_getZP_0(l_ownerLayerInterface));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+

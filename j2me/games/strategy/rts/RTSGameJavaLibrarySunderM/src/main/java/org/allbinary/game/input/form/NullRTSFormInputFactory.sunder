@@ -1,0 +1,69 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass NullRTSFormInputFactory extends Object
+var NullRTSFormInputFactory__sinit: s64 = 0s64;
+var NullRTSFormInputFactory__sv_SINGLETON: s64 = 0s64;
+func NullRTSFormInputFactory__sget_SINGLETON() s64 {
+    NullRTSFormInputFactory__clinit();
+    return NullRTSFormInputFactory__sv_SINGLETON;
+    return 0s64;
+}
+func NullRTSFormInputFactory__sset_SINGLETON(v: s64) s64 {
+    NullRTSFormInputFactory__clinit();
+    NullRTSFormInputFactory__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func NullRTSFormInputFactory__clinit() s64 {
+    if (NullRTSFormInputFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    NullRTSFormInputFactory__sinit = 1s64;
+    Object__clinit();
+    NullRTSFormInputFactory__sv_SINGLETON = RTSFormInput__new_1(jgetf_NONE_ARRAY(BasicGroupFactory__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+func NullRTSFormInputFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NullRTSFormInputFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NullRTSFormInputFactory__initFields(this);
+    return 0s64;
+}
+func NullRTSFormInputFactory__new_0() s64 {
+    NullRTSFormInputFactory__clinit();
+    var this: s64 = jnew(jcid_NullRTSFormInputFactory, jsize_NullRTSFormInputFactory);
+    NullRTSFormInputFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NullRTSFormInputFactory__s_getInstance_0() s64 {
+    NullRTSFormInputFactory__clinit();
+    return NullRTSFormInputFactory__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+

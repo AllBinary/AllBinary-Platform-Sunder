@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.io
+# jclass IIOImageCacheable extends Object implements CacheableInterface
+# jfield IIOImageCacheable key iioImage
+var IIOImageCacheable__sinit: s64 = 0s64;
+func IIOImageCacheable__clinit() s64 {
+    if (IIOImageCacheable__sinit != 0s64) {
+        return 0s64;
+    }
+    IIOImageCacheable__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func IIOImageCacheable__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func IIOImageCacheable__init_1(this: s64, p_key: s64) s64 {
+    var l_key: s64 = p_key;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    IIOImageCacheable__initFields(this);
+    IIOImageCacheable__uset_key(this, l_key);
+    return 0s64;
+    return 0s64;
+}
+func IIOImageCacheable__new_1(p_key: s64) s64 {
+    IIOImageCacheable__clinit();
+    var this: s64 = jnew(jcid_IIOImageCacheable, jsize_IIOImageCacheable);
+    IIOImageCacheable__init_1(this, p_key);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func IIOImageCacheable__m_getKey_0(this: s64) s64 {
+    return IIOImageCacheable__uget_key(this);
+    return 0s64;
+    return 0s64;
+}
+func IIOImageCacheable__m_setBufferedImage_1__pO(this: s64, p_bufferedImage: s64) s64 {
+    var l_bufferedImage: s64 = p_bufferedImage;
+    jm_setIioImage_1__hO(this, IIOImage__new_3(l_bufferedImage, 0s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func IIOImageCacheable__m_getIioImage_0(this: s64) s64 {
+    return IIOImageCacheable__uget_iioImage(this);
+    return 0s64;
+    return 0s64;
+}
+func IIOImageCacheable__m_setIioImage_1__pO(this: s64, p_iioImage: s64) s64 {
+    var l_iioImage: s64 = p_iioImage;
+    IIOImageCacheable__uset_iioImage(this, l_iioImage);
+    return 0s64;
+    return 0s64;
+}
+func IIOImageCacheable__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_6f074ebd8d80, startof(" Reusable IIOImage\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_6f074ebd8d80: s64 = 0s64;
+

@@ -1,0 +1,302 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.event
+# jclass RawKeyEventHandler extends Object
+# jfield RawKeyEventHandler logUtil eventListenerInterfaceList
+var RawKeyEventHandler__sinit: s64 = 0s64;
+var RawKeyEventHandler__sv_instance: s64 = 0s64;
+func RawKeyEventHandler__sget_instance() s64 {
+    RawKeyEventHandler__clinit();
+    return RawKeyEventHandler__sv_instance;
+    return 0s64;
+}
+func RawKeyEventHandler__sset_instance(v: s64) s64 {
+    RawKeyEventHandler__clinit();
+    RawKeyEventHandler__sv_instance = v;
+    return v;
+    return 0s64;
+}
+var RawKeyEventHandler__sv_TOTAL_LISTENERS: s64 = 0s64;
+func RawKeyEventHandler__sget_TOTAL_LISTENERS() s64 {
+    RawKeyEventHandler__clinit();
+    return RawKeyEventHandler__sv_TOTAL_LISTENERS;
+    return 0s64;
+}
+func RawKeyEventHandler__sset_TOTAL_LISTENERS(v: s64) s64 {
+    RawKeyEventHandler__clinit();
+    RawKeyEventHandler__sv_TOTAL_LISTENERS = v;
+    return v;
+    return 0s64;
+}
+var RawKeyEventHandler__sv_LISTENER_LABEL: s64 = 0s64;
+func RawKeyEventHandler__sget_LISTENER_LABEL() s64 {
+    RawKeyEventHandler__clinit();
+    return RawKeyEventHandler__sv_LISTENER_LABEL;
+    return 0s64;
+}
+func RawKeyEventHandler__sset_LISTENER_LABEL(v: s64) s64 {
+    RawKeyEventHandler__clinit();
+    RawKeyEventHandler__sv_LISTENER_LABEL = v;
+    return v;
+    return 0s64;
+}
+func RawKeyEventHandler__clinit() s64 {
+    if (RawKeyEventHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    RawKeyEventHandler__sinit = 1s64;
+    Object__clinit();
+    RawKeyEventHandler__sv_instance = RawKeyEventHandler__new_0();
+    RawKeyEventHandler__sv_TOTAL_LISTENERS = jr_literal(&jls_79bf8f6804d8, startof("Total Listeners: \0"), 17s64);
+    RawKeyEventHandler__sv_LISTENER_LABEL = jr_literal(&jls_4e8cc3966982, startof(" Listener: \0"), 11s64);
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__initFields(this: s64) s64 {
+    RawKeyEventHandler__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__s_getInstance_0() s64 {
+    RawKeyEventHandler__clinit();
+    return RawKeyEventHandler__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RawKeyEventHandler__initFields(this);
+    RawKeyEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__new_0() s64 {
+    RawKeyEventHandler__clinit();
+    var this: s64 = jnew(jcid_RawKeyEventHandler, jsize_RawKeyEventHandler);
+    RawKeyEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RawKeyEventHandler__m_removeAllListeners_0(this: s64) s64 {
+    RawKeyEventHandler__uset_eventListenerInterfaceList(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_addListeners_1__pO(this: s64, p_vector: s64) s64 {
+    var l_vector: s64 = p_vector;
+    var l_eventListenerInterface: s64 = 0s64;
+    var l_size: s64 = jm_size_0(l_vector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N68223: bool = true;
+        for true {
+            if (not jfirst_N68223) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68223 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_eventListenerInterface = jm_get_1__hI(l_vector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_addListener_1__hO(this, l_eventListenerInterface);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_addListenerSingleThreaded_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    if jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) {
+        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_addListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    if jt(jnot(jm_contains_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface))) {
+        jm_add_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_removeListenerSingleThreaded_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    jm_remove_1__hO(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_eventListenerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_fireEvent_3__pIIZ(this: s64, p_keyCode: s64, p_deviceId: s64, p_repeated: s64) s64 {
+    var l_keyCode: s64 = p_keyCode;
+    var l_deviceId: s64 = p_deviceId;
+    var l_repeated: s64 = p_repeated;
+    var l_eventListenerInterface: s64 = 0s64;
+    var l_index: s64 = 0s64;
+    for (jt(jb((l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this)))))) {
+        for true {
+            l_eventListenerInterface = jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_process_4__hIIZO(this, l_keyCode, l_deviceId, l_repeated, l_eventListenerInterface);
+            if (jexc != 0s64) {
+                break;
+            }
+            break;
+        }
+        if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+            var l_e: s64 = jexc;
+            jexc = 0s64;
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_put_4__hSOSU(RawKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        l_index = ji((l_index +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_process_4__pIIZO(this: s64, p_keyCode: s64, p_deviceId: s64, p_repeated: s64, p_eventListenerInterface: s64) s64 {
+    var l_keyCode: s64 = p_keyCode;
+    var l_deviceId: s64 = p_deviceId;
+    var l_repeated: s64 = p_repeated;
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    jm_onEventRaw_3__hIIZ(l_eventListenerInterface, l_keyCode, l_deviceId, l_repeated);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_getEventListenerInterfaceListP_0(this: s64) s64 {
+    return RawKeyEventHandler__uget_eventListenerInterfaceList(this);
+    return 0s64;
+    return 0s64;
+}
+func RawKeyEventHandler__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, RawKeyEventHandler__sget_TOTAL_LISTENERS());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_eventListenerInterface: s64 = 0s64;
+    var l_index: s64 = 0s64;
+    for (jt(jb((l_index < jm_size_0(RawKeyEventHandler__uget_eventListenerInterfaceList(this)))))) {
+        for true {
+            l_eventListenerInterface = jm_get_1__hI(RawKeyEventHandler__uget_eventListenerInterfaceList(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, RawKeyEventHandler__sget_LISTENER_LABEL());
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_eventListenerInterface));
+            if (jexc != 0s64) {
+                break;
+            }
+            break;
+        }
+        if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+            var l_e: s64 = jexc;
+            jexc = 0s64;
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_put_4__hSOSU(RawKeyEventHandler__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        l_index = ji((l_index +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_79bf8f6804d8: s64 = 0s64;
+var jls_4e8cc3966982: s64 = 0s64;
+

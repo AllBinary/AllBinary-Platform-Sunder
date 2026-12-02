@@ -1,0 +1,71 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass PopupCommandFormInputProcessor extends CommandFormInputProcessor
+var PopupCommandFormInputProcessor__sinit: s64 = 0s64;
+func PopupCommandFormInputProcessor__clinit() s64 {
+    if (PopupCommandFormInputProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    PopupCommandFormInputProcessor__sinit = 1s64;
+    CommandFormInputProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PopupCommandFormInputProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PopupCommandFormInputProcessor__init_5(this: s64, p_gameKeyEventList: s64, p_playerInputId: s64, p_gameCanvas: s64, p_form: s64, p_popupMenuInputProcessor: s64) s64 {
+    var l_gameKeyEventList: s64 = p_gameKeyEventList;
+    var l_playerInputId: s64 = p_playerInputId;
+    var l_gameCanvas: s64 = p_gameCanvas;
+    var l_form: s64 = p_form;
+    var l_popupMenuInputProcessor: s64 = p_popupMenuInputProcessor;
+    CommandFormInputProcessor__init_4(this, l_gameKeyEventList, l_playerInputId, l_gameCanvas, l_form);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PopupCommandFormInputProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PopupCommandFormInputProcessor__new_5(p_gameKeyEventList: s64, p_playerInputId: s64, p_gameCanvas: s64, p_form: s64, p_popupMenuInputProcessor: s64) s64 {
+    PopupCommandFormInputProcessor__clinit();
+    var this: s64 = jnew(jcid_PopupCommandFormInputProcessor, jsize_PopupCommandFormInputProcessor);
+    PopupCommandFormInputProcessor__init_5(this, p_gameKeyEventList, p_playerInputId, p_gameCanvas, p_form, p_popupMenuInputProcessor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PopupCommandFormInputProcessor__m_processInput_1__pI(this: s64, p_key: s64) s64 {
+    var l_key: s64 = p_key;
+    return CommandFormInputProcessor__m_processInput_1__hI(this, l_key);
+    return 0s64;
+    return 0s64;
+}
+func PopupCommandFormInputProcessor__m_processMotionInput_1__pO(this: s64, p_motionGestureEvent: s64) s64 {
+    var l_motionGestureEvent: s64 = p_motionGestureEvent;
+    CommandFormInputProcessor__m_processMotionInput_1__hO(this, l_motionGestureEvent);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

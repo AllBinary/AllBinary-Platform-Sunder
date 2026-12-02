@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android
+# jclass AndroidInfoFactory extends Object
+# jfield AndroidInfoFactory version
+var AndroidInfoFactory__sinit: s64 = 0s64;
+var AndroidInfoFactory__sv_instance: s64 = 0s64;
+func AndroidInfoFactory__sget_instance() s64 {
+    AndroidInfoFactory__clinit();
+    return AndroidInfoFactory__sv_instance;
+    return 0s64;
+}
+func AndroidInfoFactory__sset_instance(v: s64) s64 {
+    AndroidInfoFactory__clinit();
+    AndroidInfoFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AndroidInfoFactory__clinit() s64 {
+    if (AndroidInfoFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AndroidInfoFactory__sinit = 1s64;
+    Object__clinit();
+    AndroidInfoFactory__sv_instance = AndroidInfoFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AndroidInfoFactory__initFields(this: s64) s64 {
+    AndroidInfoFactory__uset_version(this, 8s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidInfoFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AndroidInfoFactory__initFields(this);
+    return 0s64;
+}
+func AndroidInfoFactory__new_0() s64 {
+    AndroidInfoFactory__clinit();
+    var this: s64 = jnew(jcid_AndroidInfoFactory, jsize_AndroidInfoFactory);
+    AndroidInfoFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AndroidInfoFactory__s_getInstance_0() s64 {
+    AndroidInfoFactory__clinit();
+    return AndroidInfoFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AndroidInfoFactory__m_getVersion_0(this: s64) s64 {
+    return AndroidInfoFactory__uget_version(this);
+    return 0s64;
+    return 0s64;
+}
+

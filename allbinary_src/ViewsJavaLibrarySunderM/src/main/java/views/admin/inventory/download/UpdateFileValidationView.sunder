@@ -1,0 +1,704 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.inventory.download
+# jclass UpdateFileValidationView extends DownloadableInventoryItemView implements ValidationComponentInterface
+# jfield UpdateFileValidationView logUtil commonStrings
+var UpdateFileValidationView__sinit: s64 = 0s64;
+func UpdateFileValidationView__clinit() s64 {
+    if (UpdateFileValidationView__sinit != 0s64) {
+        return 0s64;
+    }
+    UpdateFileValidationView__sinit = 1s64;
+    DownloadableInventoryItemView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__initFields(this: s64) s64 {
+    UpdateFileValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UpdateFileValidationView__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    DownloadableInventoryItemView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UpdateFileValidationView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__new_1(p_transformInfoInterface: s64) s64 {
+    UpdateFileValidationView__clinit();
+    var this: s64 = jnew(jcid_UpdateFileValidationView, jsize_UpdateFileValidationView);
+    UpdateFileValidationView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func UpdateFileValidationView__m_isValid_0(this: s64) s64 {
+    for true {
+        var l_command: s64 = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command)) or jt(jb((jm_compareTo_1__hS(l_command, jgetf_UPDATE(UpdateFileValidationView__uget_commonStrings(this))) != 0s64)))))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_literal(&jls_f1d87d467189, startof("Invalid AdminCommand=\0"), 21s64), l_command), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            return 0s64;
+        }
+        for true {
+            var l_inventoryEntity: s64 = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0());
+            if (jexc != 0s64) {
+                break;
+            }
+            UpdateFileValidationView__uset_itemInterface(this, jm_getItem_1__hU(l_inventoryEntity, UpdateFileValidationView__uget_id(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            break;
+        }
+        if ((jexc != 0s64) and (jr_catch(jcid_MoneyException))) {
+            var l_e: s64 = jexc;
+            jexc = 0s64;
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_put_4__hSOSU(UpdateFileValidationView__uget_logUtil(this), jr_literal(&jls_e238e676cf26, startof("Existing Item With MoneyException\0"), 33s64), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)), l_e);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((UpdateFileValidationView__uget_itemInterface(this) == 0s64))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_literal(&jls_0c8fb3eb70b5, startof("Item Does Not Exist\0"), 19s64), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            return 0s64;
+        }
+        if jt(jb((jm_isValid_0(BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this))) == 0s64))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_literal(&jls_1397e7b824c8, startof("BasicItem is not valid\0"), 22s64), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            return 0s64;
+        }
+        var l_storeFrontInterface: s64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_fullCategory: s64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), URLGLOBALS__s_getWebappPath_0()), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), jm_getCategory_0(UpdateFileValidationView__uget_itemInterface(this))));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_categoryFile: s64 = AbFile__s_createAbFile_1__hS(l_fullCategory);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jnot(jm_isDirectory_0(l_categoryFile))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_literal(&jls_c847d1c858bf, startof("Category Does Not Exist: \0"), 25s64), l_fullCategory), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            return 0s64;
+        }
+        var l_downloadableFileObject: s64 = jm_get_1__hU(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject)) {
+            var l_fileItem: s64 = l_downloadableFileObject;
+            var l_fileName: s64 = jm_getName_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_size: s64 = jm_getSize_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_isValid_2__hSL(this, l_fileName, l_size) == 0s64))) {
+                return 0s64;
+            } else {
+                jm_processFile_1__hO(this, l_fileItem);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_put_2__hSS(jm_getRequestHashMap_0(this), DownloadItemData__sget_SIZE(), jr_strOfLong(l_size));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        } else {
+            jm_remove_1__hU(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE());
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_licenseFileObject: s64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_LICENSE_FILE());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject)) {
+            var l_fileItem: s64 = l_licenseFileObject;
+            var l_fileName: s64 = jm_getName_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_size: s64 = jm_getSize_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_isValid_2__hSL(this, l_fileName, l_size) == 0s64))) {
+            } else {
+                jm_processFile_1__hO(this, l_fileItem);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        } else {
+            jm_remove_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_LICENSE_FILE());
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_extraFilesObject: s64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_EXTRA_FILES());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject)) {
+            var l_fileItem: s64 = l_extraFilesObject;
+            var l_fileName: s64 = jm_getName_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_size: s64 = jm_getSize_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            HttpFileUploadUtil__s_log_1__hO(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_isValid_2__hSL(this, l_fileName, l_size) == 0s64))) {
+            } else {
+                jm_processFile_1__hO(this, l_fileItem);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_unzip_1__hO(this, l_fileItem);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        } else {
+            jm_remove_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_EXTRA_FILES());
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_hashMap: s64 = jm_getRequestHashMap_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_put_2__hSS(l_hashMap, jgetf_ID(UpdateFileValidationView__uget_basicItemData(this)), jm_getId_0(UpdateFileValidationView__uget_itemInterface(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_licenseObject: s64 = jm_get_1__hS(l_hashMap, DownloadItemData__sget_LICENSE_FILE());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_licenseObject != 0s64))) {
+            jm_put_2__hSS(l_hashMap, DownloadItemData__sget_LICENSE_FILE(), jm_getName_0((l_licenseObject)));
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+            jm_put_2__hSS(l_hashMap, DownloadItemData__sget_LICENSE_FILE(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_fileObject: s64 = jm_get_1__hU(l_hashMap, DownloadItemData__sget_FILE());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_fileObject != 0s64))) {
+            jm_put_2__hUS(l_hashMap, DownloadItemData__sget_FILE(), jm_getName_0((l_fileObject)));
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+            jm_put_2__hUS(l_hashMap, DownloadItemData__sget_FILE(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        UpdateFileValidationView__uset_downloadableItem(this, DownloadableItem__new_1(l_hashMap));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_downloadableItemValidation: s64 = DownloadableItemValidation__new_1(UpdateFileValidationView__uget_downloadableItem(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_isValid_0(l_downloadableItemValidation) == 0s64))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_literal(&jls_b2e7fb298851, startof("DownloadableItem is not valid\0"), 29s64), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            return 0s64;
+        }
+        return 1s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(UpdateFileValidationView__uget_logUtil(this), jr_literal(&jls_bf2c5ffb3aec, startof("Exception in validation\0"), 23s64), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__m_validationInfo_0(this: s64) s64 {
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_command: s64 = jm_get_1__hS(jm_getRequestHashMap_0(this), GLOBALS2__sget_ADMINCOMMAND());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_command)) or jt(jb((jm_compareTo_1__hS(l_command, jgetf_UPDATE(UpdateFileValidationView__uget_commonStrings(this))) != 0s64)))))) {
+            return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+        }
+        if jt(jb((UpdateFileValidationView__uget_itemInterface(this) == 0s64))) {
+            var l_ITEM_NOT_FOUND: s64 = jr_literal(&jls_0c8fb3eb70b5, startof("Item Does Not Exist\0"), 19s64);
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), l_ITEM_NOT_FOUND, this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            return l_ITEM_NOT_FOUND;
+        }
+        var l_basicItemValidation: s64 = BasicItemValidation__new_1(UpdateFileValidationView__uget_itemInterface(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_isValid_0(l_basicItemValidation) == 0s64))) {
+            jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(l_basicItemValidation));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_58295a6e2d27, startof("<br/>\0"), 5s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_storeFrontInterface: s64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(jm_getWeblisketSession_0(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_fullCategory: s64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), URLGLOBALS__s_getWebappPath_0()), jm_getCurrentHostNamePath_0(l_storeFrontInterface)), jm_getCategory_0(UpdateFileValidationView__uget_itemInterface(this))));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jr_concat(jr_literal(&jls_3c89c8c68e96, startof("Category: \0"), 10s64), l_fullCategory), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_categoryFile: s64 = AbFile__s_createAbFile_1__hS(l_fullCategory);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jnot(jm_isDirectory_0(l_categoryFile))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_0e61a9cf8d94, startof("Category \0"), 9s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getCategory_0(UpdateFileValidationView__uget_itemInterface(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_526356c95b36, startof(" does not exist.\0"), 16s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_3d426ff98644, startof("<br />\0"), 6s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_downloadableFileObject: s64 = jm_get_1__hU(jm_getRequestHashMap_0(this), DownloadItemData__sget_FILE());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_downloadableFileObject)) {
+            var l_fileItem: s64 = l_downloadableFileObject;
+            var l_fileName: s64 = jm_getName_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_size: s64 = jm_getSize_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_validationInfo_3__hOSL(this, l_stringBuffer, l_fileName, l_size);
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8161f0d10826, startof("Download File Missing\0"), 21s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_58295a6e2d27, startof("<br/>\0"), 5s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_licenseFileObject: s64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_LICENSE_FILE());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_licenseFileObject)) {
+            var l_fileItem: s64 = l_licenseFileObject;
+            var l_fileName: s64 = jm_getName_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_size: s64 = jm_getSize_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_validationInfo_3__hOSL(this, l_stringBuffer, l_fileName, l_size);
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+        }
+        var l_extraFilesObject: s64 = jm_get_1__hS(jm_getRequestHashMap_0(this), DownloadItemData__sget_EXTRA_FILES());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isValid_1__hO(HttpFileUploadUtil__s_getInstance_0(), l_extraFilesObject)) {
+            var l_fileItem: s64 = l_extraFilesObject;
+            var l_fileName: s64 = jm_getName_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_size: s64 = jm_getSize_0(l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_validationInfo_3__hOSL(this, l_stringBuffer, l_fileName, l_size);
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+        }
+        if jt(jb((UpdateFileValidationView__uget_downloadableItem(this) != 0s64))) {
+            var l_downloadableItemValidation: s64 = DownloadableItemValidation__new_1(UpdateFileValidationView__uget_downloadableItem(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_isValid_0(l_downloadableItemValidation) == 0s64))) {
+                var l_log: s64 = jm_validationInfo_0(l_downloadableItemValidation);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                    jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), l_log, this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+                jm_append_1__hS(l_stringBuffer, l_log);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_58295a6e2d27, startof("<br/>\0"), 5s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(UpdateFileValidationView__uget_logUtil(this), jr_literal(&jls_48e7b31bb9b7, startof("Failed to generate validation error info\0"), 40s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_b7379781ce26, startof("Error Getting Validation Info\0"), 29s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__m_isValid_2__pSL(this: s64, p_fileName: s64, p_size: s64) s64 {
+    var l_fileName: s64 = p_fileName;
+    var l_size: s64 = p_size;
+    var l_fileData: s64 = FileData__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_size > jgetf_MINDOWNLOADABLEFILESIZE(l_fileData)))) {
+        if jt(jb((l_size < jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData)))) {
+            if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) {
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                    var l_stringBuffer: s64 = StringMaker__new_0();
+                    if (jexc != 0s64) {
+                        return 0s64;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8be692f18520, startof("File name is not valid: \0"), 24s64));
+                    if (jexc != 0s64) {
+                        return 0s64;
+                    }
+                    jm_append_1__hS(l_stringBuffer, l_fileName);
+                    if (jexc != 0s64) {
+                        return 0s64;
+                    }
+                    jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+                    if (jexc != 0s64) {
+                        return 0s64;
+                    }
+                }
+                return 0s64;
+            } else {
+            }
+        } else {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                var l_stringBuffer: s64 = StringMaker__new_0();
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d2f9d6b1b173, startof("File Size To Large: \0"), 20s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_appendlong_1__hL(l_stringBuffer, l_size);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2c72223a6da3, startof(">\0"), 1s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_appendint_1__hI(l_stringBuffer, jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+            return 0s64;
+        }
+    } else {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_21e0e1b2617d, startof("File Size To Small: \0"), 20s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_appendlong_1__hL(l_stringBuffer, l_size);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2c72223a6da3, startof(">\0"), 1s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jgetf_MINDOWNLOADABLEFILESIZE(l_fileData));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_putF_3__hSOS(UpdateFileValidationView__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_IS_VALID(UpdateFileValidationView__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__m_validationInfo_3__pOSL(this: s64, p_stringBuffer: s64, p_fileName: s64, p_size: s64) s64 {
+    var l_stringBuffer: s64 = p_stringBuffer;
+    var l_fileName: s64 = p_fileName;
+    var l_size: s64 = p_size;
+    var l_fileData: s64 = FileData__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_size > jgetf_MINDOWNLOADABLEFILESIZE(l_fileData)))) {
+        if jt(jb((l_size < jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData)))) {
+            if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), l_fileName, jgetf_MINLEN(l_fileData), jgetf_MAXLEN(l_fileData)))) {
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_507debce0d9f, startof("File Name must be more than \0"), 28s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_appendint_1__hI(l_stringBuffer, jgetf_MINLEN(l_fileData));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_64603cb9d1be, startof(" and less than \0"), 15s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_appendint_1__hI(l_stringBuffer, jgetf_MAXLEN(l_fileData));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_7d869eaf2ad1, startof(" characters in length: \0"), 23s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, l_fileName);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_58295a6e2d27, startof("<br/>\0"), 5s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            } else {
+            }
+        } else {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e1a38f295601, startof("File Is Not The Right Size. \0"), 28s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jgetf_MINDOWNLOADABLEFILESIZE(l_fileData));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_824f8cf5ee77, startof("< >\0"), 3s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jgetf_MAXDOWNLOADABLEFILESIZE(l_fileData));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_58295a6e2d27, startof("<br/>\0"), 5s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func UpdateFileValidationView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return DownloadableInventoryItemView__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_f1d87d467189: s64 = 0s64;
+var jls_e238e676cf26: s64 = 0s64;
+var jls_0c8fb3eb70b5: s64 = 0s64;
+var jls_1397e7b824c8: s64 = 0s64;
+var jls_c847d1c858bf: s64 = 0s64;
+var jls_b2e7fb298851: s64 = 0s64;
+var jls_bf2c5ffb3aec: s64 = 0s64;
+var jls_ac2c9841e1b7: s64 = 0s64;
+var jls_58295a6e2d27: s64 = 0s64;
+var jls_3c89c8c68e96: s64 = 0s64;
+var jls_0e61a9cf8d94: s64 = 0s64;
+var jls_526356c95b36: s64 = 0s64;
+var jls_3d426ff98644: s64 = 0s64;
+var jls_8161f0d10826: s64 = 0s64;
+var jls_48e7b31bb9b7: s64 = 0s64;
+var jls_b7379781ce26: s64 = 0s64;
+var jls_8be692f18520: s64 = 0s64;
+var jls_d2f9d6b1b173: s64 = 0s64;
+var jls_2c72223a6da3: s64 = 0s64;
+var jls_21e0e1b2617d: s64 = 0s64;
+var jls_507debce0d9f: s64 = 0s64;
+var jls_64603cb9d1be: s64 = 0s64;
+var jls_7d869eaf2ad1: s64 = 0s64;
+var jls_e1a38f295601: s64 = 0s64;
+var jls_824f8cf5ee77: s64 = 0s64;
+

@@ -1,0 +1,220 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.screen
+# jclass LicenseRegistrationTextBox extends CustomTextBox
+# jfield LicenseRegistrationTextBox logUtil pleaseWaitPaintable paintable
+var LicenseRegistrationTextBox__sinit: s64 = 0s64;
+var LicenseRegistrationTextBox__sv_DISPLAY_COMMAND: s64 = 0s64;
+func LicenseRegistrationTextBox__sget_DISPLAY_COMMAND() s64 {
+    LicenseRegistrationTextBox__clinit();
+    return LicenseRegistrationTextBox__sv_DISPLAY_COMMAND;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__sset_DISPLAY_COMMAND(v: s64) s64 {
+    LicenseRegistrationTextBox__clinit();
+    LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = v;
+    return v;
+    return 0s64;
+}
+var LicenseRegistrationTextBox__sv_SUBMIT_COMMAND: s64 = 0s64;
+func LicenseRegistrationTextBox__sget_SUBMIT_COMMAND() s64 {
+    LicenseRegistrationTextBox__clinit();
+    return LicenseRegistrationTextBox__sv_SUBMIT_COMMAND;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__sset_SUBMIT_COMMAND(v: s64) s64 {
+    LicenseRegistrationTextBox__clinit();
+    LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = v;
+    return v;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__clinit() s64 {
+    if (LicenseRegistrationTextBox__sinit != 0s64) {
+        return 0s64;
+    }
+    LicenseRegistrationTextBox__sinit = 1s64;
+    CustomTextBox__clinit();
+    LicenseRegistrationTextBox__sv_DISPLAY_COMMAND = Command__new_4(jr_literal(&jls_bec8604bb8a4, startof("Register\0"), 8s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3s64);
+    LicenseRegistrationTextBox__sv_SUBMIT_COMMAND = Command__new_4(jr_literal(&jls_99a8e4b5c996, startof("Submit\0"), 6s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3s64);
+    return 0s64;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__initFields(this: s64) s64 {
+    LicenseRegistrationTextBox__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LicenseRegistrationTextBox__uset_pleaseWaitPaintable(this, SimpleTextPaintable__new_2(jgetf_PLEASE_WAIT(LicenseRegistrationTextBox__uget_commonStrings(this)), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LicenseRegistrationTextBox__uset_paintable(this, NullPaintable__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__init_3(this: s64, p_cmdListener: s64, p_backgrounBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    var l_cmdListener: s64 = p_cmdListener;
+    var l_backgrounBasicColor: s64 = p_backgrounBasicColor;
+    var l_foregroundBasicColor: s64 = p_foregroundBasicColor;
+    CustomTextBox__init_8(this, l_cmdListener, jr_literal(&jls_c11ee52fc734, startof("Enter Registration Code:\0"), 24s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 60s64, TextField__sget_ANY(), Font__s_getDefaultFont_0(), l_backgrounBasicColor, l_foregroundBasicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LicenseRegistrationTextBox__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__new_3(p_cmdListener: s64, p_backgrounBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    LicenseRegistrationTextBox__clinit();
+    var this: s64 = jnew(jcid_LicenseRegistrationTextBox, jsize_LicenseRegistrationTextBox);
+    LicenseRegistrationTextBox__init_3(this, p_cmdListener, p_backgrounBasicColor, p_foregroundBasicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
+    var l_cmdListener: s64 = p_cmdListener;
+    jm_removeAllCommands_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addCommand_1__hU(this, jgetf_CLOSE_AND_SHOW_GAME_CANVAS(GameCommandsFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addCommand_1__hU(this, jgetf_TOGGLE_KEYBOARD(GameCommandsFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addCommand_1__hO(this, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setCommandListener_1__hO(this, l_cmdListener);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__m_open_0(this: s64) s64 {
+    for true {
+        var l_virtualKeyboardEventHandler: s64 = VirtualKeyboardEventHandler__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_SHOW_EVENT(l_virtualKeyboardEventHandler));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_literal(&jls_796cf3a11368, startof("open\0"), 4s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomTextBox__m_open_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LicenseRegistrationTextBox__uset_paintable(this, NullPaintable__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_repaint_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__m_close_0(this: s64) s64 {
+    for true {
+        var l_virtualKeyboardEventHandler: s64 = VirtualKeyboardEventHandler__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_fireEvent_1__hU(l_virtualKeyboardEventHandler, jgetf_HIDE_EVENT(l_virtualKeyboardEventHandler));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(LicenseRegistrationTextBox__uget_logUtil(this), jgetf_EXCEPTION(LicenseRegistrationTextBox__uget_commonStrings(this)), this, jr_literal(&jls_796cf3a11368, startof("open\0"), 4s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LicenseRegistrationTextBox__uset_paintable(this, LicenseRegistrationTextBox__uget_pleaseWaitPaintable(this));
+    jm_repaint_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomTextBox__m_close_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    CustomTextBox__m_paint_1__hO(this, l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paint_1__hO(LicenseRegistrationTextBox__uget_paintable(this), l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseRegistrationTextBox__m_submit_0(this: s64) s64 {
+    var l_commandListener: s64 = jm_getCustomCommandListener_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_commandAction_2__hOO(l_commandListener, LicenseRegistrationTextBox__uget_SUBMIT_COMMAND(this), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_bec8604bb8a4: s64 = 0s64;
+var jls_99a8e4b5c996: s64 = 0s64;
+var jls_c11ee52fc734: s64 = 0s64;
+var jls_796cf3a11368: s64 = 0s64;
+

@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.workflow
+# jclass WorkFlowData extends Object
+# jfield WorkFlowData WORKFLOWS WORKFLOW NAME DATA
+var WorkFlowData__sinit: s64 = 0s64;
+var WorkFlowData__sv_instance: s64 = 0s64;
+func WorkFlowData__sget_instance() s64 {
+    WorkFlowData__clinit();
+    return WorkFlowData__sv_instance;
+    return 0s64;
+}
+func WorkFlowData__sset_instance(v: s64) s64 {
+    WorkFlowData__clinit();
+    WorkFlowData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func WorkFlowData__clinit() s64 {
+    if (WorkFlowData__sinit != 0s64) {
+        return 0s64;
+    }
+    WorkFlowData__sinit = 1s64;
+    Object__clinit();
+    WorkFlowData__sv_instance = WorkFlowData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func WorkFlowData__initFields(this: s64) s64 {
+    WorkFlowData__uset_WORKFLOWS(this, jr_literal(&jls_3d958e0f86c7, startof("WORKFLOWS\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkFlowData__uset_WORKFLOW(this, jr_literal(&jls_9cb3718d6f47, startof("WORKFLOW\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkFlowData__uset_NAME(this, jr_literal(&jls_4cb4d04400b0, startof("WORKFLOW_NAME\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkFlowData__uset_DATA(this, jr_literal(&jls_685d0dce9560, startof("WORKFLOW_DATA\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkFlowData__s_getInstance_0() s64 {
+    WorkFlowData__clinit();
+    return WorkFlowData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func WorkFlowData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkFlowData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func WorkFlowData__new_0() s64 {
+    WorkFlowData__clinit();
+    var this: s64 = jnew(jcid_WorkFlowData, jsize_WorkFlowData);
+    WorkFlowData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_3d958e0f86c7: s64 = 0s64;
+var jls_9cb3718d6f47: s64 = 0s64;
+var jls_4cb4d04400b0: s64 = 0s64;
+var jls_685d0dce9560: s64 = 0s64;
+

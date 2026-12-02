@@ -1,0 +1,178 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.caption
+# jclass CaptionIndexedAnimation extends IndexedAnimation
+# jfield CaptionIndexedAnimation animationInterface movieIndexedAnimationInterface captionDx captionDy dx dy time END_EVENT timeDelayHelper player
+var CaptionIndexedAnimation__sinit: s64 = 0s64;
+func CaptionIndexedAnimation__clinit() s64 {
+    if (CaptionIndexedAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    CaptionIndexedAnimation__sinit = 1s64;
+    IndexedAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__init_9(this: s64, p_animationInterface: s64, p_movieIndexedAnimationInterface: s64, p_player: s64, p_captionDx: s64, p_captionDy: s64, p_dx: s64, p_dy: s64, p_time: s64, p_animationBehavior: s64) s64 {
+    var l_animationInterface: s64 = p_animationInterface;
+    var l_movieIndexedAnimationInterface: s64 = p_movieIndexedAnimationInterface;
+    var l_player: s64 = p_player;
+    var l_captionDx: s64 = p_captionDx;
+    var l_captionDy: s64 = p_captionDy;
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    var l_time: s64 = p_time;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    IndexedAnimation__init_1(this, l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CaptionIndexedAnimation__initFields(this);
+    CaptionIndexedAnimation__uset_animationInterface(this, l_animationInterface);
+    CaptionIndexedAnimation__uset_movieIndexedAnimationInterface(this, l_movieIndexedAnimationInterface);
+    CaptionIndexedAnimation__uset_captionDx(this, l_captionDx);
+    CaptionIndexedAnimation__uset_captionDy(this, l_captionDy);
+    CaptionIndexedAnimation__uset_dx(this, l_dx);
+    CaptionIndexedAnimation__uset_dy(this, l_dy);
+    CaptionIndexedAnimation__uset_time(this, l_time);
+    CaptionIndexedAnimation__uset_END_EVENT(this, AllBinaryEventObject__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_timePerFrame: s64 = jidiv(CaptionIndexedAnimation__uget_time(this), jm_getSize_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CaptionIndexedAnimation__uset_timeDelayHelper(this, TimeDelayHelper__new_1(l_timePerFrame));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CaptionIndexedAnimation__uset_player(this, l_player);
+    jm_start_0(CaptionIndexedAnimation__uget_player(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__new_9(p_animationInterface: s64, p_movieIndexedAnimationInterface: s64, p_player: s64, p_captionDx: s64, p_captionDy: s64, p_dx: s64, p_dy: s64, p_time: s64, p_animationBehavior: s64) s64 {
+    CaptionIndexedAnimation__clinit();
+    var this: s64 = jnew(jcid_CaptionIndexedAnimation, jsize_CaptionIndexedAnimation);
+    CaptionIndexedAnimation__init_9(this, p_animationInterface, p_movieIndexedAnimationInterface, p_player, p_captionDx, p_captionDy, p_dx, p_dy, p_time, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_nextFrame_0(this: s64) s64 {
+    if jt(jm_isTime_1__hL(CaptionIndexedAnimation__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+        jm_nextFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jm_isLastFrame_0(this)) {
+        jm_fireEvent_1__hO(AnimationEventHandler__s_getInstance_0(), CaptionIndexedAnimation__uget_END_EVENT(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_isLastFrame_0(this: s64) s64 {
+    if jt(jb((jm_getFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this)) == ji((jm_getSize_0(this) -% 1s64))))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_previousFrame_0(this: s64) s64 {
+    jm_previousFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_setFrame_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    jm_setFrame_1__hI(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_index);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_getFrame_0(this: s64) s64 {
+    return jm_getFrame_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_getSize_0(this: s64) s64 {
+    return jm_getSize_0(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this));
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+    var l_sequence: s64 = p_sequence;
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_getSequence_0(this: s64) s64 {
+    return PrimitiveIntUtil__s_getArrayInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    jm_paintXY_3__hOII(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, ji((l_x +% CaptionIndexedAnimation__uget_captionDx(this))), ji((l_y +% CaptionIndexedAnimation__uget_captionDy(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paintXY_3__hOII(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ji((ji((l_x +% CaptionIndexedAnimation__uget_captionDx(this))) +% CaptionIndexedAnimation__uget_dx(this))), ji((ji((l_y +% CaptionIndexedAnimation__uget_captionDy(this))) +% CaptionIndexedAnimation__uget_dy(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CaptionIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_z: s64 = p_z;
+    jm_paintThreedXYZ_4__hOIII(CaptionIndexedAnimation__uget_animationInterface(this), l_graphics, ji((l_x +% CaptionIndexedAnimation__uget_captionDx(this))), ji((l_y +% CaptionIndexedAnimation__uget_captionDy(this))), l_z);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paintThreedXYZ_4__hOIII(CaptionIndexedAnimation__uget_movieIndexedAnimationInterface(this), l_graphics, ji((ji((l_x +% CaptionIndexedAnimation__uget_captionDx(this))) +% CaptionIndexedAnimation__uget_dx(this))), ji((ji((l_y +% CaptionIndexedAnimation__uget_captionDy(this))) +% CaptionIndexedAnimation__uget_dy(this))), l_z);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

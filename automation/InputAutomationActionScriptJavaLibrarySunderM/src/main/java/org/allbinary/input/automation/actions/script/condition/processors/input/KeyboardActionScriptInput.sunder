@@ -1,0 +1,541 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+# jclass KeyboardActionScriptInput extends BasicProfileActionScriptInput implements KeyboardActionScriptInputInterface
+# jfield KeyboardActionScriptInput logUtil keyArray keyboardActionScriptInputJPanel press release delayBetweenKeys
+var KeyboardActionScriptInput__sinit: s64 = 0s64;
+var KeyboardActionScriptInput__sv_NAME: s64 = 0s64;
+func KeyboardActionScriptInput__sget_NAME() s64 {
+    KeyboardActionScriptInput__clinit();
+    return KeyboardActionScriptInput__sv_NAME;
+    return 0s64;
+}
+func KeyboardActionScriptInput__sset_NAME(v: s64) s64 {
+    KeyboardActionScriptInput__clinit();
+    KeyboardActionScriptInput__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func KeyboardActionScriptInput__clinit() s64 {
+    if (KeyboardActionScriptInput__sinit != 0s64) {
+        return 0s64;
+    }
+    KeyboardActionScriptInput__sinit = 1s64;
+    BasicProfileActionScriptInput__clinit();
+    KeyboardActionScriptInput__sv_NAME = jr_literal(&jls_bf4e6da9f953, startof("Keyboard\0"), 8s64);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__initFields(this: s64) s64 {
+    KeyboardActionScriptInput__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    KeyboardActionScriptInput__uset_keyArray(this, jr_aput(jr_newArray(1s64), 0s64, KeySingletonFactory__s_getInstance_1__hU(AwtKeyEvent__sget_VK_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__init_1(this: s64, p_node: s64) s64 {
+    var l_node: s64 = p_node;
+    BasicProfileActionScriptInput__init_2(this, KeyboardActionScriptInput__uget_NAME(this), l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    KeyboardActionScriptInput__initFields(this);
+    jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jgetf_START(KeyboardActionScriptInput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(KeyboardActionScriptInput__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_actionNode: s64 = DomSearchHelper__s_getNode_2__hSU(KeyboardActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_actionNode != 0s64))) {
+        var l_nodeList: s64 = jm_getChildNodes_0(l_actionNode);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_vector: s64 = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N71479: bool = true;
+            for true {
+                if (not jfirst_N71479) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N71479 = false;
+                if (not jt(jb((l_index < jm_getLength_0(l_nodeList))))) {
+                    break;
+                }
+                var l_childNode: s64 = jm_item_1__hI(l_nodeList, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jm_startsWith_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_KEY())) {
+                    var l_keyString: s64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_add_1__hU(l_vector, Integer__s_valueOfString_1(l_keyString));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS()) == 0s64))) {
+                    var l_time: s64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_setDelayBetweenKeys_1__hI(this, jm_intValue_0(Integer__s_valueOfString_1(l_time)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_PRESS()) == 0s64))) {
+                    var l_value: s64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_setPress_1__hU(this, Boolean__s_valueOf_1__hS(l_value));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), KeyboardActionScriptInputData__sget_RELEASE()) == 0s64))) {
+                    var l_value: s64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_setRelease_1__hU(this, Boolean__s_valueOf_1__hS(l_value));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } else {
+                    jthrow(Exception__new_1(jr_literal(&jls_38c57b5cf0a9, startof("Action Script Input Unknown Node\0"), 32s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setKeyArray_1__hA(this, jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_d4a9818519c8, startof("Action Script Input Node Null\0"), 29s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_setAllowsChildren_1__hZ(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jnot(jm_isPress_0(this))) and jt(jnot(jm_isRelease_0(this)))))) {
+        jm_setNormal_0(this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    KeyboardActionScriptInput__uset_keyboardActionScriptInputJPanel(this, KeyboardActionScriptInputJPanel__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__new_1(p_node: s64) s64 {
+    KeyboardActionScriptInput__clinit();
+    var this: s64 = jnew(jcid_KeyboardActionScriptInput, jsize_KeyboardActionScriptInput);
+    KeyboardActionScriptInput__init_1(this, p_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func KeyboardActionScriptInput__init_0(this: s64) s64 {
+    BasicProfileActionScriptInput__init_1(this, KeyboardActionScriptInput__uget_NAME(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    KeyboardActionScriptInput__initFields(this);
+    if jt(jb((jt(jnot(jm_isPress_0(this))) and jt(jnot(jm_isRelease_0(this)))))) {
+        jm_setNormal_0(this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_setAllowsChildren_1__hZ(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setTime_1__hI(this, 120s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    KeyboardActionScriptInput__uset_keyboardActionScriptInputJPanel(this, KeyboardActionScriptInputJPanel__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__new_0() s64 {
+    KeyboardActionScriptInput__clinit();
+    var this: s64 = jnew(jcid_KeyboardActionScriptInput, jsize_KeyboardActionScriptInput);
+    KeyboardActionScriptInput__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_getDelayBetweenKeys_0(this: s64) s64 {
+    return KeyboardActionScriptInput__uget_delayBetweenKeys(this);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_setDelayBetweenKeys_1__pI(this: s64, p_delayBetweenKeys: s64) s64 {
+    var l_delayBetweenKeys: s64 = p_delayBetweenKeys;
+    KeyboardActionScriptInput__uset_delayBetweenKeys(this, l_delayBetweenKeys);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_isPress_0(this: s64) s64 {
+    return KeyboardActionScriptInput__uget_press(this);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_setPress_1__pZ(this: s64, p_press: s64) s64 {
+    var l_press: s64 = p_press;
+    KeyboardActionScriptInput__uset_press(this, l_press);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_isRelease_0(this: s64) s64 {
+    return KeyboardActionScriptInput__uget_release(this);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_setRelease_1__pZ(this: s64, p_release: s64) s64 {
+    var l_release: s64 = p_release;
+    KeyboardActionScriptInput__uset_release(this, l_release);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_isNormal_0(this: s64) s64 {
+    return jb((jt(jm_isRelease_0(this)) and jt(jm_isPress_0(this))));
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_setNormal_0(this: s64) s64 {
+    jm_setPress_1__hZ(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setRelease_1__hZ(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_getKeyArray_0(this: s64) s64 {
+    return KeyboardActionScriptInput__uget_keyArray(this);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_setKeyArray_1__pA(this: s64, p_keyArray: s64) s64 {
+    var l_keyArray: s64 = p_keyArray;
+    if jt(jb((l_keyArray != 0s64))) {
+        jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), jr_strOfLong(jr_alen(l_keyArray))), this, jr_literal(&jls_b7c8a77f3fa1, startof("setKeyArray\0"), 11s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    KeyboardActionScriptInput__uset_keyArray(this, l_keyArray);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_showDialog_0(this: s64) s64 {
+    jm_setVisible_1__hZ(jm_getKeyActionJDialog_0(KeyboardActionScriptInput__uget_keyboardActionScriptInputJPanel(this)), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_getText_0(this: s64) s64 {
+    return jm_getText_1__hA(this, jm_getKeyArray_0(this));
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_setText_1__pS(this: s64, p_text: s64) s64 {
+    var l_text: s64 = p_text;
+    jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_text), this, jr_literal(&jls_0bf3915c89b8, startof("setText\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_integerArray: s64 = jm_integerArrayValue_1__hS(this, l_text);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setKeyArray_1__hA(this, l_integerArray);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__s_getText_1__pA(p_integerArray: s64) s64 {
+    KeyboardActionScriptInput__clinit();
+    var l_integerArray: s64 = p_integerArray;
+    var l_index: s64 = 0s64;
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for (jt(jb((l_index < jr_alen(l_integerArray))))) {
+        var l_nextInteger: s64 = jr_aget(l_integerArray, l_index);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(KeyUtil__s_isNormallyDisplayed_1__hO(l_nextInteger)) {
+            jm_append_1__hU(l_stringBuffer, AwtKeyEvent__s_getKeyText_1__hO(l_nextInteger));
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+            jm_append_1__hS(l_stringBuffer, jr_concat(jr_concat(jr_literal(&jls_c25d1b38cdad, startof("&#\0"), 2s64), jr_strOf(l_nextInteger)), jr_literal(&jls_0439d934cbe7, startof(";\0"), 1s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        l_index = ji((l_index +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_integerArrayValue_1__pS(this: s64, p_text: s64) s64 {
+    var l_text: s64 = p_text;
+    jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_text), this, jr_literal(&jls_b7e6586efe7f, startof("integerArrayValue\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_index: s64 = 0s64;
+    for (jt(jb((l_index < jm_length_0(l_text))))) {
+        var l_aChar: s64 = jm_charAt_1__hI(l_text, l_index);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_aChar == 38s64))) {
+            if jt(jb((jm_charAt_1__hI(l_text, ji((l_index +% 1s64))) == 35s64))) {
+                var l_endIndex: s64 = String__m_indexOfChar_2(l_text, 59s64, ji((l_index +% 1s64)));
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((l_endIndex != ((-1s64))))) {
+                    var l_nextCharString: s64 = jm_substring_2__hII(l_text, ji((l_index +% 2s64)), l_endIndex);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_literal(&jls_136c68560932, startof(" Char String: \0"), 14s64)), l_nextCharString), this, jr_literal(&jls_b7e6586efe7f, startof("integerArrayValue\0"), 17s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_add_1__hU(l_vector, Integer__s_valueOfString_1(jm_substring_2__hII(l_nextCharString, l_index, jm_length_0(l_nextCharString))));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    l_index = ji((ji((l_index +% jm_length_0(l_nextCharString))) +% 3s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    continue;
+                }
+            }
+        }
+        jm_add_1__hU(l_vector, jm_get_1__hS(KeySingletonFactory__s_getHashtable_0(), jr_strOfChar(l_aChar)));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_index = ji((l_index +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_integerArray: s64 = jm_toArrayType_1__hA(l_vector, jr_newArray(jm_size_0(l_vector)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_integerArray;
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_toHashMap_0(this: s64) s64 {
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N75165: bool = true;
+        for true {
+            if (not jfirst_N75165) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N75165 = false;
+            if (not jt(jb((l_index < jr_alen(jm_getKeyArray_0(this)))))) {
+                break;
+            }
+            jm_put_2__hSS(l_hashMap, jr_concat(KeyboardActionScriptInputData__sget_KEY(), jr_strOfLong(l_index)), jr_strOfLong(jr_aget(jm_getKeyArray_0(this), l_index)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS(), jr_strOfLong(jm_getDelayBetweenKeys_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, KeyboardActionScriptInputData__sget_PRESS(), jr_strOfBool(jm_isPress_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, KeyboardActionScriptInputData__sget_RELEASE(), jr_strOfBool(jm_isRelease_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jr_concat(jr_literal(&jls_67f6436140eb, startof("HashMap: \0"), 9s64), jm_toString_0(l_hashMap)), this, jr_literal(&jls_03d18fd2f28b, startof("toHashMap()\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = BasicProfileActionScriptInput__m_toXmlNode_1__hO(this, l_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, KeyboardActionScriptInputData__sget_NAME(), jm_toHashMap_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_process_1__pO(this: s64, p_frame: s64) s64 {
+    var l_frame: s64 = p_frame;
+    KeyboardInputAutomationProcessor__s_process_1__hO(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_log_0(this: s64) s64 {
+    jm_putF_3__hSOS(KeyboardActionScriptInput__uget_logUtil(this), jm_toString_0(this), this, jr_literal(&jls_4b0eb1e9999d, startof("log\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInput__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, BasicProfileActionScriptInput__m_toString_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_0ed0afd5540c, startof(" Text: \0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getText_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_47767e9a89ea, startof(" isPress: \0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isPress_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e6585b6a3841, startof(" isRelease: \0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isRelease_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_25cadea07492, startof(" Between Key Delay: \0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getDelayBetweenKeys_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_bf4e6da9f953: s64 = 0s64;
+var jls_38c57b5cf0a9: s64 = 0s64;
+var jls_d4a9818519c8: s64 = 0s64;
+var jls_b7c8a77f3fa1: s64 = 0s64;
+var jls_0bf3915c89b8: s64 = 0s64;
+var jls_c25d1b38cdad: s64 = 0s64;
+var jls_0439d934cbe7: s64 = 0s64;
+var jls_b7e6586efe7f: s64 = 0s64;
+var jls_136c68560932: s64 = 0s64;
+var jls_67f6436140eb: s64 = 0s64;
+var jls_03d18fd2f28b: s64 = 0s64;
+var jls_4b0eb1e9999d: s64 = 0s64;
+var jls_0ed0afd5540c: s64 = 0s64;
+var jls_47767e9a89ea: s64 = 0s64;
+var jls_e6585b6a3841: s64 = 0s64;
+var jls_25cadea07492: s64 = 0s64;
+

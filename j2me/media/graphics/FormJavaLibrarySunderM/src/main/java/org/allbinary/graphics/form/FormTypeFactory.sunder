@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass FormTypeFactory extends Object
+# jfield FormTypeFactory UNK NULL_FORM_TYPE TEMP_HORIZONTAL_FORM HORIZONTAL_FORM VERTICAL_CENTER_FORM
+var FormTypeFactory__sinit: s64 = 0s64;
+var FormTypeFactory__sv_instance: s64 = 0s64;
+func FormTypeFactory__sget_instance() s64 {
+    FormTypeFactory__clinit();
+    return FormTypeFactory__sv_instance;
+    return 0s64;
+}
+func FormTypeFactory__sset_instance(v: s64) s64 {
+    FormTypeFactory__clinit();
+    FormTypeFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func FormTypeFactory__clinit() s64 {
+    if (FormTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    FormTypeFactory__sinit = 1s64;
+    Object__clinit();
+    FormTypeFactory__sv_instance = FormTypeFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func FormTypeFactory__initFields(this: s64) s64 {
+    FormTypeFactory__uset_UNK(this, jr_literal(&jls_3f0bcf75709f, startof("Unknown FormType\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FormTypeFactory__uset_NULL_FORM_TYPE(this, FormType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FormTypeFactory__uset_TEMP_HORIZONTAL_FORM(this, FormType__new_1(jr_literal(&jls_d88ca44af3d0, startof("TempHorizontal\0"), 14s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FormTypeFactory__uset_HORIZONTAL_FORM(this, FormType__new_1(jr_literal(&jls_43fc048eaf76, startof("Horizontal\0"), 10s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FormTypeFactory__uset_VERTICAL_CENTER_FORM(this, FormType__new_1(jr_literal(&jls_aadbe13dfcea, startof("Vertical\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FormTypeFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return FormTypeFactory__initFields(this);
+    return 0s64;
+}
+func FormTypeFactory__new_0() s64 {
+    FormTypeFactory__clinit();
+    var this: s64 = jnew(jcid_FormTypeFactory, jsize_FormTypeFactory);
+    FormTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FormTypeFactory__s_getInstance_0() s64 {
+    FormTypeFactory__clinit();
+    return FormTypeFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func FormTypeFactory__m_getFormType_0(this: s64) s64 {
+    var l_displayInfo: s64 = DisplayInfoSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_formType: s64 = 0s64;
+    if jt(jm_isPortrait_0(l_displayInfo)) {
+        l_formType = FormTypeFactory__uget_VERTICAL_CENTER_FORM(this);
+    } else {
+        l_formType = FormTypeFactory__uget_HORIZONTAL_FORM(this);
+    }
+    return l_formType;
+    return 0s64;
+    return 0s64;
+}
+var jls_3f0bcf75709f: s64 = 0s64;
+var jls_d88ca44af3d0: s64 = 0s64;
+var jls_43fc048eaf76: s64 = 0s64;
+var jls_aadbe13dfcea: s64 = 0s64;
+

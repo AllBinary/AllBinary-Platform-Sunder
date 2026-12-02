@@ -1,0 +1,141 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass PreLogUtil extends Object
+var PreLogUtil__sinit: s64 = 0s64;
+var PreLogUtil__sv_LOG_SUCCESS: s64 = 0s64;
+func PreLogUtil__sget_LOG_SUCCESS() s64 {
+    PreLogUtil__clinit();
+    return PreLogUtil__sv_LOG_SUCCESS;
+    return 0s64;
+}
+func PreLogUtil__sset_LOG_SUCCESS(v: s64) s64 {
+    PreLogUtil__clinit();
+    PreLogUtil__sv_LOG_SUCCESS = v;
+    return v;
+    return 0s64;
+}
+func PreLogUtil__clinit() s64 {
+    if (PreLogUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    PreLogUtil__sinit = 1s64;
+    Object__clinit();
+    PreLogUtil__sv_LOG_SUCCESS = jr_literal(&jls_96e92779464b, startof("org.allbinary: \0"), 15s64);
+    return 0s64;
+    return 0s64;
+}
+func PreLogUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PreLogUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreLogUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PreLogUtil__new_0() s64 {
+    PreLogUtil__clinit();
+    var this: s64 = jnew(jcid_PreLogUtil, jsize_PreLogUtil);
+    PreLogUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PreLogUtil__s_put_3__pSOS(p_specialMessage: s64, p_anyType: s64, p_functionName: s64) s64 {
+    PreLogUtil__clinit();
+    var l_specialMessage: s64 = p_specialMessage;
+    var l_anyType: s64 = p_anyType;
+    var l_functionName: s64 = p_functionName;
+    PreLogUtil__s_putOE_4__hSOSU(l_specialMessage, l_anyType, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PreLogUtil__s_putOE_4__pSOSO(p_specialMessage: s64, p_anyType: s64, p_functionName: s64, p_exception: s64) s64 {
+    PreLogUtil__clinit();
+    var l_specialMessage: s64 = p_specialMessage;
+    var l_anyType: s64 = p_anyType;
+    var l_functionName: s64 = p_functionName;
+    var l_exception: s64 = p_exception;
+    var l_className: s64 = jgetf_EMPTY(CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jr_classNameOf(l_anyType) != 0s64))) {
+        l_className = jr_newString1(jr_classNameOf(l_anyType));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_message: s64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_print(PreLogUtil__sget_LOG_SUCCESS());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_println(l_message);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PreLogUtil__s_putS_3__pSSS(p_specialMessage: s64, p_className: s64, p_functionName: s64) s64 {
+    PreLogUtil__clinit();
+    var l_specialMessage: s64 = p_specialMessage;
+    var l_className: s64 = p_className;
+    var l_functionName: s64 = p_functionName;
+    PreLogUtil__s_putSE_4__hSSSU(l_specialMessage, l_className, l_functionName, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PreLogUtil__s_putSE_4__pSSSO(p_specialMessage: s64, p_className: s64, p_functionName: s64, p_exception: s64) s64 {
+    PreLogUtil__clinit();
+    var l_specialMessage: s64 = p_specialMessage;
+    var l_className: s64 = p_className;
+    var l_functionName: s64 = p_functionName;
+    var l_exception: s64 = p_exception;
+    var l_message: s64 = jm_get_4__hSSSO(LogFormatUtil__s_getInstance_0(), l_className, l_functionName, l_specialMessage, l_exception);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_print(PreLogUtil__sget_LOG_SUCCESS());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_println(l_message);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_96e92779464b: s64 = 0s64;
+

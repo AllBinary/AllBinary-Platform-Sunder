@@ -1,0 +1,116 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.entry
+# jclass EntryData extends Object
+# jfield EntryData ID ENCRYPTION TIMECREATED LASTMODIFIED DEFAULT SPECIAL ENABLE YES NO
+var EntryData__sinit: s64 = 0s64;
+var EntryData__sv_instance: s64 = 0s64;
+func EntryData__sget_instance() s64 {
+    EntryData__clinit();
+    return EntryData__sv_instance;
+    return 0s64;
+}
+func EntryData__sset_instance(v: s64) s64 {
+    EntryData__clinit();
+    EntryData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func EntryData__clinit() s64 {
+    if (EntryData__sinit != 0s64) {
+        return 0s64;
+    }
+    EntryData__sinit = 1s64;
+    Object__clinit();
+    EntryData__sv_instance = EntryData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func EntryData__initFields(this: s64) s64 {
+    EntryData__uset_ID(this, jr_literal(&jls_aeb650c63466, startof("ENTRY_ID\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__uset_ENCRYPTION(this, jr_literal(&jls_a5c53470744e, startof("ENTRY_ENCRYPTION\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__uset_TIMECREATED(this, jr_literal(&jls_fb6b2e48bbc5, startof("ENTRY_TIMECREATED\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__uset_LASTMODIFIED(this, jr_literal(&jls_dc57f9f5fb50, startof("ENTRY_LASTMODIFIED\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__uset_DEFAULT(this, jr_literal(&jls_584ac4d8a98f, startof("ENTRY_DEFAULT\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__uset_SPECIAL(this, jr_literal(&jls_2149c7125481, startof("ENTRY_SPECIAL\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__uset_ENABLE(this, jr_literal(&jls_2fcbe2f6d1b4, startof("ENTRY_ENABLE\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__uset_YES(this, jr_literal(&jls_96291e63646b, startof("Yes\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__uset_NO(this, jr_literal(&jls_806a30451ca7, startof("No\0"), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EntryData__s_getInstance_0() s64 {
+    EntryData__clinit();
+    return EntryData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func EntryData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EntryData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func EntryData__new_0() s64 {
+    EntryData__clinit();
+    var this: s64 = jnew(jcid_EntryData, jsize_EntryData);
+    EntryData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_aeb650c63466: s64 = 0s64;
+var jls_a5c53470744e: s64 = 0s64;
+var jls_fb6b2e48bbc5: s64 = 0s64;
+var jls_dc57f9f5fb50: s64 = 0s64;
+var jls_584ac4d8a98f: s64 = 0s64;
+var jls_2149c7125481: s64 = 0s64;
+var jls_2fcbe2f6d1b4: s64 = 0s64;
+var jls_96291e63646b: s64 = 0s64;
+var jls_806a30451ca7: s64 = 0s64;
+

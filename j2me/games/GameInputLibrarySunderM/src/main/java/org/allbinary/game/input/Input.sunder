@@ -1,0 +1,115 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass Input extends Object
+# jfield Input id name
+var Input__sinit: s64 = 0s64;
+func Input__clinit() s64 {
+    if (Input__sinit != 0s64) {
+        return 0s64;
+    }
+    Input__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func Input__initFields(this: s64) s64 {
+    Input__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func Input__init_2(this: s64, p_id: s64, p_name: s64) s64 {
+    var l_id: s64 = p_id;
+    var l_name: s64 = p_name;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Input__initFields(this);
+    jm_setId_1__hI(this, l_id);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setName_1__hS(this, l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func Input__new_2(p_id: s64, p_name: s64) s64 {
+    Input__clinit();
+    var this: s64 = jnew(jcid_Input, jsize_Input);
+    Input__init_2(this, p_id, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func Input__m_getId_0(this: s64) s64 {
+    return Input__uget_id(this);
+    return 0s64;
+    return 0s64;
+}
+func Input__m_setId_1__pI(this: s64, p_key: s64) s64 {
+    var l_key: s64 = p_key;
+    Input__uset_id(this, l_key);
+    return 0s64;
+    return 0s64;
+}
+func Input__m_getName_0(this: s64) s64 {
+    return Input__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+func Input__m_setName_1__pS(this: s64, p_keyName: s64) s64 {
+    var l_keyName: s64 = p_keyName;
+    Input__uset_name(this, l_keyName);
+    return 0s64;
+    return 0s64;
+}
+func Input__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_abeee25d4a72, startof("Name: \0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_fed4864ce2b0, startof(" Id: \0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getId_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_abeee25d4a72: s64 = 0s64;
+var jls_fed4864ce2b0: s64 = 0s64;
+

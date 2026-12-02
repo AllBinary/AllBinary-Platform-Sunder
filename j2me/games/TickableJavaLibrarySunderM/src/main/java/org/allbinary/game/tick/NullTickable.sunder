@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.tick
+# jclass NullTickable extends Object implements TickableInterface
+# jfield NullTickable NAME
+var NullTickable__sinit: s64 = 0s64;
+var NullTickable__sv_SINGLETON: s64 = 0s64;
+func NullTickable__sget_SINGLETON() s64 {
+    NullTickable__clinit();
+    return NullTickable__sv_SINGLETON;
+    return 0s64;
+}
+func NullTickable__sset_SINGLETON(v: s64) s64 {
+    NullTickable__clinit();
+    NullTickable__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func NullTickable__clinit() s64 {
+    if (NullTickable__sinit != 0s64) {
+        return 0s64;
+    }
+    NullTickable__sinit = 1s64;
+    Object__clinit();
+    NullTickable__sv_SINGLETON = NullTickable__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NullTickable__initFields(this: s64) s64 {
+    NullTickable__uset_NAME(this, jr_literal(&jls_7777911dc321, startof("NulLTickable\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NullTickable__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NullTickable__initFields(this);
+    return 0s64;
+}
+func NullTickable__new_0() s64 {
+    NullTickable__clinit();
+    var this: s64 = jnew(jcid_NullTickable, jsize_NullTickable);
+    NullTickable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NullTickable__s_getInstance_0() s64 {
+    NullTickable__clinit();
+    return NullTickable__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func NullTickable__m_processTick_1__pO(this: s64, p_allBinaryLayerManager: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    return 0s64;
+    return 0s64;
+}
+func NullTickable__m_getName_0(this: s64) s64 {
+    return NullTickable__uget_NAME(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_7777911dc321: s64 = 0s64;
+

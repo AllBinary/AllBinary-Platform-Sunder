@@ -1,0 +1,148 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.workflow
+# jclass DbWorkFlowFactory extends Object
+# jfield DbWorkFlowFactory logUtil
+var DbWorkFlowFactory__sinit: s64 = 0s64;
+var DbWorkFlowFactory__sv_instance: s64 = 0s64;
+func DbWorkFlowFactory__sget_instance() s64 {
+    DbWorkFlowFactory__clinit();
+    return DbWorkFlowFactory__sv_instance;
+    return 0s64;
+}
+func DbWorkFlowFactory__sset_instance(v: s64) s64 {
+    DbWorkFlowFactory__clinit();
+    DbWorkFlowFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func DbWorkFlowFactory__clinit() s64 {
+    if (DbWorkFlowFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    DbWorkFlowFactory__sinit = 1s64;
+    Object__clinit();
+    DbWorkFlowFactory__sv_instance = DbWorkFlowFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func DbWorkFlowFactory__initFields(this: s64) s64 {
+    DbWorkFlowFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DbWorkFlowFactory__s_getInstance_0() s64 {
+    DbWorkFlowFactory__clinit();
+    return DbWorkFlowFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func DbWorkFlowFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DbWorkFlowFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func DbWorkFlowFactory__new_0() s64 {
+    DbWorkFlowFactory__clinit();
+    var this: s64 = jnew(jcid_DbWorkFlowFactory, jsize_DbWorkFlowFactory);
+    DbWorkFlowFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DbWorkFlowFactory__m_getInstance_2__pOO(this: s64, p_abeClientInformation: s64, p_hashMap: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_hashMap: s64 = p_hashMap;
+    for true {
+        var l_className: s64 = jm_get_1__hS(l_hashMap, DynamicObjectData__sget_NAME());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_params: s64 = jr_newArray(1s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_classes: s64 = jr_newArray(1s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        jr_aset(l_classes, 0s64, jr_classNameOf(l_hashMap));
+        if (jexc != 0s64) {
+            break;
+        }
+        jr_aset(l_params, 0s64, l_hashMap);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_anyType: s64 = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_className, l_classes, l_params);
+        if (jexc != 0s64) {
+            break;
+        }
+        return WorkFlowWrapper__new_1(l_anyType);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_LicensingException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_f39c4434ca5e, startof("getInstance(HashMap)\0"), 20s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(DbWorkFlowFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_f39c4434ca5e, startof("getInstance(HashMap)\0"), 20s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_f39c4434ca5e: s64 = 0s64;
+

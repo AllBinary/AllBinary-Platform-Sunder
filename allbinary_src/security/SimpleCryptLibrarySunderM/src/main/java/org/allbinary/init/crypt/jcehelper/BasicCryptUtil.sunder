@@ -1,0 +1,129 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.init.crypt.jcehelper
+# jclass BasicCryptUtil extends Object
+# jfield BasicCryptUtil logUtil tsUtil XML_START
+var BasicCryptUtil__sinit: s64 = 0s64;
+var BasicCryptUtil__sv_instance: s64 = 0s64;
+func BasicCryptUtil__sget_instance() s64 {
+    BasicCryptUtil__clinit();
+    return BasicCryptUtil__sv_instance;
+    return 0s64;
+}
+func BasicCryptUtil__sset_instance(v: s64) s64 {
+    BasicCryptUtil__clinit();
+    BasicCryptUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func BasicCryptUtil__clinit() s64 {
+    if (BasicCryptUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicCryptUtil__sinit = 1s64;
+    Object__clinit();
+    BasicCryptUtil__sv_instance = BasicCryptUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BasicCryptUtil__initFields(this: s64) s64 {
+    BasicCryptUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicCryptUtil__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicCryptUtil__uset_XML_START(this, jr_literal(&jls_121a377b219a, startof("<?xml\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicCryptUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return BasicCryptUtil__initFields(this);
+    return 0s64;
+}
+func BasicCryptUtil__new_0() s64 {
+    BasicCryptUtil__clinit();
+    var this: s64 = jnew(jcid_BasicCryptUtil, jsize_BasicCryptUtil);
+    BasicCryptUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicCryptUtil__s_getInstance_0() s64 {
+    BasicCryptUtil__clinit();
+    return BasicCryptUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func BasicCryptUtil__m_getDecryptedInputStream_2__pOO(this: s64, p_inputStream: s64, p_cryptInterface: s64) s64 {
+    var l_inputStream: s64 = p_inputStream;
+    var l_cryptInterface: s64 = p_cryptInterface;
+    var l_buffer: s64 = ByteArrayOutputStream__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_ch: s64 = 0s64;
+    for (jt(1s64)) {
+        l_ch = jm_read_0(l_inputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_ch == ((-1s64))))) {
+            break;
+        }
+        jm_write_1__hI(l_buffer, l_ch);
+        if (jexc != 0s64) {
+            break;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_decrypted: s64 = jm_decrypt_1__hU(l_cryptInterface, jm_toByteArray_0(l_buffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_decryptedString: s64 = jr_newString1(l_decrypted);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_index: s64 = jm_indexOf_1__hS(l_decryptedString, BasicCryptUtil__uget_XML_START(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_index > 0s64))) {
+        l_decryptedString = jm_substring_1__hI(l_decryptedString, l_index);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return ByteArrayInputStream__new_1(jm_getByteArray_1__hS(BasicCryptUtil__uget_tsUtil(this), l_decryptedString));
+    return 0s64;
+    return 0s64;
+}
+var jls_121a377b219a: s64 = 0s64;
+

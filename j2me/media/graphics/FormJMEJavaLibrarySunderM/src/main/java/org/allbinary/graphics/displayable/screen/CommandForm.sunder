@@ -1,0 +1,191 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable.screen
+# jclass CommandForm extends Form implements MyCommandInterface MenuListener
+# jfield CommandForm logUtil commonStrings repaintProcessor commandStack
+var CommandForm__sinit: s64 = 0s64;
+var CommandForm__sv_NULL_COMMAND_FORM: s64 = 0s64;
+func CommandForm__sget_NULL_COMMAND_FORM() s64 {
+    CommandForm__clinit();
+    return CommandForm__sv_NULL_COMMAND_FORM;
+    return 0s64;
+}
+func CommandForm__sset_NULL_COMMAND_FORM(v: s64) s64 {
+    CommandForm__clinit();
+    CommandForm__sv_NULL_COMMAND_FORM = v;
+    return v;
+    return 0s64;
+}
+func CommandForm__clinit() s64 {
+    if (CommandForm__sinit != 0s64) {
+        return 0s64;
+    }
+    CommandForm__sinit = 1s64;
+    Form__clinit();
+    CommandForm__sv_NULL_COMMAND_FORM = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__initFields(this: s64) s64 {
+    CommandForm__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CommandForm__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CommandForm__uset_repaintProcessor(this, jm_create_1__hO(ScreenRepaintProcessorFactory__s_getInstance_0(), this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__s_getNullCommandForm_0() s64 {
+    CommandForm__clinit();
+    if jt(jb((CommandForm__sget_NULL_COMMAND_FORM() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        CommandForm__sset_NULL_COMMAND_FORM(CommandForm__new_4(NullCommandListener__sget_NULL_COMMAND_LISTENER(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return CommandForm__sget_NULL_COMMAND_FORM();
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__init_4(this: s64, p_commandListener: s64, p_formTitle: s64, p_backgrounBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    var l_commandListener: s64 = p_commandListener;
+    var l_formTitle: s64 = p_formTitle;
+    var l_backgrounBasicColor: s64 = p_backgrounBasicColor;
+    var l_foregroundBasicColor: s64 = p_foregroundBasicColor;
+    Form__init_1(this, l_formTitle);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CommandForm__initFields(this);
+    CommandForm__uset_commandStack(this, jm_createStack_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        jm_process_0(CommandForm__uget_repaintProcessor(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(CommandForm__uget_logUtil(this), jgetf_EXCEPTION(CommandForm__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(CommandForm__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__new_4(p_commandListener: s64, p_formTitle: s64, p_backgrounBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    CommandForm__clinit();
+    var this: s64 = jnew(jcid_CommandForm, jsize_CommandForm);
+    CommandForm__init_4(this, p_commandListener, p_formTitle, p_backgrounBasicColor, p_foregroundBasicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CommandForm__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
+    var l_cmdListener: s64 = p_cmdListener;
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__m_open_0(this: s64) s64 {
+    jm_putF_3__hSOS(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jr_literal(&jls_796cf3a11368, startof("open\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__m_close_0(this: s64) s64 {
+    jm_putF_3__hSOS(CommandForm__uget_logUtil(this), jgetf_START(CommandForm__uget_commonStrings(this)), this, jgetf_CLOSE(CommandForm__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__m_update_0(this: s64) s64 {
+    jm_process_0(CommandForm__uget_repaintProcessor(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__m_getSourceId_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__m_addCommand_1__pO(this: s64, p_command: s64) s64 {
+    var l_command: s64 = p_command;
+    jm_push_1__hO(CommandForm__uget_commandStack(this), l_command);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Form__m_addCommand_1__hO(this, l_command);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CommandForm__m_removeAllCommands_0(this: s64) s64 {
+    var l_size: s64 = jm_size_0(CommandForm__uget_commandStack(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N77903: bool = true;
+        for true {
+            if (not jfirst_N77903) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N77903 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_796cf3a11368: s64 = 0s64;
+

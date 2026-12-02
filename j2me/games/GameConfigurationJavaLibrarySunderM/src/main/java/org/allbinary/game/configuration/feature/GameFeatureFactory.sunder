@@ -1,0 +1,151 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass GameFeatureFactory extends Object
+# jfield GameFeatureFactory SOUND MUSIC SCREEN_SHAKE POST_IMAGE_LOADING_MODIFICATION HEALTH_BARS DAMAGE_FLOATERS GAME_INPUT_LAYER_PROCESSOR ARTIFICIAL_INTELLEGENCE_PROCESSOR COLLIDABLE_INTERFACE_LAYER_PROCESSOR TICKABLE_LAYER_PROCESSOR CHEATING DROPPED_ITEMS DROPPED_ITEMS_FROM_DEATH TEST_DESTROYED_LAYER_PROCESSOR COLLISIONS_WITH_SOURCE COLLISIONS_FORCED_TWO_DIMENSIONAL
+var GameFeatureFactory__sinit: s64 = 0s64;
+var GameFeatureFactory__sv_instance: s64 = 0s64;
+func GameFeatureFactory__sget_instance() s64 {
+    GameFeatureFactory__clinit();
+    return GameFeatureFactory__sv_instance;
+    return 0s64;
+}
+func GameFeatureFactory__sset_instance(v: s64) s64 {
+    GameFeatureFactory__clinit();
+    GameFeatureFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameFeatureFactory__clinit() s64 {
+    if (GameFeatureFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__sinit = 1s64;
+    Object__clinit();
+    GameFeatureFactory__sv_instance = GameFeatureFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureFactory__initFields(this: s64) s64 {
+    GameFeatureFactory__uset_SOUND(this, GameFeature__new_1(jr_literal(&jls_44b0b4af5d70, startof("Sound\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_MUSIC(this, GameFeature__new_1(jr_literal(&jls_66c381477426, startof("Music\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_SCREEN_SHAKE(this, Feature__new_1(jr_literal(&jls_95ac5a7ca6d7, startof("Screen Shake\0"), 12s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_POST_IMAGE_LOADING_MODIFICATION(this, Feature__new_1(jr_literal(&jls_16d1bb88335a, startof("Post Image Loading Modification (Scaling, Rotation, or Other)\0"), 61s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_HEALTH_BARS(this, GameFeature__new_1(jr_literal(&jls_63f1aca7be89, startof("Health Bars\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_DAMAGE_FLOATERS(this, GameFeature__new_1(jr_literal(&jls_95258122c199, startof("Damage Floaters\0"), 15s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_GAME_INPUT_LAYER_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_24d7195a6aa8, startof("Game Input Layer Processor\0"), 26s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_ARTIFICIAL_INTELLEGENCE_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_9a8da3272be5, startof("Artificial Intelligence Layer Processor\0"), 39s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_COLLIDABLE_INTERFACE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_68054a3cd75d, startof("Collidable Interface Layer Processor\0"), 36s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_TICKABLE_LAYER_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_de4eb6ae0c3a, startof("Tickable Layer Processor\0"), 24s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_CHEATING(this, GameFeature__new_1(jr_literal(&jls_b9ace131bf1a, startof("Cheating\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_DROPPED_ITEMS(this, GameFeature__new_1(jr_literal(&jls_13202e3f5a20, startof("Drops\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_DROPPED_ITEMS_FROM_DEATH(this, GameFeature__new_1(jr_literal(&jls_26776bc11444, startof("Drops from Dead\0"), 15s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_TEST_DESTROYED_LAYER_PROCESSOR(this, GameFeature__new_1(jr_literal(&jls_5d7cd4e740f2, startof("Destroyed Layer Processor\0"), 25s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_COLLISIONS_WITH_SOURCE(this, GameFeature__new_1(jr_literal(&jls_41bf0ee090e5, startof("Allow Collisions With Source\0"), 28s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__uset_COLLISIONS_FORCED_TWO_DIMENSIONAL(this, GameFeature__new_1(jr_literal(&jls_e51f2bc0c380, startof("Collisions Forced Two Dimensional\0"), 33s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureFactory__s_getInstance_0() s64 {
+    GameFeatureFactory__clinit();
+    return GameFeatureFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureFactory__new_0() s64 {
+    GameFeatureFactory__clinit();
+    var this: s64 = jnew(jcid_GameFeatureFactory, jsize_GameFeatureFactory);
+    GameFeatureFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_44b0b4af5d70: s64 = 0s64;
+var jls_66c381477426: s64 = 0s64;
+var jls_95ac5a7ca6d7: s64 = 0s64;
+var jls_16d1bb88335a: s64 = 0s64;
+var jls_63f1aca7be89: s64 = 0s64;
+var jls_95258122c199: s64 = 0s64;
+var jls_24d7195a6aa8: s64 = 0s64;
+var jls_9a8da3272be5: s64 = 0s64;
+var jls_68054a3cd75d: s64 = 0s64;
+var jls_de4eb6ae0c3a: s64 = 0s64;
+var jls_b9ace131bf1a: s64 = 0s64;
+var jls_13202e3f5a20: s64 = 0s64;
+var jls_26776bc11444: s64 = 0s64;
+var jls_5d7cd4e740f2: s64 = 0s64;
+var jls_41bf0ee090e5: s64 = 0s64;
+var jls_e51f2bc0c380: s64 = 0s64;
+

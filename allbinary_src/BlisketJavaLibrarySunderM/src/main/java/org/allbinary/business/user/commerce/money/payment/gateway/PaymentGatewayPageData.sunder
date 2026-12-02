@@ -1,0 +1,313 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway
+# jclass PaymentGatewayPageData extends Object
+# jfield PaymentGatewayPageData MAKEPAYMENT CHECKOUT SHIPPING SHIPPINGADDRESS SHIPPINGADDRESSACTION BILLINGADDRESS PAYMENT AUTHORIZE FINISH
+var PaymentGatewayPageData__sinit: s64 = 0s64;
+var PaymentGatewayPageData__sv_EXTENSION: s64 = 0s64;
+func PaymentGatewayPageData__sget_EXTENSION() s64 {
+    PaymentGatewayPageData__clinit();
+    return PaymentGatewayPageData__sv_EXTENSION;
+    return 0s64;
+}
+func PaymentGatewayPageData__sset_EXTENSION(v: s64) s64 {
+    PaymentGatewayPageData__clinit();
+    PaymentGatewayPageData__sv_EXTENSION = v;
+    return v;
+    return 0s64;
+}
+var PaymentGatewayPageData__sv_NAME: s64 = 0s64;
+func PaymentGatewayPageData__sget_NAME() s64 {
+    PaymentGatewayPageData__clinit();
+    return PaymentGatewayPageData__sv_NAME;
+    return 0s64;
+}
+func PaymentGatewayPageData__sset_NAME(v: s64) s64 {
+    PaymentGatewayPageData__clinit();
+    PaymentGatewayPageData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var PaymentGatewayPageData__sv_FORWARDMAKEPAYMENT: s64 = 0s64;
+func PaymentGatewayPageData__sget_FORWARDMAKEPAYMENT() s64 {
+    PaymentGatewayPageData__clinit();
+    return PaymentGatewayPageData__sv_FORWARDMAKEPAYMENT;
+    return 0s64;
+}
+func PaymentGatewayPageData__sset_FORWARDMAKEPAYMENT(v: s64) s64 {
+    PaymentGatewayPageData__clinit();
+    PaymentGatewayPageData__sv_FORWARDMAKEPAYMENT = v;
+    return v;
+    return 0s64;
+}
+var PaymentGatewayPageData__sv_PAYMENTOPTIONS: s64 = 0s64;
+func PaymentGatewayPageData__sget_PAYMENTOPTIONS() s64 {
+    PaymentGatewayPageData__clinit();
+    return PaymentGatewayPageData__sv_PAYMENTOPTIONS;
+    return 0s64;
+}
+func PaymentGatewayPageData__sset_PAYMENTOPTIONS(v: s64) s64 {
+    PaymentGatewayPageData__clinit();
+    PaymentGatewayPageData__sv_PAYMENTOPTIONS = v;
+    return v;
+    return 0s64;
+}
+var PaymentGatewayPageData__sv_STARTCHECKOUT: s64 = 0s64;
+func PaymentGatewayPageData__sget_STARTCHECKOUT() s64 {
+    PaymentGatewayPageData__clinit();
+    return PaymentGatewayPageData__sv_STARTCHECKOUT;
+    return 0s64;
+}
+func PaymentGatewayPageData__sset_STARTCHECKOUT(v: s64) s64 {
+    PaymentGatewayPageData__clinit();
+    PaymentGatewayPageData__sv_STARTCHECKOUT = v;
+    return v;
+    return 0s64;
+}
+func PaymentGatewayPageData__clinit() s64 {
+    if (PaymentGatewayPageData__sinit != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__sinit = 1s64;
+    Object__clinit();
+    PaymentGatewayPageData__sv_EXTENSION = jr_literal(&jls_a545e791869e, startof(".jsp\0"), 4s64);
+    PaymentGatewayPageData__sv_NAME = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    PaymentGatewayPageData__sv_FORWARDMAKEPAYMENT = jr_literal(&jls_515c91f50cff, startof("MakePayment.jsp\0"), 15s64);
+    PaymentGatewayPageData__sv_PAYMENTOPTIONS = jr_concat(jr_literal(&jls_678a578a8d4e, startof("PaymentOptions\0"), 14s64), PaymentGatewayPageData__sget_EXTENSION());
+    PaymentGatewayPageData__sv_STARTCHECKOUT = jr_concat(jr_literal(&jls_56e323d94916, startof("StartCheckout\0"), 13s64), PaymentGatewayPageData__sget_EXTENSION());
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayPageData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayPageData__init_2(this: s64, p_location: s64, p_paymentMethod: s64) s64 {
+    var l_location: s64 = p_location;
+    var l_paymentMethod: s64 = p_paymentMethod;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__initFields(this);
+    var l_paymentMethodString: s64 = jr_concat(PaymentGatewayPageData__sget_NAME(), l_paymentMethod);
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_location);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e7f545d8cc45, startof("MakePayment\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_MAKEPAYMENT(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_paymentMethodString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_b3c46b18a7e1, startof("Checkout\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_CHECKOUT(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_paymentMethodString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_60498306c256, startof("Shipping\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_SHIPPING(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_paymentMethodString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_028d58022aab, startof("ShippingAddress\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_SHIPPINGADDRESS(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_paymentMethodString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2f974b4f52ee, startof("ShippingAddressAction\0"), 21s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_SHIPPINGADDRESSACTION(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_paymentMethodString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_cdd8815eba69, startof("BillingAddress\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_BILLINGADDRESS(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_paymentMethodString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_c3eac4d92e23, startof("Payment\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_PAYMENT(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_paymentMethodString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_74b10525ab57, startof("Authorize\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_AUTHORIZE(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_paymentMethodString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e2644da4695a, startof("PaymentFinish\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayPageData__sget_EXTENSION());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayPageData__uset_FINISH(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayPageData__new_2(p_location: s64, p_paymentMethod: s64) s64 {
+    PaymentGatewayPageData__clinit();
+    var this: s64 = jnew(jcid_PaymentGatewayPageData, jsize_PaymentGatewayPageData);
+    PaymentGatewayPageData__init_2(this, p_location, p_paymentMethod);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_a545e791869e: s64 = 0s64;
+var jls_515c91f50cff: s64 = 0s64;
+var jls_678a578a8d4e: s64 = 0s64;
+var jls_56e323d94916: s64 = 0s64;
+var jls_e7f545d8cc45: s64 = 0s64;
+var jls_b3c46b18a7e1: s64 = 0s64;
+var jls_60498306c256: s64 = 0s64;
+var jls_028d58022aab: s64 = 0s64;
+var jls_2f974b4f52ee: s64 = 0s64;
+var jls_cdd8815eba69: s64 = 0s64;
+var jls_c3eac4d92e23: s64 = 0s64;
+var jls_74b10525ab57: s64 = 0s64;
+var jls_e2644da4695a: s64 = 0s64;
+

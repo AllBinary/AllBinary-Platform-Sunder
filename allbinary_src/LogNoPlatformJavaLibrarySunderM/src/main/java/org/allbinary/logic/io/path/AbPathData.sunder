@@ -1,0 +1,201 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.path
+# jclass AbPathData extends Object
+# jfield AbPathData EXTENSION_SEP SEPARATORCHAR SEPARATOR
+var AbPathData__sinit: s64 = 0s64;
+var AbPathData__sv_instance: s64 = 0s64;
+func AbPathData__sget_instance() s64 {
+    AbPathData__clinit();
+    return AbPathData__sv_instance;
+    return 0s64;
+}
+func AbPathData__sset_instance(v: s64) s64 {
+    AbPathData__clinit();
+    AbPathData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AbPathData__clinit() s64 {
+    if (AbPathData__sinit != 0s64) {
+        return 0s64;
+    }
+    AbPathData__sinit = 1s64;
+    Object__clinit();
+    AbPathData__sv_instance = AbPathData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AbPathData__initFields(this: s64) s64 {
+    AbPathData__uset_EXTENSION_SEP(this, jgetf_PERIOD(CommonSeps__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbPathData__uset_SEPARATORCHAR(this, 47s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbPathData__uset_SEPARATOR(this, jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbPathData__s_getInstance_0() s64 {
+    AbPathData__clinit();
+    return AbPathData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AbPathData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbPathData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AbPathData__new_0() s64 {
+    AbPathData__clinit();
+    var this: s64 = jnew(jcid_AbPathData, jsize_AbPathData);
+    AbPathData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbPathData__m_getExtensionIndex_1__pS(this: s64, p_filePath: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    var l_indexOfFileExtensionDelmiter: s64 = jm_lastIndexOf_1__hS(l_filePath, AbPathData__uget_EXTENSION_SEP(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_indexOfLatDelimiter: s64 = String__m_lastIndexOfChar_1(l_filePath, AbPathData__uget_SEPARATORCHAR(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_indexOfFileExtensionDelmiter < 0s64))) {
+        return ((-1s64));
+    }
+    if jt(jb((l_indexOfFileExtensionDelmiter < l_indexOfLatDelimiter))) {
+        return ((-1s64));
+    }
+    return l_indexOfFileExtensionDelmiter;
+    return 0s64;
+    return 0s64;
+}
+func AbPathData__m_getExtensionWithDot_1__pS(this: s64, p_filePath: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    var l_indexOfFileExtensionDelmiter: s64 = jm_getExtensionIndex_1__hS(this, l_filePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_extension: s64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_indexOfFileExtensionDelmiter >= 0s64))) {
+        l_extension = jm_substring_1__hI(l_filePath, l_indexOfFileExtensionDelmiter);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_extension;
+    return 0s64;
+    return 0s64;
+}
+func AbPathData__m_getExtension_1__pS(this: s64, p_filePath: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    var l_indexOfFileExtensionDelmiter: s64 = jm_getExtensionIndex_1__hS(this, l_filePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_extension: s64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_indexOfFileExtensionDelmiter >= 0s64))) {
+        l_extension = jm_substring_1__hI(l_filePath, ji((l_indexOfFileExtensionDelmiter +% 1s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_extension;
+    return 0s64;
+    return 0s64;
+}
+func AbPathData__m_getNameFromPath_1__pS(this: s64, p_path: s64) s64 {
+    var l_path: s64 = p_path;
+    var l_endIndex: s64 = String__m_lastIndexOfChar_1(l_path, AbPathData__uget_SEPARATORCHAR(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_endIndex < 0s64))) {
+        l_endIndex = jm_lastIndexOf_1__hU(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((l_endIndex < 0s64))) {
+        return l_path;
+    }
+    if jt(jb((jm_length_0(l_path) == ji((l_endIndex +% 1s64))))) {
+        var l_categoryName: s64 = jm_substring_2__hII(l_path, 0s64, l_endIndex);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jm_getNameFromPath_1__hS(this, l_categoryName);
+    } else {
+        var l_categoryName: s64 = jm_substring_1__hI(l_path, ji((l_endIndex +% 1s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return l_categoryName;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbPathData__m_removeNameFromPath_1__pS(this: s64, p_path: s64) s64 {
+    var l_path: s64 = p_path;
+    var l_endIndex: s64 = String__m_lastIndexOfChar_1(l_path, AbPathData__uget_SEPARATORCHAR(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_endIndex < 0s64))) {
+        l_endIndex = jm_lastIndexOf_1__hU(l_path, jgetf_SEPARATORCHAR(FilePathData__s_getInstance_0()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((l_endIndex < 0s64))) {
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    if jt(jb((jm_length_0(l_path) == ji((l_endIndex +% 1s64))))) {
+        return jm_removeNameFromPath_1__hS(this, jm_substring_2__hII(l_path, 0s64, ji((l_endIndex -% 1s64))));
+    } else {
+        var l_pathWithoutName: s64 = jm_substring_2__hII(l_path, 0s64, l_endIndex);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return l_pathWithoutName;
+    }
+    return 0s64;
+    return 0s64;
+}
+

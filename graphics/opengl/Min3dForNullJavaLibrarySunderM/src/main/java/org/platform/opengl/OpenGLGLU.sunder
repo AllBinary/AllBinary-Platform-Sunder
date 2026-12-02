@@ -1,0 +1,128 @@
+# Generated Code Do Not Modify
+# jpackage org.platform.opengl
+# jclass OpenGLGLU extends Object
+var OpenGLGLU__sinit: s64 = 0s64;
+var OpenGLGLU__sv_instance: s64 = 0s64;
+func OpenGLGLU__sget_instance() s64 {
+    OpenGLGLU__clinit();
+    return OpenGLGLU__sv_instance;
+    return 0s64;
+}
+func OpenGLGLU__sset_instance(v: s64) s64 {
+    OpenGLGLU__clinit();
+    OpenGLGLU__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OpenGLGLU__clinit() s64 {
+    if (OpenGLGLU__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLGLU__sinit = 1s64;
+    Object__clinit();
+    OpenGLGLU__sv_instance = OpenGLGLU__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLGLU__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLGLU__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OpenGLGLU__initFields(this);
+    return 0s64;
+}
+func OpenGLGLU__new_0() s64 {
+    OpenGLGLU__clinit();
+    var this: s64 = jnew(jcid_OpenGLGLU, jsize_OpenGLGLU);
+    OpenGLGLU__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLGLU__s_getInstance_0() s64 {
+    OpenGLGLU__clinit();
+    return OpenGLGLU__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLGLU__m_gluLookAt_10__pODDDDDDDDD(this: s64, p_gl: s64, p_eyeX: s64, p_eyeY: s64, p_eyeZ: s64, p_centerX: s64, p_centerY: s64, p_centerZ: s64, p_upX: s64, p_upY: s64, p_upZ: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_eyeX: s64 = p_eyeX;
+    var l_eyeY: s64 = p_eyeY;
+    var l_eyeZ: s64 = p_eyeZ;
+    var l_centerX: s64 = p_centerX;
+    var l_centerY: s64 = p_centerY;
+    var l_centerZ: s64 = p_centerZ;
+    var l_upX: s64 = p_upX;
+    var l_upY: s64 = p_upY;
+    var l_upZ: s64 = p_upZ;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLGLU__m_gluProject_12__pODDDAIAIAIAI(this: s64, p_gl: s64, p_objX: s64, p_objY: s64, p_objZ: s64, p_model: s64, p_modelOffset: s64, p_project: s64, p_projectOffset: s64, p_view: s64, p_viewOffset: s64, p_win: s64, p_winOffset: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_objX: s64 = p_objX;
+    var l_objY: s64 = p_objY;
+    var l_objZ: s64 = p_objZ;
+    var l_model: s64 = p_model;
+    var l_modelOffset: s64 = p_modelOffset;
+    var l_project: s64 = p_project;
+    var l_projectOffset: s64 = p_projectOffset;
+    var l_view: s64 = p_view;
+    var l_viewOffset: s64 = p_viewOffset;
+    var l_win: s64 = p_win;
+    var l_winOffset: s64 = p_winOffset;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLGLU__m_gluUnProject_12__pODDDAIAIAIAI(this: s64, p_gl: s64, p_winX: s64, p_winY: s64, p_winZ: s64, p_model: s64, p_modelOffset: s64, p_project: s64, p_projectOffset: s64, p_view: s64, p_viewOffset: s64, p_obj: s64, p_objOffset: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_winX: s64 = p_winX;
+    var l_winY: s64 = p_winY;
+    var l_winZ: s64 = p_winZ;
+    var l_model: s64 = p_model;
+    var l_modelOffset: s64 = p_modelOffset;
+    var l_project: s64 = p_project;
+    var l_projectOffset: s64 = p_projectOffset;
+    var l_view: s64 = p_view;
+    var l_viewOffset: s64 = p_viewOffset;
+    var l_obj: s64 = p_obj;
+    var l_objOffset: s64 = p_objOffset;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLGLU__m_glFrustumf_7__pODDDDDD(this: s64, p_gl: s64, p_lt: s64, p_rt: s64, p_btm: s64, p_top: s64, p_zNear: s64, p_zFar: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_lt: s64 = p_lt;
+    var l_rt: s64 = p_rt;
+    var l_btm: s64 = p_btm;
+    var l_top: s64 = p_top;
+    var l_zNear: s64 = p_zNear;
+    var l_zFar: s64 = p_zFar;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

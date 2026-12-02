@@ -1,0 +1,134 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.item.permission
+# jclass PermissionItemData extends Object
+var PermissionItemData__sinit: s64 = 0s64;
+var PermissionItemData__sv_WHO: s64 = 0s64;
+func PermissionItemData__sget_WHO() s64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_WHO;
+    return 0s64;
+}
+func PermissionItemData__sset_WHO(v: s64) s64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_WHO = v;
+    return v;
+    return 0s64;
+}
+var PermissionItemData__sv_WHAT: s64 = 0s64;
+func PermissionItemData__sget_WHAT() s64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_WHAT;
+    return 0s64;
+}
+func PermissionItemData__sset_WHAT(v: s64) s64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_WHAT = v;
+    return v;
+    return 0s64;
+}
+var PermissionItemData__sv_TYPE: s64 = 0s64;
+func PermissionItemData__sget_TYPE() s64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_TYPE;
+    return 0s64;
+}
+func PermissionItemData__sset_TYPE(v: s64) s64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_TYPE = v;
+    return v;
+    return 0s64;
+}
+var PermissionItemData__sv_START_TIME: s64 = 0s64;
+func PermissionItemData__sget_START_TIME() s64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_START_TIME;
+    return 0s64;
+}
+func PermissionItemData__sset_START_TIME(v: s64) s64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_START_TIME = v;
+    return v;
+    return 0s64;
+}
+var PermissionItemData__sv_END_TIME: s64 = 0s64;
+func PermissionItemData__sget_END_TIME() s64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_END_TIME;
+    return 0s64;
+}
+func PermissionItemData__sset_END_TIME(v: s64) s64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_END_TIME = v;
+    return v;
+    return 0s64;
+}
+var PermissionItemData__sv_REMOTE_ADDR: s64 = 0s64;
+func PermissionItemData__sget_REMOTE_ADDR() s64 {
+    PermissionItemData__clinit();
+    return PermissionItemData__sv_REMOTE_ADDR;
+    return 0s64;
+}
+func PermissionItemData__sset_REMOTE_ADDR(v: s64) s64 {
+    PermissionItemData__clinit();
+    PermissionItemData__sv_REMOTE_ADDR = v;
+    return v;
+    return 0s64;
+}
+func PermissionItemData__clinit() s64 {
+    if (PermissionItemData__sinit != 0s64) {
+        return 0s64;
+    }
+    PermissionItemData__sinit = 1s64;
+    Object__clinit();
+    PermissionItemData__sv_WHO = jr_literal(&jls_781fcee53c40, startof("PERMISSIONSITEM_WHO\0"), 19s64);
+    PermissionItemData__sv_WHAT = jr_literal(&jls_90f6733090ec, startof("PERMISSIONSITEM_WHAT\0"), 20s64);
+    PermissionItemData__sv_TYPE = jr_literal(&jls_998dd87858d0, startof("PERMISSIONSITEM_TYPE\0"), 20s64);
+    PermissionItemData__sv_START_TIME = jr_literal(&jls_fda831481bbb, startof("PERMISSIONSITEM_START_TIME\0"), 26s64);
+    PermissionItemData__sv_END_TIME = jr_literal(&jls_9981f1efd024, startof("PERMISSIONSITEM_END_TIME\0"), 24s64);
+    PermissionItemData__sv_REMOTE_ADDR = jr_literal(&jls_b0b2c581950d, startof("PERMISSIONSITEM_REMOTE_ADDR\0"), 27s64);
+    return 0s64;
+    return 0s64;
+}
+func PermissionItemData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PermissionItemData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PermissionItemData__initFields(this);
+    return 0s64;
+}
+func PermissionItemData__new_0() s64 {
+    PermissionItemData__clinit();
+    var this: s64 = jnew(jcid_PermissionItemData, jsize_PermissionItemData);
+    PermissionItemData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_781fcee53c40: s64 = 0s64;
+var jls_90f6733090ec: s64 = 0s64;
+var jls_998dd87858d0: s64 = 0s64;
+var jls_fda831481bbb: s64 = 0s64;
+var jls_9981f1efd024: s64 = 0s64;
+var jls_b0b2c581950d: s64 = 0s64;
+

@@ -1,0 +1,391 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os.android
+# jclass AndroidOS extends GenericOperatingSystem
+# jfield AndroidOS stringBuffer DEVICE_ID DEVICE_SOFTWARE_VERSION LINE_1_NUMBER OUYA
+var AndroidOS__sinit: s64 = 0s64;
+func AndroidOS__clinit() s64 {
+    if (AndroidOS__sinit != 0s64) {
+        return 0s64;
+    }
+    AndroidOS__sinit = 1s64;
+    GenericOperatingSystem__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AndroidOS__initFields(this: s64) s64 {
+    AndroidOS__uset_stringBuffer(this, StringMaker__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidOS__uset_DEVICE_ID(this, jr_literal(&jls_48b4fc86a197, startof("DeviceId\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidOS__uset_DEVICE_SOFTWARE_VERSION(this, jr_literal(&jls_fc5afdb89d81, startof("DeviceSoftwareVersion\0"), 21s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidOS__uset_LINE_1_NUMBER(this, jr_literal(&jls_4718a9a42365, startof("Line1Number\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidOS__uset_OUYA(this, jr_literal(&jls_9ddadc59df54, startof("ouya\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidOS__init_0(this: s64) s64 {
+    GenericOperatingSystem__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidOS__initFields(this);
+    var l_SDK_VERSION: s64 = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_SDK_VERSION > 10s64))) {
+        AndroidOS__uset_scalable(this, 1s64);
+    }
+    var l_properties: s64 = AndroidSystemProperties__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), AndroidOS__uget_DEVICE_ID(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getDeviceId_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), AndroidOS__uget_DEVICE_SOFTWARE_VERSION(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getDeviceSoftwareVersion_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), AndroidOS__uget_LINE_1_NUMBER(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getLine1Number_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_a1ad687358f4, startof("NetworkCountryIso\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getNetworkCountryIso_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_f1d31ef50679, startof("NetworkOperator\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getNetworkOperator_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_13840f5330e2, startof("NetworkOperatorName\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getNetworkOperatorName_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_8a598fb21793, startof("NetworkType\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(AndroidOS__uget_stringBuffer(this), jm_getNetworkType_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_2217ec574c5c, startof("PhoneType\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(AndroidOS__uget_stringBuffer(this), jm_getPhoneType_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_27b9cc64799b, startof("SimCountryIso\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getSimCountryIso_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_23206acb9c72, startof("SimOperator\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getSimOperator_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_a32759dc79f3, startof("SimOperatorName\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getSimOperatorName_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_844e8cbf6def, startof("SimSerialNumber\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getSimSerialNumber_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_94ee4da14df9, startof("SubscriberId\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getSubscriberId_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_598fb7e1faa6, startof("VoiceMailAlphaTag\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getVoiceMailAlphaTag_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jr_literal(&jls_b3ce9cb940d6, startof("VoiceMailNumber\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_EQUALS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jm_getVoiceMailNumber_0(l_properties));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(AndroidOS__uget_stringBuffer(this), jgetf_SPACE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidOS__new_0() s64 {
+    AndroidOS__clinit();
+    var this: s64 = jnew(jcid_AndroidOS, jsize_AndroidOS);
+    AndroidOS__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AndroidOS__m_isOverScan_0(this: s64) s64 {
+    var l_properties: s64 = AndroidSystemProperties__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_indexOf_1__hS(jm_toLowerCase_0(jm_getDevice_0(l_properties)), AndroidOS__uget_OUYA(this)) >= 0s64))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func AndroidOS__m_getOverScanXPercent_0(this: s64) s64 {
+    return 90s64;
+    return 0s64;
+    return 0s64;
+}
+func AndroidOS__m_getOverScanYPercent_0(this: s64) s64 {
+    return 90s64;
+    return 0s64;
+    return 0s64;
+}
+func AndroidOS__m_toString_0(this: s64) s64 {
+    var l_osBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_osBuffer, GenericOperatingSystem__m_toString_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_osBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_osBuffer, jr_literal(&jls_26c4909541d1, startof("Other System Info: \x0a\0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_osBuffer, jm_toString_0(AndroidOS__uget_stringBuffer(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_osBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_48b4fc86a197: s64 = 0s64;
+var jls_fc5afdb89d81: s64 = 0s64;
+var jls_4718a9a42365: s64 = 0s64;
+var jls_9ddadc59df54: s64 = 0s64;
+var jls_a1ad687358f4: s64 = 0s64;
+var jls_f1d31ef50679: s64 = 0s64;
+var jls_13840f5330e2: s64 = 0s64;
+var jls_8a598fb21793: s64 = 0s64;
+var jls_2217ec574c5c: s64 = 0s64;
+var jls_27b9cc64799b: s64 = 0s64;
+var jls_23206acb9c72: s64 = 0s64;
+var jls_a32759dc79f3: s64 = 0s64;
+var jls_844e8cbf6def: s64 = 0s64;
+var jls_94ee4da14df9: s64 = 0s64;
+var jls_598fb7e1faa6: s64 = 0s64;
+var jls_b3ce9cb940d6: s64 = 0s64;
+var jls_26c4909541d1: s64 = 0s64;
+

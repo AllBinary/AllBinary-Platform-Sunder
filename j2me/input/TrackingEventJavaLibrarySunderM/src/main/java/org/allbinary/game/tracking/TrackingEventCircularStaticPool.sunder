@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.tracking
+# jclass TrackingEventCircularStaticPool extends Object
+# jfield TrackingEventCircularStaticPool EVENT_POOL
+var TrackingEventCircularStaticPool__sinit: s64 = 0s64;
+var TrackingEventCircularStaticPool__sv_instance: s64 = 0s64;
+func TrackingEventCircularStaticPool__sget_instance() s64 {
+    TrackingEventCircularStaticPool__clinit();
+    return TrackingEventCircularStaticPool__sv_instance;
+    return 0s64;
+}
+func TrackingEventCircularStaticPool__sset_instance(v: s64) s64 {
+    TrackingEventCircularStaticPool__clinit();
+    TrackingEventCircularStaticPool__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TrackingEventCircularStaticPool__clinit() s64 {
+    if (TrackingEventCircularStaticPool__sinit != 0s64) {
+        return 0s64;
+    }
+    TrackingEventCircularStaticPool__sinit = 1s64;
+    Object__clinit();
+    TrackingEventCircularStaticPool__sv_instance = TrackingEventCircularStaticPool__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TrackingEventCircularStaticPool__initFields(this: s64) s64 {
+    TrackingEventCircularStaticPool__uset_EVENT_POOL(this, AllBinaryEventCircularPool__new_1(20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrackingEventCircularStaticPool__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TrackingEventCircularStaticPool__initFields(this);
+    return 0s64;
+}
+func TrackingEventCircularStaticPool__new_0() s64 {
+    TrackingEventCircularStaticPool__clinit();
+    var this: s64 = jnew(jcid_TrackingEventCircularStaticPool, jsize_TrackingEventCircularStaticPool);
+    TrackingEventCircularStaticPool__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TrackingEventCircularStaticPool__s_getInstance_0() s64 {
+    TrackingEventCircularStaticPool__clinit();
+    return TrackingEventCircularStaticPool__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TrackingEventCircularStaticPool__m_init_0(this: s64) s64 {
+    jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrackingEventCircularStaticPool__m_getNextInstance_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_trackingEvent: s64 = jm_getNextInstance_0(TrackingEventCircularStaticPool__uget_EVENT_POOL(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_trackingEvent;
+    return 0s64;
+    return 0s64;
+}
+

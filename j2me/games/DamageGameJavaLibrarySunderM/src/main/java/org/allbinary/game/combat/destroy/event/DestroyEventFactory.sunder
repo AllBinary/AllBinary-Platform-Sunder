@@ -1,0 +1,59 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.destroy.event
+# jclass DestroyEventFactory extends Object implements AllBinaryEventObjectFactoryInterface
+# jfield DestroyEventFactory combatGameCanvas
+var DestroyEventFactory__sinit: s64 = 0s64;
+func DestroyEventFactory__clinit() s64 {
+    if (DestroyEventFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    DestroyEventFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DestroyEventFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DestroyEventFactory__init_1(this: s64, p_combatGameCanvas: s64) s64 {
+    var l_combatGameCanvas: s64 = p_combatGameCanvas;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DestroyEventFactory__initFields(this);
+    DestroyEventFactory__uset_combatGameCanvas(this, l_combatGameCanvas);
+    return 0s64;
+    return 0s64;
+}
+func DestroyEventFactory__new_1(p_combatGameCanvas: s64) s64 {
+    DestroyEventFactory__clinit();
+    var this: s64 = jnew(jcid_DestroyEventFactory, jsize_DestroyEventFactory);
+    DestroyEventFactory__init_1(this, p_combatGameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DestroyEventFactory__m_getInstance_0(this: s64) s64 {
+    return DestroyedEvent__new_1(DestroyEventFactory__uget_combatGameCanvas(this));
+    return 0s64;
+    return 0s64;
+}
+

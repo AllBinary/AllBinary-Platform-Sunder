@@ -1,0 +1,364 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic.configuration.profile
+# jclass GenericProfiles extends Object implements DomNodeInterface DomDocumentMappingInterface
+# jfield GenericProfiles logUtil hashMap profilesDefaultListModelHelper fileName
+var GenericProfiles__sinit: s64 = 0s64;
+var GenericProfiles__sv_DEFAULT_PROFILES_PATH: s64 = 0s64;
+func GenericProfiles__sget_DEFAULT_PROFILES_PATH() s64 {
+    GenericProfiles__clinit();
+    return GenericProfiles__sv_DEFAULT_PROFILES_PATH;
+    return 0s64;
+}
+func GenericProfiles__sset_DEFAULT_PROFILES_PATH(v: s64) s64 {
+    GenericProfiles__clinit();
+    GenericProfiles__sv_DEFAULT_PROFILES_PATH = v;
+    return v;
+    return 0s64;
+}
+var GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH: s64 = 0s64;
+func GenericProfiles__sget_DEFAULT_PROFILE_ACTIONS_PATH() s64 {
+    GenericProfiles__clinit();
+    return GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH;
+    return 0s64;
+}
+func GenericProfiles__sset_DEFAULT_PROFILE_ACTIONS_PATH(v: s64) s64 {
+    GenericProfiles__clinit();
+    GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = v;
+    return v;
+    return 0s64;
+}
+var GenericProfiles__sv_DEFAULT_FILE: s64 = 0s64;
+func GenericProfiles__sget_DEFAULT_FILE() s64 {
+    GenericProfiles__clinit();
+    return GenericProfiles__sv_DEFAULT_FILE;
+    return 0s64;
+}
+func GenericProfiles__sset_DEFAULT_FILE(v: s64) s64 {
+    GenericProfiles__clinit();
+    GenericProfiles__sv_DEFAULT_FILE = v;
+    return v;
+    return 0s64;
+}
+func GenericProfiles__clinit() s64 {
+    if (GenericProfiles__sinit != 0s64) {
+        return 0s64;
+    }
+    GenericProfiles__sinit = 1s64;
+    Object__clinit();
+    GenericProfiles__sv_DEFAULT_PROFILES_PATH = jr_literal(&jls_0d3b888c739f, startof("./modules/configs/profiles/\0"), 27s64);
+    GenericProfiles__sv_DEFAULT_PROFILE_ACTIONS_PATH = jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_literal(&jls_8719451d22cb, startof("actions/\0"), 8s64));
+    GenericProfiles__sv_DEFAULT_FILE = jr_concat(GenericProfiles__sget_DEFAULT_PROFILES_PATH(), jr_literal(&jls_ee1dd19be02e, startof("profiles.xml\0"), 12s64));
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__initFields(this: s64) s64 {
+    GenericProfiles__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__init_1(this: s64, p_fileName: s64) s64 {
+    var l_fileName: s64 = p_fileName;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfiles__initFields(this);
+    GenericProfiles__uset_fileName(this, l_fileName);
+    GenericProfiles__uset_profilesDefaultListModelHelper(this, DefaultListModelHelper__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfiles__uset_hashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isFile_0(File__new_1(l_fileName))) {
+        var l_bytes: s64 = jr_newArray(100000s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_idFile: s64 = FileInputStream__new_1(l_fileName);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_length: s64 = jm_read_1__hA(l_idFile, l_bytes);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_data: s64 = jr_newString1(l_bytes);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_endIndex: s64 = String__m_lastIndexOfChar_1(l_data, 62s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_document: s64 = DomDocumentHelper__s_create_1__hS(jm_substring_2__hII(l_data, 0s64, ji((l_endIndex +% 1s64))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_nodeList: s64 = jm_getElementsByTagName_1__hS(l_document, GenericProfilesData__sget_NAME());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_literal(&jls_547854d5f6d9, startof("Number Of Profiles Specified: \0"), 30s64), jr_strOf(jm_getLength_0(l_nodeList))), this, jr_literal(&jls_96db7132a77c, startof("Contructor\0"), 10s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((l_nodeList != 0s64))) {
+            jm_initProfiles_1__hU(this, jm_item_1__hI(l_nodeList, 0s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        } else {
+            jthrow(Exception__new_1(jr_concat(GenericProfileActionData__sget_NAME(), jr_literal(&jls_64166804e053, startof(" Name Node Node Children\0"), 24s64))));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_concat(jr_literal(&jls_bc9db1f86e4c, startof("Loaded: \0"), 8s64), jr_strOfLong(jm_size_0(GenericProfiles__uget_hashMap(this)))), jr_literal(&jls_767147490382, startof(" Configuration Profile Actions\0"), 30s64)), this, jr_literal(&jls_96db7132a77c, startof("Contructor\0"), 10s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_literal(&jls_fb318e94e25f, startof("No Generic Profile: \0"), 20s64), l_fileName), this, jr_literal(&jls_96db7132a77c, startof("Contructor\0"), 10s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_initDefaultModelList_0(jm_getDefaultListModelHelper_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__new_1(p_fileName: s64) s64 {
+    GenericProfiles__clinit();
+    var this: s64 = jnew(jcid_GenericProfiles, jsize_GenericProfiles);
+    GenericProfiles__init_1(this, p_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericProfiles__m_initProfiles_1__pO(this: s64, p_node: s64) s64 {
+    var l_node: s64 = p_node;
+    var l_nodeList: s64 = jm_getChildNodes_0(l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N71762: bool = true;
+        for true {
+            if (not jfirst_N71762) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N71762 = false;
+            if (not jt(jb((l_index < jm_getLength_0(l_nodeList))))) {
+                break;
+            }
+            var l_profileNameNode: s64 = jm_item_1__hI(l_nodeList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_profileNameNode), GenericProfileData__sget_NAME()) == 0s64))) {
+                var l_genericProfile: s64 = GenericProfile__new_1(l_profileNameNode);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_put_2__hSO(GenericProfiles__uget_hashMap(this), jm_getName_0(l_genericProfile), l_genericProfile);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_add_1__hS(jm_getDefaultListModelHelper_0(this), jm_getName_0(l_genericProfile));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__m_getDefaultListModelHelper_0(this: s64) s64 {
+    return GenericProfiles__uget_profilesDefaultListModelHelper(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__m_get_1__pS(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_genericProfile: s64 = jm_get_1__hS(GenericProfiles__uget_hashMap(this), l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_genericProfile == 0s64))) {
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(GenericProfiles__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_literal(&jls_343768cb7c26, startof("No Generic Profile Named: \0"), 26s64), l_name), jr_literal(&jls_f45e8700790e, startof(" availability was: \0"), 19s64)), jr_strOf(GenericProfiles__uget_hashMap(this))), this, jgetf_GET(l_commonStrings));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_genericProfile;
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__m_add_1__pS(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    jm_put_2__hSO(GenericProfiles__uget_hashMap(this), l_name, GenericProfile__new_1(l_name));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(jm_getDefaultListModelHelper_0(this), l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_initDefaultModelList_0(jm_getDefaultListModelHelper_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_save_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__m_remove_1__pS(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    jm_remove_1__hS(GenericProfiles__uget_hashMap(this), l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_remove_1__hS(jm_getDefaultListModelHelper_0(this), l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_initDefaultModelList_0(jm_getDefaultListModelHelper_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_save_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = jm_createElement_1__hS(l_document, GenericProfilesData__sget_NAME());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_set: s64 = jm_keySet_0(GenericProfiles__uget_hashMap(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nameArray: s64 = jm_toArray_0(l_set);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_nameArray);
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N73066: bool = true;
+        for true {
+            if (not jfirst_N73066) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N73066 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_genericProfile: s64 = jm_get_1__hO(GenericProfiles__uget_hashMap(this), jr_aget(l_nameArray, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_genericProfile, l_document));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__m_toXmlDoc_0(this: s64) s64 {
+    var l_document: s64 = DomDocumentHelper__s_create_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_node: s64 = jm_toXmlNode_1__hO(this, l_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hO(l_document, l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_document;
+    return 0s64;
+    return 0s64;
+}
+func GenericProfiles__m_save_0(this: s64) s64 {
+    var l_idFile: s64 = FileOutputStream__new_1(GenericProfiles__uget_fileName(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_idOutData: s64 = DataOutputStream__new_1(l_idFile);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_documentString: s64 = XmlDocumentHelper__s_toString_1__hO(jm_toXmlDoc_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_writeBytes_1__hS(l_idOutData, l_documentString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_0d3b888c739f: s64 = 0s64;
+var jls_8719451d22cb: s64 = 0s64;
+var jls_ee1dd19be02e: s64 = 0s64;
+var jls_547854d5f6d9: s64 = 0s64;
+var jls_96db7132a77c: s64 = 0s64;
+var jls_64166804e053: s64 = 0s64;
+var jls_bc9db1f86e4c: s64 = 0s64;
+var jls_767147490382: s64 = 0s64;
+var jls_fb318e94e25f: s64 = 0s64;
+var jls_343768cb7c26: s64 = 0s64;
+var jls_f45e8700790e: s64 = 0s64;
+

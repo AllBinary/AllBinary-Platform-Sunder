@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass NullPlayerGameInputComposite extends Object implements PlayerGameInputCompositeInterface
+var NullPlayerGameInputComposite__sinit: s64 = 0s64;
+var NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE: s64 = 0s64;
+func NullPlayerGameInputComposite__sget_NULL_PLAYER_GAME_INPUT_COMPOSITE() s64 {
+    NullPlayerGameInputComposite__clinit();
+    return NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE;
+    return 0s64;
+}
+func NullPlayerGameInputComposite__sset_NULL_PLAYER_GAME_INPUT_COMPOSITE(v: s64) s64 {
+    NullPlayerGameInputComposite__clinit();
+    NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = v;
+    return v;
+    return 0s64;
+}
+func NullPlayerGameInputComposite__clinit() s64 {
+    if (NullPlayerGameInputComposite__sinit != 0s64) {
+        return 0s64;
+    }
+    NullPlayerGameInputComposite__sinit = 1s64;
+    Object__clinit();
+    NullPlayerGameInputComposite__sv_NULL_PLAYER_GAME_INPUT_COMPOSITE = NullPlayerGameInputComposite__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NullPlayerGameInputComposite__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NullPlayerGameInputComposite__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NullPlayerGameInputComposite__initFields(this);
+    return 0s64;
+}
+func NullPlayerGameInputComposite__new_0() s64 {
+    NullPlayerGameInputComposite__clinit();
+    var this: s64 = jnew(jcid_NullPlayerGameInputComposite, jsize_NullPlayerGameInputComposite);
+    NullPlayerGameInputComposite__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NullPlayerGameInputComposite__m_getName_0(this: s64) s64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func NullPlayerGameInputComposite__m_processInput_1__pO(this: s64, p_layerManager: s64) s64 {
+    var l_layerManager: s64 = p_layerManager;
+    return 0s64;
+    return 0s64;
+}
+func NullPlayerGameInputComposite__m_initInputProcessors_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NullPlayerGameInputComposite__m_getPlayerGameInput_0(this: s64) s64 {
+    return NoPlayerGameInput__s_getInstance_0();
+    return 0s64;
+    return 0s64;
+}
+

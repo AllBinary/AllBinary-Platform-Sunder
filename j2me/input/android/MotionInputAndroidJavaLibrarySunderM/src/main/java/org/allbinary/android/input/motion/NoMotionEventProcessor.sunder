@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2009 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.input.motion
+# jclass NoMotionEventProcessor extends MotionEventProcessor
+var NoMotionEventProcessor__sinit: s64 = 0s64;
+var NoMotionEventProcessor__sv_SINGLETON: s64 = 0s64;
+func NoMotionEventProcessor__sget_SINGLETON() s64 {
+    NoMotionEventProcessor__clinit();
+    return NoMotionEventProcessor__sv_SINGLETON;
+    return 0s64;
+}
+func NoMotionEventProcessor__sset_SINGLETON(v: s64) s64 {
+    NoMotionEventProcessor__clinit();
+    NoMotionEventProcessor__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func NoMotionEventProcessor__clinit() s64 {
+    if (NoMotionEventProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    NoMotionEventProcessor__sinit = 1s64;
+    MotionEventProcessor__clinit();
+    NoMotionEventProcessor__sv_SINGLETON = MotionEventProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NoMotionEventProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NoMotionEventProcessor__init_0(this: s64) s64 {
+    MotionEventProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NoMotionEventProcessor__initFields(this);
+    return 0s64;
+}
+func NoMotionEventProcessor__new_0() s64 {
+    NoMotionEventProcessor__clinit();
+    var this: s64 = jnew(jcid_NoMotionEventProcessor, jsize_NoMotionEventProcessor);
+    NoMotionEventProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NoMotionEventProcessor__s_getInstance_0() s64 {
+    NoMotionEventProcessor__clinit();
+    return NoMotionEventProcessor__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+

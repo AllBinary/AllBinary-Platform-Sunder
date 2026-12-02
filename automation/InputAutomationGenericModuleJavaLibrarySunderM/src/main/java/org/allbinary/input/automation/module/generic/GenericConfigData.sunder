@@ -1,0 +1,135 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic
+# jclass GenericConfigData extends Object
+var GenericConfigData__sinit: s64 = 0s64;
+var GenericConfigData__sv_RELATIVE_PATH: s64 = 0s64;
+func GenericConfigData__sget_RELATIVE_PATH() s64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_RELATIVE_PATH;
+    return 0s64;
+}
+func GenericConfigData__sset_RELATIVE_PATH(v: s64) s64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_RELATIVE_PATH = v;
+    return v;
+    return 0s64;
+}
+var GenericConfigData__sv_CONFIG_PATH: s64 = 0s64;
+func GenericConfigData__sget_CONFIG_PATH() s64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_CONFIG_PATH;
+    return 0s64;
+}
+func GenericConfigData__sset_CONFIG_PATH(v: s64) s64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_CONFIG_PATH = v;
+    return v;
+    return 0s64;
+}
+var GenericConfigData__sv_MODULE_RELATIVE_PATH: s64 = 0s64;
+func GenericConfigData__sget_MODULE_RELATIVE_PATH() s64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_MODULE_RELATIVE_PATH;
+    return 0s64;
+}
+func GenericConfigData__sset_MODULE_RELATIVE_PATH(v: s64) s64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_MODULE_RELATIVE_PATH = v;
+    return v;
+    return 0s64;
+}
+var GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH: s64 = 0s64;
+func GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH() s64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH;
+    return 0s64;
+}
+func GenericConfigData__sset_GAME_MODULE_RELATIVE_PATH(v: s64) s64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = v;
+    return v;
+    return 0s64;
+}
+var GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH: s64 = 0s64;
+func GenericConfigData__sget_MMO_GAME_MODULE_RELATIVE_PATH() s64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH;
+    return 0s64;
+}
+func GenericConfigData__sset_MMO_GAME_MODULE_RELATIVE_PATH(v: s64) s64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = v;
+    return v;
+    return 0s64;
+}
+var GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH: s64 = 0s64;
+func GenericConfigData__sget_FREE_MMO_GAME_MODULE_RELATIVE_PATH() s64 {
+    GenericConfigData__clinit();
+    return GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH;
+    return 0s64;
+}
+func GenericConfigData__sset_FREE_MMO_GAME_MODULE_RELATIVE_PATH(v: s64) s64 {
+    GenericConfigData__clinit();
+    GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = v;
+    return v;
+    return 0s64;
+}
+func GenericConfigData__clinit() s64 {
+    if (GenericConfigData__sinit != 0s64) {
+        return 0s64;
+    }
+    GenericConfigData__sinit = 1s64;
+    Object__clinit();
+    GenericConfigData__sv_RELATIVE_PATH = jr_literal(&jls_6691d21c059d, startof("./\0"), 2s64);
+    GenericConfigData__sv_CONFIG_PATH = jr_literal(&jls_783cf0fbee1a, startof("modules/configs/\0"), 16s64);
+    GenericConfigData__sv_MODULE_RELATIVE_PATH = jr_concat(jr_concat(GenericConfigData__sget_RELATIVE_PATH(), GenericConfigData__sget_CONFIG_PATH()), jr_literal(&jls_48a7daeb328f, startof("allbinary/input/automation/module/\0"), 34s64));
+    GenericConfigData__sv_GAME_MODULE_RELATIVE_PATH = jr_concat(GenericConfigData__sget_MODULE_RELATIVE_PATH(), jr_literal(&jls_0d8fa5c8cfd8, startof("game/\0"), 5s64));
+    GenericConfigData__sv_MMO_GAME_MODULE_RELATIVE_PATH = jr_concat(GenericConfigData__sget_GAME_MODULE_RELATIVE_PATH(), jr_literal(&jls_b40afb4b8312, startof("mmog/\0"), 5s64));
+    GenericConfigData__sv_FREE_MMO_GAME_MODULE_RELATIVE_PATH = jr_literal(&jls_199665e14c73, startof("free/\0"), 5s64);
+    return 0s64;
+    return 0s64;
+}
+func GenericConfigData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericConfigData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericConfigData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericConfigData__new_0() s64 {
+    GenericConfigData__clinit();
+    var this: s64 = jnew(jcid_GenericConfigData, jsize_GenericConfigData);
+    GenericConfigData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_6691d21c059d: s64 = 0s64;
+var jls_783cf0fbee1a: s64 = 0s64;
+var jls_48a7daeb328f: s64 = 0s64;
+var jls_0d8fa5c8cfd8: s64 = 0s64;
+var jls_b40afb4b8312: s64 = 0s64;
+var jls_199665e14c73: s64 = 0s64;
+

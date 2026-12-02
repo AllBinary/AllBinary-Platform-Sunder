@@ -1,0 +1,59 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryPersistenceLibraryPSunder</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryPersistenceLibraryPSunder</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+        <!--
+        -->
+        <module>../allbinary_src/cache/AllBinaryCacheLibrarySunderM</module>
+        <module>../allbinary_src/PermutationsJavaLibrarySunderM</module>
+        <module>../allbinary_src/logic/BasePreloaderFileJavaLibrarySunderM</module>
+        <module>../allbinary_src/logic/data/file/FileJavaLibrarySunderM</module>
+        <module>../allbinary_src/logic/data/file/FileJ2SEJavaLibrarySunderM</module>
+        <!--<module>../allbinary_src/data/DataJavaLibrarySunderM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileUnamedJavaLibrarySunderM</module>-->
+        <!--<module>../allbinary_src/logic/data/file/FileAdvancedJavaLibrarySunderM</module>-->
+        <!--<module>../allbinary_src/PreLoaderJavaLibrarySunderM</module>-->
+        <!--<module>../allbinary_src/FileInitInfoJavaLibrarySunderM</module>-->
+        <!--<module>../allbinary_src/PreLoaderFileJavaLibrarySunderM</module>-->
+        <!--<module>../allbinary_src/PreLoaderLicenseJavaLibrarySunderM</module>-->
+        <module>../j2me/PCResourceLibrarySunderM</module>
+        <module>../j2me/ProgressJ2MEJavaLibrarySunderM</module>
+        <module>../allbinary_src/licensing/ClientInfoBaseJavaLibrarySunderM</module>
+        <!--<module>../allbinary_src/licensing/RemoteXmlRpcJavaLibrarySunderM</module>-->
+        <!--<module>../allbinary_src/licensing/LicenseClientJavaLibrarySunderM</module>-->
+
+        <!--
+        <module>../allbinary_src/PreLoaderLicenseJavaLibrarySunderM</module>
+        -->
+    </modules>
+
+</project>
+

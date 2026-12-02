@@ -1,0 +1,173 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.file.upload
+# jclass AbFileUploadFactory extends Object
+# jfield AbFileUploadFactory logUtil
+var AbFileUploadFactory__sinit: s64 = 0s64;
+var AbFileUploadFactory__sv_instance: s64 = 0s64;
+func AbFileUploadFactory__sget_instance() s64 {
+    AbFileUploadFactory__clinit();
+    return AbFileUploadFactory__sv_instance;
+    return 0s64;
+}
+func AbFileUploadFactory__sset_instance(v: s64) s64 {
+    AbFileUploadFactory__clinit();
+    AbFileUploadFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AbFileUploadFactory__clinit() s64 {
+    if (AbFileUploadFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AbFileUploadFactory__sinit = 1s64;
+    Object__clinit();
+    AbFileUploadFactory__sv_instance = AbFileUploadFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AbFileUploadFactory__initFields(this: s64) s64 {
+    AbFileUploadFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbFileUploadFactory__s_getInstance_0() s64 {
+    AbFileUploadFactory__clinit();
+    return AbFileUploadFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AbFileUploadFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbFileUploadFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AbFileUploadFactory__new_0() s64 {
+    AbFileUploadFactory__clinit();
+    var this: s64 = jnew(jcid_AbFileUploadFactory, jsize_AbFileUploadFactory);
+    AbFileUploadFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbFileUploadFactory__m_getFileItemStreamList_1__pO(this: s64, p_httpServletRequest: s64) s64 {
+    var l_httpServletRequest: s64 = p_httpServletRequest;
+    for true {
+        var l_fileUpload: s64 = AbFileUpload__new_1(AbFileItemFactory__new_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_iterator: s64 = jm_getItemIterator_1__hO(l_fileUpload, l_httpServletRequest);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_items: s64 = ArrayList__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        for (jt(jm_hasNext_0(l_iterator))) {
+            var l_fileItemStream: s64 = jm_next_0(l_iterator);
+            if (jexc != 0s64) {
+                break;
+            }
+            HttpFileUploadUtil__s_log_1__hO(l_fileItemStream);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_fileItem: s64 = AbFileItem__new_3(jm_getName_0(l_fileItemStream), jm_getFieldName_0(l_fileItemStream), jm_getBytes_1__hO(FileItemUtil__s_getInstance_0(), l_fileItemStream));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_add_1__hO(l_items, l_fileItem);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        return l_items;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_3d9d2aba9437, startof("get()\0"), 5s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbFileUploadFactory__m_getFileItemList_1__pO(this: s64, p_httpServletRequest: s64) s64 {
+    var l_httpServletRequest: s64 = p_httpServletRequest;
+    for true {
+        var l_abFileUpload: s64 = AbFileUpload__new_1(AbFileItemFactory__new_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_parseRequest_1__hO(l_abFileUpload, l_httpServletRequest);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(AbFileUploadFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_3d9d2aba9437, startof("get()\0"), 5s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_3d9d2aba9437: s64 = 0s64;
+

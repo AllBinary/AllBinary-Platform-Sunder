@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.hud.basic
+# jclass HudResources extends Object
+# jfield HudResources RESOURCE_LIFE RESOURCE_HEALTH
+var HudResources__sinit: s64 = 0s64;
+var HudResources__sv_instance: s64 = 0s64;
+func HudResources__sget_instance() s64 {
+    HudResources__clinit();
+    return HudResources__sv_instance;
+    return 0s64;
+}
+func HudResources__sset_instance(v: s64) s64 {
+    HudResources__clinit();
+    HudResources__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func HudResources__clinit() s64 {
+    if (HudResources__sinit != 0s64) {
+        return 0s64;
+    }
+    HudResources__sinit = 1s64;
+    Object__clinit();
+    HudResources__sv_instance = HudResources__new_0();
+    return 0s64;
+    return 0s64;
+}
+func HudResources__initFields(this: s64) s64 {
+    HudResources__uset_RESOURCE_LIFE(this, jr_literal(&jls_bf0c366853ec, startof("/hud_life_10_by_10.png\0"), 22s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HudResources__uset_RESOURCE_HEALTH(this, jr_literal(&jls_68cd78947932, startof("/hud_health_10_by_10.png\0"), 24s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HudResources__s_getInstance_0() s64 {
+    HudResources__clinit();
+    return HudResources__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func HudResources__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HudResources__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HudResources__new_0() s64 {
+    HudResources__clinit();
+    var this: s64 = jnew(jcid_HudResources, jsize_HudResources);
+    HudResources__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_bf0c366853ec: s64 = 0s64;
+var jls_68cd78947932: s64 = 0s64;
+

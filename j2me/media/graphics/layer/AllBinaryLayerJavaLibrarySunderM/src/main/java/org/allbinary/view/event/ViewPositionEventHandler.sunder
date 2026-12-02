@@ -1,0 +1,166 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.view.event
+# jclass ViewPositionEventHandler extends BasicEventHandler
+# jfield ViewPositionEventHandler list
+var ViewPositionEventHandler__sinit: s64 = 0s64;
+var ViewPositionEventHandler__sv_SINGLETON: s64 = 0s64;
+func ViewPositionEventHandler__sget_SINGLETON() s64 {
+    ViewPositionEventHandler__clinit();
+    return ViewPositionEventHandler__sv_SINGLETON;
+    return 0s64;
+}
+func ViewPositionEventHandler__sset_SINGLETON(v: s64) s64 {
+    ViewPositionEventHandler__clinit();
+    ViewPositionEventHandler__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func ViewPositionEventHandler__clinit() s64 {
+    if (ViewPositionEventHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    ViewPositionEventHandler__sinit = 1s64;
+    BasicEventHandler__clinit();
+    ViewPositionEventHandler__sv_SINGLETON = ViewPositionEventHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ViewPositionEventHandler__initFields(this: s64) s64 {
+    ViewPositionEventHandler__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ViewPositionEventHandler__s_getInstance_0() s64 {
+    ViewPositionEventHandler__clinit();
+    return ViewPositionEventHandler__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func ViewPositionEventHandler__init_0(this: s64) s64 {
+    BasicEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ViewPositionEventHandler__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ViewPositionEventHandler__new_0() s64 {
+    ViewPositionEventHandler__clinit();
+    var this: s64 = jnew(jcid_ViewPositionEventHandler, jsize_ViewPositionEventHandler);
+    ViewPositionEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ViewPositionEventHandler__m_addListener_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    if jt(jnot(jm_contains_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface))) {
+        jm_add_1__hO(ViewPositionEventHandler__uget_list(this), l_layerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func ViewPositionEventHandler__m_removeAllListeners_0(this: s64) s64 {
+    jm_clear_0(ViewPositionEventHandler__uget_list(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicEventHandler__m_removeAllListeners_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ViewPositionEventHandler__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    jm_remove_1__hO(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ViewPositionEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    if true {
+        var l_index: s64 = jm_size_0(ViewPositionEventHandler__uget_list(this));
+        var jfirst_N69686: bool = true;
+        for true {
+            jfirst_N69686 = false;
+            if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
+                break;
+            }
+            for true {
+                var l_layerInterface: s64 = jr_aget(jgetf_objectArray(ViewPositionEventHandler__uget_list(this)), l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_onChangeEvent_1__hO(l_layerInterface, l_eventObject);
+                if (jexc != 0s64) {
+                    break;
+                }
+                break;
+            }
+            if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+                var l_e: s64 = jexc;
+                jexc = 0s64;
+                jm_put_4__hSOSU(ViewPositionEventHandler__uget_logUtil(this), jgetf_EXCEPTION(ViewPositionEventHandler__uget_commonStrings(this)), this, jgetf_FIRE_EVENT(EventStrings__s_getInstance_0()), l_e);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ViewPositionEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    var l_viewPositionEventListenerInterface: s64 = (l_eventListenerInterface);
+    jm_onChangeEvent_1__hO(l_viewPositionEventListenerInterface, l_eventObject);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

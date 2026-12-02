@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.collision.layer
+# jclass CollidableInterfaceLayerProcessor extends LayerProcessor
+var CollidableInterfaceLayerProcessor__sinit: s64 = 0s64;
+func CollidableInterfaceLayerProcessor__clinit() s64 {
+    if (CollidableInterfaceLayerProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    CollidableInterfaceLayerProcessor__sinit = 1s64;
+    LayerProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CollidableInterfaceLayerProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CollidableInterfaceLayerProcessor__init_0(this: s64) s64 {
+    LayerProcessor__init_1(this, CollidableInterfaceLayerManager__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CollidableInterfaceLayerProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CollidableInterfaceLayerProcessor__new_0() s64 {
+    CollidableInterfaceLayerProcessor__clinit();
+    var this: s64 = jnew(jcid_CollidableInterfaceLayerProcessor, jsize_CollidableInterfaceLayerProcessor);
+    CollidableInterfaceLayerProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CollidableInterfaceLayerProcessor__m_processAt_3__pOOI(this: s64, p_allBinaryLayerManager: s64, p_layerInterface: s64, p_index: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_index: s64 = p_index;
+    var l_collidableInterfaceCompositeInterface: s64 = l_layerInterface;
+    if jt(jm_isCollidable_1__hO(jm_getCollidableInferface_0(l_collidableInterfaceCompositeInterface), l_collidableInterfaceCompositeInterface)) {
+        jm_process_3__hUOI(AllBinaryCollisionManager__s_getInstance_0(), jm_getLayerManager_0(this), l_collidableInterfaceCompositeInterface, l_index);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func CollidableInterfaceLayerProcessor__m_isProcessorLayer_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    if jt(jm_implmentsCollidableInterface_0(l_layerInterface)) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

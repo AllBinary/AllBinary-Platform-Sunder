@@ -1,0 +1,175 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context
+# jclass RootContextView extends HttpStoreComponentView implements TransformTemplateInterface
+# jfield RootContextView logUtil
+var RootContextView__sinit: s64 = 0s64;
+func RootContextView__clinit() s64 {
+    if (RootContextView__sinit != 0s64) {
+        return 0s64;
+    }
+    RootContextView__sinit = 1s64;
+    HttpStoreComponentView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RootContextView__initFields(this: s64) s64 {
+    RootContextView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RootContextView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RootContextView__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_literal(&jls_446491775ae2, startof("View Name: \0"), 11s64), jm_getName_0(l_transformInfoInterface)), this, jr_literal(&jls_58f17348a2a8, startof("RootContextView()\0"), 17s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func RootContextView__new_1(p_transformInfoInterface: s64) s64 {
+    RootContextView__clinit();
+    var this: s64 = jnew(jcid_RootContextView, jsize_RootContextView);
+    RootContextView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RootContextView__m_view_0(this: s64) s64 {
+    for true {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_literal(&jls_446491775ae2, startof("View Name: \0"), 11s64), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_viewName: s64 = jm_getName_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_componentInterface: s64 = jm_getInstance_3__hUSU(TransformFactory__s_getInstance_0(), RootContextView__uget_abeClientInformation(this), l_viewName, jm_getTransformInfoInterface_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_view_0(l_componentInterface);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RootContextView__m_getName_0(this: s64) s64 {
+    for true {
+        var l_objectConfig: s64 = NoTemplateTransformInfoObjectConfig__new_2(jm_getTransformInfoInterface_0(this), jm_toXmlDoc_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(this))));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_componentsVector: s64 = jm_getTransforms_0(l_objectConfig);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_size_0(l_componentsVector) == 0s64))) {
+            jthrow(Exception__new_1(jr_literal(&jls_e7bb8d0f8a59, startof("Template View Not Set - No Components\0"), 37s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jb((jm_size_0(l_componentsVector) > 1s64))) {
+            jthrow(Exception__new_1(jr_concat(jr_literal(&jls_dd12ba16d4d4, startof("To Many Root Template Views: \0"), 29s64), jr_strOfLong(jm_size_0(l_componentsVector)))));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_transformInfoInterface: s64 = jm_get_1__hI(l_componentsVector, 0s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_viewName: s64 = jm_getName_0(l_transformInfoInterface);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(RootContextView__uget_logUtil(this), jr_concat(jr_literal(&jls_83bf0cacfd8d, startof("Root Template With View Name: \0"), 30s64), l_viewName), this, jr_literal(&jls_26a2fde1beec, startof("getName()\0"), 9s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_viewName)) {
+            jthrow(Exception__new_1(jr_literal(&jls_a1691aa4aae9, startof("Template View Not Set - No View Name\0"), 36s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_viewName;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RootContextView__uget_logUtil(this), jgetf_EXCEPTION(RootContextView__uget_commonStrings(this)), this, jr_literal(&jls_26a2fde1beec, startof("getName()\0"), 9s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_446491775ae2: s64 = 0s64;
+var jls_58f17348a2a8: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+var jls_e7bb8d0f8a59: s64 = 0s64;
+var jls_dd12ba16d4d4: s64 = 0s64;
+var jls_83bf0cacfd8d: s64 = 0s64;
+var jls_26a2fde1beec: s64 = 0s64;
+var jls_a1691aa4aae9: s64 = 0s64;
+

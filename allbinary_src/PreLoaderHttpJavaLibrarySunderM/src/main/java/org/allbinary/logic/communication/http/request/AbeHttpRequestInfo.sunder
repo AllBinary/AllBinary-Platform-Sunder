@@ -1,0 +1,230 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.request
+# jclass AbeHttpRequestInfo extends Object
+# jfield AbeHttpRequestInfo NAME abeHttpRequestInfoData commonSeps httpUserAgent remoteAddress remoteHost remoteHostByAddr remotePort requestedFilePath
+var AbeHttpRequestInfo__sinit: s64 = 0s64;
+func AbeHttpRequestInfo__clinit() s64 {
+    if (AbeHttpRequestInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AbeHttpRequestInfo__initFields(this: s64) s64 {
+    AbeHttpRequestInfo__uset_NAME(this, jr_literal(&jls_456bbf8edacc, startof("AbeHttpRequestInfo\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_abeHttpRequestInfoData(this, AbeHttpRequestInfoData__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbeHttpRequestInfo__init_1(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__initFields(this);
+    var l_stringUtil: s64 = StringUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_httpUserAgent(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_HTTP_USER_AGENT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_remoteAddress(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_remoteHost(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_remoteHostByAddr(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_HOST_BY_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_remotePort(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REMOTE_PORT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_requestedFilePath(this, jm_getNonNull_1__hO(l_stringUtil, jm_get_1__hS(l_hashMap, jgetf_REQUEST_FILE_PATH(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbeHttpRequestInfo__new_1(p_hashMap: s64) s64 {
+    AbeHttpRequestInfo__clinit();
+    var this: s64 = jnew(jcid_AbeHttpRequestInfo, jsize_AbeHttpRequestInfo);
+    AbeHttpRequestInfo__init_1(this, p_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbeHttpRequestInfo__init_b_1(this: s64, p_httpServletRequest: s64) s64 {
+    var l_httpServletRequest: s64 = p_httpServletRequest;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__initFields(this);
+    var l_stringUtil: s64 = StringUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_httpUserAgent(this, jgetf_EMPTY_STRING(l_stringUtil));
+    var l_enumuration: s64 = jm_getHeaderNames_0(l_httpServletRequest);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for (jt(jm_hasMoreElements_0(l_enumuration))) {
+        var l_key: s64 = jm_nextElement_0(l_enumuration);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_value: s64 = jm_getHeader_1__hS(l_httpServletRequest, l_key);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_indexOf_1__hS(l_key, jr_literal(&jls_2b4f52a3fe65, startof("user\0"), 4s64)) >= 0s64))) {
+            AbeHttpRequestInfo__uset_httpUserAgent(this, jr_concat(jr_concat(jr_concat(jr_literal(&jls_55f45b09869e, startof("key: \0"), 5s64), l_key), jr_literal(&jls_0730700ec001, startof(" value: \0"), 8s64)), l_value));
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_remoteHostByAddr(this, jgetf_EMPTY_STRING(l_stringUtil));
+    AbeHttpRequestInfo__uset_remoteAddress(this, jm_getRemoteAddr_0(l_httpServletRequest));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_remoteHost(this, jm_getRemoteHost_0(l_httpServletRequest));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_requestedFilePath(this, jm_getServletPath_0(l_httpServletRequest));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeHttpRequestInfo__uset_remotePort(this, jr_strOfLong(jm_getRemotePort_0(l_httpServletRequest)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbeHttpRequestInfo__new_b_1(p_httpServletRequest: s64) s64 {
+    AbeHttpRequestInfo__clinit();
+    var this: s64 = jnew(jcid_AbeHttpRequestInfo, jsize_AbeHttpRequestInfo);
+    AbeHttpRequestInfo__init_b_1(this, p_httpServletRequest);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbeHttpRequestInfo__m_toHashMap_0(this: s64) s64 {
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_HTTP_USER_AGENT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)), AbeHttpRequestInfo__uget_httpUserAgent(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_REMOTE_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)), AbeHttpRequestInfo__uget_remoteAddress(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_REMOTE_HOST(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)), AbeHttpRequestInfo__uget_remoteHost(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_REMOTE_HOST_BY_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)), AbeHttpRequestInfo__uget_remoteHostByAddr(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_REMOTE_PORT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)), AbeHttpRequestInfo__uget_remotePort(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_REQUEST_FILE_PATH(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this)), AbeHttpRequestInfo__uget_requestedFilePath(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func AbeHttpRequestInfo__m_toVector_0(this: s64) s64 {
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_vector, AbeHttpRequestInfo__uget_httpUserAgent(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_vector, AbeHttpRequestInfo__uget_remoteAddress(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_vector, AbeHttpRequestInfo__uget_remoteHost(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_vector, AbeHttpRequestInfo__uget_remoteHostByAddr(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_vector, AbeHttpRequestInfo__uget_remotePort(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_vector, AbeHttpRequestInfo__uget_requestedFilePath(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_vector;
+    return 0s64;
+    return 0s64;
+}
+func AbeHttpRequestInfo__m_toString_0(this: s64) s64 {
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), AbeHttpRequestInfo__uget_NAME(this)), jgetf_COLON_SEP(AbeHttpRequestInfo__uget_commonSeps(this))), jgetf_HTTP_USER_AGENT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))), jgetf_COLON_SEP(AbeHttpRequestInfo__uget_commonSeps(this))), AbeHttpRequestInfo__uget_httpUserAgent(this)), jgetf_SPACE(AbeHttpRequestInfo__uget_commonSeps(this))), jgetf_REMOTE_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))), jgetf_COLON_SEP(AbeHttpRequestInfo__uget_commonSeps(this))), AbeHttpRequestInfo__uget_remoteAddress(this)), jgetf_SPACE(AbeHttpRequestInfo__uget_commonSeps(this))), jgetf_REMOTE_HOST(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))), jgetf_COLON_SEP(AbeHttpRequestInfo__uget_commonSeps(this))), AbeHttpRequestInfo__uget_remoteHost(this)), jgetf_SPACE(AbeHttpRequestInfo__uget_commonSeps(this))), jgetf_REMOTE_HOST_BY_ADDRESS(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))), jgetf_COLON_SEP(AbeHttpRequestInfo__uget_commonSeps(this))), AbeHttpRequestInfo__uget_remoteHostByAddr(this)), jgetf_SPACE(AbeHttpRequestInfo__uget_commonSeps(this))), jgetf_REMOTE_PORT(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))), jgetf_COLON_SEP(AbeHttpRequestInfo__uget_commonSeps(this))), AbeHttpRequestInfo__uget_remotePort(this)), jgetf_SPACE(AbeHttpRequestInfo__uget_commonSeps(this))), jgetf_REQUEST_FILE_PATH(AbeHttpRequestInfo__uget_abeHttpRequestInfoData(this))), jgetf_COLON_SEP(AbeHttpRequestInfo__uget_commonSeps(this))), AbeHttpRequestInfo__uget_requestedFilePath(this)));
+    return 0s64;
+    return 0s64;
+}
+var jls_456bbf8edacc: s64 = 0s64;
+var jls_2b4f52a3fe65: s64 = 0s64;
+var jls_55f45b09869e: s64 = 0s64;
+var jls_0730700ec001: s64 = 0s64;
+

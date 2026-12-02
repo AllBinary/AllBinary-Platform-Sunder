@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.html.head.meta
+# jclass HtmlMetaAttributesData extends Object
+# jfield HtmlMetaAttributesData NAME_VALUE HTTP_EQUIV_VALUE
+var HtmlMetaAttributesData__sinit: s64 = 0s64;
+var HtmlMetaAttributesData__sv_instance: s64 = 0s64;
+func HtmlMetaAttributesData__sget_instance() s64 {
+    HtmlMetaAttributesData__clinit();
+    return HtmlMetaAttributesData__sv_instance;
+    return 0s64;
+}
+func HtmlMetaAttributesData__sset_instance(v: s64) s64 {
+    HtmlMetaAttributesData__clinit();
+    HtmlMetaAttributesData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func HtmlMetaAttributesData__clinit() s64 {
+    if (HtmlMetaAttributesData__sinit != 0s64) {
+        return 0s64;
+    }
+    HtmlMetaAttributesData__sinit = 1s64;
+    Object__clinit();
+    HtmlMetaAttributesData__sv_instance = HtmlMetaAttributesData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func HtmlMetaAttributesData__initFields(this: s64) s64 {
+    HtmlMetaAttributesData__uset_NAME_VALUE(this, jr_literal(&jls_a25b1e70e090, startof("name\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlMetaAttributesData__uset_HTTP_EQUIV_VALUE(this, jr_literal(&jls_4981e4af4d04, startof("http-equiv\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlMetaAttributesData__s_getInstance_0() s64 {
+    HtmlMetaAttributesData__clinit();
+    return HtmlMetaAttributesData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func HtmlMetaAttributesData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlMetaAttributesData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HtmlMetaAttributesData__new_0() s64 {
+    HtmlMetaAttributesData__clinit();
+    var this: s64 = jnew(jcid_HtmlMetaAttributesData, jsize_HtmlMetaAttributesData);
+    HtmlMetaAttributesData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_a25b1e70e090: s64 = 0s64;
+var jls_4981e4af4d04: s64 = 0s64;
+

@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture
+# jclass TrackballMotionGestureFactory extends Object
+# jfield TrackballMotionGestureFactory LEFT RIGHT UP DOWN
+var TrackballMotionGestureFactory__sinit: s64 = 0s64;
+var TrackballMotionGestureFactory__sv_instance: s64 = 0s64;
+func TrackballMotionGestureFactory__sget_instance() s64 {
+    TrackballMotionGestureFactory__clinit();
+    return TrackballMotionGestureFactory__sv_instance;
+    return 0s64;
+}
+func TrackballMotionGestureFactory__sset_instance(v: s64) s64 {
+    TrackballMotionGestureFactory__clinit();
+    TrackballMotionGestureFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TrackballMotionGestureFactory__clinit() s64 {
+    if (TrackballMotionGestureFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TrackballMotionGestureFactory__sinit = 1s64;
+    Object__clinit();
+    TrackballMotionGestureFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func TrackballMotionGestureFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TrackballMotionGestureFactory__s_getInstance_0() s64 {
+    TrackballMotionGestureFactory__clinit();
+    if jt(jb((TrackballMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        TrackballMotionGestureFactory__sset_instance(TrackballMotionGestureFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return TrackballMotionGestureFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TrackballMotionGestureFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrackballMotionGestureFactory__initFields(this);
+    var l_MAX: s64 = jgetf_MAX(InputFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrackballMotionGestureFactory__uset_LEFT(this, MotionGestureInput__new_2(ji((l_MAX -% 26s64)), jr_literal(&jls_1ddc125ed3df, startof("L Trackball\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrackballMotionGestureFactory__uset_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX -% 27s64)), jr_literal(&jls_006635ec7ff0, startof("R Trackball\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrackballMotionGestureFactory__uset_UP(this, MotionGestureInput__new_2(ji((l_MAX -% 28s64)), jr_literal(&jls_3f409331080c, startof("Up Trackball\0"), 12s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrackballMotionGestureFactory__uset_DOWN(this, MotionGestureInput__new_2(ji((l_MAX -% 29s64)), jr_literal(&jls_1a95370a2bbe, startof("D Trackball\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrackballMotionGestureFactory__new_0() s64 {
+    TrackballMotionGestureFactory__clinit();
+    var this: s64 = jnew(jcid_TrackballMotionGestureFactory, jsize_TrackballMotionGestureFactory);
+    TrackballMotionGestureFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_1ddc125ed3df: s64 = 0s64;
+var jls_006635ec7ff0: s64 = 0s64;
+var jls_3f409331080c: s64 = 0s64;
+var jls_1a95370a2bbe: s64 = 0s64;
+

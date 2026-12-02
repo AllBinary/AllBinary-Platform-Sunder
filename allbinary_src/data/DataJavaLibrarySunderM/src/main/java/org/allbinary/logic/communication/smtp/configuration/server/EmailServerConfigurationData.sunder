@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.configuration.server
+# jclass EmailServerConfigurationData extends Object
+var EmailServerConfigurationData__sinit: s64 = 0s64;
+var EmailServerConfigurationData__sv_NAME: s64 = 0s64;
+func EmailServerConfigurationData__sget_NAME() s64 {
+    EmailServerConfigurationData__clinit();
+    return EmailServerConfigurationData__sv_NAME;
+    return 0s64;
+}
+func EmailServerConfigurationData__sset_NAME(v: s64) s64 {
+    EmailServerConfigurationData__clinit();
+    EmailServerConfigurationData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var EmailServerConfigurationData__sv_SERVER: s64 = 0s64;
+func EmailServerConfigurationData__sget_SERVER() s64 {
+    EmailServerConfigurationData__clinit();
+    return EmailServerConfigurationData__sv_SERVER;
+    return 0s64;
+}
+func EmailServerConfigurationData__sset_SERVER(v: s64) s64 {
+    EmailServerConfigurationData__clinit();
+    EmailServerConfigurationData__sv_SERVER = v;
+    return v;
+    return 0s64;
+}
+var EmailServerConfigurationData__sv_ACCOUNT: s64 = 0s64;
+func EmailServerConfigurationData__sget_ACCOUNT() s64 {
+    EmailServerConfigurationData__clinit();
+    return EmailServerConfigurationData__sv_ACCOUNT;
+    return 0s64;
+}
+func EmailServerConfigurationData__sset_ACCOUNT(v: s64) s64 {
+    EmailServerConfigurationData__clinit();
+    EmailServerConfigurationData__sv_ACCOUNT = v;
+    return v;
+    return 0s64;
+}
+var EmailServerConfigurationData__sv_PASSWORD: s64 = 0s64;
+func EmailServerConfigurationData__sget_PASSWORD() s64 {
+    EmailServerConfigurationData__clinit();
+    return EmailServerConfigurationData__sv_PASSWORD;
+    return 0s64;
+}
+func EmailServerConfigurationData__sset_PASSWORD(v: s64) s64 {
+    EmailServerConfigurationData__clinit();
+    EmailServerConfigurationData__sv_PASSWORD = v;
+    return v;
+    return 0s64;
+}
+func EmailServerConfigurationData__clinit() s64 {
+    if (EmailServerConfigurationData__sinit != 0s64) {
+        return 0s64;
+    }
+    EmailServerConfigurationData__sinit = 1s64;
+    Object__clinit();
+    EmailServerConfigurationData__sv_NAME = jr_literal(&jls_fa61d0d79a29, startof("EMAIL_SERVER_CONFIGURATION_NAME\0"), 31s64);
+    EmailServerConfigurationData__sv_SERVER = jr_literal(&jls_2fca07eecf50, startof("EMAIL_SERVER_CONFIGURATION_SERVER\0"), 33s64);
+    EmailServerConfigurationData__sv_ACCOUNT = jr_literal(&jls_392b32f9465f, startof("EMAIL_SERVER_CONFIGURATION_ACCOUNT\0"), 34s64);
+    EmailServerConfigurationData__sv_PASSWORD = jr_literal(&jls_f89cc779d85e, startof("EMAIL_SERVER_CONFIGURATION_PASSWORD\0"), 35s64);
+    return 0s64;
+    return 0s64;
+}
+func EmailServerConfigurationData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func EmailServerConfigurationData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmailServerConfigurationData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func EmailServerConfigurationData__new_0() s64 {
+    EmailServerConfigurationData__clinit();
+    var this: s64 = jnew(jcid_EmailServerConfigurationData, jsize_EmailServerConfigurationData);
+    EmailServerConfigurationData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_fa61d0d79a29: s64 = 0s64;
+var jls_2fca07eecf50: s64 = 0s64;
+var jls_392b32f9465f: s64 = 0s64;
+var jls_f89cc779d85e: s64 = 0s64;
+

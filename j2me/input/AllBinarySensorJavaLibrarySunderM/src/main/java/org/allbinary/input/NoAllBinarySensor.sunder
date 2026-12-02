@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input
+# jclass NoAllBinarySensor extends AllBinarySensor
+var NoAllBinarySensor__sinit: s64 = 0s64;
+var NoAllBinarySensor__sv_instance: s64 = 0s64;
+func NoAllBinarySensor__sget_instance() s64 {
+    NoAllBinarySensor__clinit();
+    return NoAllBinarySensor__sv_instance;
+    return 0s64;
+}
+func NoAllBinarySensor__sset_instance(v: s64) s64 {
+    NoAllBinarySensor__clinit();
+    NoAllBinarySensor__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func NoAllBinarySensor__clinit() s64 {
+    if (NoAllBinarySensor__sinit != 0s64) {
+        return 0s64;
+    }
+    NoAllBinarySensor__sinit = 1s64;
+    AllBinarySensor__clinit();
+    NoAllBinarySensor__sv_instance = NoAllBinarySensor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NoAllBinarySensor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NoAllBinarySensor__s_getInstance_0() s64 {
+    NoAllBinarySensor__clinit();
+    return NoAllBinarySensor__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func NoAllBinarySensor__init_0(this: s64) s64 {
+    AllBinarySensor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoAllBinarySensor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func NoAllBinarySensor__new_0() s64 {
+    NoAllBinarySensor__clinit();
+    var this: s64 = jnew(jcid_NoAllBinarySensor, jsize_NoAllBinarySensor);
+    NoAllBinarySensor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

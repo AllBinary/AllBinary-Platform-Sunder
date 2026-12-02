@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.part.weapon
+# jclass BasicProjectileWeaponPart extends BasicWeaponPart
+# jfield BasicProjectileWeaponPart weaponLayerCircularStaticPool
+var BasicProjectileWeaponPart__sinit: s64 = 0s64;
+func BasicProjectileWeaponPart__clinit() s64 {
+    if (BasicProjectileWeaponPart__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicProjectileWeaponPart__sinit = 1s64;
+    BasicWeaponPart__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicProjectileWeaponPart__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicProjectileWeaponPart__s_createBasicProjectileWeaponPart_2__pOO(p_animationInterface: s64, p_weaponLayerCircularStaticPool: s64) s64 {
+    BasicProjectileWeaponPart__clinit();
+    var l_animationInterface: s64 = p_animationInterface;
+    var l_weaponLayerCircularStaticPool: s64 = p_weaponLayerCircularStaticPool;
+    return BasicProjectileWeaponPart__new_6(l_animationInterface, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER(), l_weaponLayerCircularStaticPool, WeaponProperties__sget_NULL_WEAPON_PROPERTIES(), NoScoreable__s_getInstance_0(), RelativeRelationship__sget_NULL_RELATIVE_RELATIONSHIP());
+    return 0s64;
+    return 0s64;
+}
+func BasicProjectileWeaponPart__init_6(this: s64, p_animationInterface: s64, p_sourceLayerInterface: s64, p_weaponLayerCircularStaticPool: s64, p_weaponProperties: s64, p_scoreableInterface: s64, p_relativeRelationship: s64) s64 {
+    var l_animationInterface: s64 = p_animationInterface;
+    var l_sourceLayerInterface: s64 = p_sourceLayerInterface;
+    var l_weaponLayerCircularStaticPool: s64 = p_weaponLayerCircularStaticPool;
+    var l_weaponProperties: s64 = p_weaponProperties;
+    var l_scoreableInterface: s64 = p_scoreableInterface;
+    var l_relativeRelationship: s64 = p_relativeRelationship;
+    BasicWeaponPart__init_5(this, l_animationInterface, l_sourceLayerInterface, l_weaponProperties, l_scoreableInterface, l_relativeRelationship);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicProjectileWeaponPart__initFields(this);
+    BasicProjectileWeaponPart__uset_weaponLayerCircularStaticPool(this, l_weaponLayerCircularStaticPool);
+    return 0s64;
+    return 0s64;
+}
+func BasicProjectileWeaponPart__new_6(p_animationInterface: s64, p_sourceLayerInterface: s64, p_weaponLayerCircularStaticPool: s64, p_weaponProperties: s64, p_scoreableInterface: s64, p_relativeRelationship: s64) s64 {
+    BasicProjectileWeaponPart__clinit();
+    var this: s64 = jnew(jcid_BasicProjectileWeaponPart, jsize_BasicProjectileWeaponPart);
+    BasicProjectileWeaponPart__init_6(this, p_animationInterface, p_sourceLayerInterface, p_weaponLayerCircularStaticPool, p_weaponProperties, p_scoreableInterface, p_relativeRelationship);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicProjectileWeaponPart__m_processScore_5__pOIIOO(this: s64, p_allbinaryLayerManager: s64, p_angle: s64, p_otherAngle: s64, p_weaponProperties: s64, p_scoreableInterface: s64) s64 {
+    var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
+    var l_angle: s64 = p_angle;
+    var l_otherAngle: s64 = p_otherAngle;
+    var l_weaponProperties: s64 = p_weaponProperties;
+    var l_scoreableInterface: s64 = p_scoreableInterface;
+    var l_weaponLayer: s64 = jm_getInstanceWeaponLayer_8__hUIIIIIOO(BasicProjectileWeaponPart__uget_weaponLayerCircularStaticPool(this), jm_getOwnerLayerInterface_0(this), jm_getX_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getY_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), jm_getZ_0(BasicProjectileWeaponPart__uget_relativeRelationship(this)), l_angle, l_otherAngle, l_weaponProperties, l_scoreableInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1(l_allbinaryLayerManager, jr_strOf(l_weaponLayer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,73 @@
+#
+# * 
+# * To change this license header, choose License Headers in Project Properties. 
+# * To change this template file, choose Tools | Templates 
+# * and open the template in the editor.  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.multiplayer.layer
+# jclass RemoteInfo extends Object
+var RemoteInfo__sinit: s64 = 0s64;
+var RemoteInfo__sv_NEW_PLAYER_ID: s64 = 0s64;
+func RemoteInfo__sget_NEW_PLAYER_ID() s64 {
+    RemoteInfo__clinit();
+    return RemoteInfo__sv_NEW_PLAYER_ID;
+    return 0s64;
+}
+func RemoteInfo__sset_NEW_PLAYER_ID(v: s64) s64 {
+    RemoteInfo__clinit();
+    RemoteInfo__sv_NEW_PLAYER_ID = v;
+    return v;
+    return 0s64;
+}
+var RemoteInfo__sv_REMOTE_INFO: s64 = 0s64;
+func RemoteInfo__sget_REMOTE_INFO() s64 {
+    RemoteInfo__clinit();
+    return RemoteInfo__sv_REMOTE_INFO;
+    return 0s64;
+}
+func RemoteInfo__sset_REMOTE_INFO(v: s64) s64 {
+    RemoteInfo__clinit();
+    RemoteInfo__sv_REMOTE_INFO = v;
+    return v;
+    return 0s64;
+}
+func RemoteInfo__clinit() s64 {
+    if (RemoteInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    RemoteInfo__sinit = 1s64;
+    Object__clinit();
+    RemoteInfo__sv_NEW_PLAYER_ID = 0s64;
+    RemoteInfo__sv_REMOTE_INFO = RemoteInfo__new_4(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), ((-1s64)), ((-1s64)), RemoteInfo__sget_NEW_PLAYER_ID());
+    return 0s64;
+    return 0s64;
+}
+func RemoteInfo__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RemoteInfo__init_4(this: s64, p_username: s64, p_actorSessionId: s64, p_playerInputId: s64, p_id: s64) s64 {
+    var l_username: s64 = p_username;
+    var l_actorSessionId: s64 = p_actorSessionId;
+    var l_playerInputId: s64 = p_playerInputId;
+    var l_id: s64 = p_id;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RemoteInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func RemoteInfo__new_4(p_username: s64, p_actorSessionId: s64, p_playerInputId: s64, p_id: s64) s64 {
+    RemoteInfo__clinit();
+    var this: s64 = jnew(jcid_RemoteInfo, jsize_RemoteInfo);
+    RemoteInfo__init_4(this, p_username, p_actorSessionId, p_playerInputId, p_id);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

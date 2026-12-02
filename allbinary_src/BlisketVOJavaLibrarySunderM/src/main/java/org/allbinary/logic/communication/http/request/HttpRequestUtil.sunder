@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.request
+# jclass HttpRequestUtil extends Object
+var HttpRequestUtil__sinit: s64 = 0s64;
+var HttpRequestUtil__sv_instance: s64 = 0s64;
+func HttpRequestUtil__sget_instance() s64 {
+    HttpRequestUtil__clinit();
+    return HttpRequestUtil__sv_instance;
+    return 0s64;
+}
+func HttpRequestUtil__sset_instance(v: s64) s64 {
+    HttpRequestUtil__clinit();
+    HttpRequestUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func HttpRequestUtil__clinit() s64 {
+    if (HttpRequestUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    HttpRequestUtil__sinit = 1s64;
+    Object__clinit();
+    HttpRequestUtil__sv_instance = HttpRequestUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func HttpRequestUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func HttpRequestUtil__s_getInstance_0() s64 {
+    HttpRequestUtil__clinit();
+    return HttpRequestUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func HttpRequestUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HttpRequestUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HttpRequestUtil__new_0() s64 {
+    HttpRequestUtil__clinit();
+    var this: s64 = jnew(jcid_HttpRequestUtil, jsize_HttpRequestUtil);
+    HttpRequestUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HttpRequestUtil__m_getLastSeparatorIndex_1__pS(this: s64, p_requestPath: s64) s64 {
+    var l_requestPath: s64 = p_requestPath;
+    var l_beginIndex: s64 = jm_lastIndexOf_1__hS(l_requestPath, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_beginIndex < 0s64))) {
+        l_beginIndex = jm_lastIndexOf_1__hS(l_requestPath, jr_literal(&jls_520fbe6c8715, startof("\\\0"), 1s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_beginIndex;
+    return 0s64;
+    return 0s64;
+}
+func HttpRequestUtil__m_generateFileName_1__pS(this: s64, p_requestPath: s64) s64 {
+    var l_requestPath: s64 = p_requestPath;
+    var l_beginIndex: s64 = jm_getLastSeparatorIndex_1__hS(this, l_requestPath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_beginIndex < 0s64))) {
+        return l_requestPath;
+    } else {
+        return jm_substring_1__hI(l_requestPath, ji((l_beginIndex +% 1s64)));
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_520fbe6c8715: s64 = 0s64;
+

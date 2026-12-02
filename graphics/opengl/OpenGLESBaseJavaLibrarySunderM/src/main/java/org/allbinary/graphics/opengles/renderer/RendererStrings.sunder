@@ -1,0 +1,95 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles.renderer
+# jclass RendererStrings extends Object
+# jfield RendererStrings ON_SURFACE_CREATED ON_SURFACE_CHANGED ON_DRAW_FRAME ON_DRAW_FRAME_THREED ON_DRAW_FRAME_2D
+var RendererStrings__sinit: s64 = 0s64;
+var RendererStrings__sv_instance: s64 = 0s64;
+func RendererStrings__sget_instance() s64 {
+    RendererStrings__clinit();
+    return RendererStrings__sv_instance;
+    return 0s64;
+}
+func RendererStrings__sset_instance(v: s64) s64 {
+    RendererStrings__clinit();
+    RendererStrings__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func RendererStrings__clinit() s64 {
+    if (RendererStrings__sinit != 0s64) {
+        return 0s64;
+    }
+    RendererStrings__sinit = 1s64;
+    Object__clinit();
+    RendererStrings__sv_instance = RendererStrings__new_0();
+    return 0s64;
+    return 0s64;
+}
+func RendererStrings__initFields(this: s64) s64 {
+    RendererStrings__uset_ON_SURFACE_CREATED(this, jr_literal(&jls_914be655595d, startof("onSurfaceCreated\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RendererStrings__uset_ON_SURFACE_CHANGED(this, jr_literal(&jls_7c2f81e17207, startof("onSurfaceChanged\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME(this, jr_literal(&jls_3ab7a8a67cf8, startof("onDrawFrame\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_THREED(this, jr_literal(&jls_cee05d41f04a, startof("onDrawFrameThreed\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RendererStrings__uset_ON_DRAW_FRAME_2D(this, jr_literal(&jls_740bc7de459e, startof("onDrawFrame2d\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RendererStrings__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return RendererStrings__initFields(this);
+    return 0s64;
+}
+func RendererStrings__new_0() s64 {
+    RendererStrings__clinit();
+    var this: s64 = jnew(jcid_RendererStrings, jsize_RendererStrings);
+    RendererStrings__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RendererStrings__s_getInstance_0() s64 {
+    RendererStrings__clinit();
+    return RendererStrings__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_914be655595d: s64 = 0s64;
+var jls_7c2f81e17207: s64 = 0s64;
+var jls_3ab7a8a67cf8: s64 = 0s64;
+var jls_cee05d41f04a: s64 = 0s64;
+var jls_740bc7de459e: s64 = 0s64;
+

@@ -1,0 +1,195 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.vector
+# jclass PointsUtil extends Object
+var PointsUtil__sinit: s64 = 0s64;
+var PointsUtil__sv_instance: s64 = 0s64;
+func PointsUtil__sget_instance() s64 {
+    PointsUtil__clinit();
+    return PointsUtil__sv_instance;
+    return 0s64;
+}
+func PointsUtil__sset_instance(v: s64) s64 {
+    PointsUtil__clinit();
+    PointsUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PointsUtil__clinit() s64 {
+    if (PointsUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    PointsUtil__sinit = 1s64;
+    Object__clinit();
+    PointsUtil__sv_instance = PointsUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PointsUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PointsUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PointsUtil__initFields(this);
+    return 0s64;
+}
+func PointsUtil__new_0() s64 {
+    PointsUtil__clinit();
+    var this: s64 = jnew(jcid_PointsUtil, jsize_PointsUtil);
+    PointsUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PointsUtil__s_getInstance_0() s64 {
+    PointsUtil__clinit();
+    return PointsUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func PointsUtil__m_adjustXY_3__pAII(this: s64, p_points: s64, p_x: s64, p_y: s64) s64 {
+    var l_points: s64 = p_points;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_size: s64 = jr_alen(l_points);
+    var l_newPoints: s64 = jr_newArray3(l_size, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N66026: bool = true;
+        for true {
+            if (not jfirst_N66026) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N66026 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_size2: s64 = jr_alen(jr_aget(l_points, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            jr_aset(l_newPoints, l_index, jr_newArray2(l_size2, 2s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            if true {
+                var l_index2: s64 = 0s64;
+                var jfirst_N66152: bool = true;
+                for true {
+                    if (not jfirst_N66152) {
+                        l_index2 = ji((l_index2 +% 1s64));
+                    }
+                    jfirst_N66152 = false;
+                    if (not jt(jb((l_index2 < l_size2)))) {
+                        break;
+                    }
+                    if jt(jb((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0s64) != 1000s64))) {
+                        jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0s64, ji((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 0s64) +% l_x)));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 1s64, ji((jr_aget(jr_aget(jr_aget(l_points, l_index), l_index2), 1s64) +% l_y)));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    } else {
+                        jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 0s64, 1000s64);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jr_aset(jr_aget(jr_aget(l_newPoints, l_index), l_index2), 1s64, 1000s64);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_newPoints;
+    return 0s64;
+    return 0s64;
+}
+func PointsUtil__m_adjust_2__pAI(this: s64, p_points: s64, p_both: s64) s64 {
+    var l_points: s64 = p_points;
+    var l_both: s64 = p_both;
+    return jm_adjust_3__hAII(this, l_points, l_both, l_both);
+    return 0s64;
+    return 0s64;
+}
+func PointsUtil__m_adjust_3__pAII(this: s64, p_points: s64, p_x: s64, p_y: s64) s64 {
+    var l_points: s64 = p_points;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_newPoints: s64 = jr_newArray2(jr_alen(l_points), 2s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index2: s64 = 0s64;
+        var jfirst_N67001: bool = true;
+        for true {
+            if (not jfirst_N67001) {
+                l_index2 = ji((l_index2 +% 1s64));
+            }
+            jfirst_N67001 = false;
+            if (not jt(jb((l_index2 < jr_alen(l_points))))) {
+                break;
+            }
+            if jt(jb((jr_aget(jr_aget(l_points, l_index2), 0s64) != 1000s64))) {
+                jr_aset(jr_aget(l_newPoints, l_index2), 0s64, ji((jr_aget(jr_aget(l_points, l_index2), 0s64) +% l_x)));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jr_aset(jr_aget(l_newPoints, l_index2), 1s64, ji((jr_aget(jr_aget(l_points, l_index2), 1s64) +% l_y)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            } else {
+                jr_aset(jr_aget(l_newPoints, l_index2), 0s64, 1000s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jr_aset(jr_aget(l_newPoints, l_index2), 1s64, 1000s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_newPoints;
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.input
+# jclass VirtualKeyboard extends Object
+var VirtualKeyboard__sinit: s64 = 0s64;
+var VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD: s64 = 0s64;
+func VirtualKeyboard__sget_NULL_VIRTUAL_KEYBOARD() s64 {
+    VirtualKeyboard__clinit();
+    return VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD;
+    return 0s64;
+}
+func VirtualKeyboard__sset_NULL_VIRTUAL_KEYBOARD(v: s64) s64 {
+    VirtualKeyboard__clinit();
+    VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = v;
+    return v;
+    return 0s64;
+}
+func VirtualKeyboard__clinit() s64 {
+    if (VirtualKeyboard__sinit != 0s64) {
+        return 0s64;
+    }
+    VirtualKeyboard__sinit = 1s64;
+    Object__clinit();
+    VirtualKeyboard__sv_NULL_VIRTUAL_KEYBOARD = VirtualKeyboard__new_0();
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboard__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboard__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return VirtualKeyboard__initFields(this);
+    return 0s64;
+}
+func VirtualKeyboard__new_0() s64 {
+    VirtualKeyboard__clinit();
+    var this: s64 = jnew(jcid_VirtualKeyboard, jsize_VirtualKeyboard);
+    VirtualKeyboard__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func VirtualKeyboard__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboard__m_onVirtualKeyboardEvent_1__pO(this: s64, p_virtualKeyboardEvent: s64) s64 {
+    var l_virtualKeyboardEvent: s64 = p_virtualKeyboardEvent;
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboard__m_forceHide_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboard__m_hide_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+

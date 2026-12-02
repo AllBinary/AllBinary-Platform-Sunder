@@ -1,0 +1,55 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form.item.validation
+# jclass UsernameValidator extends TextFieldItemValidator
+var UsernameValidator__sinit: s64 = 0s64;
+func UsernameValidator__clinit() s64 {
+    if (UsernameValidator__sinit != 0s64) {
+        return 0s64;
+    }
+    UsernameValidator__sinit = 1s64;
+    TextFieldItemValidator__clinit();
+    return 0s64;
+    return 0s64;
+}
+func UsernameValidator__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func UsernameValidator__init_4(this: s64, p_textFieldItem: s64, p_min: s64, p_max: s64, p_allowOnEmpty: s64) s64 {
+    var l_textFieldItem: s64 = p_textFieldItem;
+    var l_min: s64 = p_min;
+    var l_max: s64 = p_max;
+    var l_allowOnEmpty: s64 = p_allowOnEmpty;
+    TextFieldItemValidator__init_4(this, l_textFieldItem, l_min, l_max, l_allowOnEmpty);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UsernameValidator__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func UsernameValidator__new_4(p_textFieldItem: s64, p_min: s64, p_max: s64, p_allowOnEmpty: s64) s64 {
+    UsernameValidator__clinit();
+    var this: s64 = jnew(jcid_UsernameValidator, jsize_UsernameValidator);
+    UsernameValidator__init_4(this, p_textFieldItem, p_min, p_max, p_allowOnEmpty);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

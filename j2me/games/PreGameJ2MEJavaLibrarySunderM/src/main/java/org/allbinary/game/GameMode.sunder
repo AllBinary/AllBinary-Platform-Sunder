@@ -1,0 +1,118 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass GameMode extends Object
+# jfield GameMode name
+var GameMode__sinit: s64 = 0s64;
+var GameMode__sv_NONE: s64 = 0s64;
+func GameMode__sget_NONE() s64 {
+    GameMode__clinit();
+    return GameMode__sv_NONE;
+    return 0s64;
+}
+func GameMode__sset_NONE(v: s64) s64 {
+    GameMode__clinit();
+    GameMode__sv_NONE = v;
+    return v;
+    return 0s64;
+}
+var GameMode__sv_SERVER: s64 = 0s64;
+func GameMode__sget_SERVER() s64 {
+    GameMode__clinit();
+    return GameMode__sv_SERVER;
+    return 0s64;
+}
+func GameMode__sset_SERVER(v: s64) s64 {
+    GameMode__clinit();
+    GameMode__sv_SERVER = v;
+    return v;
+    return 0s64;
+}
+var GameMode__sv_CLIENT: s64 = 0s64;
+func GameMode__sget_CLIENT() s64 {
+    GameMode__clinit();
+    return GameMode__sv_CLIENT;
+    return 0s64;
+}
+func GameMode__sset_CLIENT(v: s64) s64 {
+    GameMode__clinit();
+    GameMode__sv_CLIENT = v;
+    return v;
+    return 0s64;
+}
+func GameMode__clinit() s64 {
+    if (GameMode__sinit != 0s64) {
+        return 0s64;
+    }
+    GameMode__sinit = 1s64;
+    Object__clinit();
+    GameMode__sv_NONE = GameMode__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+    GameMode__sv_SERVER = GameMode__new_1(jr_literal(&jls_6a61a7f7bc76, startof("Server\0"), 6s64));
+    GameMode__sv_CLIENT = GameMode__new_1(jr_literal(&jls_313375fb6559, startof("Client\0"), 6s64));
+    return 0s64;
+    return 0s64;
+}
+func GameMode__initFields(this: s64) s64 {
+    GameMode__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameMode__init_1(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameMode__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameMode__new_1(p_name: s64) s64 {
+    GameMode__clinit();
+    var this: s64 = jnew(jcid_GameMode, jsize_GameMode);
+    GameMode__init_1(this, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameMode__m_setName_1__pS(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    GameMode__uset_name(this, l_name);
+    return 0s64;
+    return 0s64;
+}
+func GameMode__m_getName_0(this: s64) s64 {
+    return GameMode__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+func GameMode__m_toString_0(this: s64) s64 {
+    return jm_getName_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_6a61a7f7bc76: s64 = 0s64;
+var jls_313375fb6559: s64 = 0s64;
+

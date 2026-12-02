@@ -1,0 +1,151 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture
+# jclass TouchMotionGestureFactory extends Object
+# jfield TouchMotionGestureFactory LEFT RIGHT UP DOWN PRESSED RELEASED DIAGONAL_DOWN_RIGHT DIAGONAL_DOWN_LEFT DIAGONAL_UP_RIGHT DIAGONAL_UP_LEFT SCROLL_UP SCROLL_DOWN NO_MOTION LAST_MOTION
+var TouchMotionGestureFactory__sinit: s64 = 0s64;
+var TouchMotionGestureFactory__sv_instance: s64 = 0s64;
+func TouchMotionGestureFactory__sget_instance() s64 {
+    TouchMotionGestureFactory__clinit();
+    return TouchMotionGestureFactory__sv_instance;
+    return 0s64;
+}
+func TouchMotionGestureFactory__sset_instance(v: s64) s64 {
+    TouchMotionGestureFactory__clinit();
+    TouchMotionGestureFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TouchMotionGestureFactory__clinit() s64 {
+    if (TouchMotionGestureFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__sinit = 1s64;
+    Object__clinit();
+    TouchMotionGestureFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func TouchMotionGestureFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TouchMotionGestureFactory__s_getInstance_0() s64 {
+    TouchMotionGestureFactory__clinit();
+    if jt(jb((TouchMotionGestureFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        TouchMotionGestureFactory__sset_instance(TouchMotionGestureFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return TouchMotionGestureFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TouchMotionGestureFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__initFields(this);
+    var l_MAX: s64 = jgetf_MAX(InputFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_LEFT(this, MotionGestureInput__new_2(ji((l_MAX -% 3s64)), jr_literal(&jls_5ead6ea95cee, startof("Left Touch\0"), 10s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX -% 4s64)), jr_literal(&jls_a04491f809b7, startof("Right Touch\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_UP(this, MotionGestureInput__new_2(ji((l_MAX -% 5s64)), jr_literal(&jls_bb09272739a4, startof("Up Touch\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_DOWN(this, MotionGestureInput__new_2(ji((l_MAX -% 6s64)), jr_literal(&jls_00e3dfbcc174, startof("Down Touch\0"), 10s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_PRESSED(this, MotionGestureInput__new_2(ji((l_MAX -% 7s64)), jr_literal(&jls_a25808a86de2, startof("Screen Press\0"), 12s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_RELEASED(this, MotionGestureInput__new_2(ji((l_MAX -% 8s64)), jr_literal(&jls_1f8dfb3785b7, startof("Released\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_DOWN_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX -% 9s64)), jr_literal(&jls_85b3a31a44a4, startof("Diagonal Dn R\0"), 13s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_DOWN_LEFT(this, MotionGestureInput__new_2(ji((l_MAX -% 10s64)), jr_literal(&jls_56830aeb9d50, startof("Diagonal Dn L\0"), 13s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_UP_RIGHT(this, MotionGestureInput__new_2(ji((l_MAX -% 11s64)), jr_literal(&jls_c46ed65f4f14, startof("Diagonal Up R\0"), 13s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_DIAGONAL_UP_LEFT(this, MotionGestureInput__new_2(ji((l_MAX -% 12s64)), jr_literal(&jls_20222f10a5d7, startof("Diagonal Up L\0"), 13s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_SCROLL_UP(this, MotionGestureInput__new_2(ji((l_MAX -% 13s64)), jr_literal(&jls_f5c3bf28404e, startof("Scroll Up\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_SCROLL_DOWN(this, MotionGestureInput__new_2(ji((l_MAX -% 14s64)), jr_literal(&jls_3635219f6e9b, startof("Scroll Down\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_NO_MOTION(this, MotionGestureInput__new_2(ji((l_MAX -% 2s64)), jr_literal(&jls_b53fa5cad012, startof("No Motion\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchMotionGestureFactory__uset_LAST_MOTION(this, MotionGestureInput__new_2(ji((l_MAX -% 19s64)), jr_literal(&jls_f9a96405bedc, startof("Last Motion\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchMotionGestureFactory__new_0() s64 {
+    TouchMotionGestureFactory__clinit();
+    var this: s64 = jnew(jcid_TouchMotionGestureFactory, jsize_TouchMotionGestureFactory);
+    TouchMotionGestureFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_5ead6ea95cee: s64 = 0s64;
+var jls_a04491f809b7: s64 = 0s64;
+var jls_bb09272739a4: s64 = 0s64;
+var jls_00e3dfbcc174: s64 = 0s64;
+var jls_a25808a86de2: s64 = 0s64;
+var jls_1f8dfb3785b7: s64 = 0s64;
+var jls_85b3a31a44a4: s64 = 0s64;
+var jls_56830aeb9d50: s64 = 0s64;
+var jls_c46ed65f4f14: s64 = 0s64;
+var jls_20222f10a5d7: s64 = 0s64;
+var jls_f5c3bf28404e: s64 = 0s64;
+var jls_3635219f6e9b: s64 = 0s64;
+var jls_b53fa5cad012: s64 = 0s64;
+var jls_f9a96405bedc: s64 = 0s64;
+

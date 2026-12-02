@@ -1,0 +1,109 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.configuration
+# jclass ContextConfiguration extends Object implements ContextConfigurationInterface
+# jfield ContextConfiguration logUtil commonStrings emailServerConfigurationInterface
+var ContextConfiguration__sinit: s64 = 0s64;
+func ContextConfiguration__clinit() s64 {
+    if (ContextConfiguration__sinit != 0s64) {
+        return 0s64;
+    }
+    ContextConfiguration__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ContextConfiguration__initFields(this: s64) s64 {
+    ContextConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ContextConfiguration__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ContextConfiguration__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ContextConfiguration__initFields(this);
+    jm_putF_3__hSOS(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_literal(&jls_7e389af04f3d, startof("ContextConfiguration\0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ContextConfiguration__new_0() s64 {
+    ContextConfiguration__clinit();
+    var this: s64 = jnew(jcid_ContextConfiguration, jsize_ContextConfiguration);
+    ContextConfiguration__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ContextConfiguration__init_1(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ContextConfiguration__initFields(this);
+    jm_putF_3__hSOS(ContextConfiguration__uget_logUtil(this), jgetf_START(ContextConfiguration__uget_commonStrings(this)), this, jr_literal(&jls_68ef5e17e6d8, startof("ContextConfiguration(HashMap)\0"), 29s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setEmailServerConfigurationInterface_1__hO(this, EmailServerConfiguration__new_1(l_hashMap));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ContextConfiguration__new_1(p_hashMap: s64) s64 {
+    ContextConfiguration__clinit();
+    var this: s64 = jnew(jcid_ContextConfiguration, jsize_ContextConfiguration);
+    ContextConfiguration__init_1(this, p_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ContextConfiguration__m_getEmailServerConfigurationInterface_0(this: s64) s64 {
+    return ContextConfiguration__uget_emailServerConfigurationInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func ContextConfiguration__m_setEmailServerConfigurationInterface_1__pO(this: s64, p_emailServerConfigurationInterface: s64) s64 {
+    var l_emailServerConfigurationInterface: s64 = p_emailServerConfigurationInterface;
+    ContextConfiguration__uset_emailServerConfigurationInterface(this, l_emailServerConfigurationInterface);
+    return 0s64;
+    return 0s64;
+}
+var jls_7e389af04f3d: s64 = 0s64;
+var jls_68ef5e17e6d8: s64 = 0s64;
+

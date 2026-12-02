@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass ItemPaintableFactory extends ItemPaintable
+var ItemPaintableFactory__sinit: s64 = 0s64;
+var ItemPaintableFactory__sv_instance: s64 = 0s64;
+func ItemPaintableFactory__sget_instance() s64 {
+    ItemPaintableFactory__clinit();
+    return ItemPaintableFactory__sv_instance;
+    return 0s64;
+}
+func ItemPaintableFactory__sset_instance(v: s64) s64 {
+    ItemPaintableFactory__clinit();
+    ItemPaintableFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ItemPaintableFactory__clinit() s64 {
+    if (ItemPaintableFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ItemPaintableFactory__sinit = 1s64;
+    ItemPaintable__clinit();
+    ItemPaintableFactory__sv_instance = ItemPaintableFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ItemPaintableFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ItemPaintableFactory__init_0(this: s64) s64 {
+    ItemPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ItemPaintableFactory__initFields(this);
+    return 0s64;
+}
+func ItemPaintableFactory__new_0() s64 {
+    ItemPaintableFactory__clinit();
+    var this: s64 = jnew(jcid_ItemPaintableFactory, jsize_ItemPaintableFactory);
+    ItemPaintableFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ItemPaintableFactory__s_getInstance_0() s64 {
+    ItemPaintableFactory__clinit();
+    return ItemPaintableFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ItemPaintableFactory__m_getInstanceItemPaintable_1__pO(this: s64, p_paintableForm: s64) s64 {
+    var l_paintableForm: s64 = p_paintableForm;
+    return ItemPaintableFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+

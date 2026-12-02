@@ -1,0 +1,283 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.html.select
+# jclass HtmlSelect extends HtmlTag
+# jfield HtmlSelect END STARTSELECT ENDSELECT SIZE NAME STARTOPTION SELETED ENDOPTION before name after size selected options multiple isMultipleSelect
+var HtmlSelect__sinit: s64 = 0s64;
+func HtmlSelect__clinit() s64 {
+    if (HtmlSelect__sinit != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__sinit = 1s64;
+    HtmlTag__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__initFields(this: s64) s64 {
+    HtmlSelect__uset_END(this, jr_literal(&jls_2c72223a6da3, startof(">\0"), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_STARTSELECT(this, jr_literal(&jls_b756da82818a, startof("<SELECT \0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_ENDSELECT(this, jr_literal(&jls_d659f69f2c0b, startof("</SELECT>\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_SIZE(this, jr_literal(&jls_4dda93961398, startof("SIZE=\"\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_NAME(this, jr_literal(&jls_dc4eda0c050d, startof("NAME=\"\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_STARTOPTION(this, jr_literal(&jls_7785fe5e6ffa, startof("<OPTION\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_SELETED(this, jr_literal(&jls_5a9715c84ba7, startof("SELECTED\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_ENDOPTION(this, jr_literal(&jls_bdc54b3b85e0, startof("</OPTION>\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_multiple(this, jr_literal(&jls_e785b41cd1f6, startof("multiple\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__uset_isMultipleSelect(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__init_4(this: s64, p_before: s64, p_size: s64, p_name: s64, p_after: s64) s64 {
+    var l_before: s64 = p_before;
+    var l_size: s64 = p_size;
+    var l_name: s64 = p_name;
+    var l_after: s64 = p_after;
+    HtmlTag__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlSelect__initFields(this);
+    HtmlSelect__uset_before(this, l_before);
+    HtmlSelect__uset_size(this, l_size);
+    HtmlSelect__uset_name(this, l_name);
+    HtmlSelect__uset_after(this, l_after);
+    HtmlSelect__uset_options(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__new_4(p_before: s64, p_size: s64, p_name: s64, p_after: s64) s64 {
+    HtmlSelect__clinit();
+    var this: s64 = jnew(jcid_HtmlSelect, jsize_HtmlSelect);
+    HtmlSelect__init_4(this, p_before, p_size, p_name, p_after);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HtmlSelect__m_addOption_1__pS(this: s64, p_key: s64) s64 {
+    var l_key: s64 = p_key;
+    jm_add_1__hS(HtmlSelect__uget_options(this), l_key);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__m_addOptions_1__pS(this: s64, p_fileName: s64) s64 {
+    var l_fileName: s64 = p_fileName;
+    for true {
+        var l_lineReader: s64 = LineReader__new_1(l_fileName);
+        if (jexc != 0s64) {
+            break;
+        }
+        for (jt(jm_hasNext_0(l_lineReader))) {
+            var l_option: s64 = jm_next_0(l_lineReader);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_addOption_1__hS(this, l_option);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_addOption_1__hS(this, jr_literal(&jls_f9a75ba5537d, startof("Error\0"), 5s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__m_setSelected_1__pS(this: s64, p_selected: s64) s64 {
+    var l_selected: s64 = p_selected;
+    HtmlSelect__uset_selected(this, l_selected);
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__m_isMultiple_0(this: s64) s64 {
+    return HtmlSelect__uget_isMultipleSelect(this);
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__m_setMultiple_1__pZ(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    HtmlSelect__uset_isMultipleSelect(this, l_value);
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__m_getOptions_0(this: s64) s64 {
+    var l_stringUtil: s64 = StringUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_result: s64 = jgetf_EMPTY_STRING(l_stringUtil);
+    var l_optionsArray: s64 = jm_toArray_0(HtmlSelect__uget_options(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_optionsSize: s64 = jr_alen(l_optionsArray);
+    if true {
+        var l_i: s64 = 0s64;
+        var jfirst_N70350: bool = true;
+        for true {
+            if (not jfirst_N70350) {
+                l_i = ji((l_i +% 1s64));
+            }
+            jfirst_N70350 = false;
+            if (not jt(jb((l_i < l_optionsSize)))) {
+                break;
+            }
+            var l_value: s64 = jr_aget(l_optionsArray, l_i);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jt(jb((l_value != 0s64))) and jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0s64)))))) {
+                l_result = jr_concat(l_result, HtmlSelect__uget_STARTOPTION(this));
+                l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, HtmlSelect__uget_ENDOPTION(this));
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_result;
+    return 0s64;
+    return 0s64;
+}
+func HtmlSelect__m_toString_0(this: s64) s64 {
+    var l_stringUtil: s64 = StringUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_result: s64 = jgetf_EMPTY_STRING(l_stringUtil);
+    var l_attributeKeys: s64 = jm_toArray_0(jm_keySet_0(HtmlSelect__uget_otherAttributes(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_attributeSize: s64 = jr_alen(l_attributeKeys);
+    l_result = HtmlSelect__uget_before(this);
+    l_result = jr_concat(l_result, HtmlSelect__uget_STARTSELECT(this));
+    l_result = jr_concat(l_result, HtmlSelect__uget_NAME(this));
+    l_result = jr_concat(l_result, HtmlSelect__uget_name(this));
+    l_result = jr_concat(l_result, jr_literal(&jls_5de6f6fd8ede, startof("\" \0"), 2s64));
+    l_result = jr_concat(l_result, HtmlSelect__uget_SIZE(this));
+    l_result = jr_concat(l_result, HtmlSelect__uget_size(this));
+    l_result = jr_concat(l_result, jr_literal(&jls_5de6f6fd8ede, startof("\" \0"), 2s64));
+    if true {
+        var l_i: s64 = 0s64;
+        var jfirst_N71111: bool = true;
+        for true {
+            if (not jfirst_N71111) {
+                l_i = ji((l_i +% 1s64));
+            }
+            jfirst_N71111 = false;
+            if (not jt(jb((l_i < l_attributeSize)))) {
+                break;
+            }
+            var l_key: s64 = jr_aget(l_attributeKeys, l_i);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_value: s64 = jm_get_1__hS(HtmlSelect__uget_otherAttributes(this), l_key);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jt(jb((l_value != 0s64))) and jt(jb((jm_compareTo_1__hS(l_value, jgetf_EMPTY_STRING(l_stringUtil)) != 0s64)))))) {
+                l_result = jr_concat(l_result, l_key);
+                l_result = jr_concat(l_result, jr_literal(&jls_3aa0d1012222, startof("=\"\0"), 2s64));
+                l_result = jr_concat(l_result, l_value);
+                l_result = jr_concat(l_result, jr_literal(&jls_5de6f6fd8ede, startof("\" \0"), 2s64));
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isMultiple_0(this)) {
+        l_result = jr_concat(l_result, jr_concat(jr_concat(jr_literal(&jls_a703de684293, startof(" \0"), 1s64), HtmlSelect__uget_multiple(this)), jr_literal(&jls_a703de684293, startof(" \0"), 1s64)));
+    }
+    l_result = jr_concat(l_result, HtmlSelect__uget_END(this));
+    l_result = jr_concat(l_result, jr_strOf(jm_getOptions_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_result = jr_concat(l_result, HtmlSelect__uget_ENDSELECT(this));
+    l_result = jr_concat(l_result, HtmlSelect__uget_after(this));
+    return l_result;
+    return 0s64;
+    return 0s64;
+}
+var jls_2c72223a6da3: s64 = 0s64;
+var jls_b756da82818a: s64 = 0s64;
+var jls_d659f69f2c0b: s64 = 0s64;
+var jls_4dda93961398: s64 = 0s64;
+var jls_dc4eda0c050d: s64 = 0s64;
+var jls_7785fe5e6ffa: s64 = 0s64;
+var jls_5a9715c84ba7: s64 = 0s64;
+var jls_bdc54b3b85e0: s64 = 0s64;
+var jls_e785b41cd1f6: s64 = 0s64;
+var jls_f9a75ba5537d: s64 = 0s64;
+var jls_5de6f6fd8ede: s64 = 0s64;
+var jls_3aa0d1012222: s64 = 0s64;
+var jls_a703de684293: s64 = 0s64;
+

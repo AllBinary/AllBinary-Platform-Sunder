@@ -1,0 +1,76 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass RTSGameLayerPositionFinder extends Object implements LayerPositionFinderInterface
+var RTSGameLayerPositionFinder__sinit: s64 = 0s64;
+var RTSGameLayerPositionFinder__sv_instance: s64 = 0s64;
+func RTSGameLayerPositionFinder__sget_instance() s64 {
+    RTSGameLayerPositionFinder__clinit();
+    return RTSGameLayerPositionFinder__sv_instance;
+    return 0s64;
+}
+func RTSGameLayerPositionFinder__sset_instance(v: s64) s64 {
+    RTSGameLayerPositionFinder__clinit();
+    RTSGameLayerPositionFinder__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func RTSGameLayerPositionFinder__clinit() s64 {
+    if (RTSGameLayerPositionFinder__sinit != 0s64) {
+        return 0s64;
+    }
+    RTSGameLayerPositionFinder__sinit = 1s64;
+    Object__clinit();
+    RTSGameLayerPositionFinder__sv_instance = RTSGameLayerPositionFinder__new_0();
+    return 0s64;
+    return 0s64;
+}
+func RTSGameLayerPositionFinder__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RTSGameLayerPositionFinder__s_getInstance_0() s64 {
+    RTSGameLayerPositionFinder__clinit();
+    return RTSGameLayerPositionFinder__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func RTSGameLayerPositionFinder__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RTSGameLayerPositionFinder__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func RTSGameLayerPositionFinder__new_0() s64 {
+    RTSGameLayerPositionFinder__clinit();
+    var this: s64 = jnew(jcid_RTSGameLayerPositionFinder, jsize_RTSGameLayerPositionFinder);
+    RTSGameLayerPositionFinder__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this: s64, p_geographicMapCellPosition: s64) s64 {
+    var l_geographicMapCellPosition: s64 = p_geographicMapCellPosition;
+    return jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    return 0s64;
+    return 0s64;
+}
+

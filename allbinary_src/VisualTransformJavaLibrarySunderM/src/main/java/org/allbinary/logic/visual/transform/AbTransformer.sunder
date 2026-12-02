@@ -1,0 +1,151 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform
+# jclass AbTransformer extends Object implements BasicTransformerInterface
+# jfield AbTransformer logUtil commonStrings transformInfoInterface inputStream uriResolver
+var AbTransformer__sinit: s64 = 0s64;
+func AbTransformer__clinit() s64 {
+    if (AbTransformer__sinit != 0s64) {
+        return 0s64;
+    }
+    AbTransformer__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__initFields(this: s64) s64 {
+    AbTransformer__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbTransformer__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbTransformer__initFields(this);
+    AbTransformer__uset_transformInfoInterface(this, l_transformInfoInterface);
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__new_1(p_transformInfoInterface: s64) s64 {
+    AbTransformer__clinit();
+    var this: s64 = jnew(jcid_AbTransformer, jsize_AbTransformer);
+    AbTransformer__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbTransformer__m_getTransformInfoInterface_0(this: s64) s64 {
+    return AbTransformer__uget_transformInfoInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__m_setInputStream_1__pO(this: s64, p_inputStream: s64) s64 {
+    var l_inputStream: s64 = p_inputStream;
+    AbTransformer__uset_inputStream(this, l_inputStream);
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__m_setURIResolver_1__pO(this: s64, p_uriResolver: s64) s64 {
+    var l_uriResolver: s64 = p_uriResolver;
+    AbTransformer__uset_uriResolver(this, l_uriResolver);
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__m_getInputStream_0(this: s64) s64 {
+    return AbTransformer__uget_inputStream(this);
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__m_getURIResolver_0(this: s64) s64 {
+    return AbTransformer__uget_uriResolver(this);
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__m_getStreamSource_0(this: s64) s64 {
+    return StreamSource__new_1(jm_getInputStream_0(this));
+    return 0s64;
+    return 0s64;
+}
+func AbTransformer__m_translate_1__pS(this: s64, p_xmlDocumentStr: s64) s64 {
+    var l_xmlDocumentStr: s64 = p_xmlDocumentStr;
+    for true {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XMLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AbTransformer__uget_logUtil(this), jr_concat(jr_literal(&jls_360d7196e00a, startof("xml: \x0a\0"), 6s64), l_xmlDocumentStr), this, jr_literal(&jls_4601ba17b102, startof("translate(String xmlDocumentStr)\0"), 32s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jb((jm_getURIResolver_0(this) == 0s64))) {
+            jthrow(Exception__new_1(jr_literal(&jls_9dde6ba535f5, startof("No URIResolver\0"), 14s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_result: s64 = jm_translate_3__hOOO(XslHelper__s_getInstance_0(), jm_getURIResolver_0(this), StreamSource__new_1(jm_getInputStream_0(this)), StreamSource__new_1(StringBufferInputStream__new_1(l_xmlDocumentStr)));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AbTransformer__uget_logUtil(this), jr_concat(jr_literal(&jls_d059742c141a, startof("translated xml: \0"), 16s64), l_result), this, jr_literal(&jls_4601ba17b102, startof("translate(String xmlDocumentStr)\0"), 32s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_transformInfoObjectConfigGeneratorInterface: s64 = jm_getInstance_1__hO(TransformInfoObjectConfigGeneratorFactory__s_getInstance_0(), jm_getTransformInfoInterface_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_process_1__hS(l_transformInfoObjectConfigGeneratorInterface, l_result);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(AbTransformer__uget_logUtil(this), jm_log_0(AbTransformer__uget_transformInfoInterface(this)), this, jr_literal(&jls_8c84b350c4f6, startof("translate(document)\0"), 19s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_360d7196e00a: s64 = 0s64;
+var jls_4601ba17b102: s64 = 0s64;
+var jls_9dde6ba535f5: s64 = 0s64;
+var jls_d059742c141a: s64 = 0s64;
+var jls_8c84b350c4f6: s64 = 0s64;
+

@@ -1,0 +1,1411 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileUtil extends Object
+# jfield FileUtil logUtil directory logConfigTypeFactory commonStrings streamUtil WRITE_LABEL DATA_LABEL WRITE_METHOD
+var FileUtil__sinit: s64 = 0s64;
+var FileUtil__sv_instance: s64 = 0s64;
+func FileUtil__sget_instance() s64 {
+    FileUtil__clinit();
+    return FileUtil__sv_instance;
+    return 0s64;
+}
+func FileUtil__sset_instance(v: s64) s64 {
+    FileUtil__clinit();
+    FileUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func FileUtil__clinit() s64 {
+    if (FileUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    FileUtil__sinit = 1s64;
+    Object__clinit();
+    FileUtil__sv_instance = FileUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__initFields(this: s64) s64 {
+    FileUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil__uset_directory(this, Directory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil__uset_logConfigTypeFactory(this, LogConfigTypeFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil__uset_streamUtil(this, StreamUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil__uset_WRITE_LABEL(this, jr_literal(&jls_8e7284202a8c, startof("Write file: \0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil__uset_DATA_LABEL(this, jr_literal(&jls_4663d76d283d, startof(" data: \0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil__uset_WRITE_METHOD(this, jr_literal(&jls_d8748835e694, startof("write\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__s_getInstance_0() s64 {
+    FileUtil__clinit();
+    return FileUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__new_0() s64 {
+    FileUtil__clinit();
+    var this: s64 = jnew(jcid_FileUtil, jsize_FileUtil);
+    FileUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FileUtil__m_write_2__pOO(this: s64, p_inputStream: s64, p_file: s64) s64 {
+    var l_inputStream: s64 = p_inputStream;
+    var l_file: s64 = p_file;
+    var l_dataOutputStream: s64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_write_2__hOO(this, l_inputStream, l_dataOutputStream);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_write_2__pOO(this: s64, p_inputStream: s64, p_dataOutputStream: s64) s64 {
+    var l_inputStream: s64 = p_inputStream;
+    var l_dataOutputStream: s64 = p_dataOutputStream;
+    for true {
+        l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, jr_newArray(16384s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_flush_0(l_dataOutputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if true {
+        var jsave_N73292: s64 = jexc;
+        jexc = 0s64;
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if (jexc == 0s64) {
+            jexc = jsave_N73292;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_write_3__pOOA(this: s64, p_inputStream: s64, p_dataOutputStream: s64, p_buffer: s64) s64 {
+    var l_inputStream: s64 = p_inputStream;
+    var l_dataOutputStream: s64 = p_dataOutputStream;
+    var l_buffer: s64 = p_buffer;
+    for true {
+        l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_dataOutputStream, l_buffer);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_flush_0(l_dataOutputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if true {
+        var jsave_N73533: s64 = jexc;
+        jexc = 0s64;
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if (jexc == 0s64) {
+            jexc = jsave_N73533;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copy_2__pOO(this: s64, p_dataInputStream: s64, p_dataOutputStream: s64) s64 {
+    var l_dataInputStream: s64 = p_dataInputStream;
+    var l_dataOutputStream: s64 = p_dataOutputStream;
+    for true {
+        l_dataOutputStream = jm_get_3__hOOA(StreamUtil__s_getInstance_0(), l_dataInputStream, l_dataOutputStream, jr_newArray(16384s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_flush_0(l_dataOutputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if true {
+        var jsave_N73781: s64 = jexc;
+        jexc = 0s64;
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataInputStream);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if (jexc == 0s64) {
+            jexc = jsave_N73781;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_fixPath_4__pOOOS(this: s64, p_file: s64, p_path: s64, p_realPath: s64, p_cloud: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_path: s64 = p_path;
+    var l_realPath: s64 = p_realPath;
+    var l_cloud: s64 = p_cloud;
+    var l_beginIndex: s64 = ji((jm_indexOf_1__hS(jm_getPath_0(l_file), l_cloud) +% jm_length_0(l_cloud)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_endIndex: s64 = jm_indexOf_1__hS(jm_getPath_0(l_file), jm_getName_0(l_file));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_fixedPathString: s64 = jr_concat(jm_toFileSystemString_0(l_realPath), jm_substring_2__hII(jm_getPath_0(l_file), l_beginIndex, l_endIndex));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_fixedPath: s64 = AbPath__new_2(l_fixedPathString, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_create_1__hO(FileUtil__uget_directory(this), l_fixedPath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_string: s64 = jm_toFileSystemString_0(l_fixedPath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+        jm_putF_3__hSOS(FileUtil__uget_logUtil(this), l_string, this, jr_literal(&jls_448dc213e6b7, startof("fixPath\0"), 7s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_outPath: s64 = AbPath__new_2(l_string, jm_getName_0(l_file));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_outPath;
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyToCloud_4__pOOOS(this: s64, p_file: s64, p_path: s64, p_realPath: s64, p_cloud: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_path: s64 = p_path;
+    var l_realPath: s64 = p_realPath;
+    var l_cloud: s64 = p_cloud;
+    jm_copyToCloud_6__hOOOSZZ(this, l_file, l_path, l_realPath, l_cloud, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyToCloud_6__pOOOSZZ(this: s64, p_file: s64, p_path: s64, p_realPath: s64, p_cloud: s64, p_overwriteNewer: s64, p_overwriteAll: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_path: s64 = p_path;
+    var l_realPath: s64 = p_realPath;
+    var l_cloud: s64 = p_cloud;
+    var l_overwriteNewer: s64 = p_overwriteNewer;
+    var l_overwriteAll: s64 = p_overwriteAll;
+    for true {
+        var l_outPath: s64 = jm_fixPath_4__hOOOS(this, l_file, l_path, l_realPath, l_cloud);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_outFile: s64 = AbFile__s_createAbFileFromAbPath_1__hO(l_outPath);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) {
+            return 0s64;
+        } else {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                var l_stringBuffer: s64 = StringMaker__new_0();
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_66ed4a6d0a2d, startof("Out File: \0"), 10s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_outFile));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d4682a8a0fdb, startof(" In File: \0"), 10s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_9849d2e38607, startof(" to cloud.\0"), 10s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_3d516bf85a5e, startof("copyToCloud\0"), 11s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        var l_dataOutputStream: s64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_fileInputStream: s64 = AbFileLocalInputStream__new_1(l_file);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d307105a92ce, startof("Error Copying File File: \0"), 25s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_file));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_9849d2e38607, startof(" to cloud.\0"), 10s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_3d516bf85a5e, startof("copyToCloud\0"), 11s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyToCloud_2__pOO(this: s64, p_file: s64, p_outFile: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_outFile: s64 = p_outFile;
+    jm_copyToCloud_4__hOOZZ(this, l_file, l_outFile, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyToCloud_4__pOOZZ(this: s64, p_file: s64, p_outFile: s64, p_overwriteNewer: s64, p_overwriteAll: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_outFile: s64 = p_outFile;
+    var l_overwriteNewer: s64 = p_overwriteNewer;
+    var l_overwriteAll: s64 = p_overwriteAll;
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_file, l_outFile, l_overwriteNewer, l_overwriteAll))) {
+            return 0s64;
+        } else {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_66ed4a6d0a2d, startof("Out File: \0"), 10s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_outFile));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d4682a8a0fdb, startof(" In File: \0"), 10s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_9849d2e38607, startof(" to cloud.\0"), 10s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_3d516bf85a5e, startof("copyToCloud\0"), 11s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        var l_dataOutputStream: s64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_outFile);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_fileInputStream: s64 = AbFileLocalInputStream__new_1(l_file);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d307105a92ce, startof("Error Copying File File: \0"), 25s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_file));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_9849d2e38607, startof(" to cloud.\0"), 10s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_3d516bf85a5e, startof("copyToCloud\0"), 11s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyPrepare_4__pOOZZ(this: s64, p_fromFile: s64, p_toFile: s64, p_overwriteNewer: s64, p_overwriteAll: s64) s64 {
+    var l_fromFile: s64 = p_fromFile;
+    var l_toFile: s64 = p_toFile;
+    var l_overwriteNewer: s64 = p_overwriteNewer;
+    var l_overwriteAll: s64 = p_overwriteAll;
+    if jt(jm_exists_0(l_toFile)) {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(l_overwriteAll) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_c703de7727ee, startof("Overwriting File: \0"), 18s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toFile));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_88cc03a1a232, startof("copyFile\0"), 8s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+            jm_delete_0(l_toFile);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_createNewFile_0(l_toFile);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        } elif jt(jb((jt(jb((jm_lastModified_0(l_toFile) < jm_lastModified_0(l_fromFile)))) and jt(l_overwriteNewer)))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_b612b835f509, startof("Newer by: \0"), 10s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_appendlong_1__hL(l_stringBuffer, jlsub(jm_lastModified_0(l_fromFile), jm_lastModified_0(l_toFile)));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_698cf0f4b953, startof("ms \0"), 3s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e26343d1c724, startof("Copying File: \0"), 14s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toFile));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_88cc03a1a232, startof("copyFile\0"), 8s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+            jm_delete_0(l_toFile);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_createNewFile_0(l_toFile);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        } else {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_a9e56404357a, startof("File Already Exists\0"), 19s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                if jt(l_overwriteNewer) {
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_72891ffa1744, startof(" And Is Not Older\0"), 17s64));
+                    if (jexc != 0s64) {
+                        return 0s64;
+                    }
+                } else {
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_1056bf1a7ec2, startof(" And Not A In Overwrite Mode\0"), 28s64));
+                    if (jexc != 0s64) {
+                        return 0s64;
+                    }
+                }
+                jm_append_1__hS(l_stringBuffer, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toFile));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_88cc03a1a232, startof("copyFile\0"), 8s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+            return 0s64;
+        }
+    } else {
+        jm_createNewFile_0(l_toFile);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyFile_2__pOO(this: s64, p_fromFile: s64, p_toFile: s64) s64 {
+    var l_fromFile: s64 = p_fromFile;
+    var l_toFile: s64 = p_toFile;
+    jm_copyFile_4__hOOZZ(this, l_fromFile, l_toFile, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyFile_4__pOOZZ(this: s64, p_fromFile: s64, p_toFile: s64, p_overwriteNewer: s64, p_overwriteAll: s64) s64 {
+    var l_fromFile: s64 = p_fromFile;
+    var l_toFile: s64 = p_toFile;
+    var l_overwriteNewer: s64 = p_overwriteNewer;
+    var l_overwriteAll: s64 = p_overwriteAll;
+    for true {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_47d01b162a77, startof("Copying \0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_appendlong_1__hI(l_stringBuffer, jm_length_0(l_fromFile));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_1257743d0adb, startof(" bytes from File: \0"), 18s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromFile));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toFile));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_88cc03a1a232, startof("copyFile\0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jnot(jm_copyPrepare_4__hOOZZ(this, l_fromFile, l_toFile, l_overwriteNewer, l_overwriteAll))) {
+            return 0s64;
+        }
+        var l_dataOutputStream: s64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), l_toFile);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_fileInputStream: s64 = AbFileInputStream__s_createFromAbFile_1__hO(l_fromFile);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_copy_2__hOO(this, l_fileInputStream, l_dataOutputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2d87e5c3cc90, startof("Error Copying File fromFile: \0"), 29s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromFile));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_toFile));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_88cc03a1a232, startof("copyFile\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__s_getNewDirectory_1__pO(p_fromFile: s64) s64 {
+    FileUtil__clinit();
+    var l_fromFile: s64 = p_fromFile;
+    var l_newDirectory: s64 = jm_getPath_0(l_fromFile);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_separatorChar: s64 = jgetf_PATH_START(FilePathData__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isType_1__hS(AbIOSystem__s_getInstance_0(), jr_literal(&jls_fd65bbeaab96, startof("com.vobject.appengine.java.io\0"), 29s64))) {
+        l_separatorChar = jgetf_SEPARATOR(AbPathData__s_getInstance_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_lastIndex: s64 = jm_lastIndexOf_1__hS(l_newDirectory, l_separatorChar);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_lastIndex >= jm_length_0(l_newDirectory)))) {
+        l_newDirectory = jm_substring_2__hII(l_newDirectory, 0s64, ji((jm_length_0(l_newDirectory) -% 1s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        l_lastIndex = jm_lastIndexOf_1__hS(l_newDirectory, l_separatorChar);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return jm_substring_2__hII(l_newDirectory, l_lastIndex, jm_length_0(l_newDirectory));
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyDirectoryPortion_6__pOOZZII(this: s64, p_fromDirectoryAbPath: s64, p_toDirectoryAbPath: s64, p_overwriteNewer: s64, p_overwriteAll: s64, p_current: s64, p_total: s64) s64 {
+    var l_fromDirectoryAbPath: s64 = p_fromDirectoryAbPath;
+    var l_toDirectoryAbPath: s64 = p_toDirectoryAbPath;
+    var l_overwriteNewer: s64 = p_overwriteNewer;
+    var l_overwriteAll: s64 = p_overwriteAll;
+    var l_current: s64 = p_current;
+    var l_total: s64 = p_total;
+    var l_file: s64 = AbFile__s_createAbFileFromAbPath_1__hO(l_fromDirectoryAbPath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jnot(jm_isDirectory_0(l_file))) {
+        jthrow(Exception__new_1(jr_concat(jr_literal(&jls_262100d7dad0, startof("Not a directory: \0"), 17s64), jm_getPath_0(l_file))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_fileList: s64 = jm_search_2__hOZ(FileUtil__uget_directory(this), l_file, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_fileList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_1e2777564345, startof("Searched: \0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_file));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_f1f9c37d7ae4, startof(" Total: \0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_size);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_portion: s64 = ji((jidiv(l_size, l_total) +% 1s64));
+    var l_start: s64 = ji((l_portion *% l_current));
+    var l_end: s64 = ji((l_start +% l_portion));
+    if jt(jb((l_end > l_size))) {
+        l_end = l_size;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5ac524aadb55, startof(" Section: \0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_start);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_ce34797481ed, startof(" - \0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_end);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+        jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_401391824f68, startof("copySomeFilesToDirectory()\0"), 26s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_nextFile: s64 = 0s64;
+    if true {
+        var l_index: s64 = l_start;
+        var jfirst_N80906: bool = true;
+        for true {
+            if (not jfirst_N80906) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N80906 = false;
+            if (not jt(jb((l_index < l_end)))) {
+                break;
+            }
+            l_nextFile = jm_get_1__hI(l_fileList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jm_isDirectory_0(l_nextFile)) {
+            } else {
+                var l_path: s64 = jm_getPath_0(AbPath__new_2(jm_getPath_0(l_nextFile), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_beginIndex: s64 = jm_length_0(jm_getPath_0(l_fromDirectoryAbPath));
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((jm_indexOf_1__hS(l_path, URLGLOBALS__s_getWebappPath_0()) < 0s64))) {
+                    l_beginIndex = ji((l_beginIndex -% jm_length_0(jm_getPath_0(AbPath__new_2(URLGLOBALS__s_getWebappPath_0(), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()))))));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+                var l_newPath: s64 = jr_concat(jm_toFileSystemString_0(l_toDirectoryAbPath), jm_substring_1__hI(l_path, l_beginIndex));
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_toFile: s64 = AbFile__s_createAbFileFromAbPath_1__hO(AbPath__new_2(l_newPath, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_copyFile_4__hOOZZ(this, l_nextFile, l_toFile, l_overwriteNewer, l_overwriteAll);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copyDirectory_2__pOO(this: s64, p_fromFile: s64, p_to: s64) s64 {
+    var l_fromFile: s64 = p_fromFile;
+    var l_to: s64 = p_to;
+    for true {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_08b8b417d223, startof("Copying Directory from: \0"), 24s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromFile));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_to));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_20a1a691c5d8, startof("copyDirectory\0"), 13s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_newDirectory: s64 = FileUtil__s_getNewDirectory_1__hO(l_fromFile);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_newDirectoryAbPath: s64 = AbPath__new_2(jr_concat(jr_concat(jm_getPath_0(l_to), jgetf_SEPARATOR(AbPathData__s_getInstance_0())), l_newDirectory), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jnot(jm_create_1__hO(FileUtil__uget_directory(this), l_newDirectoryAbPath))) {
+            jthrow(Exception__new_1(jr_concat(jr_literal(&jls_844d22b1e6fa, startof("Failed to create directory: \0"), 28s64), jr_strOf(l_newDirectoryAbPath))));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_fileArray: s64 = FileWrapperUtil__s_wrapFiles_1__hU(jm_listFiles_0(l_fromFile));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_size: s64 = jr_alen(l_fileArray);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_47d01b162a77, startof("Copying \0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, l_size);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_810377c2ccdd, startof(" files from: \0"), 13s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromFile));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_to));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_20a1a691c5d8, startof("copyDirectory\0"), 13s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_file: s64 = 0s64;
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N82824: bool = true;
+            for true {
+                if (not jfirst_N82824) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N82824 = false;
+                if (not jt(jb((l_index < l_size)))) {
+                    break;
+                }
+                l_file = jr_aget(l_fileArray, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jm_isFile_0(l_file)) {
+                    jm_copyFile_2__hOU(this, l_file, AbFile__s_createAbFilePathAndName_2__hSS(jm_toString_0(l_newDirectoryAbPath), jm_getName_0(l_file)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jm_isDirectory_0(l_file)) {
+                    jm_copyDirectory_2__hOU(this, l_file, AbFile__s_createAbFileFromAbPath_1__hO(l_newDirectoryAbPath));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } else {
+                    jthrow(Exception__new_1(jr_literal(&jls_6f8d56edfdb8, startof("File Copy Error\0"), 15s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_eb9085c379d4, startof("Error Copying Directory fromFile: \0"), 34s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromFile));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), jr_literal(&jls_20a1a691c5d8, startof("copyDirectory\0"), 13s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_copy_2__pOO(this: s64, p_fromAbPath: s64, p_to: s64) s64 {
+    var l_fromAbPath: s64 = p_fromAbPath;
+    var l_to: s64 = p_to;
+    var l_COPY: s64 = jr_literal(&jls_dfbcdeaaafc3, startof("copy\0"), 4s64);
+    for true {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_734d0c26675f, startof("Copying AbPaths from: \0"), 22s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromAbPath));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jb((l_fromAbPath == 0s64))) {
+            jthrow(Exception__new_1(jr_literal(&jls_4b8dbf2079aa, startof("Cannot Copy From A Null Location\0"), 32s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jb((l_to == 0s64))) {
+            jthrow(Exception__new_1(jr_literal(&jls_3d2b9a360f15, startof("Cannot Copy To A Null Location\0"), 30s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_fromLocationFile: s64 = AbFile__s_createAbFileFromAbPath_1__hO(l_fromAbPath);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_toLocationFile: s64 = AbFile__s_createAbFileFromAbPath_1__hO(l_to);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isFile_0(l_fromLocationFile)) {
+            if jt(jm_isDirectory_0(l_toLocationFile)) {
+                var l_file: s64 = AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_fromLocationFile));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_copyFile_2__hOO(this, l_fromLocationFile, l_file);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                    var l_stringBuffer: s64 = StringMaker__new_0();
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_6ddd472ce62a, startof("Copied file=\0"), 12s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fromLocationFile));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_62e9b78ed9c4, startof(" from: \0"), 7s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromLocationFile));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toLocationFile));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            } else {
+                jm_copyFile_2__hOO(this, l_fromLocationFile, l_toLocationFile);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                    var l_stringBuffer: s64 = StringMaker__new_0();
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2ba363c6afd3, startof("Copied file with new name \0"), 26s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_62e9b78ed9c4, startof(" from: \0"), 7s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_fromLocationFile));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_append_1__hS(l_stringBuffer, jm_getPath_0(l_toLocationFile));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        } elif jt(jb((jt(jm_isDirectory_0(l_fromLocationFile)) and jt(jm_isDirectory_0(l_toLocationFile))))) {
+            if jt(jb((jm_charAt_1__hI(jm_toFileSystemString_0(l_fromAbPath), ji((jm_length_0(jm_toFileSystemString_0(l_fromAbPath)) -% 1s64))) == File__sget_separatorChar()))) {
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                    jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_literal(&jls_015dbd5fd497, startof("Copying subdirectories\0"), 22s64), FileUtil__s_getInstance_0(), l_COPY);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+                var l_fileArray: s64 = FileWrapperUtil__s_wrapFiles_1__hU(jm_listFiles_0(l_fromLocationFile));
+                if (jexc != 0s64) {
+                    break;
+                }
+                if true {
+                    var l_index: s64 = 0s64;
+                    var jfirst_N84714: bool = true;
+                    for true {
+                        if (not jfirst_N84714) {
+                            l_index = ji((l_index +% 1s64));
+                        }
+                        jfirst_N84714 = false;
+                        if (not jt(jb((l_index < jr_alen(l_fileArray))))) {
+                            break;
+                        }
+                        var l_file: s64 = jr_aget(l_fileArray, l_index);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        if jt(jm_isFile_0(l_file)) {
+                            var l_aFile: s64 = AbFile__s_createAbFileWithChild_2__hOS(l_toLocationFile, jm_getName_0(l_file));
+                            if (jexc != 0s64) {
+                                break;
+                            }
+                            jm_copyFile_2__hOO(this, l_file, l_aFile);
+                            if (jexc != 0s64) {
+                                break;
+                            }
+                        } elif jt(jm_isDirectory_0(l_file)) {
+                            jm_copyDirectory_2__hOO(this, l_file, l_toLocationFile);
+                            if (jexc != 0s64) {
+                                break;
+                            }
+                        } else {
+                            jthrow(Exception__new_1(jr_literal(&jls_6f8d56edfdb8, startof("File Copy Error\0"), 15s64)));
+                            if (jexc != 0s64) {
+                                break;
+                            }
+                        }
+                    }
+                }
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                    jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_literal(&jls_9e1f6f4a152e, startof("Copied subdirectories\0"), 21s64), FileUtil__s_getInstance_0(), l_COPY);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            } else {
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                    jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_literal(&jls_9088b0b14b17, startof("Copyinhg directory\0"), 18s64), FileUtil__s_getInstance_0(), l_COPY);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+                jm_copyDirectory_2__hOO(this, l_fromLocationFile, l_toLocationFile);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILE(FileUtil__uget_logConfigTypeFactory(this)))) {
+                    jm_putF_3__hSOS(FileUtil__uget_logUtil(this), jr_literal(&jls_cce5fd13a00a, startof("Copied directory\0"), 16s64), FileUtil__s_getInstance_0(), l_COPY);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        return 1s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FILEERROR(FileUtil__uget_logConfigTypeFactory(this)))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_99b4ebd05ca4, startof("Error Copying fromAbPath: \0"), 26s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_fromAbPath));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_to));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(FileUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), FileUtil__s_getInstance_0(), l_COPY, l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_shouldSkip_2__pOA(this: s64, p_file: s64, p_skipFiles: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_skipFiles: s64 = p_skipFiles;
+    var l_size: s64 = jr_alen(l_skipFiles);
+    var l_skipFile: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N86563: bool = true;
+        for true {
+            if (not jfirst_N86563) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N86563 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_skipFile = jr_aget(l_skipFiles, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_compareTo_1__hS(jm_getPath_0(l_file), l_skipFile) == 0s64))) {
+                return 1s64;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_write_2__pSS(this: s64, p_filePath: s64, p_string: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    var l_string: s64 = p_string;
+    var l_dataOutputStream: s64 = 0s64;
+    for true {
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), FileUtil__uget_WRITE_LABEL(this)), l_filePath), FileUtil__uget_DATA_LABEL(this)), l_string)), this, FileUtil__uget_WRITE_METHOD(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_fileInputStreamFactory: s64 = FileStreamFactory__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_fileOutputStream: s64 = jm_getFileOutputStreamInstance_2__hSS(l_fileInputStreamFactory, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), l_filePath);
+        if (jexc != 0s64) {
+            break;
+        }
+        l_dataOutputStream = AbDataOutputStream__new_1(l_fileOutputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_write_3__hUII(l_dataOutputStream, jm_getBytes_0(l_string), 0s64, jm_length_0(l_string));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_flush_0(l_dataOutputStream);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if true {
+        var jsave_N86975: s64 = jexc;
+        jexc = 0s64;
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_dataOutputStream);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if (jexc == 0s64) {
+            jexc = jsave_N86975;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil__m_loadFileAsList_3__pOIA(this: s64, p_file: s64, p_max: s64, p_byteArray1: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_max: s64 = p_max;
+    var l_byteArray1: s64 = p_byteArray1;
+    return jm_loadFileAsList_3__hOIA(FileUtil2__s_getInstance_0(), l_file, l_max, l_byteArray1);
+    return 0s64;
+    return 0s64;
+}
+var jls_8e7284202a8c: s64 = 0s64;
+var jls_4663d76d283d: s64 = 0s64;
+var jls_d8748835e694: s64 = 0s64;
+var jls_448dc213e6b7: s64 = 0s64;
+var jls_66ed4a6d0a2d: s64 = 0s64;
+var jls_d4682a8a0fdb: s64 = 0s64;
+var jls_9849d2e38607: s64 = 0s64;
+var jls_3d516bf85a5e: s64 = 0s64;
+var jls_d307105a92ce: s64 = 0s64;
+var jls_c703de7727ee: s64 = 0s64;
+var jls_88cc03a1a232: s64 = 0s64;
+var jls_b612b835f509: s64 = 0s64;
+var jls_698cf0f4b953: s64 = 0s64;
+var jls_e26343d1c724: s64 = 0s64;
+var jls_a9e56404357a: s64 = 0s64;
+var jls_72891ffa1744: s64 = 0s64;
+var jls_1056bf1a7ec2: s64 = 0s64;
+var jls_47d01b162a77: s64 = 0s64;
+var jls_1257743d0adb: s64 = 0s64;
+var jls_70b3cd86fc50: s64 = 0s64;
+var jls_2d87e5c3cc90: s64 = 0s64;
+var jls_fd65bbeaab96: s64 = 0s64;
+var jls_262100d7dad0: s64 = 0s64;
+var jls_1e2777564345: s64 = 0s64;
+var jls_f1f9c37d7ae4: s64 = 0s64;
+var jls_5ac524aadb55: s64 = 0s64;
+var jls_ce34797481ed: s64 = 0s64;
+var jls_401391824f68: s64 = 0s64;
+var jls_08b8b417d223: s64 = 0s64;
+var jls_20a1a691c5d8: s64 = 0s64;
+var jls_844d22b1e6fa: s64 = 0s64;
+var jls_810377c2ccdd: s64 = 0s64;
+var jls_6f8d56edfdb8: s64 = 0s64;
+var jls_eb9085c379d4: s64 = 0s64;
+var jls_dfbcdeaaafc3: s64 = 0s64;
+var jls_734d0c26675f: s64 = 0s64;
+var jls_4b8dbf2079aa: s64 = 0s64;
+var jls_3d2b9a360f15: s64 = 0s64;
+var jls_6ddd472ce62a: s64 = 0s64;
+var jls_62e9b78ed9c4: s64 = 0s64;
+var jls_2ba363c6afd3: s64 = 0s64;
+var jls_015dbd5fd497: s64 = 0s64;
+var jls_9e1f6f4a152e: s64 = 0s64;
+var jls_9088b0b14b17: s64 = 0s64;
+var jls_cce5fd13a00a: s64 = 0s64;
+var jls_99b4ebd05ca4: s64 = 0s64;
+

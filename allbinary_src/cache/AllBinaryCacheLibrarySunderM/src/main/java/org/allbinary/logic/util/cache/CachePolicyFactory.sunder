@@ -1,0 +1,99 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass CachePolicyFactory extends Object
+# jfield CachePolicyFactory NAME MAX_TIME_THOUSAND_MAX THIRTY_MINUTES_TEN_THOUSAND_MAX THIRTY_MINUTES_FIFTY_THOUSAND_MAX ONE_MINUTE_FIVE_MAX ONE_MINUTE_TEN_MAX ONE_MINUTE_ONE_HUNDRED_MAX
+var CachePolicyFactory__sinit: s64 = 0s64;
+var CachePolicyFactory__sv_instance: s64 = 0s64;
+func CachePolicyFactory__sget_instance() s64 {
+    CachePolicyFactory__clinit();
+    return CachePolicyFactory__sv_instance;
+    return 0s64;
+}
+func CachePolicyFactory__sset_instance(v: s64) s64 {
+    CachePolicyFactory__clinit();
+    CachePolicyFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func CachePolicyFactory__clinit() s64 {
+    if (CachePolicyFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    CachePolicyFactory__sinit = 1s64;
+    Object__clinit();
+    CachePolicyFactory__sv_instance = CachePolicyFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func CachePolicyFactory__initFields(this: s64) s64 {
+    CachePolicyFactory__uset_NAME(this, jr_literal(&jls_5c026ea218f2, startof("lru\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CachePolicyFactory__uset_MAX_TIME_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), Long__sget_MAX_VALUE(), 1000s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CachePolicyFactory__uset_THIRTY_MINUTES_TEN_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000s64 *% 60s64)) *% 30s64)), 10000s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CachePolicyFactory__uset_THIRTY_MINUTES_FIFTY_THOUSAND_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000s64 *% 60s64)) *% 30s64)), 100000s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CachePolicyFactory__uset_ONE_MINUTE_FIVE_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000s64 *% 60s64)) *% 1s64)), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CachePolicyFactory__uset_ONE_MINUTE_TEN_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000s64 *% 60s64)) *% 1s64)), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CachePolicyFactory__uset_ONE_MINUTE_ONE_HUNDRED_MAX(this, CachePolicy__new_3(CachePolicyFactory__uget_NAME(this), ji((ji((1000s64 *% 60s64)) *% 1s64)), 100s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CachePolicyFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return CachePolicyFactory__initFields(this);
+    return 0s64;
+}
+func CachePolicyFactory__new_0() s64 {
+    CachePolicyFactory__clinit();
+    var this: s64 = jnew(jcid_CachePolicyFactory, jsize_CachePolicyFactory);
+    CachePolicyFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CachePolicyFactory__s_getInstance_0() s64 {
+    CachePolicyFactory__clinit();
+    return CachePolicyFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_5c026ea218f2: s64 = 0s64;
+

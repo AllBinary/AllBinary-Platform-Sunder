@@ -1,0 +1,103 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style.css.property
+# jclass CssPropertiesValidationFactory extends Object
+var CssPropertiesValidationFactory__sinit: s64 = 0s64;
+func CssPropertiesValidationFactory__clinit() s64 {
+    if (CssPropertiesValidationFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    CssPropertiesValidationFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CssPropertiesValidationFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CssPropertiesValidationFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CssPropertiesValidationFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CssPropertiesValidationFactory__new_0() s64 {
+    CssPropertiesValidationFactory__clinit();
+    var this: s64 = jnew(jcid_CssPropertiesValidationFactory, jsize_CssPropertiesValidationFactory);
+    CssPropertiesValidationFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CssPropertiesValidationFactory__s_getInstance_1__pO(p_nodeList: s64) s64 {
+    CssPropertiesValidationFactory__clinit();
+    var l_nodeList: s64 = p_nodeList;
+    var l_propertiesVector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N68124: bool = true;
+        for true {
+            if (not jfirst_N68124) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68124 = false;
+            if (not jt(jb((l_index < jm_getLength_0(l_nodeList))))) {
+                break;
+            }
+            var l_node: s64 = jm_item_1__hI(l_nodeList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), jgetf_NAME(CssPropertyData__s_getInstance_0())) == 0s64))) {
+                var l_cssPropertyValidationInterface: s64 = CssPropertyValidationFactory__s_getInstance_1__hO(l_node);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_add_1__hO(l_propertiesVector, l_cssPropertyValidationInterface);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_propertiesVector;
+    return 0s64;
+    return 0s64;
+}
+func CssPropertiesValidationFactory__s_getInstance_1__pO(p_hashMap: s64) s64 {
+    CssPropertiesValidationFactory__clinit();
+    var l_hashMap: s64 = p_hashMap;
+    var l_styles: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_styles;
+    return 0s64;
+    return 0s64;
+}
+

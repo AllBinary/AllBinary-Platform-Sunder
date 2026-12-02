@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass ResizableListenerHandler extends Object
+var ResizableListenerHandler__sinit: s64 = 0s64;
+var ResizableListenerHandler__sv_instance: s64 = 0s64;
+func ResizableListenerHandler__sget_instance() s64 {
+    ResizableListenerHandler__clinit();
+    return ResizableListenerHandler__sv_instance;
+    return 0s64;
+}
+func ResizableListenerHandler__sset_instance(v: s64) s64 {
+    ResizableListenerHandler__clinit();
+    ResizableListenerHandler__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ResizableListenerHandler__clinit() s64 {
+    if (ResizableListenerHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    ResizableListenerHandler__sinit = 1s64;
+    Object__clinit();
+    ResizableListenerHandler__sv_instance = ResizableListenerHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ResizableListenerHandler__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ResizableListenerHandler__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ResizableListenerHandler__initFields(this);
+    return 0s64;
+}
+func ResizableListenerHandler__new_0() s64 {
+    ResizableListenerHandler__clinit();
+    var this: s64 = jnew(jcid_ResizableListenerHandler, jsize_ResizableListenerHandler);
+    ResizableListenerHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ResizableListenerHandler__s_getInstance_0() s64 {
+    ResizableListenerHandler__clinit();
+    return ResizableListenerHandler__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ResizableListenerHandler__m_setListener_1__pO(this: s64, p_resizableListenerInterface: s64) s64 {
+    var l_resizableListenerInterface: s64 = p_resizableListenerInterface;
+    return 0s64;
+    return 0s64;
+}
+func ResizableListenerHandler__m_fire_1__pZ(this: s64, p_isFullScreen: s64) s64 {
+    var l_isFullScreen: s64 = p_isFullScreen;
+    return 0s64;
+    return 0s64;
+}
+func ResizableListenerHandler__m_fireEvent_1__pZ(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    return 0s64;
+    return 0s64;
+}
+

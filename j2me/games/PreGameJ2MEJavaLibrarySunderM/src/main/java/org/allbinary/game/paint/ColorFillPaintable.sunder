@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.paint
+# jclass ColorFillPaintable extends ColorFillBasePaintable
+# jfield ColorFillPaintable displayInfoSingleton
+var ColorFillPaintable__sinit: s64 = 0s64;
+func ColorFillPaintable__clinit() s64 {
+    if (ColorFillPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    ColorFillPaintable__sinit = 1s64;
+    ColorFillBasePaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ColorFillPaintable__initFields(this: s64) s64 {
+    ColorFillPaintable__uset_displayInfoSingleton(this, DisplayInfoSingleton__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ColorFillPaintable__init_1(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    ColorFillBasePaintable__init_1(this, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ColorFillPaintable__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ColorFillPaintable__new_1(p_basicColor: s64) s64 {
+    ColorFillPaintable__clinit();
+    var this: s64 = jnew(jcid_ColorFillPaintable, jsize_ColorFillPaintable);
+    ColorFillPaintable__init_1(this, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ColorFillPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    jm_setColor_1__hU(l_graphics, ColorFillPaintable__uget_colorP(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_fillRect_4__hIIII(l_graphics, 0s64, 0s64, jm_getLastWidth_0(ColorFillPaintable__uget_displayInfoSingleton(this)), jm_getLastHeight_0(ColorFillPaintable__uget_displayInfoSingleton(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

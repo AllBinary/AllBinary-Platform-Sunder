@@ -1,0 +1,77 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.view
+# jclass TileLayerPositionIntoViewPosition extends ViewPosition
+# jfield TileLayerPositionIntoViewPosition tiledLayer
+var TileLayerPositionIntoViewPosition__sinit: s64 = 0s64;
+func TileLayerPositionIntoViewPosition__clinit() s64 {
+    if (TileLayerPositionIntoViewPosition__sinit != 0s64) {
+        return 0s64;
+    }
+    TileLayerPositionIntoViewPosition__sinit = 1s64;
+    ViewPosition__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TileLayerPositionIntoViewPosition__initFields(this: s64) s64 {
+    TileLayerPositionIntoViewPosition__uset_tiledLayer(this, NullLayer__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TileLayerPositionIntoViewPosition__init_0(this: s64) s64 {
+    ViewPosition__init_3(this, 0s64, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TileLayerPositionIntoViewPosition__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TileLayerPositionIntoViewPosition__new_0() s64 {
+    TileLayerPositionIntoViewPosition__clinit();
+    var this: s64 = jnew(jcid_TileLayerPositionIntoViewPosition, jsize_TileLayerPositionIntoViewPosition);
+    TileLayerPositionIntoViewPosition__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TileLayerPositionIntoViewPosition__m_getX_0(this: s64) s64 {
+    return ji((ViewPosition__m_getX_0(this) -% jm_getXP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))));
+    return 0s64;
+    return 0s64;
+}
+func TileLayerPositionIntoViewPosition__m_getY_0(this: s64) s64 {
+    return ji((ViewPosition__m_getY_0(this) -% jm_getYP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))));
+    return 0s64;
+    return 0s64;
+}
+func TileLayerPositionIntoViewPosition__m_getZ_0(this: s64) s64 {
+    return ji((ViewPosition__m_getZ_0(this) -% jm_getZP_0(TileLayerPositionIntoViewPosition__uget_tiledLayer(this))));
+    return 0s64;
+    return 0s64;
+}
+func TileLayerPositionIntoViewPosition__m_setTiledLayer_1__pO(this: s64, p_tiledLayer: s64) s64 {
+    var l_tiledLayer: s64 = p_tiledLayer;
+    TileLayerPositionIntoViewPosition__uset_tiledLayer(this, l_tiledLayer);
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,99 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.math
+# jclass AngleIncrementInfoFactory extends Object
+# jfield AngleIncrementInfoFactory angleIncrementInfo
+var AngleIncrementInfoFactory__sinit: s64 = 0s64;
+var AngleIncrementInfoFactory__sv_instance: s64 = 0s64;
+func AngleIncrementInfoFactory__sget_instance() s64 {
+    AngleIncrementInfoFactory__clinit();
+    return AngleIncrementInfoFactory__sv_instance;
+    return 0s64;
+}
+func AngleIncrementInfoFactory__sset_instance(v: s64) s64 {
+    AngleIncrementInfoFactory__clinit();
+    AngleIncrementInfoFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AngleIncrementInfoFactory__clinit() s64 {
+    if (AngleIncrementInfoFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AngleIncrementInfoFactory__sinit = 1s64;
+    Object__clinit();
+    AngleIncrementInfoFactory__sv_instance = AngleIncrementInfoFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AngleIncrementInfoFactory__initFields(this: s64) s64 {
+    AngleIncrementInfoFactory__uset_angleIncrementInfo(this, jr_newArray(jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AngleIncrementInfoFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AngleIncrementInfoFactory__initFields(this);
+    return 0s64;
+}
+func AngleIncrementInfoFactory__new_0() s64 {
+    AngleIncrementInfoFactory__clinit();
+    var this: s64 = jnew(jcid_AngleIncrementInfoFactory, jsize_AngleIncrementInfoFactory);
+    AngleIncrementInfoFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AngleIncrementInfoFactory__s_getInstance_0() s64 {
+    AngleIncrementInfoFactory__clinit();
+    return AngleIncrementInfoFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AngleIncrementInfoFactory__m_getAt_1__pI(this: s64, p_angleIncrement: s64) s64 {
+    var l_angleIncrement: s64 = p_angleIncrement;
+    var l_halfAngleIncrement: s64 = (jishr(l_angleIncrement, 1s64));
+    var l_angleIncrementInfo: s64 = 0s64;
+    var l_angleIncrementInfoCanBeNull: s64 = jr_aget(AngleIncrementInfoFactory__uget_angleIncrementInfo(this), l_halfAngleIncrement);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_angleIncrementInfoCanBeNull == 0s64))) {
+        l_angleIncrementInfo = AngleIncrementInfo__new_1(l_angleIncrement);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(AngleIncrementInfoFactory__uget_angleIncrementInfo(this), l_halfAngleIncrement, l_angleIncrementInfo);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return l_angleIncrementInfo;
+    } else {
+        l_angleIncrementInfo = l_angleIncrementInfoCanBeNull;
+    }
+    return l_angleIncrementInfo;
+    return 0s64;
+    return 0s64;
+}
+

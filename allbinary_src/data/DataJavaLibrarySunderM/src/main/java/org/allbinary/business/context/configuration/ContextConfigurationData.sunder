@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.configuration
+# jclass ContextConfigurationData extends Object
+# jfield ContextConfigurationData NAME UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+var ContextConfigurationData__sinit: s64 = 0s64;
+var ContextConfigurationData__sv_instance: s64 = 0s64;
+func ContextConfigurationData__sget_instance() s64 {
+    ContextConfigurationData__clinit();
+    return ContextConfigurationData__sv_instance;
+    return 0s64;
+}
+func ContextConfigurationData__sset_instance(v: s64) s64 {
+    ContextConfigurationData__clinit();
+    ContextConfigurationData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ContextConfigurationData__clinit() s64 {
+    if (ContextConfigurationData__sinit != 0s64) {
+        return 0s64;
+    }
+    ContextConfigurationData__sinit = 1s64;
+    Object__clinit();
+    ContextConfigurationData__sv_instance = ContextConfigurationData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationData__initFields(this: s64) s64 {
+    ContextConfigurationData__uset_NAME(this, jr_literal(&jls_c3924b90eee4, startof("CONTEXT_CONFIGURATION_NAME\0"), 26s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ContextConfigurationData__uset_UNCRYPTED_EXTENSION(this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ContextConfigurationData__uset_ENCRYPTED_EXTENSION(this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationData__s_getInstance_0() s64 {
+    ContextConfigurationData__clinit();
+    return ContextConfigurationData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ContextConfigurationData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationData__new_0() s64 {
+    ContextConfigurationData__clinit();
+    var this: s64 = jnew(jcid_ContextConfigurationData, jsize_ContextConfigurationData);
+    ContextConfigurationData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_c3924b90eee4: s64 = 0s64;
+

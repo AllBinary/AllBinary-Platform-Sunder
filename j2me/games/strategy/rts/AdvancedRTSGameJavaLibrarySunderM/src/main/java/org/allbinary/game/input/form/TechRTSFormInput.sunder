@@ -1,0 +1,166 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass TechRTSFormInput extends RTSFormInput
+# jfield TechRTSFormInput EVENT noMoneyGameNotificationEvent
+var TechRTSFormInput__sinit: s64 = 0s64;
+func TechRTSFormInput__clinit() s64 {
+    if (TechRTSFormInput__sinit != 0s64) {
+        return 0s64;
+    }
+    TechRTSFormInput__sinit = 1s64;
+    RTSFormInput__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TechRTSFormInput__initFields(this: s64) s64 {
+    TechRTSFormInput__uset_EVENT(this, AllBinaryEventObject__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TechRTSFormInput__init_1(this: s64, p_groupInterface: s64) s64 {
+    var l_groupInterface: s64 = p_groupInterface;
+    RTSFormInput__init_1(this, l_groupInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TechRTSFormInput__initFields(this);
+    var l_basicColorFactory: s64 = BasicColorFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TechRTSFormInput__uset_noMoneyGameNotificationEvent(this, GameNotificationEvent__new_5(this, jgetf_NO_MONEY(RTSGameStrings__s_getInstance_0()), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2s64), jgetf_WHITE(l_basicColorFactory), jgetf_FALSE(BooleanFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TechRTSFormInput__new_1(p_groupInterface: s64) s64 {
+    TechRTSFormInput__clinit();
+    var this: s64 = jnew(jcid_TechRTSFormInput, jsize_TechRTSFormInput);
+    TechRTSFormInput__init_1(this, p_groupInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TechRTSFormInput__m_setAllBinaryGameLayerManager_1__pO(this: s64, p_allBinaryGameLayerManager: s64) s64 {
+    var l_allBinaryGameLayerManager: s64 = p_allBinaryGameLayerManager;
+    RTSFormInput__m_setAllBinaryGameLayerManager_1__hO(this, l_allBinaryGameLayerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_geographicMapCompositeInterface: s64 = l_allBinaryGameLayerManager;
+    var l_geographicMapInterface: s64 = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setBasicColorP_1__hU(TechRTSFormInput__uget_noMoneyGameNotificationEvent(this), jm_getForegroundBasicColor_0(l_geographicMapInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TechRTSFormInput__m_processGameSpecific_5__pOOOOI(this: s64, p_associatedRtsLayer: s64, p_rtsPlayerLayerInterface: s64, p_layerManager: s64, p_item: s64, p_itemIndex: s64) s64 {
+    var l_associatedRtsLayer: s64 = p_associatedRtsLayer;
+    var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
+    var l_layerManager: s64 = p_layerManager;
+    var l_item: s64 = p_item;
+    var l_itemIndex: s64 = p_itemIndex;
+    RTSFormInput__m_process_1__hO(this, l_layerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringMaker: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_technologyRTSInterfaceImageItem: s64 = l_item;
+    var l_rtsInterface: s64 = jm_getRtsInterface_0(l_technologyRTSInterfaceImageItem);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(l_stringMaker, jr_literal(&jls_d94619bf9bc2, startof("isUpgradeable: \0"), 15s64)), jm_isUpgradeable_0(l_rtsInterface))), this, jgetf_PROCESS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isUpgradeable_0(l_rtsInterface)) {
+        var l_cost: s64 = jm_getUpgradeCost_0(l_rtsInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_capital: s64 = jm_getCapital_0(l_rtsPlayerLayerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_delete_2__hII(l_stringMaker, 0s64, jm_length_0(l_stringMaker));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(TechRTSFormInput__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_cost), jr_literal(&jls_2fa30758cdae, startof("<=\0"), 2s64)), jm_getTotalMoney_0(l_capital))), this, jgetf_PROCESS(l_commonStrings));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((l_cost <= jm_getTotalMoney_0(l_capital)))) {
+            jm_add_1__hU(l_rtsPlayerLayerInterface, BuildingSound__s_getInstance_0());
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_removeMoney_1__hI(l_capital, l_cost);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_upgrade_0(l_rtsInterface);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_update_0(l_technologyRTSInterfaceImageItem);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_fireEvent_1__hO(TechEventHandler__s_getInstance_0(), TechRTSFormInput__uget_EVENT(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        } else {
+            jm_add_1__hU(l_rtsPlayerLayerInterface, ErrorSound__s_getInstance_0());
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            if jt(jnot(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_rtsPlayerLayerInterface))) {
+                jm_fireEvent_1__hO(GameNotificationEventHandler__s_getInstance_0(), TechRTSFormInput__uget_noMoneyGameNotificationEvent(this));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_d94619bf9bc2: s64 = 0s64;
+var jls_2fa30758cdae: s64 = 0s64;
+

@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.audio
+# jclass AudioContentTypeDataFactory extends Object
+# jfield AudioContentTypeDataFactory MIME_AUDIO_TONE MIME_AUDIO_AMR MIME_AUDIO_AMR_WB MIME_AUDIO_WAV MIME_AUDIO_MIDI MIME_AUDIO_SP_MIDI
+var AudioContentTypeDataFactory__sinit: s64 = 0s64;
+var AudioContentTypeDataFactory__sv_instance: s64 = 0s64;
+func AudioContentTypeDataFactory__sget_instance() s64 {
+    AudioContentTypeDataFactory__clinit();
+    return AudioContentTypeDataFactory__sv_instance;
+    return 0s64;
+}
+func AudioContentTypeDataFactory__sset_instance(v: s64) s64 {
+    AudioContentTypeDataFactory__clinit();
+    AudioContentTypeDataFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AudioContentTypeDataFactory__clinit() s64 {
+    if (AudioContentTypeDataFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AudioContentTypeDataFactory__sinit = 1s64;
+    Object__clinit();
+    AudioContentTypeDataFactory__sv_instance = AudioContentTypeDataFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AudioContentTypeDataFactory__initFields(this: s64) s64 {
+    AudioContentTypeDataFactory__uset_MIME_AUDIO_TONE(this, AudioContentTypeData__new_1(jr_literal(&jls_abbb204f6c8d, startof("audio/x-tone-seq\0"), 16s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AudioContentTypeDataFactory__uset_MIME_AUDIO_AMR(this, AudioContentTypeData__new_1(jr_literal(&jls_1804bf36b146, startof("audio/amr\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AudioContentTypeDataFactory__uset_MIME_AUDIO_AMR_WB(this, AudioContentTypeData__new_1(jr_literal(&jls_96e396a671b4, startof("audio/amr-wb\0"), 12s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AudioContentTypeDataFactory__uset_MIME_AUDIO_WAV(this, AudioContentTypeData__new_1(jr_literal(&jls_6a838145ae1b, startof("audio/x-wav\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AudioContentTypeDataFactory__uset_MIME_AUDIO_MIDI(this, AudioContentTypeData__new_1(jr_literal(&jls_c29458808b1e, startof("audio/midi\0"), 10s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AudioContentTypeDataFactory__uset_MIME_AUDIO_SP_MIDI(this, AudioContentTypeData__new_1(jr_literal(&jls_e2fa29e62d5f, startof("audio/sp-midi\0"), 13s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AudioContentTypeDataFactory__s_getInstance_0() s64 {
+    AudioContentTypeDataFactory__clinit();
+    return AudioContentTypeDataFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AudioContentTypeDataFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AudioContentTypeDataFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AudioContentTypeDataFactory__new_0() s64 {
+    AudioContentTypeDataFactory__clinit();
+    var this: s64 = jnew(jcid_AudioContentTypeDataFactory, jsize_AudioContentTypeDataFactory);
+    AudioContentTypeDataFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_abbb204f6c8d: s64 = 0s64;
+var jls_1804bf36b146: s64 = 0s64;
+var jls_96e396a671b4: s64 = 0s64;
+var jls_6a838145ae1b: s64 = 0s64;
+var jls_c29458808b1e: s64 = 0s64;
+var jls_e2fa29e62d5f: s64 = 0s64;
+

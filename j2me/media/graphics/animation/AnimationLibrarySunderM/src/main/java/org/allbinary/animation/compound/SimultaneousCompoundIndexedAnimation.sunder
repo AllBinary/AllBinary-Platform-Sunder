@@ -1,0 +1,225 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.compound
+# jclass SimultaneousCompoundIndexedAnimation extends IndexedAnimation
+# jfield SimultaneousCompoundIndexedAnimation animationInterfaceArray
+var SimultaneousCompoundIndexedAnimation__sinit: s64 = 0s64;
+func SimultaneousCompoundIndexedAnimation__clinit() s64 {
+    if (SimultaneousCompoundIndexedAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    SimultaneousCompoundIndexedAnimation__sinit = 1s64;
+    IndexedAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__init_2(this: s64, p_animationInterfaceArray: s64, p_animationBehavior: s64) s64 {
+    var l_animationInterfaceArray: s64 = p_animationInterfaceArray;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    IndexedAnimation__init_1(this, l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SimultaneousCompoundIndexedAnimation__initFields(this);
+    SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__new_2(p_animationInterfaceArray: s64, p_animationBehavior: s64) s64 {
+    SimultaneousCompoundIndexedAnimation__clinit();
+    var this: s64 = jnew(jcid_SimultaneousCompoundIndexedAnimation, jsize_SimultaneousCompoundIndexedAnimation);
+    SimultaneousCompoundIndexedAnimation__init_2(this, p_animationInterfaceArray, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI(this: s64, p_frameIndex: s64) s64 {
+    var l_frameIndex: s64 = p_frameIndex;
+    var l_indexedAnimation: s64 = 0s64;
+    if true {
+        var l_index: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
+        var jfirst_N68138: bool = true;
+        for true {
+            jfirst_N68138 = false;
+            if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
+                break;
+            }
+            l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setFrame_1__hI(l_indexedAnimation, l_frameIndex);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_getFrame_0(this: s64) s64 {
+    var l_indexedAnimation: s64 = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_getFrame_0(l_indexedAnimation);
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_getSize_0(this: s64) s64 {
+    var l_indexedAnimation: s64 = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_getSize_0(l_indexedAnimation);
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this: s64) s64 {
+    var l_indexedAnimation: s64 = 0s64;
+    if true {
+        var l_index: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
+        var jfirst_N68625: bool = true;
+        for true {
+            jfirst_N68625 = false;
+            if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
+                break;
+            }
+            l_indexedAnimation = jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_previousFrame_0(l_indexedAnimation);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+    var l_sequence: s64 = p_sequence;
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_getSequence_0(this: s64) s64 {
+    return PrimitiveIntUtil__s_getArrayInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this: s64) s64 {
+    if true {
+        var l_index: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
+        var jfirst_N68929: bool = true;
+        for true {
+            jfirst_N68929 = false;
+            if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
+                break;
+            }
+            jm_nextFrame_0(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_size: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N69127: bool = true;
+        for true {
+            if (not jfirst_N69127) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69127 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jm_paintXY_3__hOII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_z: s64 = p_z;
+    var l_size: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N69408: bool = true;
+        for true {
+            if (not jfirst_N69408) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69408 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jm_paintThreedXYZ_4__hOIII(jr_aget(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this), l_index), l_graphics, l_x, l_y, l_z);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0(this: s64) s64 {
+    return SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this);
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(this: s64, p_animationInterfaceArray: s64) s64 {
+    var l_animationInterfaceArray: s64 = p_animationInterfaceArray;
+    SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
+    return 0s64;
+    return 0s64;
+}
+

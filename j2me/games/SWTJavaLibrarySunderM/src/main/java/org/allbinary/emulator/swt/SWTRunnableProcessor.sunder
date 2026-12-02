@@ -1,0 +1,79 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.emulator.swt
+# jclass SWTRunnableProcessor extends SWTProcessor
+var SWTRunnableProcessor__sinit: s64 = 0s64;
+var SWTRunnableProcessor__sv_instanceR: s64 = 0s64;
+func SWTRunnableProcessor__sget_instanceR() s64 {
+    SWTRunnableProcessor__clinit();
+    return SWTRunnableProcessor__sv_instanceR;
+    return 0s64;
+}
+func SWTRunnableProcessor__sset_instanceR(v: s64) s64 {
+    SWTRunnableProcessor__clinit();
+    SWTRunnableProcessor__sv_instanceR = v;
+    return v;
+    return 0s64;
+}
+func SWTRunnableProcessor__clinit() s64 {
+    if (SWTRunnableProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    SWTRunnableProcessor__sinit = 1s64;
+    SWTProcessor__clinit();
+    SWTRunnableProcessor__sv_instanceR = SWTRunnableProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func SWTRunnableProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SWTRunnableProcessor__s_getInstance_0() s64 {
+    SWTRunnableProcessor__clinit();
+    return SWTRunnableProcessor__sget_instanceR();
+    return 0s64;
+    return 0s64;
+}
+func SWTRunnableProcessor__init_0(this: s64) s64 {
+    SWTProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SWTRunnableProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SWTRunnableProcessor__new_0() s64 {
+    SWTRunnableProcessor__clinit();
+    var this: s64 = jnew(jcid_SWTRunnableProcessor, jsize_SWTRunnableProcessor);
+    SWTRunnableProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SWTRunnableProcessor__m_process_1__pO(this: s64, p_display: s64) s64 {
+    var l_display: s64 = p_display;
+    jm_run_0(SWTRunnableProcessor__uget_runnable(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

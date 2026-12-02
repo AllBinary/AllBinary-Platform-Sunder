@@ -1,0 +1,60 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.loader
+# jclass SecuredNativeLibraryHelperWrapper extends NativeLibraryHelperWrapper
+# jfield SecuredNativeLibraryHelperWrapper securedNativeLibraryInterface
+var SecuredNativeLibraryHelperWrapper__sinit: s64 = 0s64;
+func SecuredNativeLibraryHelperWrapper__clinit() s64 {
+    if (SecuredNativeLibraryHelperWrapper__sinit != 0s64) {
+        return 0s64;
+    }
+    SecuredNativeLibraryHelperWrapper__sinit = 1s64;
+    NativeLibraryHelperWrapper__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SecuredNativeLibraryHelperWrapper__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SecuredNativeLibraryHelperWrapper__init_1(this: s64, p_securedNativeLibraryInterface: s64) s64 {
+    var l_securedNativeLibraryInterface: s64 = p_securedNativeLibraryInterface;
+    NativeLibraryHelperWrapper__init_1(this, jm_getLibraryName_0(l_securedNativeLibraryInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SecuredNativeLibraryHelperWrapper__initFields(this);
+    SecuredNativeLibraryHelperWrapper__uset_securedNativeLibraryInterface(this, l_securedNativeLibraryInterface);
+    return 0s64;
+    return 0s64;
+}
+func SecuredNativeLibraryHelperWrapper__new_1(p_securedNativeLibraryInterface: s64) s64 {
+    SecuredNativeLibraryHelperWrapper__clinit();
+    var this: s64 = jnew(jcid_SecuredNativeLibraryHelperWrapper, jsize_SecuredNativeLibraryHelperWrapper);
+    SecuredNativeLibraryHelperWrapper__init_1(this, p_securedNativeLibraryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SecuredNativeLibraryHelperWrapper__m_unlock_1__pO(this: s64, p_abeClientInformation: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    return jm_unlock_1__hS(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this), jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, jm_getName_0(SecuredNativeLibraryHelperWrapper__uget_securedNativeLibraryInterface(this))));
+    return 0s64;
+    return 0s64;
+}
+

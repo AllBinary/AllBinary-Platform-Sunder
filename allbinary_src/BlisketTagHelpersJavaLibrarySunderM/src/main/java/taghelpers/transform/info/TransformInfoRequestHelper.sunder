@@ -1,0 +1,181 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers.transform.info
+# jclass TransformInfoRequestHelper extends ModifyTable
+# jfield TransformInfoRequestHelper logUtil transformInfoInterface
+var TransformInfoRequestHelper__sinit: s64 = 0s64;
+func TransformInfoRequestHelper__clinit() s64 {
+    if (TransformInfoRequestHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformInfoRequestHelper__sinit = 1s64;
+    ModifyTable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoRequestHelper__initFields(this: s64) s64 {
+    TransformInfoRequestHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoRequestHelper__init_2(this: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    ModifyTable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoRequestHelper__initFields(this);
+    TransformInfoRequestHelper__uset_transformInfoInterface(this, TransformInfoHttpStoreNoManipulation__new_2(l_propertiesHashMap, l_pageContext));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoRequestHelper__new_2(p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    TransformInfoRequestHelper__clinit();
+    var this: s64 = jnew(jcid_TransformInfoRequestHelper, jsize_TransformInfoRequestHelper);
+    TransformInfoRequestHelper__init_2(this, p_propertiesHashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoRequestHelper__m_update_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_f620eb7482d0, startof("Updated Successfully\0"), 20s64);
+        var l_hashMapData: s64 = jm_toHashMap_0(TransformInfoRequestHelper__uget_transformInfoInterface(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_update_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_hashMapData);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TransformInfoRequestHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_db10704d4766, startof("update()\0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_661b3e7acdc1, startof("Failed to update storefronts table\0"), 34s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TransformInfoRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoRequestHelper__uget_commonStrings(this)), this, jr_literal(&jls_db10704d4766, startof("update()\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoRequestHelper__m_insert_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_cab5d93d7919, startof("Added TransformInfo Successfully\0"), 32s64);
+        var l_values: s64 = jm_toVector_0(TransformInfoRequestHelper__uget_transformInfoInterface(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_insert_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), l_values);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TransformInfoRequestHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_d5132a90669c, startof("insert()\0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_d425c649085f, startof("Failed to add storefronts table\0"), 31s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TransformInfoRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoRequestHelper__uget_commonStrings(this)), this, jr_literal(&jls_d5132a90669c, startof("insert()\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoRequestHelper__m_delete_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_b6fbcb3bac73, startof("Delete Successfully\0"), 19s64);
+        jm_delete_1__hO(TransformInfoEntityBuilder__s_getInstance_0(), jm_getKey_0(TransformInfoRequestHelper__uget_transformInfoInterface(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TransformInfoRequestHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_3f7664dcae79, startof("delete()\0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_26130fabfab2, startof("Failed to delete storefronts table\0"), 34s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TransformInfoRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(TransformInfoRequestHelper__uget_commonStrings(this)), this, jr_literal(&jls_3f7664dcae79, startof("delete()\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_f620eb7482d0: s64 = 0s64;
+var jls_db10704d4766: s64 = 0s64;
+var jls_661b3e7acdc1: s64 = 0s64;
+var jls_cab5d93d7919: s64 = 0s64;
+var jls_d5132a90669c: s64 = 0s64;
+var jls_d425c649085f: s64 = 0s64;
+var jls_b6fbcb3bac73: s64 = 0s64;
+var jls_3f7664dcae79: s64 = 0s64;
+var jls_26130fabfab2: s64 = 0s64;
+

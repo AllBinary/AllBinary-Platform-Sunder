@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass Sound extends Object implements SoundInterface Runnable
+# jfield Sound resource player
+var Sound__sinit: s64 = 0s64;
+func Sound__clinit() s64 {
+    if (Sound__sinit != 0s64) {
+        return 0s64;
+    }
+    Sound__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func Sound__initFields(this: s64) s64 {
+    Sound__uset_player(this, NoPlayer__sget_NO_PLAYER());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func Sound__init_1(this: s64, p_resource: s64) s64 {
+    var l_resource: s64 = p_resource;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Sound__initFields(this);
+    Sound__uset_resource(this, l_resource);
+    return 0s64;
+    return 0s64;
+}
+func Sound__new_1(p_resource: s64) s64 {
+    Sound__clinit();
+    var this: s64 = jnew(jcid_Sound, jsize_Sound);
+    Sound__init_1(this, p_resource);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func Sound__m_getResource_0(this: s64) s64 {
+    return Sound__uget_resource(this);
+    return 0s64;
+    return 0s64;
+}
+func Sound__m_getPlayerP_0(this: s64) s64 {
+    return Sound__uget_player(this);
+    return 0s64;
+    return 0s64;
+}
+func Sound__m_setPlayerP_1__pO(this: s64, p_player: s64) s64 {
+    var l_player: s64 = p_player;
+    Sound__uset_player(this, l_player);
+    return 0s64;
+    return 0s64;
+}
+func Sound__m_init_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func Sound__m_getDuration_0(this: s64) s64 {
+    return ((-1s64));
+    return 0s64;
+    return 0s64;
+}
+func Sound__m_run_0(this: s64) s64 {
+    for true {
+        jm_start_0(Sound__uget_player(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        PreLogUtil__s_put_3__hSOS(jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,80 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles.vbo
+# jclass VertexAttributePointerVBOOpenGLProcessor extends ObjectThreedOpenGLProcessor
+var VertexAttributePointerVBOOpenGLProcessor__sinit: s64 = 0s64;
+var VertexAttributePointerVBOOpenGLProcessor__sv_instance: s64 = 0s64;
+func VertexAttributePointerVBOOpenGLProcessor__sget_instance() s64 {
+    VertexAttributePointerVBOOpenGLProcessor__clinit();
+    return VertexAttributePointerVBOOpenGLProcessor__sv_instance;
+    return 0s64;
+}
+func VertexAttributePointerVBOOpenGLProcessor__sset_instance(v: s64) s64 {
+    VertexAttributePointerVBOOpenGLProcessor__clinit();
+    VertexAttributePointerVBOOpenGLProcessor__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func VertexAttributePointerVBOOpenGLProcessor__clinit() s64 {
+    if (VertexAttributePointerVBOOpenGLProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    VertexAttributePointerVBOOpenGLProcessor__sinit = 1s64;
+    ObjectThreedOpenGLProcessor__clinit();
+    VertexAttributePointerVBOOpenGLProcessor__sv_instance = VertexAttributePointerVBOOpenGLProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func VertexAttributePointerVBOOpenGLProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func VertexAttributePointerVBOOpenGLProcessor__s_getInstance_0() s64 {
+    VertexAttributePointerVBOOpenGLProcessor__clinit();
+    return VertexAttributePointerVBOOpenGLProcessor__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func VertexAttributePointerVBOOpenGLProcessor__init_0(this: s64) s64 {
+    ObjectThreedOpenGLProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VertexAttributePointerVBOOpenGLProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func VertexAttributePointerVBOOpenGLProcessor__new_0() s64 {
+    VertexAttributePointerVBOOpenGLProcessor__clinit();
+    var this: s64 = jnew(jcid_VertexAttributePointerVBOOpenGLProcessor, jsize_VertexAttributePointerVBOOpenGLProcessor);
+    VertexAttributePointerVBOOpenGLProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func VertexAttributePointerVBOOpenGLProcessor__m_process_2__pOO(this: s64, p_gl: s64, p_anyType: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_anyType: s64 = p_anyType;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

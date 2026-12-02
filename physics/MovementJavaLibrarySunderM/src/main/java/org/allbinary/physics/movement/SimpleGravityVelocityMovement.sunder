@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.physics.movement
+# jclass SimpleGravityVelocityMovement extends BasicConstantVelocityMovement
+# jfield SimpleGravityVelocityMovement gravityUtil
+var SimpleGravityVelocityMovement__sinit: s64 = 0s64;
+func SimpleGravityVelocityMovement__clinit() s64 {
+    if (SimpleGravityVelocityMovement__sinit != 0s64) {
+        return 0s64;
+    }
+    SimpleGravityVelocityMovement__sinit = 1s64;
+    BasicConstantVelocityMovement__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SimpleGravityVelocityMovement__initFields(this: s64) s64 {
+    SimpleGravityVelocityMovement__uset_gravityUtil(this, GravityUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SimpleGravityVelocityMovement__init_1(this: s64, p_speedBasicDecimal: s64) s64 {
+    var l_speedBasicDecimal: s64 = p_speedBasicDecimal;
+    BasicConstantVelocityMovement__init_2(this, l_speedBasicDecimal, VelocityProperties__new_2(ji(jm_getUnscaled_0(l_speedBasicDecimal)), ji(jm_getUnscaled_0(l_speedBasicDecimal))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SimpleGravityVelocityMovement__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SimpleGravityVelocityMovement__new_1(p_speedBasicDecimal: s64) s64 {
+    SimpleGravityVelocityMovement__clinit();
+    var this: s64 = jnew(jcid_SimpleGravityVelocityMovement, jsize_SimpleGravityVelocityMovement);
+    SimpleGravityVelocityMovement__init_1(this, p_speedBasicDecimal);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SimpleGravityVelocityMovement__m_process_1__pO(this: s64, p_layer: s64) s64 {
+    var l_layer: s64 = p_layer;
+    jm_process_2__hUI(SimpleGravityVelocityMovement__uget_gravityUtil(this), jm_getVelocityProperties_0(this), jgetf_GAME_GRAVITY_VELOCITY(SimpleGravityVelocityMovement__uget_gravityUtil(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

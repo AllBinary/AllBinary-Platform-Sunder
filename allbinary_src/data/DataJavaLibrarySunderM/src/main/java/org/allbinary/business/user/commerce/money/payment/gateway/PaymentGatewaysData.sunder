@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway
+# jclass PaymentGatewaysData extends Object
+var PaymentGatewaysData__sinit: s64 = 0s64;
+var PaymentGatewaysData__sv_NAME: s64 = 0s64;
+func PaymentGatewaysData__sget_NAME() s64 {
+    PaymentGatewaysData__clinit();
+    return PaymentGatewaysData__sv_NAME;
+    return 0s64;
+}
+func PaymentGatewaysData__sset_NAME(v: s64) s64 {
+    PaymentGatewaysData__clinit();
+    PaymentGatewaysData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func PaymentGatewaysData__clinit() s64 {
+    if (PaymentGatewaysData__sinit != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewaysData__sinit = 1s64;
+    Object__clinit();
+    PaymentGatewaysData__sv_NAME = jr_literal(&jls_d514a63661f6, startof("PAYMENTGATEWAYS_NAME\0"), 20s64);
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewaysData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewaysData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewaysData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewaysData__new_0() s64 {
+    PaymentGatewaysData__clinit();
+    var this: s64 = jnew(jcid_PaymentGatewaysData, jsize_PaymentGatewaysData);
+    PaymentGatewaysData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_d514a63661f6: s64 = 0s64;
+

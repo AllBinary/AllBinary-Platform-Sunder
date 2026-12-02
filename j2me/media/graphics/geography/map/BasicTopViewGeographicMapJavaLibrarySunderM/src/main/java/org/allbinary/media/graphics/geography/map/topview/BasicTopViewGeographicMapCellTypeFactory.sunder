@@ -1,0 +1,227 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.topview
+# jclass BasicTopViewGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
+# jfield BasicTopViewGeographicMapCellTypeFactory BLOCK_CELL_TYPE OFF_MAP_CELL_TYPE FLOOR_CELL_TYPE DOOR_CELL_TYPE STAIRS_UP_CELL_TYPE STAIRS_DOWN_CELL_TYPE OTHER_CELL_TYPE maxTileId
+var BasicTopViewGeographicMapCellTypeFactory__sinit: s64 = 0s64;
+func BasicTopViewGeographicMapCellTypeFactory__clinit() s64 {
+    if (BasicTopViewGeographicMapCellTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapCellTypeFactory__sinit = 1s64;
+    GeographicMapCellTypeFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapCellTypeFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapCellTypeFactory__init_2(this: s64, p_tileTypeToTileIdsMap: s64, p_maxTileId: s64) s64 {
+    var l_tileTypeToTileIdsMap: s64 = p_tileTypeToTileIdsMap;
+    var l_maxTileId: s64 = p_maxTileId;
+    GeographicMapCellTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapCellTypeFactory__initFields(this);
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(BasicTopViewGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapCellTypeFactory__uset_maxTileId(this, l_maxTileId);
+    var l_basicTopViewGeographicMapStrings: s64 = BasicTopViewGeographicMapStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_geographicMapCellTypeFactory: s64 = GeographicMapCellTypeFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_geographicMapCellTypeArray: s64 = jm_getGeographicMapCellTypeArray_0(l_geographicMapCellTypeFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_type: s64 = 0s64;
+    if jt(jb((jr_aget(l_geographicMapCellTypeArray, l_type) == 0s64))) {
+        RaceTrackGeographicMapCellType__new_4(jgetf_UNKNOWN(CommonStrings__s_getInstance_0()), l_type, 999s64, 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+    }
+    var l_BLOCK_CELL_TYPE: s64 = BasicTopViewGeographicMapCellType__s_createType_3__hSII(jgetf_DEFAULT(l_basicTopViewGeographicMapStrings), 1s64, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_OFF_MAP_CELL_TYPE: s64 = l_BLOCK_CELL_TYPE;
+    var l_FLOOR_CELL_TYPE: s64 = l_BLOCK_CELL_TYPE;
+    var l_DOOR_CELL_TYPE: s64 = l_BLOCK_CELL_TYPE;
+    var l_STAIRS_UP_CELL_TYPE: s64 = l_BLOCK_CELL_TYPE;
+    var l_STAIRS_DOWN_CELL_TYPE: s64 = l_BLOCK_CELL_TYPE;
+    var l_OTHER_CELL_TYPE: s64 = l_BLOCK_CELL_TYPE;
+    var l_keyArray: s64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_tileTypeToTileIdsMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_keyArray);
+    var l_idsWithTypeList: s64 = 0s64;
+    var l_key: s64 = 0s64;
+    var l_basicPlatormGeographicMapCellType: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N69310: bool = true;
+        for true {
+            if (not jfirst_N69310) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69310 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_key = jr_aget(l_keyArray, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            l_idsWithTypeList = jm_get_1__hS(l_tileTypeToTileIdsMap, l_key);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jm_equals_1__hS(l_key, jgetf_WALL(l_basicTopViewGeographicMapStrings))) {
+                l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_WALL(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1000s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_BLOCK_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+            } elif jt(jm_equals_1__hS(l_key, jgetf_OFF_MAP(l_basicTopViewGeographicMapStrings))) {
+                l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_OFF_MAP(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1001s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_OFF_MAP_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+            } elif jt(jm_equals_1__hS(l_key, jgetf_FLOOR(l_basicTopViewGeographicMapStrings))) {
+                l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_FLOOR(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_FLOOR_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+            } elif jt(jm_equals_1__hS(l_key, jgetf_DOOR(l_basicTopViewGeographicMapStrings))) {
+                l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_DOOR(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_DOOR_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+            } elif jt(jm_equals_1__hS(l_key, jgetf_STAIRS_UP(l_basicTopViewGeographicMapStrings))) {
+                l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_STAIRS_UP(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_STAIRS_UP_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+            } elif jt(jm_equals_1__hS(l_key, jgetf_STAIRS_DOWN(l_basicTopViewGeographicMapStrings))) {
+                l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_STAIRS_DOWN(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_STAIRS_DOWN_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+            } elif jt(jm_equals_1__hS(l_key, jgetf_OTHER(l_basicTopViewGeographicMapStrings))) {
+                l_basicPlatormGeographicMapCellType = BasicTopViewGeographicMapCellType__new_3(jgetf_OTHER(l_basicTopViewGeographicMapStrings), l_idsWithTypeList, 1s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_OTHER_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE(this, l_BLOCK_CELL_TYPE);
+    BasicTopViewGeographicMapCellTypeFactory__uset_OFF_MAP_CELL_TYPE(this, l_OFF_MAP_CELL_TYPE);
+    BasicTopViewGeographicMapCellTypeFactory__uset_FLOOR_CELL_TYPE(this, l_FLOOR_CELL_TYPE);
+    BasicTopViewGeographicMapCellTypeFactory__uset_DOOR_CELL_TYPE(this, l_DOOR_CELL_TYPE);
+    BasicTopViewGeographicMapCellTypeFactory__uset_STAIRS_UP_CELL_TYPE(this, l_STAIRS_UP_CELL_TYPE);
+    BasicTopViewGeographicMapCellTypeFactory__uset_STAIRS_DOWN_CELL_TYPE(this, l_STAIRS_DOWN_CELL_TYPE);
+    BasicTopViewGeographicMapCellTypeFactory__uset_OTHER_CELL_TYPE(this, l_OTHER_CELL_TYPE);
+    l_type = ji((BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId(this) -% 1s64));
+    if jt(jb((jr_aget(l_geographicMapCellTypeArray, l_type) == 0s64))) {
+        RaceTrackGeographicMapCellType__new_4(jgetf_START(l_commonStrings), l_type, 1s64, 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+    }
+    l_type = ji((BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId(this) -% 2s64));
+    if jt(jb((jr_aget(l_geographicMapCellTypeArray, l_type) == 0s64))) {
+        RaceTrackGeographicMapCellType__new_4(jgetf_START(l_commonStrings), l_type, 1s64, 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapCellTypeFactory__new_2(p_tileTypeToTileIdsMap: s64, p_maxTileId: s64) s64 {
+    BasicTopViewGeographicMapCellTypeFactory__clinit();
+    var this: s64 = jnew(jcid_BasicTopViewGeographicMapCellTypeFactory, jsize_BasicTopViewGeographicMapCellTypeFactory);
+    BasicTopViewGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileIdsMap, p_maxTileId);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicTopViewGeographicMapCellTypeFactory__m_getStartType_0(this: s64) s64 {
+    return ji((BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId(this) -% 1s64));
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapCellTypeFactory__m_getEndType_0(this: s64) s64 {
+    return ji((BasicTopViewGeographicMapCellTypeFactory__uget_maxTileId(this) -% 2s64));
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapCellTypeFactory__m_getEmptyType_0(this: s64) s64 {
+    return jr_aget(jm_getTypes_0(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this)), 0s64);
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapCellTypeFactory__m_isPath_1__pO(this: s64, p_cellType: s64) s64 {
+    var l_cellType: s64 = p_cellType;
+    if jt(jm_isType_1__hO(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this), l_cellType)) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapCellTypeFactory__m_toString_0(this: s64) s64 {
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_a05d748ac81d, startof("key: WALL/BLOCK_CELL_TYPE: \0"), 27s64)), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_BLOCK_CELL_TYPE(this))), jr_literal(&jls_eacecad9acb7, startof("key: FLOOR_CELL_TYPE: \0"), 22s64)), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_FLOOR_CELL_TYPE(this))), jr_literal(&jls_09bedc754fa5, startof("key: OTHER_CELL_TYPE: \0"), 22s64)), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_OTHER_CELL_TYPE(this))), jr_literal(&jls_355501201003, startof("key: OFF_MAP_CELL_TYPE: \0"), 24s64)), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_OFF_MAP_CELL_TYPE(this))), jr_literal(&jls_c28b14fd9fad, startof("key: DOOR_CELL_TYPE: \0"), 21s64)), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_DOOR_CELL_TYPE(this))), jr_literal(&jls_fc6db54cfa9c, startof("key: STAIRS_DOWN_CELL_TYPE: \0"), 28s64)), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_STAIRS_DOWN_CELL_TYPE(this))), jr_literal(&jls_0ba9f207da5b, startof("key: STAIRS_UP_CELL_TYPE: \0"), 26s64)), jm_toString_0(BasicTopViewGeographicMapCellTypeFactory__uget_STAIRS_UP_CELL_TYPE(this))));
+    return 0s64;
+    return 0s64;
+}
+var jls_a05d748ac81d: s64 = 0s64;
+var jls_eacecad9acb7: s64 = 0s64;
+var jls_09bedc754fa5: s64 = 0s64;
+var jls_355501201003: s64 = 0s64;
+var jls_c28b14fd9fad: s64 = 0s64;
+var jls_fc6db54cfa9c: s64 = 0s64;
+var jls_0ba9f207da5b: s64 = 0s64;
+

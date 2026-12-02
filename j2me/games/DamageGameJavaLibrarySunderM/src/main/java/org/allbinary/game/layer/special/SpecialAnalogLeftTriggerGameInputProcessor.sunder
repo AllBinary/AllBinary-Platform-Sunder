@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.special
+# jclass SpecialAnalogLeftTriggerGameInputProcessor extends SpecialGameInputProcessor
+var SpecialAnalogLeftTriggerGameInputProcessor__sinit: s64 = 0s64;
+func SpecialAnalogLeftTriggerGameInputProcessor__clinit() s64 {
+    if (SpecialAnalogLeftTriggerGameInputProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    SpecialAnalogLeftTriggerGameInputProcessor__sinit = 1s64;
+    SpecialGameInputProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SpecialAnalogLeftTriggerGameInputProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SpecialAnalogLeftTriggerGameInputProcessor__init_1(this: s64, p_collidableDestroyableDamageableLayer: s64) s64 {
+    var l_collidableDestroyableDamageableLayer: s64 = p_collidableDestroyableDamageableLayer;
+    SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SpecialAnalogLeftTriggerGameInputProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SpecialAnalogLeftTriggerGameInputProcessor__new_1(p_collidableDestroyableDamageableLayer: s64) s64 {
+    SpecialAnalogLeftTriggerGameInputProcessor__clinit();
+    var this: s64 = jnew(jcid_SpecialAnalogLeftTriggerGameInputProcessor, jsize_SpecialAnalogLeftTriggerGameInputProcessor);
+    SpecialAnalogLeftTriggerGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SpecialAnalogLeftTriggerGameInputProcessor__m_processAnalog_3__pOOI(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64, p_yAnalogValue: s64) s64 {
+    var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    var l_yAnalogValue: s64 = p_yAnalogValue;
+    jm_leftTrigger_3__hOOI(SpecialAnalogLeftTriggerGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_allbinaryLayerManager, l_gameKeyEvent, l_yAnalogValue);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

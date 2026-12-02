@@ -1,0 +1,99 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.caption
+# jclass CaptionAnimation extends Animation
+# jfield CaptionAnimation animationInterface overlayAnimationInterface captionDx captionDy dx dy
+var CaptionAnimation__sinit: s64 = 0s64;
+func CaptionAnimation__clinit() s64 {
+    if (CaptionAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    CaptionAnimation__sinit = 1s64;
+    Animation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CaptionAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CaptionAnimation__init_6(this: s64, p_animationInterface: s64, p_overlayAnimationInterface: s64, p_captionDx: s64, p_captionDy: s64, p_dx: s64, p_dy: s64) s64 {
+    var l_animationInterface: s64 = p_animationInterface;
+    var l_overlayAnimationInterface: s64 = p_overlayAnimationInterface;
+    var l_captionDx: s64 = p_captionDx;
+    var l_captionDy: s64 = p_captionDy;
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    Animation__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CaptionAnimation__initFields(this);
+    CaptionAnimation__uset_animationInterface(this, l_animationInterface);
+    CaptionAnimation__uset_overlayAnimationInterface(this, l_overlayAnimationInterface);
+    CaptionAnimation__uset_captionDx(this, l_captionDx);
+    CaptionAnimation__uset_captionDy(this, l_captionDy);
+    CaptionAnimation__uset_dx(this, l_dx);
+    CaptionAnimation__uset_dy(this, l_dy);
+    return 0s64;
+    return 0s64;
+}
+func CaptionAnimation__new_6(p_animationInterface: s64, p_overlayAnimationInterface: s64, p_captionDx: s64, p_captionDy: s64, p_dx: s64, p_dy: s64) s64 {
+    CaptionAnimation__clinit();
+    var this: s64 = jnew(jcid_CaptionAnimation, jsize_CaptionAnimation);
+    CaptionAnimation__init_6(this, p_animationInterface, p_overlayAnimationInterface, p_captionDx, p_captionDy, p_dx, p_dy);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CaptionAnimation__m_nextFrame_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CaptionAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    jm_paintXY_3__hOII(CaptionAnimation__uget_animationInterface(this), l_graphics, ji((l_x +% CaptionAnimation__uget_captionDx(this))), ji((l_y +% CaptionAnimation__uget_captionDy(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paintXY_3__hOII(CaptionAnimation__uget_overlayAnimationInterface(this), l_graphics, ji((ji((l_x +% CaptionAnimation__uget_captionDx(this))) +% CaptionAnimation__uget_dx(this))), ji((ji((l_y +% CaptionAnimation__uget_captionDy(this))) +% CaptionAnimation__uget_dy(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CaptionAnimation__m_paintThreedXYZ_4__pOIII(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_z: s64 = p_z;
+    jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_animationInterface(this), l_graphics, ji((l_x +% CaptionAnimation__uget_captionDx(this))), ji((l_y +% CaptionAnimation__uget_captionDy(this))), l_z);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paintThreedXYZ_4__hOIII(CaptionAnimation__uget_overlayAnimationInterface(this), l_graphics, ji((ji((l_x +% CaptionAnimation__uget_captionDx(this))) +% CaptionAnimation__uget_dx(this))), ji((ji((l_y +% CaptionAnimation__uget_captionDy(this))) +% CaptionAnimation__uget_dy(this))), l_z);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

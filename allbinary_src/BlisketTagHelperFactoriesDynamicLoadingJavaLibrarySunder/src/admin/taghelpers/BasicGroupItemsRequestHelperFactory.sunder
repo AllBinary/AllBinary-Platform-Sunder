@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BasicGroupItemsRequestHelperFactory extends Object implements TagHelperFactoryInterface
+var BasicGroupItemsRequestHelperFactory__sinit: s64 = 0s64;
+var BasicGroupItemsRequestHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func BasicGroupItemsRequestHelperFactory__sget_CLASSNAME() s64 {
+    BasicGroupItemsRequestHelperFactory__clinit();
+    return BasicGroupItemsRequestHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func BasicGroupItemsRequestHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    BasicGroupItemsRequestHelperFactory__clinit();
+    BasicGroupItemsRequestHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func BasicGroupItemsRequestHelperFactory__sget_FACTORYNAME() s64 {
+    BasicGroupItemsRequestHelperFactory__clinit();
+    return BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func BasicGroupItemsRequestHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    BasicGroupItemsRequestHelperFactory__clinit();
+    BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func BasicGroupItemsRequestHelperFactory__clinit() s64 {
+    if (BasicGroupItemsRequestHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicGroupItemsRequestHelperFactory__sinit = 1s64;
+    Object__clinit();
+    BasicGroupItemsRequestHelperFactory__sv_CLASSNAME = jr_literal(&jls_0498c0a92676, startof("admin.taghelpers.BasicGroupItemsRequestHelper\0"), 45s64);
+    BasicGroupItemsRequestHelperFactory__sv_FACTORYNAME = jr_literal(&jls_d3dd7b86e3dc, startof("BasicGroupItemsRequestHelperFactory\0"), 35s64);
+    return 0s64;
+    return 0s64;
+}
+func BasicGroupItemsRequestHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicGroupItemsRequestHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicGroupItemsRequestHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicGroupItemsRequestHelperFactory__new_0() s64 {
+    BasicGroupItemsRequestHelperFactory__clinit();
+    var this: s64 = jnew(jcid_BasicGroupItemsRequestHelperFactory, jsize_BasicGroupItemsRequestHelperFactory);
+    BasicGroupItemsRequestHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicGroupItemsRequestHelperFactory__m_getInstance_2__pOO(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(BasicGroupItemsRequestHelperFactory__uget_FACTORYNAME(this), BasicGroupItemsRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_0498c0a92676: s64 = 0s64;
+var jls_d3dd7b86e3dc: s64 = 0s64;
+

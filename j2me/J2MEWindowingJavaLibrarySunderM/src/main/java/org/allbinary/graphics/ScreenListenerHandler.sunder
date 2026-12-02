@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass ScreenListenerHandler extends Object
+# jfield ScreenListenerHandler screenListenerInterface
+var ScreenListenerHandler__sinit: s64 = 0s64;
+var ScreenListenerHandler__sv_instance: s64 = 0s64;
+func ScreenListenerHandler__sget_instance() s64 {
+    ScreenListenerHandler__clinit();
+    return ScreenListenerHandler__sv_instance;
+    return 0s64;
+}
+func ScreenListenerHandler__sset_instance(v: s64) s64 {
+    ScreenListenerHandler__clinit();
+    ScreenListenerHandler__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ScreenListenerHandler__clinit() s64 {
+    if (ScreenListenerHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    ScreenListenerHandler__sinit = 1s64;
+    Object__clinit();
+    ScreenListenerHandler__sv_instance = ScreenListenerHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ScreenListenerHandler__initFields(this: s64) s64 {
+    ScreenListenerHandler__uset_screenListenerInterface(this, ScreenEmptyListener__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ScreenListenerHandler__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ScreenListenerHandler__initFields(this);
+    return 0s64;
+}
+func ScreenListenerHandler__new_0() s64 {
+    ScreenListenerHandler__clinit();
+    var this: s64 = jnew(jcid_ScreenListenerHandler, jsize_ScreenListenerHandler);
+    ScreenListenerHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ScreenListenerHandler__s_getInstance_0() s64 {
+    ScreenListenerHandler__clinit();
+    return ScreenListenerHandler__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ScreenListenerHandler__m_setListener_1__pO(this: s64, p_screenListenerInterface: s64) s64 {
+    var l_screenListenerInterface: s64 = p_screenListenerInterface;
+    ScreenListenerHandler__uset_screenListenerInterface(this, l_screenListenerInterface);
+    return 0s64;
+    return 0s64;
+}
+func ScreenListenerHandler__m_fireWithState_1__pZ(this: s64, p_isFullScreen: s64) s64 {
+    var l_isFullScreen: s64 = p_isFullScreen;
+    jm_onFullScreen_1__hZ(ScreenListenerHandler__uget_screenListenerInterface(this), l_isFullScreen);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ScreenListenerHandler__m_fire_0(this: s64) s64 {
+    jm_onFullScreenDisplay_0(ScreenListenerHandler__uget_screenListenerInterface(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

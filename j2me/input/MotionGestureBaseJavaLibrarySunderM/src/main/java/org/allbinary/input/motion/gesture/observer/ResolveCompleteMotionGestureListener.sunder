@@ -1,0 +1,117 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture.observer
+# jclass ResolveCompleteMotionGestureListener extends Object implements CompleteMotionGestureListenerInterface
+# jfield ResolveCompleteMotionGestureListener logUtil
+var ResolveCompleteMotionGestureListener__sinit: s64 = 0s64;
+func ResolveCompleteMotionGestureListener__clinit() s64 {
+    if (ResolveCompleteMotionGestureListener__sinit != 0s64) {
+        return 0s64;
+    }
+    ResolveCompleteMotionGestureListener__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ResolveCompleteMotionGestureListener__initFields(this: s64) s64 {
+    ResolveCompleteMotionGestureListener__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResolveCompleteMotionGestureListener__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResolveCompleteMotionGestureListener__initFields(this);
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(ResolveCompleteMotionGestureListener__uget_logUtil(this), jr_literal(&jls_4243df593c9e, startof("MotionGesture to CompleteMotionGesture Reciever\0"), 47s64), this, jgetf_CONSTRUCTOR(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResolveCompleteMotionGestureListener__new_0() s64 {
+    ResolveCompleteMotionGestureListener__clinit();
+    var this: s64 = jnew(jcid_ResolveCompleteMotionGestureListener, jsize_ResolveCompleteMotionGestureListener);
+    ResolveCompleteMotionGestureListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this: s64, p_list: s64) s64 {
+    var l_list: s64 = p_list;
+    var l_configuration: s64 = MotionGestureConfigurationFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commandActionsList: s64 = jm_getAssociateCommandActionsList_0(l_configuration);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_commandActionsList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = ji((l_size -% 1s64));
+        var jfirst_N69522: bool = true;
+        for true {
+            if (not jfirst_N69522) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N69522 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            var l_association: s64 = jr_aget(jgetf_objectArray(l_commandActionsList), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1s64))) {
+                var l_completeMotionGestureInputEvent: s64 = jm_getCommandAction_0(l_association);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
+                if (jexc != 0s64) {
+                    break;
+                }
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_4243df593c9e: s64 = 0s64;
+

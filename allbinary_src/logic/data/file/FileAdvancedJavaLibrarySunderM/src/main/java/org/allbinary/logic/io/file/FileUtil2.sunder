@@ -1,0 +1,110 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileUtil2 extends Object
+# jfield FileUtil2 logUtil commonStrings streamUtil
+var FileUtil2__sinit: s64 = 0s64;
+var FileUtil2__sv_instance: s64 = 0s64;
+func FileUtil2__sget_instance() s64 {
+    FileUtil2__clinit();
+    return FileUtil2__sv_instance;
+    return 0s64;
+}
+func FileUtil2__sset_instance(v: s64) s64 {
+    FileUtil2__clinit();
+    FileUtil2__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func FileUtil2__clinit() s64 {
+    if (FileUtil2__sinit != 0s64) {
+        return 0s64;
+    }
+    FileUtil2__sinit = 1s64;
+    Object__clinit();
+    FileUtil2__sv_instance = FileUtil2__new_0();
+    return 0s64;
+    return 0s64;
+}
+func FileUtil2__initFields(this: s64) s64 {
+    FileUtil2__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil2__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil2__uset_streamUtil(this, StreamUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUtil2__s_getInstance_0() s64 {
+    FileUtil2__clinit();
+    return FileUtil2__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func FileUtil2__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileUtil2__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FileUtil2__new_0() s64 {
+    FileUtil2__clinit();
+    var this: s64 = jnew(jcid_FileUtil2, jsize_FileUtil2);
+    FileUtil2__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FileUtil2__m_loadFileAsList_3__pOIA(this: s64, p_file: s64, p_max: s64, p_byteArray1: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_max: s64 = p_max;
+    var l_byteArray1: s64 = p_byteArray1;
+    var l_inputStream: s64 = 0s64;
+    for true {
+        l_inputStream = AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(FileUtil2__uget_logUtil(this), jgetf_EXCEPTION(FileUtil2__uget_commonStrings(this)), this, jgetf_ADD(FileUtil2__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_loadFileAsList_3__hOIA(SimpleFileUtil__s_getInstance_0(), l_inputStream, l_max, l_byteArray1);
+    return 0s64;
+    return 0s64;
+}
+

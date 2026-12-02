@@ -1,0 +1,104 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input
+# jclass AllBinarySensorManager extends Object
+# jfield AllBinarySensorManager ORIENTATION_SENSOR_INPUT ORIENTATION_TYPE list
+var AllBinarySensorManager__sinit: s64 = 0s64;
+var AllBinarySensorManager__sv_instance: s64 = 0s64;
+func AllBinarySensorManager__sget_instance() s64 {
+    AllBinarySensorManager__clinit();
+    return AllBinarySensorManager__sv_instance;
+    return 0s64;
+}
+func AllBinarySensorManager__sset_instance(v: s64) s64 {
+    AllBinarySensorManager__clinit();
+    AllBinarySensorManager__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AllBinarySensorManager__clinit() s64 {
+    if (AllBinarySensorManager__sinit != 0s64) {
+        return 0s64;
+    }
+    AllBinarySensorManager__sinit = 1s64;
+    Object__clinit();
+    AllBinarySensorManager__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func AllBinarySensorManager__initFields(this: s64) s64 {
+    AllBinarySensorManager__uset_ORIENTATION_SENSOR_INPUT(this, jr_literal(&jls_52c5a14faff6, startof("Orientation Sensor Input\0"), 24s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AllBinarySensorManager__uset_ORIENTATION_TYPE(this, jr_literal(&jls_2b0a03b60025, startof("Orientation Type\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AllBinarySensorManager__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AllBinarySensorManager__s_getInstance_0() s64 {
+    AllBinarySensorManager__clinit();
+    if jt(jb((AllBinarySensorManager__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return AllBinarySensorManager__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AllBinarySensorManager__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AllBinarySensorManager__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AllBinarySensorManager__new_0() s64 {
+    AllBinarySensorManager__clinit();
+    var this: s64 = jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager);
+    AllBinarySensorManager__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AllBinarySensorManager__m_init_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AllBinarySensorManager__m_getSensorNamesList_0(this: s64) s64 {
+    return AllBinarySensorManager__uget_list(this);
+    return 0s64;
+    return 0s64;
+}
+func AllBinarySensorManager__m_shutdown_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+var jls_52c5a14faff6: s64 = 0s64;
+var jls_2b0a03b60025: s64 = 0s64;
+

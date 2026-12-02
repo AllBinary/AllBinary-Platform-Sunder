@@ -1,0 +1,68 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.terrain
+# jclass TerrainEventListener extends Object implements TerrainEventListenerInterface
+# jfield TerrainEventListener list
+var TerrainEventListener__sinit: s64 = 0s64;
+func TerrainEventListener__clinit() s64 {
+    if (TerrainEventListener__sinit != 0s64) {
+        return 0s64;
+    }
+    TerrainEventListener__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TerrainEventListener__initFields(this: s64) s64 {
+    TerrainEventListener__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TerrainEventListener__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TerrainEventListener__initFields(this);
+    return 0s64;
+}
+func TerrainEventListener__new_0() s64 {
+    TerrainEventListener__clinit();
+    var this: s64 = jnew(jcid_TerrainEventListener, jsize_TerrainEventListener);
+    TerrainEventListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TerrainEventListener__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TerrainEventListener__m_onTerrainEvent_1__pO(this: s64, p_terrainEvent: s64) s64 {
+    var l_terrainEvent: s64 = p_terrainEvent;
+    jm_clear_0(TerrainEventListener__uget_list(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(TerrainEventListener__uget_list(this), l_terrainEvent);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TerrainEventListener__m_getList_0(this: s64) s64 {
+    return TerrainEventListener__uget_list(this);
+    return 0s64;
+    return 0s64;
+}
+

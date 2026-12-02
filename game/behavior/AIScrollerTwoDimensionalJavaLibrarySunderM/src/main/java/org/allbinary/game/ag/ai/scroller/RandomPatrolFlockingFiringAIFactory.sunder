@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai.scroller
+# jclass RandomPatrolFlockingFiringAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+var RandomPatrolFlockingFiringAIFactory__sinit: s64 = 0s64;
+func RandomPatrolFlockingFiringAIFactory__clinit() s64 {
+    if (RandomPatrolFlockingFiringAIFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    RandomPatrolFlockingFiringAIFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RandomPatrolFlockingFiringAIFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RandomPatrolFlockingFiringAIFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return RandomPatrolFlockingFiringAIFactory__initFields(this);
+    return 0s64;
+}
+func RandomPatrolFlockingFiringAIFactory__new_0() s64 {
+    RandomPatrolFlockingFiringAIFactory__clinit();
+    var this: s64 = jnew(jcid_RandomPatrolFlockingFiringAIFactory, jsize_RandomPatrolFlockingFiringAIFactory);
+    RandomPatrolFlockingFiringAIFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RandomPatrolFlockingFiringAIFactory__m_getInstance_3__pOOO(this: s64, p_hashtable: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    var l_hashtable: s64 = p_hashtable;
+    var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
+    var l_gameInput: s64 = p_gameInput;
+    var l_artificialIntelligenceInterface: s64 = jr_newArray(2s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_artificialIntelligenceInterface, 0s64, RandomPatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_artificialIntelligenceInterface, 1s64, TimedFireAI__new_3(1800s64, l_ownerLayerInterface, l_gameInput));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ArrayAI__new_3(l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput);
+    return 0s64;
+    return 0s64;
+}
+

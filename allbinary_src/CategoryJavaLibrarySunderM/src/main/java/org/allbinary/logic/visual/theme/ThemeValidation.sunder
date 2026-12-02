@@ -1,0 +1,479 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.theme
+# jclass ThemeValidation extends Object implements ThemeInterface ValidationInterface DomNodeInterface CompositeTransformInfoInterface
+# jfield ThemeValidation logUtil commonStrings transformInfoInterface styleValidationInterface themeName themePreviewImageName webAppAbPath categoryAbPath fileAbPath
+var ThemeValidation__sinit: s64 = 0s64;
+func ThemeValidation__clinit() s64 {
+    if (ThemeValidation__sinit != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__initFields(this: s64) s64 {
+    ThemeValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__init_3(this: s64, p_transformInfoInterface: s64, p_cssStyleValidation: s64, p_categoryThemePath: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_cssStyleValidation: s64 = p_cssStyleValidation;
+    var l_categoryThemePath: s64 = p_categoryThemePath;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__initFields(this);
+    ThemeValidation__uset_transformInfoInterface(this, l_transformInfoInterface);
+    var l_pathData: s64 = AbPathData__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_pathUtil: s64 = PathUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_categoryAbPath(this, jm_removeNameFromPath_1__hS(l_pathUtil, l_categoryThemePath));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_themeName(this, jm_getNameFromPath_1__hS(l_pathData, l_categoryThemePath));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_styleValidationInterface(this, l_cssStyleValidation);
+    jm_init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__new_3(p_transformInfoInterface: s64, p_cssStyleValidation: s64, p_categoryThemePath: s64) s64 {
+    ThemeValidation__clinit();
+    var this: s64 = jnew(jcid_ThemeValidation, jsize_ThemeValidation);
+    ThemeValidation__init_3(this, p_transformInfoInterface, p_cssStyleValidation, p_categoryThemePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ThemeValidation__init_2(this: s64, p_transformInfoInterface: s64, p_hashMap: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_hashMap: s64 = p_hashMap;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__initFields(this);
+    ThemeValidation__uset_transformInfoInterface(this, l_transformInfoInterface);
+    var l_categoryThemeAbPath: s64 = AbPath__new_2(jm_get_1__hS(l_hashMap, jgetf_PATH(ThemeData__s_getInstance_0())), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_pathData: s64 = AbPathData__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_pathUtil: s64 = PathUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_categoryAbPath(this, jm_removeNameFromPath_1__hS(l_pathUtil, jm_toString_0(l_categoryThemeAbPath)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_themeName(this, jm_getNameFromPath_1__hS(l_pathData, jm_toString_0(l_categoryThemeAbPath)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_6aea3a8fa178, startof("CategoryThemePath: \0"), 19s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_categoryThemeAbPath));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8c4bea568139, startof(" & CategoryPath: \0"), 17s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(ThemeValidation__uget_categoryAbPath(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e0989c298bd1, startof(" & ThemeName: \0"), 14s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, ThemeValidation__uget_themeName(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jr_literal(&jls_c100031f7f2f, startof("Http Request Constructor\0"), 24s64), this, jm_toString_0(l_stringBuffer));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__new_2(p_transformInfoInterface: s64, p_hashMap: s64) s64 {
+    ThemeValidation__clinit();
+    var this: s64 = jnew(jcid_ThemeValidation, jsize_ThemeValidation);
+    ThemeValidation__init_2(this, p_transformInfoInterface, p_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ThemeValidation__init_b_2(this: s64, p_storeThemeCategoryInterface: s64, p_node: s64) s64 {
+    var l_storeThemeCategoryInterface: s64 = p_storeThemeCategoryInterface;
+    var l_node: s64 = p_node;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__initFields(this);
+    ThemeValidation__uset_transformInfoInterface(this, jm_getTransformInfoInterface_0(l_storeThemeCategoryInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_categoryAbPath(this, jm_getPath_0(l_storeThemeCategoryInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_themeNameNode: s64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(ThemeData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_valueNode: s64 = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_themeNameNode));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_themeName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_previewImageNameNode: s64 = DomSearchHelper__s_getNode_2__hSU(jgetf_PREVIEW_IMAGE_NAME(ThemeData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_previewImageNameValueNode: s64 = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_previewImageNameNode));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_themePreviewImageName(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_previewImageNameValueNode));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_webAppAbPath(this, jm_getWebAppPath_0(l_storeThemeCategoryInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_1__hO(this, l_storeThemeCategoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__new_b_2(p_storeThemeCategoryInterface: s64, p_node: s64) s64 {
+    ThemeValidation__clinit();
+    var this: s64 = jnew(jcid_ThemeValidation, jsize_ThemeValidation);
+    ThemeValidation__init_b_2(this, p_storeThemeCategoryInterface, p_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ThemeValidation__m_init_0(this: s64) s64 {
+    var l_categoryFactoryInterface: s64 = StoreThemeCategoryFactory__new_1(jm_getTransformInfoInterface_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_categoryLoaderInterface: s64 = CategoryLoaderFactory__s_getInstance_1__hO(l_categoryFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_rootStoreThemeCategoryInterface: s64 = jm_getRootInstance_0(l_categoryFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_1__hO(this, l_rootStoreThemeCategoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_init_1__pO(this: s64, p_storeThemeCategoryInterface: s64) s64 {
+    var l_storeThemeCategoryInterface: s64 = p_storeThemeCategoryInterface;
+    ThemeValidation__uset_fileAbPath(this, AbPath__new_2(jr_concat(jm_toString_0(jm_getRootFilePath_0(l_storeThemeCategoryInterface)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThemeValidation__uset_webAppAbPath(this, jm_getWebAppPath_0(l_storeThemeCategoryInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_getTransformInfoInterface_0(this: s64) s64 {
+    return ThemeValidation__uget_transformInfoInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_getName_0(this: s64) s64 {
+    return ThemeValidation__uget_themeName(this);
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_getPreviewImageName_0(this: s64) s64 {
+    return ThemeValidation__uget_themePreviewImageName(this);
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_getPreviewImagePath_0(this: s64) s64 {
+    return jr_concat(jm_toString_0(ThemeValidation__uget_webAppAbPath(this)), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)));
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_getPath_0(this: s64) s64 {
+    return jm_toString_0(ThemeValidation__uget_categoryAbPath(this));
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_getCssStyleValidation_0(this: s64) s64 {
+    if jt(jb((ThemeValidation__uget_styleValidationInterface(this) == 0s64))) {
+        var l_cssStyleFileAbPath: s64 = AbPath__new_2(jm_toString_0(ThemeValidation__uget_fileAbPath(this)), jr_concat(jr_concat(ThemeValidation__uget_themeName(this), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0())));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_cryptFileReader: s64 = CryptFileReader__new_2(jgetf_UNCRYPTED_EXTENSION(CategoryData__s_getInstance_0()), jgetf_ENCRYPTED_EXTENSION(CategoryData__s_getInstance_0()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_document: s64 = DomDocumentHelper__s_create_1__hU(jm_get_1__hO(l_cryptFileReader, l_cssStyleFileAbPath));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        ThemeValidation__uset_styleValidationInterface(this, CssStyleValidation__new_1(l_document));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return ThemeValidation__uget_styleValidationInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_isValid_0(this: s64) s64 {
+    for true {
+        var l_isValid: s64 = 1s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jgetf_START(ThemeValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), jm_toString_0(ThemeValidation__uget_categoryAbPath(this)), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()))) {
+            l_isValid = 0s64;
+        }
+        if jt(jnot(jm_isValidRequired_3__hSII(StringValidationUtil__s_getInstance_0(), ThemeValidation__uget_themeName(this), AbSqlData__sget_MINSTRING(), AbSqlData__sget_MAXSTRING()))) {
+            l_isValid = 0s64;
+        }
+        if jt(jnot(jm_booleanValue_0(jm_isValid_0(jm_getCssStyleValidation_0(this))))) {
+            l_isValid = 0s64;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(ThemeValidation__uget_logUtil(this), jr_concat(jr_literal(&jls_3b748489a575, startof("End: \0"), 5s64), jr_strOf(l_isValid)), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_isValid;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(ThemeValidation__uget_logUtil(this), jr_literal(&jls_4d5c25e430f6, startof("Failed to validate form\0"), 23s64), this, jgetf_IS_VALID(ThemeValidation__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_validationInfo_0(this: s64) s64 {
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_bd3d691fc9b7, startof("Theme Validation Error\0"), 22s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(ThemeValidation__uget_logUtil(this), jr_literal(&jls_48e7b31bb9b7, startof("Failed to generate validation error info\0"), 40s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_10fedac55009, startof("Error Validating Form\0"), 21s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_getKey_0(this: s64) s64 {
+    return jm_getName_0(this);
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_toVector_0(this: s64) s64 {
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_vector, jm_getName_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(l_vector, jm_getPath_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(l_vector, jm_getPreviewImageName_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(l_vector, jm_getPreviewImagePath_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_vector;
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_toHashMap_0(this: s64) s64 {
+    var l_themeData: s64 = ThemeData__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_NAME(l_themeData), jm_getName_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSO(l_hashMap, jgetf_PATH(l_themeData), jm_getPath_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSO(l_hashMap, jgetf_PREVIEW_IMAGE_NAME(l_themeData), jm_getPreviewImageName_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSO(l_hashMap, jgetf_PREVIEW_IMAGE_PATH(l_themeData), jm_getPreviewImagePath_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func ThemeValidation__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(ThemeData__s_getInstance_0()), jm_toHashMap_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_domNodeInterface: s64 = jm_getCssStyleValidation_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(l_domNodeInterface, l_document));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+var jls_6aea3a8fa178: s64 = 0s64;
+var jls_8c4bea568139: s64 = 0s64;
+var jls_e0989c298bd1: s64 = 0s64;
+var jls_c100031f7f2f: s64 = 0s64;
+var jls_3b748489a575: s64 = 0s64;
+var jls_4d5c25e430f6: s64 = 0s64;
+var jls_bd3d691fc9b7: s64 = 0s64;
+var jls_48e7b31bb9b7: s64 = 0s64;
+var jls_ac2c9841e1b7: s64 = 0s64;
+var jls_10fedac55009: s64 = 0s64;
+

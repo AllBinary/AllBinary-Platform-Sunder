@@ -1,0 +1,69 @@
+# Generated Code Do Not Modify
+# jpackage org.apache.xmlrpc
+# jclass XmlRpcClient extends Object implements XmlRpcHandler
+# jfield XmlRpcClient url
+var XmlRpcClient__sinit: s64 = 0s64;
+func XmlRpcClient__clinit() s64 {
+    if (XmlRpcClient__sinit != 0s64) {
+        return 0s64;
+    }
+    XmlRpcClient__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcClient__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcClient__init_1(this: s64, p_url: s64) s64 {
+    var l_url: s64 = p_url;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcClient__initFields(this);
+    XmlRpcClient__uset_url(this, URL__new_1(l_url));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcClient__new_1(p_url: s64) s64 {
+    XmlRpcClient__clinit();
+    var this: s64 = jnew(jcid_XmlRpcClient, jsize_XmlRpcClient);
+    XmlRpcClient__init_1(this, p_url);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func XmlRpcClient__m_getURL_0(this: s64) s64 {
+    return XmlRpcClient__uget_url(this);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcClient__m_setBasicAuthentication_2__pSS(this: s64, p_user: s64, p_password: s64) s64 {
+    var l_user: s64 = p_user;
+    var l_password: s64 = p_password;
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcClient__m_execute_2__pSO(this: s64, p_method: s64, p_params: s64) s64 {
+    var l_method: s64 = p_method;
+    var l_params: s64 = p_params;
+    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcClient__m_executeWithCrypt_3__pSOO(this: s64, p_method: s64, p_params: s64, p_cryptInterface: s64) s64 {
+    var l_method: s64 = p_method;
+    var l_params: s64 = p_params;
+    var l_cryptInterface: s64 = p_cryptInterface;
+    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+

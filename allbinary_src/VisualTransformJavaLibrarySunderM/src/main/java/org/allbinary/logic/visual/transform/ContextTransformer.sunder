@@ -1,0 +1,57 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform
+# jclass ContextTransformer extends BasicTransformer
+var ContextTransformer__sinit: s64 = 0s64;
+func ContextTransformer__clinit() s64 {
+    if (ContextTransformer__sinit != 0s64) {
+        return 0s64;
+    }
+    ContextTransformer__sinit = 1s64;
+    BasicTransformer__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ContextTransformer__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ContextTransformer__init_2(this: s64, p_abeClientInformation: s64, p_transformInfoInterface: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ContextTransformer__initFields(this);
+    jm_setURIResolver_1__hO(this, ContextUriResolver__new_1(jm_getURIResolver_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ContextTransformer__new_2(p_abeClientInformation: s64, p_transformInfoInterface: s64) s64 {
+    ContextTransformer__clinit();
+    var this: s64 = jnew(jcid_ContextTransformer, jsize_ContextTransformer);
+    ContextTransformer__init_2(this, p_abeClientInformation, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

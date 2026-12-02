@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.hud.basic
+# jclass LapWidget extends BasicHud
+# jfield LapWidget LAP_STR OF_STR string
+var LapWidget__sinit: s64 = 0s64;
+func LapWidget__clinit() s64 {
+    if (LapWidget__sinit != 0s64) {
+        return 0s64;
+    }
+    LapWidget__sinit = 1s64;
+    BasicHud__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LapWidget__initFields(this: s64) s64 {
+    LapWidget__uset_LAP_STR(this, jr_literal(&jls_3ee20e7367aa, startof("Lap \0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LapWidget__uset_OF_STR(this, jr_literal(&jls_e8e861542fc6, startof(" of \0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LapWidget__uset_string(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LapWidget__init_3(this: s64, p_location: s64, p_direction: s64, p_basicColor: s64) s64 {
+    var l_location: s64 = p_location;
+    var l_direction: s64 = p_direction;
+    var l_basicColor: s64 = p_basicColor;
+    BasicHud__init_4(this, l_location, l_direction, 2s64, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LapWidget__initFields(this);
+    LapWidget__uset_updateMaxHeight(this, 15s64);
+    LapWidget__uset_updateMaxWidth(this, 40s64);
+    return 0s64;
+    return 0s64;
+}
+func LapWidget__new_3(p_location: s64, p_direction: s64, p_basicColor: s64) s64 {
+    LapWidget__clinit();
+    var this: s64 = jnew(jcid_LapWidget, jsize_LapWidget);
+    LapWidget__init_3(this, p_location, p_direction, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LapWidget__m_update_1__pO(this: s64, p_lapInfo: s64) s64 {
+    var l_lapInfo: s64 = p_lapInfo;
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, LapWidget__uget_LAP_STR(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getCurrentLap_0(l_lapInfo));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, LapWidget__uget_OF_STR(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getTotalLaps_0(l_lapInfo));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LapWidget__uset_string(this, jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LapWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_3ee20e7367aa: s64 = 0s64;
+var jls_e8e861542fc6: s64 = 0s64;
+

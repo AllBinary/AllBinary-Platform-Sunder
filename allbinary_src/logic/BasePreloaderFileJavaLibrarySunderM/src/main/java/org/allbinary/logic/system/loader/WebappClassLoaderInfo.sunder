@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.loader
+# jclass WebappClassLoaderInfo extends Object
+var WebappClassLoaderInfo__sinit: s64 = 0s64;
+var WebappClassLoaderInfo__sv_classLoader: s64 = 0s64;
+func WebappClassLoaderInfo__sget_classLoader() s64 {
+    WebappClassLoaderInfo__clinit();
+    return WebappClassLoaderInfo__sv_classLoader;
+    return 0s64;
+}
+func WebappClassLoaderInfo__sset_classLoader(v: s64) s64 {
+    WebappClassLoaderInfo__clinit();
+    WebappClassLoaderInfo__sv_classLoader = v;
+    return v;
+    return 0s64;
+}
+func WebappClassLoaderInfo__clinit() s64 {
+    if (WebappClassLoaderInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    WebappClassLoaderInfo__sinit = 1s64;
+    Object__clinit();
+    WebappClassLoaderInfo__sv_classLoader = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func WebappClassLoaderInfo__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func WebappClassLoaderInfo__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WebappClassLoaderInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func WebappClassLoaderInfo__new_0() s64 {
+    WebappClassLoaderInfo__clinit();
+    var this: s64 = jnew(jcid_WebappClassLoaderInfo, jsize_WebappClassLoaderInfo);
+    WebappClassLoaderInfo__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WebappClassLoaderInfo__s_setLoader_1__pO(p_classLoader: s64) s64 {
+    WebappClassLoaderInfo__clinit();
+    var l_classLoader: s64 = p_classLoader;
+    WebappClassLoaderInfo__sset_classLoader(l_classLoader);
+    return 0s64;
+    return 0s64;
+}
+func WebappClassLoaderInfo__s_getLoader_0() s64 {
+    WebappClassLoaderInfo__clinit();
+    return WebappClassLoaderInfo__sget_classLoader();
+    return 0s64;
+    return 0s64;
+}
+

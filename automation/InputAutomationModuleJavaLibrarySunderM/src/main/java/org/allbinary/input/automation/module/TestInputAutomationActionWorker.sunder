@@ -1,0 +1,125 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module
+# jclass TestInputAutomationActionWorker extends AbstractInputAutomationWorker
+# jfield TestInputAutomationActionWorker logUtil sleep
+var TestInputAutomationActionWorker__sinit: s64 = 0s64;
+func TestInputAutomationActionWorker__clinit() s64 {
+    if (TestInputAutomationActionWorker__sinit != 0s64) {
+        return 0s64;
+    }
+    TestInputAutomationActionWorker__sinit = 1s64;
+    AbstractInputAutomationWorker__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TestInputAutomationActionWorker__initFields(this: s64) s64 {
+    TestInputAutomationActionWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TestInputAutomationActionWorker__init_4(this: s64, p_sleep: s64, p_inputAutomationActionInterface: s64, p_imageComparatorConstraintsInterface: s64, p_motionRectangleConstraintsInterface: s64) s64 {
+    var l_sleep: s64 = p_sleep;
+    var l_inputAutomationActionInterface: s64 = p_inputAutomationActionInterface;
+    var l_imageComparatorConstraintsInterface: s64 = p_imageComparatorConstraintsInterface;
+    var l_motionRectangleConstraintsInterface: s64 = p_motionRectangleConstraintsInterface;
+    AbstractInputAutomationWorker__init_1(this, l_inputAutomationActionInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TestInputAutomationActionWorker__initFields(this);
+    jm_putF_3__hSOS(TestInputAutomationActionWorker__uget_logUtil(this), jr_literal(&jls_b2e2935a95c0, startof("BasicTestAttackWorder\0"), 21s64), this, jgetf_CONSTRUCTOR(TestInputAutomationActionWorker__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TestInputAutomationActionWorker__uset_sleep(this, l_sleep);
+    return 0s64;
+    return 0s64;
+}
+func TestInputAutomationActionWorker__new_4(p_sleep: s64, p_inputAutomationActionInterface: s64, p_imageComparatorConstraintsInterface: s64, p_motionRectangleConstraintsInterface: s64) s64 {
+    TestInputAutomationActionWorker__clinit();
+    var this: s64 = jnew(jcid_TestInputAutomationActionWorker, jsize_TestInputAutomationActionWorker);
+    TestInputAutomationActionWorker__init_4(this, p_sleep, p_inputAutomationActionInterface, p_imageComparatorConstraintsInterface, p_motionRectangleConstraintsInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TestInputAutomationActionWorker__m_processBetweenWorkers_0(this: s64) s64 {
+    Thread__s_sleep_1__hI(2000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TestInputAutomationActionWorker__m_process_0(this: s64) s64 {
+    jm_putF_3__hSOS(TestInputAutomationActionWorker__uget_logUtil(this), jgetf_START(TestInputAutomationActionWorker__uget_commonStrings(this)), this, jgetf_PROCESS(TestInputAutomationActionWorker__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_hashtable: s64 = jm_get_0(InputRobotFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_set: s64 = jm_keySet_0(l_hashtable);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_inputTypeNameArray: s64 = jm_toArray_0(l_set);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_inputTypeNameArray);
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N71549: bool = true;
+        for true {
+            if (not jfirst_N71549) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N71549 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_inputTypeNameString: s64 = jr_aget(l_inputTypeNameArray, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_robot: s64 = jm_get_1__hS(l_hashtable, l_inputTypeNameString);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((TestInputAutomationActionWorker__uget_sleep(this) > 0s64))) {
+                Thread__s_sleep_1__hI(TestInputAutomationActionWorker__uget_sleep(this));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_b2e2935a95c0: s64 = 0s64;
+

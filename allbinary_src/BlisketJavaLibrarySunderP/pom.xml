@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPSunder</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPSunder</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibrarySunderP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibrarySunderM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibrarySunderM</module>        
+
+        <module>../data/DataTableInterfacesSunderM</module>
+        
+        <module>../QueueJavaLibrarySunderM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibrarySunderM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibrarySunderM</module>
+
+        <module>../JavaUtilLibrarySunderM</module>
+        <module>../NullInitInfoJavaLibrarySunderM</module>        
+        <module>../InitInfoJavaLibrarySunderM</module>
+        <module>../PreLoaderHttpJavaLibrarySunderM</module>
+        
+        <module>../TagsBaseJavaLibrarySunderM</module>
+        <module>../CustomLoaderJavaLibrarySunderM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibrarySunderM</module>
+        <module>../logic/data/file/FileJavaLibrarySunderM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibrarySunderM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibrarySunderM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibrarySunderM</module>
+
+        <module>../VisualStyleJavaLibrarySunderM</module>
+
+        <module>../ConfigurationJavaLibrarySunderM</module>
+
+        <module>../VisualTransformBaseJavaLibrarySunderM</module>
+
+        <module>../CategoryBaseJavaLibrarySunderM</module>
+        <module>../CategoryJavaLibrarySunderM</module>
+
+        <module>../UserJavaLibrarySunderM</module>
+
+        <module>../PaymentGatewayBaseJavaLibrarySunderM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibrarySunderM</module>
+        <module>../PaymentGatewayJavaLibrarySunderM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibrarySunderM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibrarySunderM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibrarySunderM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibrarySunderM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibrarySunderM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibrarySunderM</module>
+        <module>../data/EntityOrderHistoryJavaLibrarySunderM</module>
+        <module>../data/EntityPaymentGatewayJavaLibrarySunderM</module>
+        <module>../data/EntityVisualTransformJavaLibrarySunderM</module>
+        <module>../data/EntityUserJavaLibrarySunderM</module>
+        <module>../data/EntityWorkflowJavaLibrarySunderM</module>
+
+        <module>../SMTPConfigurationJavaLibrarySunderM</module>
+        <module>../SMTPBaseJavaLibrarySunderM</module>
+
+        <module>../VisualTransformJavaLibrarySunderM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibrarySunderM</module>
+        <module>../GatewayJavaLibrarySunderM</module>
+        
+        <module>../WorkflowBaseJavaLibrarySunderM</module>
+        <module>../WorkflowJavaLibrarySunderM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibrarySunderM</module>
+        <module>../BlisketPreVOJavaLibrarySunderM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibrarySunderM</module>
+
+        <module>../UserCommerceJavaLibrarySunderM</module>
+
+        <module>../CustomizerValidatorsJavaLibrarySunderM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibrarySunderM</module>
+        <module>../BlisketBaseJavaLibrarySunderM</module>
+
+        <module>../logging/LoggingGAEAllSunderM</module>
+        <module>../BlisketJavaLibrarySunderM</module>
+        
+    </modules>
+
+</project>
+

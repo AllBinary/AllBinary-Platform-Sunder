@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.pickup.health
+# jclass HealthResources extends Object
+# jfield HealthResources RESOURCE
+var HealthResources__sinit: s64 = 0s64;
+var HealthResources__sv_SINGLETON: s64 = 0s64;
+func HealthResources__sget_SINGLETON() s64 {
+    HealthResources__clinit();
+    return HealthResources__sv_SINGLETON;
+    return 0s64;
+}
+func HealthResources__sset_SINGLETON(v: s64) s64 {
+    HealthResources__clinit();
+    HealthResources__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func HealthResources__clinit() s64 {
+    if (HealthResources__sinit != 0s64) {
+        return 0s64;
+    }
+    HealthResources__sinit = 1s64;
+    Object__clinit();
+    HealthResources__sv_SINGLETON = HealthResources__new_0();
+    return 0s64;
+    return 0s64;
+}
+func HealthResources__initFields(this: s64) s64 {
+    HealthResources__uset_RESOURCE(this, jr_literal(&jls_4915926def09, startof("health_drop_20_by_20.png\0"), 24s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HealthResources__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HealthResources__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HealthResources__new_0() s64 {
+    HealthResources__clinit();
+    var this: s64 = jnew(jcid_HealthResources, jsize_HealthResources);
+    HealthResources__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HealthResources__s_getInstance_0() s64 {
+    HealthResources__clinit();
+    return HealthResources__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+var jls_4915926def09: s64 = 0s64;
+

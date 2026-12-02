@@ -1,0 +1,52 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment
+# jclass PaymentException extends Exception
+var PaymentException__sinit: s64 = 0s64;
+func PaymentException__clinit() s64 {
+    if (PaymentException__sinit != 0s64) {
+        return 0s64;
+    }
+    PaymentException__sinit = 1s64;
+    Exception__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PaymentException__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PaymentException__init_1(this: s64, p_error: s64) s64 {
+    var l_error: s64 = p_error;
+    Exception__init_1(this, l_error);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentException__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PaymentException__new_1(p_error: s64) s64 {
+    PaymentException__clinit();
+    var this: s64 = jnew(jcid_PaymentException, jsize_PaymentException);
+    PaymentException__init_1(this, p_error);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

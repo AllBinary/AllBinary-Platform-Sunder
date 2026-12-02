@@ -1,0 +1,286 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.xmlrpc
+# jclass XmlRpcAbeClient extends Object
+# jfield XmlRpcAbeClient logUtil commonStrings remoteMethod clientInfo client server start maxServers isDone START_SERVER TRYING SEP CLIENT_INFO RESULT INVALID EXCEPTION_IN_CLIENT SERVER_REPORTED_ERROR UNKNOWN_ERROR TRYING_OTHER_SERVERS HOST_NOT_RESOLVED_MSG HOST_NOT_RESOLVED myRandomFactory
+var XmlRpcAbeClient__sinit: s64 = 0s64;
+var XmlRpcAbeClient__sv_isOnline: s64 = 0s64;
+func XmlRpcAbeClient__sget_isOnline() s64 {
+    XmlRpcAbeClient__clinit();
+    return XmlRpcAbeClient__sv_isOnline;
+    return 0s64;
+}
+func XmlRpcAbeClient__sset_isOnline(v: s64) s64 {
+    XmlRpcAbeClient__clinit();
+    XmlRpcAbeClient__sv_isOnline = v;
+    return v;
+    return 0s64;
+}
+func XmlRpcAbeClient__clinit() s64 {
+    if (XmlRpcAbeClient__sinit != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__sinit = 1s64;
+    Object__clinit();
+    XmlRpcAbeClient__sv_isOnline = 1s64;
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__initFields(this: s64) s64 {
+    XmlRpcAbeClient__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_client(this, NullXmlRpcHandler__sget_NULL_XML_RPC_HANDLER());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_START_SERVER(this, jr_literal(&jls_d6a8dc41ac71, startof("Start With Server #\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_TRYING(this, jr_literal(&jls_419a99ecfcff, startof("Trying Server #\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_SEP(this, jgetf_COLON_SEP(CommonLabels__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_CLIENT_INFO(this, jr_literal(&jls_530efadf8ad8, startof("Client Info: \x0a\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_RESULT(this, jr_concat(jgetf_RESULT_(CommonLabels__s_getInstance_0()), jgetf_NEW_LINE(CommonSeps__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_INVALID(this, jr_literal(&jls_cd1ae4cbd54f, startof("License data is Invalid Trying Other Servers\0"), 44s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_EXCEPTION_IN_CLIENT(this, jr_literal(&jls_88661cda1ec6, startof("Exception in client\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_SERVER_REPORTED_ERROR(this, jr_literal(&jls_9154065f0834, startof("Server reported error\0"), 21s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_UNKNOWN_ERROR(this, jr_literal(&jls_446c787a1689, startof("Unknown License Retrieval Failure\0"), 33s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_TRYING_OTHER_SERVERS(this, jr_literal(&jls_37a027afafd6, startof("IOException Trying Other Servers\0"), 32s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_HOST_NOT_RESOLVED_MSG(this, jr_literal(&jls_4386983bc2af, startof("Not Trying Again Since Host Unresolved\0"), 38s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_HOST_NOT_RESOLVED(this, jr_literal(&jls_cef53f4e78f2, startof("Host is unresolved\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__uset_myRandomFactory(this, MyRandomFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__init_2(this: s64, p_clientInfo: s64, p_remoteMethod: s64) s64 {
+    var l_clientInfo: s64 = p_clientInfo;
+    var l_remoteMethod: s64 = p_remoteMethod;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcAbeClient__initFields(this);
+    XmlRpcAbeClient__uset_remoteMethod(this, l_remoteMethod);
+    XmlRpcAbeClient__uset_clientInfo(this, l_clientInfo);
+    if jt(jb((jm_getNumberOfLicenseServers_0(l_clientInfo) > 1s64))) {
+        XmlRpcAbeClient__uset_maxServers(this, ji((jm_getNumberOfLicenseServers_0(l_clientInfo) -% 2s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        XmlRpcAbeClient__uset_start(this, ji((jm_getAbsoluteNextInt_1__hI(XmlRpcAbeClient__uget_myRandomFactory(this), XmlRpcAbeClient__uget_maxServers(this)) +% 1s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt(jb((jm_getNumberOfLicenseServers_0(l_clientInfo) == 1s64))) {
+        XmlRpcAbeClient__uset_maxServers(this, 0s64);
+        XmlRpcAbeClient__uset_start(this, 0s64);
+    }
+    XmlRpcAbeClient__uset_isDone(this, 0s64);
+    XmlRpcAbeClient__uset_server(this, XmlRpcAbeClient__uget_start(this));
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, XmlRpcAbeClient__uget_START_SERVER(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getServer_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, XmlRpcAbeClient__uget_SEP(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getLicenseServer_1__hI(l_clientInfo, jm_getServer_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(XmlRpcAbeClient__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_CONSTRUCTOR(XmlRpcAbeClient__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__new_2(p_clientInfo: s64, p_remoteMethod: s64) s64 {
+    XmlRpcAbeClient__clinit();
+    var this: s64 = jnew(jcid_XmlRpcAbeClient, jsize_XmlRpcAbeClient);
+    XmlRpcAbeClient__init_2(this, p_clientInfo, p_remoteMethod);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_get_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(XmlRpcAbeClient__uget_commonStrings(this)), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_tryAnother_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    if jt(jb((XmlRpcAbeClient__u_getServer_0(this) < XmlRpcAbeClient__u_getMaxServers_0(this)))) {
+        jm_setServer_1__hI(this, ji((XmlRpcAbeClient__u_getServer_0(this) +% 1s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jm_setServer_1__hI(this, 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((jt(jb((XmlRpcAbeClient__u_getServer_0(this) != XmlRpcAbeClient__u_getStart_0(this)))) and jt(jnot(XmlRpcAbeClient__u_isIsDone_0(this)))))) {
+        return jm_get_1__hO(this, l_anyType);
+    } else {
+        jm_setIsDone_1__hZ(this, 1s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jthrow(Exception__new_1(jr_literal(&jls_da310bb86919, startof("Tried All Servers But Still Failed\0"), 34s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_getClientInfo_0(this: s64) s64 {
+    return XmlRpcAbeClient__uget_clientInfo(this);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_getClient_0(this: s64) s64 {
+    return XmlRpcAbeClient__uget_client(this);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_setClient_1__pO(this: s64, p_client: s64) s64 {
+    var l_client: s64 = p_client;
+    XmlRpcAbeClient__uset_client(this, l_client);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_getServer_0(this: s64) s64 {
+    return XmlRpcAbeClient__uget_server(this);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_setServer_1__pI(this: s64, p_server: s64) s64 {
+    var l_server: s64 = p_server;
+    XmlRpcAbeClient__uset_server(this, l_server);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_getStart_0(this: s64) s64 {
+    return XmlRpcAbeClient__uget_start(this);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_setStart_1__pI(this: s64, p_start: s64) s64 {
+    var l_start: s64 = p_start;
+    XmlRpcAbeClient__uset_start(this, l_start);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_getMaxServers_0(this: s64) s64 {
+    return XmlRpcAbeClient__uget_maxServers(this);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_setMaxServers_1__pI(this: s64, p_maxServers: s64) s64 {
+    var l_maxServers: s64 = p_maxServers;
+    XmlRpcAbeClient__uset_maxServers(this, l_maxServers);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_isIsDone_0(this: s64) s64 {
+    return XmlRpcAbeClient__uget_isDone(this);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_setIsDone_1__pZ(this: s64, p_isDone: s64) s64 {
+    var l_isDone: s64 = p_isDone;
+    XmlRpcAbeClient__uset_isDone(this, l_isDone);
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcAbeClient__m_getRemoteMethod_0(this: s64) s64 {
+    return XmlRpcAbeClient__uget_remoteMethod(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_d6a8dc41ac71: s64 = 0s64;
+var jls_419a99ecfcff: s64 = 0s64;
+var jls_530efadf8ad8: s64 = 0s64;
+var jls_cd1ae4cbd54f: s64 = 0s64;
+var jls_88661cda1ec6: s64 = 0s64;
+var jls_9154065f0834: s64 = 0s64;
+var jls_446c787a1689: s64 = 0s64;
+var jls_37a027afafd6: s64 = 0s64;
+var jls_4386983bc2af: s64 = 0s64;
+var jls_cef53f4e78f2: s64 = 0s64;
+var jls_da310bb86919: s64 = 0s64;
+

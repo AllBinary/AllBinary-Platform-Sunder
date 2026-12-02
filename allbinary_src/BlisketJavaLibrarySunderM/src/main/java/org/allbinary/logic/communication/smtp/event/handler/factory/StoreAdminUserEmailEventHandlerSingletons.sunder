@@ -1,0 +1,137 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.event.handler.factory
+# jclass StoreAdminUserEmailEventHandlerSingletons extends Object
+# jfield StoreAdminUserEmailEventHandlerSingletons logUtil commonStrings userEmailEventHandlerHashMap
+var StoreAdminUserEmailEventHandlerSingletons__sinit: s64 = 0s64;
+var StoreAdminUserEmailEventHandlerSingletons__sv_instance: s64 = 0s64;
+func StoreAdminUserEmailEventHandlerSingletons__sget_instance() s64 {
+    StoreAdminUserEmailEventHandlerSingletons__clinit();
+    return StoreAdminUserEmailEventHandlerSingletons__sv_instance;
+    return 0s64;
+}
+func StoreAdminUserEmailEventHandlerSingletons__sset_instance(v: s64) s64 {
+    StoreAdminUserEmailEventHandlerSingletons__clinit();
+    StoreAdminUserEmailEventHandlerSingletons__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func StoreAdminUserEmailEventHandlerSingletons__clinit() s64 {
+    if (StoreAdminUserEmailEventHandlerSingletons__sinit != 0s64) {
+        return 0s64;
+    }
+    StoreAdminUserEmailEventHandlerSingletons__sinit = 1s64;
+    Object__clinit();
+    StoreAdminUserEmailEventHandlerSingletons__sv_instance = StoreAdminUserEmailEventHandlerSingletons__new_0();
+    return 0s64;
+    return 0s64;
+}
+func StoreAdminUserEmailEventHandlerSingletons__initFields(this: s64) s64 {
+    StoreAdminUserEmailEventHandlerSingletons__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreAdminUserEmailEventHandlerSingletons__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreAdminUserEmailEventHandlerSingletons__uset_userEmailEventHandlerHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0() s64 {
+    StoreAdminUserEmailEventHandlerSingletons__clinit();
+    return StoreAdminUserEmailEventHandlerSingletons__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func StoreAdminUserEmailEventHandlerSingletons__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreAdminUserEmailEventHandlerSingletons__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(StoreAdminUserEmailEventHandlerSingletons__uget_logUtil(this), jgetf_START(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreAdminUserEmailEventHandlerSingletons__new_0() s64 {
+    StoreAdminUserEmailEventHandlerSingletons__clinit();
+    var this: s64 = jnew(jcid_StoreAdminUserEmailEventHandlerSingletons, jsize_StoreAdminUserEmailEventHandlerSingletons);
+    StoreAdminUserEmailEventHandlerSingletons__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreAdminUserEmailEventHandlerSingletons__m_getInstance_3__pOOO(this: s64, p_userEmailEventNameData: s64, p_abeClientInformation: s64, p_storeFrontInterface: s64) s64 {
+    var l_userEmailEventNameData: s64 = p_userEmailEventNameData;
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_storeFrontInterface: s64 = p_storeFrontInterface;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(StoreAdminUserEmailEventHandlerSingletons__uget_logUtil(this), jgetf_START(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings(this)), this, jgetf_GET_INSTANCE(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_userEmailEventHandler: s64 = jm_get_1__hO(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_userEmailEventHandler == 0s64))) {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(StoreAdminUserEmailEventHandlerSingletons__uget_logUtil(this), jr_literal(&jls_f09abdb11b2a, startof("Creating New Named UserEmailEventHandler\0"), 40s64), this, jgetf_GET_INSTANCE(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        var l_userVector: s64 = jm_getStoreManagers_1__hO(UserEntityFactory__s_getInstance_0(), l_storeFrontInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_newUserEmailEventHandler: s64 = jm_getEventHandler_3__hOOO(EmailEventHandlerUtil__s_getInstance_0(), l_abeClientInformation, l_userEmailEventNameData, l_userVector);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_2__hOO(StoreAdminUserEmailEventHandlerSingletons__uget_userEmailEventHandlerHashMap(this), l_userEmailEventNameData, l_newUserEmailEventHandler);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return l_newUserEmailEventHandler;
+    } else {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(StoreAdminUserEmailEventHandlerSingletons__uget_logUtil(this), jr_literal(&jls_73855a80c013, startof("Returning existing UserEmailEventHandler\0"), 40s64), this, jgetf_GET_INSTANCE(StoreAdminUserEmailEventHandlerSingletons__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_userEmailEventHandler;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_f09abdb11b2a: s64 = 0s64;
+var jls_73855a80c013: s64 = 0s64;
+

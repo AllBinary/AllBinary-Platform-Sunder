@@ -1,0 +1,108 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info
+# jclass TransformInfoHttpFactory extends Object
+var TransformInfoHttpFactory__sinit: s64 = 0s64;
+func TransformInfoHttpFactory__clinit() s64 {
+    if (TransformInfoHttpFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformInfoHttpFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoHttpFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpFactory__new_0() s64 {
+    TransformInfoHttpFactory__clinit();
+    var this: s64 = jnew(jcid_TransformInfoHttpFactory, jsize_TransformInfoHttpFactory);
+    TransformInfoHttpFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoHttpFactory__s_getInstance_2__pOO(p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    TransformInfoHttpFactory__clinit();
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        var l_weblisketSession: s64 = WeblisketSession__new_2(l_propertiesHashMap, l_pageContext);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), jm_getStoreName_0(l_weblisketSession)))) {
+            var l_storeFrontInterface: s64 = StoreFrontFactory__s_getInstance_1__hS(jm_getStoreName_0(l_weblisketSession));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_storeFrontInterface != 0s64))) {
+                return TransformInfoHttpStore__new_3(l_storeFrontInterface, l_propertiesHashMap, l_pageContext);
+            } else {
+                jthrow(Exception__new_1(jr_concat(jr_literal(&jls_1574c9b99893, startof("No StoreFront with: \0"), 20s64), jm_getStoreName_0(l_weblisketSession))));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        } else {
+            return TransformInfoHttpContext__new_2(l_propertiesHashMap, l_pageContext);
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_literal(&jls_309e2cc91483, startof("TransformInfoFactory\0"), 20s64), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_1574c9b99893: s64 = 0s64;
+var jls_309e2cc91483: s64 = 0s64;
+

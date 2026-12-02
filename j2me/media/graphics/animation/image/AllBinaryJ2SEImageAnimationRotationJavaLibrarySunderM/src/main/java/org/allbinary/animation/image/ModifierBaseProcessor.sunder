@@ -1,0 +1,87 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass ModifierBaseProcessor extends Object
+var ModifierBaseProcessor__sinit: s64 = 0s64;
+var ModifierBaseProcessor__sv_instance: s64 = 0s64;
+func ModifierBaseProcessor__sget_instance() s64 {
+    ModifierBaseProcessor__clinit();
+    return ModifierBaseProcessor__sv_instance;
+    return 0s64;
+}
+func ModifierBaseProcessor__sset_instance(v: s64) s64 {
+    ModifierBaseProcessor__clinit();
+    ModifierBaseProcessor__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ModifierBaseProcessor__clinit() s64 {
+    if (ModifierBaseProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    ModifierBaseProcessor__sinit = 1s64;
+    Object__clinit();
+    ModifierBaseProcessor__sv_instance = ModifierBaseProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ModifierBaseProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ModifierBaseProcessor__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ModifierBaseProcessor__initFields(this);
+    return 0s64;
+}
+func ModifierBaseProcessor__new_0() s64 {
+    ModifierBaseProcessor__clinit();
+    var this: s64 = jnew(jcid_ModifierBaseProcessor, jsize_ModifierBaseProcessor);
+    ModifierBaseProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ModifierBaseProcessor__s_getInstance_0() s64 {
+    ModifierBaseProcessor__clinit();
+    return ModifierBaseProcessor__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ModifierBaseProcessor__m_updateColor_5__pOOOIO(this: s64, p_imageModifierUtil: s64, p_originalImage: s64, p_imageToShow: s64, p_index: s64, p_basicColor: s64) s64 {
+    var l_imageModifierUtil: s64 = p_imageModifierUtil;
+    var l_originalImage: s64 = p_originalImage;
+    var l_imageToShow: s64 = p_imageToShow;
+    var l_index: s64 = p_index;
+    var l_basicColor: s64 = p_basicColor;
+    return 0s64;
+    return 0s64;
+}
+func ModifierBaseProcessor__m_updateAlpha_5__pOOOII(this: s64, p_imageModifierUtil: s64, p_originalImage: s64, p_imageToShow: s64, p_index: s64, p_alpha: s64) s64 {
+    var l_imageModifierUtil: s64 = p_imageModifierUtil;
+    var l_originalImage: s64 = p_originalImage;
+    var l_imageToShow: s64 = p_imageToShow;
+    var l_index: s64 = p_index;
+    var l_alpha: s64 = p_alpha;
+    return 0s64;
+    return 0s64;
+}
+

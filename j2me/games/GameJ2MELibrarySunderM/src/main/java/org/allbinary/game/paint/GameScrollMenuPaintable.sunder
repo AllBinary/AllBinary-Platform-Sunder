@@ -1,0 +1,134 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.paint
+# jclass GameScrollMenuPaintable extends BasicGameDemoPaintable implements ColorChangeListener
+var GameScrollMenuPaintable__sinit: s64 = 0s64;
+func GameScrollMenuPaintable__clinit() s64 {
+    if (GameScrollMenuPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    GameScrollMenuPaintable__sinit = 1s64;
+    BasicGameDemoPaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GameScrollMenuPaintable__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameScrollMenuPaintable__init_4(this: s64, p_mainDemoStatePaintable: s64, p_ownershipPaintable: s64, p_helpPaintableInterface: s64, p_basicColor: s64) s64 {
+    var l_mainDemoStatePaintable: s64 = p_mainDemoStatePaintable;
+    var l_ownershipPaintable: s64 = p_ownershipPaintable;
+    var l_helpPaintableInterface: s64 = p_helpPaintableInterface;
+    var l_basicColor: s64 = p_basicColor;
+    BasicGameDemoPaintable__init_3(this, l_mainDemoStatePaintable, l_ownershipPaintable, l_helpPaintableInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameScrollMenuPaintable__initFields(this);
+    jm_setColor_1__hO(this, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addListenerInterface_1__hO(ColorChangeEventHandler__s_getInstance_0(), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameScrollMenuPaintable__new_4(p_mainDemoStatePaintable: s64, p_ownershipPaintable: s64, p_helpPaintableInterface: s64, p_basicColor: s64) s64 {
+    GameScrollMenuPaintable__clinit();
+    var this: s64 = jnew(jcid_GameScrollMenuPaintable, jsize_GameScrollMenuPaintable);
+    GameScrollMenuPaintable__init_4(this, p_mainDemoStatePaintable, p_ownershipPaintable, p_helpPaintableInterface, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameScrollMenuPaintable__m_setState_1__pI(this: s64, p_state: s64) s64 {
+    var l_state: s64 = p_state;
+    jm_setCurrentStatePaintable_1__hU(this, jm_getMainDemoStatePaintable_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameScrollMenuPaintable__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    return 0s64;
+    return 0s64;
+}
+func GameScrollMenuPaintable__m_setColor_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    var l_mainGameDemoStatePaintable: s64 = jm_getMainDemoStatePaintable_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_formPaintable: s64 = jm_getMenuPaintableInterface_0(l_mainGameDemoStatePaintable);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_scrollSelectionForm: s64 = jm_getForm_0(l_formPaintable);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_item: s64 = 0s64;
+    var l_stringComponent: s64 = 0s64;
+    if true {
+        var l_index: s64 = ji((jm_size_0(l_scrollSelectionForm) -% 1s64));
+        var jfirst_N74560: bool = true;
+        for true {
+            if (not jfirst_N74560) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N74560 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            l_item = jm_get_1__hI(l_scrollSelectionForm, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            l_stringComponent = jm_getLabelStringComponent_0(l_item);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_stringComponent != 0s64))) {
+                jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

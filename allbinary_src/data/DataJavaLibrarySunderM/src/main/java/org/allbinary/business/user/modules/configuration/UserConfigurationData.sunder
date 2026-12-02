@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.modules.configuration
+# jclass UserConfigurationData extends Object
+var UserConfigurationData__sinit: s64 = 0s64;
+var UserConfigurationData__sv_NAME: s64 = 0s64;
+func UserConfigurationData__sget_NAME() s64 {
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_NAME;
+    return 0s64;
+}
+func UserConfigurationData__sset_NAME(v: s64) s64 {
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var UserConfigurationData__sv_UNCRYPTED_EXTENSION: s64 = 0s64;
+func UserConfigurationData__sget_UNCRYPTED_EXTENSION() s64 {
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_UNCRYPTED_EXTENSION;
+    return 0s64;
+}
+func UserConfigurationData__sset_UNCRYPTED_EXTENSION(v: s64) s64 {
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_UNCRYPTED_EXTENSION = v;
+    return v;
+    return 0s64;
+}
+var UserConfigurationData__sv_ENCRYPTED_EXTENSION: s64 = 0s64;
+func UserConfigurationData__sget_ENCRYPTED_EXTENSION() s64 {
+    UserConfigurationData__clinit();
+    return UserConfigurationData__sv_ENCRYPTED_EXTENSION;
+    return 0s64;
+}
+func UserConfigurationData__sset_ENCRYPTED_EXTENSION(v: s64) s64 {
+    UserConfigurationData__clinit();
+    UserConfigurationData__sv_ENCRYPTED_EXTENSION = v;
+    return v;
+    return 0s64;
+}
+func UserConfigurationData__clinit() s64 {
+    if (UserConfigurationData__sinit != 0s64) {
+        return 0s64;
+    }
+    UserConfigurationData__sinit = 1s64;
+    Object__clinit();
+    UserConfigurationData__sv_NAME = jr_literal(&jls_a7c169cae7b9, startof("USER_CONFIGURATION_NAME\0"), 23s64);
+    UserConfigurationData__sv_UNCRYPTED_EXTENSION = jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0());
+    UserConfigurationData__sv_ENCRYPTED_EXTENSION = jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func UserConfigurationData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func UserConfigurationData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UserConfigurationData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func UserConfigurationData__new_0() s64 {
+    UserConfigurationData__clinit();
+    var this: s64 = jnew(jcid_UserConfigurationData, jsize_UserConfigurationData);
+    UserConfigurationData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_a7c169cae7b9: s64 = 0s64;
+

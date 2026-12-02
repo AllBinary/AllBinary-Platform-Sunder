@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.motion
+# jclass AllMotionRectanglesResultsCacheSingleton extends Object
+# jfield AllMotionRectanglesResultsCacheSingleton logUtil
+var AllMotionRectanglesResultsCacheSingleton__sinit: s64 = 0s64;
+var AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface: s64 = 0s64;
+func AllMotionRectanglesResultsCacheSingleton__sget_cacheInterface() s64 {
+    AllMotionRectanglesResultsCacheSingleton__clinit();
+    return AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface;
+    return 0s64;
+}
+func AllMotionRectanglesResultsCacheSingleton__sset_cacheInterface(v: s64) s64 {
+    AllMotionRectanglesResultsCacheSingleton__clinit();
+    AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface = v;
+    return v;
+    return 0s64;
+}
+func AllMotionRectanglesResultsCacheSingleton__clinit() s64 {
+    if (AllMotionRectanglesResultsCacheSingleton__sinit != 0s64) {
+        return 0s64;
+    }
+    AllMotionRectanglesResultsCacheSingleton__sinit = 1s64;
+    Object__clinit();
+    AllMotionRectanglesResultsCacheSingleton__sv_cacheInterface = 0s64;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_STATIC_BLOCK: s64 = jr_literal(&jls_4e994bf9df16, startof("Static Block\0"), 12s64);
+    var l_instance: s64 = jr_literal(&jls_6c58ceece8d2, startof("MotionRectanglesResultsCacheSingleton\0"), 37s64);
+    for true {
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if (jexc != 0s64) {
+            break;
+        }
+        AllMotionRectanglesResultsCacheSingleton__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_ONE_MINUTE_FIVE_MAX(CachePolicyFactory__s_getInstance_0())));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectanglesResultsCacheSingleton__initFields(this: s64) s64 {
+    AllMotionRectanglesResultsCacheSingleton__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectanglesResultsCacheSingleton__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AllMotionRectanglesResultsCacheSingleton__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectanglesResultsCacheSingleton__new_0() s64 {
+    AllMotionRectanglesResultsCacheSingleton__clinit();
+    var this: s64 = jnew(jcid_AllMotionRectanglesResultsCacheSingleton, jsize_AllMotionRectanglesResultsCacheSingleton);
+    AllMotionRectanglesResultsCacheSingleton__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AllMotionRectanglesResultsCacheSingleton__s_getInstance_0() s64 {
+    AllMotionRectanglesResultsCacheSingleton__clinit();
+    return AllMotionRectanglesResultsCacheSingleton__sget_cacheInterface();
+    return 0s64;
+    return 0s64;
+}
+var jls_4e994bf9df16: s64 = 0s64;
+var jls_6c58ceece8d2: s64 = 0s64;
+

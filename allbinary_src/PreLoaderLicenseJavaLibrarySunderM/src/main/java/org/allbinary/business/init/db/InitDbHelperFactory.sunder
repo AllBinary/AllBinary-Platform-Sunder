@@ -1,0 +1,105 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass InitDbHelperFactory extends Object
+var InitDbHelperFactory__sinit: s64 = 0s64;
+var InitDbHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func InitDbHelperFactory__sget_CLASSNAME() s64 {
+    InitDbHelperFactory__clinit();
+    return InitDbHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func InitDbHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    InitDbHelperFactory__clinit();
+    InitDbHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+func InitDbHelperFactory__clinit() s64 {
+    if (InitDbHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    InitDbHelperFactory__sinit = 1s64;
+    Object__clinit();
+    InitDbHelperFactory__sv_CLASSNAME = jr_literal(&jls_973ec21d62d8, startof("org.allbinary.business.installer.InitDbCrypted\0"), 46s64);
+    return 0s64;
+    return 0s64;
+}
+func InitDbHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InitDbHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InitDbHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func InitDbHelperFactory__new_0() s64 {
+    InitDbHelperFactory__clinit();
+    var this: s64 = jnew(jcid_InitDbHelperFactory, jsize_InitDbHelperFactory);
+    InitDbHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InitDbHelperFactory__s_getInstance_2__pOO(p_abeClientInformation: s64, p_databaseConnectionInfoInterface: s64) s64 {
+    InitDbHelperFactory__clinit();
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_databaseConnectionInfoInterface: s64 = p_databaseConnectionInfoInterface;
+    var l_params: s64 = jr_newArray(1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_classes: s64 = jr_newArray(1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_classes, 0s64, jr_literal(&jls_f31c1fdfb328, startof("DatabaseConnectionInfoInterface\0"), 31s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_params, 0s64, l_databaseConnectionInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_anyType: s64 = jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0s64), l_classes, l_params);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_anyType;
+    return 0s64;
+    return 0s64;
+}
+func InitDbHelperFactory__s_getInstance_1__pO(p_abeClientInformation: s64) s64 {
+    InitDbHelperFactory__clinit();
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_anyType: s64 = jm_getInstance_4__hOSNN(AbeFactory__s_getInstance_0(), l_abeClientInformation, InitDbHelperFactory__uget_CLASSNAME(0s64), 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_anyType;
+    return 0s64;
+    return 0s64;
+}
+var jls_973ec21d62d8: s64 = 0s64;
+var jls_f31c1fdfb328: s64 = 0s64;
+

@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.objectConfig
+# jclass TransformInfoObjectConfigData extends Object
+# jfield TransformInfoObjectConfigData NAME VARKEY UNCRYPTED_EXTENSION ENCRYPTED_EXTENSION
+var TransformInfoObjectConfigData__sinit: s64 = 0s64;
+var TransformInfoObjectConfigData__sv_instance: s64 = 0s64;
+func TransformInfoObjectConfigData__sget_instance() s64 {
+    TransformInfoObjectConfigData__clinit();
+    return TransformInfoObjectConfigData__sv_instance;
+    return 0s64;
+}
+func TransformInfoObjectConfigData__sset_instance(v: s64) s64 {
+    TransformInfoObjectConfigData__clinit();
+    TransformInfoObjectConfigData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TransformInfoObjectConfigData__clinit() s64 {
+    if (TransformInfoObjectConfigData__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformInfoObjectConfigData__sinit = 1s64;
+    Object__clinit();
+    TransformInfoObjectConfigData__sv_instance = TransformInfoObjectConfigData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoObjectConfigData__initFields(this: s64) s64 {
+    TransformInfoObjectConfigData__uset_NAME(this, jr_literal(&jls_08760aa5c682, startof("OBJECTCONFIG_NAME\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoObjectConfigData__uset_VARKEY(this, jr_literal(&jls_8f1cc3d77d95, startof("$\0"), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoObjectConfigData__uset_UNCRYPTED_EXTENSION(this, jgetf_UNCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoObjectConfigData__uset_ENCRYPTED_EXTENSION(this, jgetf_ENCRYPTED_EXTENSION(CommonDataFileStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoObjectConfigData__s_getInstance_0() s64 {
+    TransformInfoObjectConfigData__clinit();
+    return TransformInfoObjectConfigData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoObjectConfigData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoObjectConfigData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoObjectConfigData__new_0() s64 {
+    TransformInfoObjectConfigData__clinit();
+    var this: s64 = jnew(jcid_TransformInfoObjectConfigData, jsize_TransformInfoObjectConfigData);
+    TransformInfoObjectConfigData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_08760aa5c682: s64 = 0s64;
+var jls_8f1cc3d77d95: s64 = 0s64;
+

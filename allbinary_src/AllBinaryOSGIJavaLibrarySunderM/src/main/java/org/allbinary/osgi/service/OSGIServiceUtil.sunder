@@ -1,0 +1,132 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.osgi.service
+# jclass OSGIServiceUtil extends Object
+# jfield OSGIServiceUtil logUtil
+var OSGIServiceUtil__sinit: s64 = 0s64;
+var OSGIServiceUtil__sv_instance: s64 = 0s64;
+func OSGIServiceUtil__sget_instance() s64 {
+    OSGIServiceUtil__clinit();
+    return OSGIServiceUtil__sv_instance;
+    return 0s64;
+}
+func OSGIServiceUtil__sset_instance(v: s64) s64 {
+    OSGIServiceUtil__clinit();
+    OSGIServiceUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OSGIServiceUtil__clinit() s64 {
+    if (OSGIServiceUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    OSGIServiceUtil__sinit = 1s64;
+    Object__clinit();
+    OSGIServiceUtil__sv_instance = OSGIServiceUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OSGIServiceUtil__initFields(this: s64) s64 {
+    OSGIServiceUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OSGIServiceUtil__s_getInstance_0() s64 {
+    OSGIServiceUtil__clinit();
+    return OSGIServiceUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OSGIServiceUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OSGIServiceUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OSGIServiceUtil__new_0() s64 {
+    OSGIServiceUtil__clinit();
+    var this: s64 = jnew(jcid_OSGIServiceUtil, jsize_OSGIServiceUtil);
+    OSGIServiceUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OSGIServiceUtil__m_getServicesObjectVector_2__pOA(this: s64, p_bundleContext: s64, p_serviceReferences: s64) s64 {
+    var l_bundleContext: s64 = p_bundleContext;
+    var l_serviceReferences: s64 = p_serviceReferences;
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_serviceReferences != 0s64))) {
+        var l_size: s64 = jr_alen(l_serviceReferences);
+        jm_putF_3__hSOS(OSGIServiceUtil__uget_logUtil(this), jr_concat(jr_literal(&jls_e82e9067c2a7, startof("Service References: \0"), 20s64), jr_strOfLong(l_size)), this, jr_literal(&jls_c2af223c01af, startof("getServicesObjectVector\0"), 23s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N68816: bool = true;
+            for true {
+                if (not jfirst_N68816) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N68816 = false;
+                if (not jt(jb((l_index < l_size)))) {
+                    break;
+                }
+                var l_serviceReference: s64 = jr_aget(l_serviceReferences, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((l_serviceReference != 0s64))) {
+                    var l_osgiServiceInterface: s64 = jm_getService_1__hO(l_bundleContext, l_serviceReference);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    if jt(jb((l_osgiServiceInterface == 0s64))) {
+                        jthrow(Exception__new_1(jr_literal(&jls_22ce71bb4b4c, startof("No Service For Reference\0"), 24s64)));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                    jm_add_1__hO(l_vector, l_osgiServiceInterface);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_vector;
+    return 0s64;
+    return 0s64;
+}
+var jls_e82e9067c2a7: s64 = 0s64;
+var jls_c2af223c01af: s64 = 0s64;
+var jls_22ce71bb4b4c: s64 = 0s64;
+

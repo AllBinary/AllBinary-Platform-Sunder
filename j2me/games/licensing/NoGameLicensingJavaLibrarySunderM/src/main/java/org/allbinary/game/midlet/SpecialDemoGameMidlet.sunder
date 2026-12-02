@@ -1,0 +1,67 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.midlet
+# jclass SpecialDemoGameMidlet extends DemoGameMidlet
+var SpecialDemoGameMidlet__sinit: s64 = 0s64;
+func SpecialDemoGameMidlet__clinit() s64 {
+    if (SpecialDemoGameMidlet__sinit != 0s64) {
+        return 0s64;
+    }
+    SpecialDemoGameMidlet__sinit = 1s64;
+    DemoGameMidlet__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SpecialDemoGameMidlet__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SpecialDemoGameMidlet__init_4(this: s64, p_clientInformationFactory: s64, p_licenseLoadingType: s64, p_demoSetupFactory: s64, p_licenseCheckRunnableFactory: s64) s64 {
+    var l_clientInformationFactory: s64 = p_clientInformationFactory;
+    var l_licenseLoadingType: s64 = p_licenseLoadingType;
+    var l_demoSetupFactory: s64 = p_demoSetupFactory;
+    var l_licenseCheckRunnableFactory: s64 = p_licenseCheckRunnableFactory;
+    DemoGameMidlet__init_1(this, l_clientInformationFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SpecialDemoGameMidlet__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SpecialDemoGameMidlet__new_4(p_clientInformationFactory: s64, p_licenseLoadingType: s64, p_demoSetupFactory: s64, p_licenseCheckRunnableFactory: s64) s64 {
+    SpecialDemoGameMidlet__clinit();
+    var this: s64 = jnew(jcid_SpecialDemoGameMidlet, jsize_SpecialDemoGameMidlet);
+    SpecialDemoGameMidlet__init_4(this, p_clientInformationFactory, p_licenseLoadingType, p_demoSetupFactory, p_licenseCheckRunnableFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SpecialDemoGameMidlet__m_initView_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SpecialDemoGameMidlet__m_preInit_0(this: s64) s64 {
+    jm_init_0(LicenseServerInitFileUtil__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

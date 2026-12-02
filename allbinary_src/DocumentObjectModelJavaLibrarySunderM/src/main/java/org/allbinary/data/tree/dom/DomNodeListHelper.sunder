@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom
+# jclass DomNodeListHelper extends Object
+var DomNodeListHelper__sinit: s64 = 0s64;
+func DomNodeListHelper__clinit() s64 {
+    if (DomNodeListHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    DomNodeListHelper__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DomNodeListHelper__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DomNodeListHelper__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return DomNodeListHelper__initFields(this);
+    return 0s64;
+}
+func DomNodeListHelper__new_0() s64 {
+    DomNodeListHelper__clinit();
+    var this: s64 = jnew(jcid_DomNodeListHelper, jsize_DomNodeListHelper);
+    DomNodeListHelper__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DomNodeListHelper__s_getVector_1__pO(p_nodeList: s64) s64 {
+    DomNodeListHelper__clinit();
+    var l_nodeList: s64 = p_nodeList;
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_getLength_0(l_nodeList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67539: bool = true;
+        for true {
+            if (not jfirst_N67539) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67539 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jm_add_1__hS(l_vector, DomNodeHelper__s_getTextNodeValue_1__hU(jm_item_1__hI(l_nodeList, l_index)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_vector;
+    return 0s64;
+    return 0s64;
+}
+

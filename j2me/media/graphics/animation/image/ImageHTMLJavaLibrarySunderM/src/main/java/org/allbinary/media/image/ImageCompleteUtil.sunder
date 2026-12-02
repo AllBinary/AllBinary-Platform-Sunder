@@ -1,0 +1,174 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageCompleteUtil extends Object
+# jfield ImageCompleteUtil timeDelayHelper allTimeDelayHelper
+var ImageCompleteUtil__sinit: s64 = 0s64;
+var ImageCompleteUtil__sv_instance: s64 = 0s64;
+func ImageCompleteUtil__sget_instance() s64 {
+    ImageCompleteUtil__clinit();
+    return ImageCompleteUtil__sv_instance;
+    return 0s64;
+}
+func ImageCompleteUtil__sset_instance(v: s64) s64 {
+    ImageCompleteUtil__clinit();
+    ImageCompleteUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ImageCompleteUtil__clinit() s64 {
+    if (ImageCompleteUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageCompleteUtil__sinit = 1s64;
+    Object__clinit();
+    ImageCompleteUtil__sv_instance = ImageCompleteUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ImageCompleteUtil__initFields(this: s64) s64 {
+    ImageCompleteUtil__uset_timeDelayHelper(this, TimeDelayHelper__new_1(18000s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageCompleteUtil__uset_allTimeDelayHelper(this, TimeDelayHelper__new_1(120000s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageCompleteUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ImageCompleteUtil__initFields(this);
+    return 0s64;
+}
+func ImageCompleteUtil__new_0() s64 {
+    ImageCompleteUtil__clinit();
+    var this: s64 = jnew(jcid_ImageCompleteUtil, jsize_ImageCompleteUtil);
+    ImageCompleteUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageCompleteUtil__s_getInstance_0() s64 {
+    ImageCompleteUtil__clinit();
+    return ImageCompleteUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ImageCompleteUtil__m_waitForImage_2__pOS(this: s64, p_image: s64, p_name: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_name: s64 = p_name;
+    jm_setStartTime_0(ImageCompleteUtil__uget_timeDelayHelper(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_waitForATime_3__hOSO(this, l_image, l_name, ImageCompleteUtil__uget_timeDelayHelper(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageCompleteUtil__m_isReady_3__pOSO(this: s64, p_image: s64, p_name: s64, p_timeDelayHelper: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_name: s64 = p_name;
+    var l_timeDelayHelper: s64 = p_timeDelayHelper;
+    var l_playnImage: s64 = l_image;
+    if jt(jb((jt(jnot(jm_isReady_0(jm_getImage_0(l_playnImage)))) and jt(jb((jladd(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) == 0s64)))))) {
+        if jt(jm_isTime_0(l_timeDelayHelper)) {
+            jthrow(Exception__new_1(jr_concat(jr_literal(&jls_1090819707ca, startof("isReady: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: \0"), 90s64), l_name)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func ImageCompleteUtil__m_waitForATime_3__pOSO(this: s64, p_image: s64, p_name: s64, p_timeDelayHelper: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_name: s64 = p_name;
+    var l_timeDelayHelper: s64 = p_timeDelayHelper;
+    var l_playnImage: s64 = l_image;
+    for (jt(jb((jt(jnot(jm_isReady_0(jm_getImage_0(l_playnImage)))) and jt(jb((jladd(jm_width_0(jm_getImage_0(l_playnImage)), jm_height_0(jm_getImage_0(l_playnImage))) == 0s64))))))) {
+        if jt(jm_isTime_0(l_timeDelayHelper)) {
+            jthrow(Exception__new_1(jr_concat(jr_literal(&jls_b09b8e125f09, startof("waitFor: Timeout Waiting or GameHtmlHasLoadedResourcesProcessor does not have this Image: \0"), 90s64), l_name)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageCompleteUtil__m_waitForAll_0(this: s64) s64 {
+    jm_setStartTime_0(ImageCompleteUtil__uget_allTimeDelayHelper(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_hashtable: s64 = jm_getHashtable_0(GameFeatureImageCacheFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_objectArray: s64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_objectArray);
+    PreLogUtil__s_put_3__hSOS(jr_concat(jr_literal(&jls_08266e173d1f, startof("Total: \0"), 7s64), jr_strOfLong(l_size)), this, jr_literal(&jls_a8a1c5c5e496, startof("waitForAll\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N72891: bool = true;
+        for true {
+            if (not jfirst_N72891) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N72891 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jm_waitForATime_3__hOOO(this, jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index)), jr_aget(l_objectArray, l_index), ImageCompleteUtil__uget_allTimeDelayHelper(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_1090819707ca: s64 = 0s64;
+var jls_b09b8e125f09: s64 = 0s64;
+var jls_08266e173d1f: s64 = 0s64;
+var jls_a8a1c5c5e496: s64 = 0s64;
+

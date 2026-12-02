@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.behavior.topview
+# jclass CharacterFrictionProperties extends FrictionProperties
+# jfield CharacterFrictionProperties WATER_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR COLLISION_FRICTION_NOMINATOR
+var CharacterFrictionProperties__sinit: s64 = 0s64;
+func CharacterFrictionProperties__clinit() s64 {
+    if (CharacterFrictionProperties__sinit != 0s64) {
+        return 0s64;
+    }
+    CharacterFrictionProperties__sinit = 1s64;
+    FrictionProperties__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CharacterFrictionProperties__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CharacterFrictionProperties__init_3(this: s64, p_airFriction: s64, p_waterFriction: s64, p_collisionFriction: s64) s64 {
+    var l_airFriction: s64 = p_airFriction;
+    var l_waterFriction: s64 = p_waterFriction;
+    var l_collisionFriction: s64 = p_collisionFriction;
+    FrictionProperties__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CharacterFrictionProperties__initFields(this);
+    CharacterFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() -% l_airFriction)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CharacterFrictionProperties__uset_COLLISION_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() -% l_collisionFriction)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CharacterFrictionProperties__uset_WATER_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() -% l_waterFriction)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CharacterFrictionProperties__new_3(p_airFriction: s64, p_waterFriction: s64, p_collisionFriction: s64) s64 {
+    CharacterFrictionProperties__clinit();
+    var this: s64 = jnew(jcid_CharacterFrictionProperties, jsize_CharacterFrictionProperties);
+    CharacterFrictionProperties__init_3(this, p_airFriction, p_waterFriction, p_collisionFriction);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CharacterFrictionProperties__m_getWATER_FRICTION_NOMINATOR_0(this: s64) s64 {
+    return CharacterFrictionProperties__uget_WATER_FRICTION_NOMINATOR(this);
+    return 0s64;
+    return 0s64;
+}
+func CharacterFrictionProperties__m_getAIR_FRICTION_NOMINATOR_0(this: s64) s64 {
+    return CharacterFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this);
+    return 0s64;
+    return 0s64;
+}
+func CharacterFrictionProperties__m_getCOLLISION_FRICTION_NOMINATOR_0(this: s64) s64 {
+    return CharacterFrictionProperties__uget_COLLISION_FRICTION_NOMINATOR(this);
+    return 0s64;
+    return 0s64;
+}
+

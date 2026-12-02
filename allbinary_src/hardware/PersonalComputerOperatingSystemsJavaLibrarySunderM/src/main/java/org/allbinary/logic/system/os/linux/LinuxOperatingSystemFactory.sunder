@@ -1,0 +1,129 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os.linux
+# jclass LinuxOperatingSystemFactory extends Object
+# jfield LinuxOperatingSystemFactory logUtil
+var LinuxOperatingSystemFactory__sinit: s64 = 0s64;
+var LinuxOperatingSystemFactory__sv_instance: s64 = 0s64;
+func LinuxOperatingSystemFactory__sget_instance() s64 {
+    LinuxOperatingSystemFactory__clinit();
+    return LinuxOperatingSystemFactory__sv_instance;
+    return 0s64;
+}
+func LinuxOperatingSystemFactory__sset_instance(v: s64) s64 {
+    LinuxOperatingSystemFactory__clinit();
+    LinuxOperatingSystemFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func LinuxOperatingSystemFactory__clinit() s64 {
+    if (LinuxOperatingSystemFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    LinuxOperatingSystemFactory__sinit = 1s64;
+    Object__clinit();
+    LinuxOperatingSystemFactory__sv_instance = LinuxOperatingSystemFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func LinuxOperatingSystemFactory__initFields(this: s64) s64 {
+    LinuxOperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LinuxOperatingSystemFactory__s_getInstance_0() s64 {
+    LinuxOperatingSystemFactory__clinit();
+    return LinuxOperatingSystemFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func LinuxOperatingSystemFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LinuxOperatingSystemFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func LinuxOperatingSystemFactory__new_0() s64 {
+    LinuxOperatingSystemFactory__clinit();
+    var this: s64 = jnew(jcid_LinuxOperatingSystemFactory, jsize_LinuxOperatingSystemFactory);
+    LinuxOperatingSystemFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LinuxOperatingSystemFactory__m_getOperatingSystemInstance_0(this: s64) s64 {
+    for true {
+        var l_operatingSystems: s64 = OperatingSystems__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_osName: s64 = jm_getName_0(SystemProperties__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_operatingSystemInterface: s64 = 0s64;
+        if jt(jb((jm_compareTo_1__hS(l_osName, jgetf_LINUX(l_operatingSystems)) == 0s64))) {
+            l_operatingSystemInterface = LinuxOS__new_0();
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+            if jt(jm_isUnknownSpecificOSAllowed_0(l_operatingSystems)) {
+                l_operatingSystemInterface = LinuxOS__new_0();
+                if (jexc != 0s64) {
+                    break;
+                }
+            } else {
+                jthrow(Exception__new_1(jr_concat(jr_literal(&jls_1db44323e5b6, startof("Specific Linux OS Not Supported: \0"), 33s64), l_osName)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        return l_operatingSystemInterface;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_FACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(LinuxOperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return NoOperatingSystem__sget_NO_OPERATING_SYSTEM();
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_1db44323e5b6: s64 = 0s64;
+

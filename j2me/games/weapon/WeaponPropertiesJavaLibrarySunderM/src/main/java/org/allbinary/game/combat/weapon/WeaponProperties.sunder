@@ -1,0 +1,287 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.weapon
+# jclass WeaponProperties extends SimpleWeaponProperties
+# jfield WeaponProperties reloadTime targetingTime speed MAX ZERO
+var WeaponProperties__sinit: s64 = 0s64;
+var WeaponProperties__sv_NULL_WEAPON_PROPERTIES: s64 = 0s64;
+func WeaponProperties__sget_NULL_WEAPON_PROPERTIES() s64 {
+    WeaponProperties__clinit();
+    return WeaponProperties__sv_NULL_WEAPON_PROPERTIES;
+    return 0s64;
+}
+func WeaponProperties__sset_NULL_WEAPON_PROPERTIES(v: s64) s64 {
+    WeaponProperties__clinit();
+    WeaponProperties__sv_NULL_WEAPON_PROPERTIES = v;
+    return v;
+    return 0s64;
+}
+var WeaponProperties__sv_messageSent: s64 = 0s64;
+func WeaponProperties__sget_messageSent() s64 {
+    WeaponProperties__clinit();
+    return WeaponProperties__sv_messageSent;
+    return 0s64;
+}
+func WeaponProperties__sset_messageSent(v: s64) s64 {
+    WeaponProperties__clinit();
+    WeaponProperties__sv_messageSent = v;
+    return v;
+    return 0s64;
+}
+var WeaponProperties__sv_DAMAGE: s64 = 0s64;
+func WeaponProperties__sget_DAMAGE() s64 {
+    WeaponProperties__clinit();
+    return WeaponProperties__sv_DAMAGE;
+    return 0s64;
+}
+func WeaponProperties__sset_DAMAGE(v: s64) s64 {
+    WeaponProperties__clinit();
+    WeaponProperties__sv_DAMAGE = v;
+    return v;
+    return 0s64;
+}
+var WeaponProperties__sv_RANGE: s64 = 0s64;
+func WeaponProperties__sget_RANGE() s64 {
+    WeaponProperties__clinit();
+    return WeaponProperties__sv_RANGE;
+    return 0s64;
+}
+func WeaponProperties__sset_RANGE(v: s64) s64 {
+    WeaponProperties__clinit();
+    WeaponProperties__sv_RANGE = v;
+    return v;
+    return 0s64;
+}
+var WeaponProperties__sv_RELOAD: s64 = 0s64;
+func WeaponProperties__sget_RELOAD() s64 {
+    WeaponProperties__clinit();
+    return WeaponProperties__sv_RELOAD;
+    return 0s64;
+}
+func WeaponProperties__sset_RELOAD(v: s64) s64 {
+    WeaponProperties__clinit();
+    WeaponProperties__sv_RELOAD = v;
+    return v;
+    return 0s64;
+}
+func WeaponProperties__clinit() s64 {
+    if (WeaponProperties__sinit != 0s64) {
+        return 0s64;
+    }
+    WeaponProperties__sinit = 1s64;
+    SimpleWeaponProperties__clinit();
+    WeaponProperties__sv_NULL_WEAPON_PROPERTIES = WeaponProperties__new_5(0s64, 0s64, 0s64, 0s64, jr_i16(0s64));
+    WeaponProperties__sv_messageSent = 0s64;
+    WeaponProperties__sv_DAMAGE = jr_literal(&jls_47a750d847be, startof("Damage: \0"), 8s64);
+    WeaponProperties__sv_RANGE = jr_literal(&jls_ea15420d53e0, startof("Range: \0"), 7s64);
+    WeaponProperties__sv_RELOAD = jr_literal(&jls_be369901ad43, startof("Reload: \0"), 8s64);
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__initFields(this: s64) s64 {
+    WeaponProperties__uset_speed(this, BasicDecimal__sget_ZERO_BIGDECIMAL());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeaponProperties__uset_MAX(this, 10240s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeaponProperties__uset_ZERO(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__init_5(this: s64, p_reloadTime: s64, p_targetingTime: s64, p_speed: s64, p_damage: s64, p_dissipation: s64) s64 {
+    var l_reloadTime: s64 = p_reloadTime;
+    var l_targetingTime: s64 = p_targetingTime;
+    var l_speed: s64 = p_speed;
+    var l_damage: s64 = p_damage;
+    var l_dissipation: s64 = p_dissipation;
+    SimpleWeaponProperties__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeaponProperties__initFields(this);
+    if jt(jb((jt(jb((jt(jb((l_speed < WeaponProperties__uget_MAX(this)))) and jt(jb((l_speed != 0s64)))))) and jt(jnot(WeaponProperties__sget_messageSent()))))) {
+        var l_MESSAGE: s64 = jr_literal(&jls_87b52ddb46c4, startof("Danger Danger Danger: Speed probably to slow if using 1 degree calculations as velocity for a single axis could be below 1024: \0"), 127s64);
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(StringMaker__new_0(), l_MESSAGE), l_speed)), this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        WeaponProperties__sset_messageSent(1s64);
+    }
+    jm_setReloadTime_1__hL(this, l_reloadTime);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setTargetingTime_1__hL(this, l_targetingTime);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setDamage_1__hI(this, l_damage);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setDissipation_1__hI(this, l_dissipation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setSpeed_1__hO(this, BasicDecimal__new_1(l_speed));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_dissipation != WeaponProperties__uget_ZERO(this)))) {
+        var l_unscaledDamage: s64 = jlmul(jm_getUnscaled_0(WeaponProperties__uget_speed(this)), l_damage);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_scaledDissipation: s64 = ji((l_dissipation *% jm_getScaledFactorValue_0(WeaponProperties__uget_speed(this))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_value: s64 = (jldiv(l_unscaledDamage, l_scaledDissipation));
+        jm_setRange_1__hI(this, jidiv(ji((jlmul(l_value, 9s64))), 10s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__new_5(p_reloadTime: s64, p_targetingTime: s64, p_speed: s64, p_damage: s64, p_dissipation: s64) s64 {
+    WeaponProperties__clinit();
+    var this: s64 = jnew(jcid_WeaponProperties, jsize_WeaponProperties);
+    WeaponProperties__init_5(this, p_reloadTime, p_targetingTime, p_speed, p_damage, p_dissipation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WeaponProperties__m_setReloadTime_1__pL(this: s64, p_reloadTime: s64) s64 {
+    var l_reloadTime: s64 = p_reloadTime;
+    WeaponProperties__uset_reloadTime(this, l_reloadTime);
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__m_getReloadTime_0(this: s64) s64 {
+    return WeaponProperties__uget_reloadTime(this);
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__m_setTargetingTime_1__pL(this: s64, p_targetingTime: s64) s64 {
+    var l_targetingTime: s64 = p_targetingTime;
+    WeaponProperties__uset_targetingTime(this, l_targetingTime);
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__m_getTargetingTime_0(this: s64) s64 {
+    return WeaponProperties__uget_targetingTime(this);
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__m_getSpeed_0(this: s64) s64 {
+    return WeaponProperties__uget_speed(this);
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__m_setSpeed_1__pO(this: s64, p_speed: s64) s64 {
+    var l_speed: s64 = p_speed;
+    WeaponProperties__uset_speed(this, l_speed);
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__m_getDamageI_1__pI(this: s64, p_range: s64) s64 {
+    var l_range: s64 = p_range;
+    return ji((jm_getDamage_0(this) -% (jidiv((ji((jm_getDissipation_0(this) *% l_range))), jm_getScaled_0(WeaponProperties__uget_speed(this))))));
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__m_toStringArray_0(this: s64) s64 {
+    var l_index: s64 = 0s64;
+    var l_stringArray: s64 = jr_newArray(3s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_stringArray, jr_postinc(&l_index), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_stringArray, jr_postinc(&l_index), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_stringArray, jr_postinc(&l_index), jm_toString_0(jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_stringArray;
+    return 0s64;
+    return 0s64;
+}
+func WeaponProperties__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_DAMAGE()), jm_getDamage_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RANGE()), jm_getRange_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendlong_1__hL(jm_append_1__hS(l_stringBuffer, WeaponProperties__sget_RELOAD()), jm_getReloadTime_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_47a750d847be: s64 = 0s64;
+var jls_ea15420d53e0: s64 = 0s64;
+var jls_be369901ad43: s64 = 0s64;
+var jls_87b52ddb46c4: s64 = 0s64;
+

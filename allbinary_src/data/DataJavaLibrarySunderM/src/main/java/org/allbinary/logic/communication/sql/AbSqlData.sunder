@@ -1,0 +1,131 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.sql
+# jclass AbSqlData extends Object
+var AbSqlData__sinit: s64 = 0s64;
+var AbSqlData__sv_ANYSINGLECHARACTERMATCH: s64 = 0s64;
+func AbSqlData__sget_ANYSINGLECHARACTERMATCH() s64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_ANYSINGLECHARACTERMATCH;
+    return 0s64;
+}
+func AbSqlData__sset_ANYSINGLECHARACTERMATCH(v: s64) s64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_ANYSINGLECHARACTERMATCH = v;
+    return v;
+    return 0s64;
+}
+var AbSqlData__sv_ANYMULTICHARACTERMATCH: s64 = 0s64;
+func AbSqlData__sget_ANYMULTICHARACTERMATCH() s64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_ANYMULTICHARACTERMATCH;
+    return 0s64;
+}
+func AbSqlData__sset_ANYMULTICHARACTERMATCH(v: s64) s64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_ANYMULTICHARACTERMATCH = v;
+    return v;
+    return 0s64;
+}
+var AbSqlData__sv_MAXNUM: s64 = 0s64;
+func AbSqlData__sget_MAXNUM() s64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_MAXNUM;
+    return 0s64;
+}
+func AbSqlData__sset_MAXNUM(v: s64) s64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_MAXNUM = v;
+    return v;
+    return 0s64;
+}
+var AbSqlData__sv_MINSTRING: s64 = 0s64;
+func AbSqlData__sget_MINSTRING() s64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_MINSTRING;
+    return 0s64;
+}
+func AbSqlData__sset_MINSTRING(v: s64) s64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_MINSTRING = v;
+    return v;
+    return 0s64;
+}
+var AbSqlData__sv_MAXSTRING: s64 = 0s64;
+func AbSqlData__sget_MAXSTRING() s64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_MAXSTRING;
+    return 0s64;
+}
+func AbSqlData__sset_MAXSTRING(v: s64) s64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_MAXSTRING = v;
+    return v;
+    return 0s64;
+}
+var AbSqlData__sv_MAXBLOB: s64 = 0s64;
+func AbSqlData__sget_MAXBLOB() s64 {
+    AbSqlData__clinit();
+    return AbSqlData__sv_MAXBLOB;
+    return 0s64;
+}
+func AbSqlData__sset_MAXBLOB(v: s64) s64 {
+    AbSqlData__clinit();
+    AbSqlData__sv_MAXBLOB = v;
+    return v;
+    return 0s64;
+}
+func AbSqlData__clinit() s64 {
+    if (AbSqlData__sinit != 0s64) {
+        return 0s64;
+    }
+    AbSqlData__sinit = 1s64;
+    Object__clinit();
+    AbSqlData__sv_ANYSINGLECHARACTERMATCH = jr_literal(&jls_43aef551e814, startof("_\0"), 1s64);
+    AbSqlData__sv_ANYMULTICHARACTERMATCH = jr_literal(&jls_8a37075e2580, startof("%\0"), 1s64);
+    AbSqlData__sv_MAXNUM = 19s64;
+    AbSqlData__sv_MINSTRING = 1s64;
+    AbSqlData__sv_MAXSTRING = 255s64;
+    AbSqlData__sv_MAXBLOB = 32000s64;
+    return 0s64;
+    return 0s64;
+}
+func AbSqlData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AbSqlData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbSqlData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AbSqlData__new_0() s64 {
+    AbSqlData__clinit();
+    var this: s64 = jnew(jcid_AbSqlData, jsize_AbSqlData);
+    AbSqlData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_43aef551e814: s64 = 0s64;
+var jls_8a37075e2580: s64 = 0s64;
+

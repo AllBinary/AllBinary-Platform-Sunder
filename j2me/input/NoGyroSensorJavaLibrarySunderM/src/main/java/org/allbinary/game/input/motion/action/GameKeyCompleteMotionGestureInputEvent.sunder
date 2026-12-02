@@ -1,0 +1,94 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.motion.action
+# jclass GameKeyCompleteMotionGestureInputEvent extends CompleteMotionGestureInputEvent implements GameKeyEventSourceInterface
+# jfield GameKeyCompleteMotionGestureInputEvent gameKey gameKeyEvent
+var GameKeyCompleteMotionGestureInputEvent__sinit: s64 = 0s64;
+func GameKeyCompleteMotionGestureInputEvent__clinit() s64 {
+    if (GameKeyCompleteMotionGestureInputEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    GameKeyCompleteMotionGestureInputEvent__sinit = 1s64;
+    CompleteMotionGestureInputEvent__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__initFields(this: s64) s64 {
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, GameKey__sget_NULL_GAME_KEY());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, GameKeyEvent__sget_NONE());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__init_3(this: s64, p_name: s64, p_motionGestureInput: s64, p_inputToGameKeyMapping: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_motionGestureInput: s64 = p_motionGestureInput;
+    var l_inputToGameKeyMapping: s64 = p_inputToGameKeyMapping;
+    CompleteMotionGestureInputEvent__init_2(this, l_name, l_motionGestureInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyCompleteMotionGestureInputEvent__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__new_3(p_name: s64, p_motionGestureInput: s64, p_inputToGameKeyMapping: s64) s64 {
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    var this: s64 = jnew(jcid_GameKeyCompleteMotionGestureInputEvent, jsize_GameKeyCompleteMotionGestureInputEvent);
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, p_name, p_motionGestureInput, p_inputToGameKeyMapping);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__m_getSourceId_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__m_update_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__m_setGameKeyEvent_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKeyEvent(this, l_gameKeyEvent);
+    return 0s64;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__m_getGameKeyEvent_0(this: s64) s64 {
+    return GameKeyCompleteMotionGestureInputEvent__uget_gameKeyEvent(this);
+    return 0s64;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__m_setGameKey_1__pO(this: s64, p_gameKey: s64) s64 {
+    var l_gameKey: s64 = p_gameKey;
+    GameKeyCompleteMotionGestureInputEvent__uset_gameKey(this, l_gameKey);
+    return 0s64;
+    return 0s64;
+}
+func GameKeyCompleteMotionGestureInputEvent__m_getGameKey_0(this: s64) s64 {
+    return GameKeyCompleteMotionGestureInputEvent__uget_gameKey(this);
+    return 0s64;
+    return 0s64;
+}
+

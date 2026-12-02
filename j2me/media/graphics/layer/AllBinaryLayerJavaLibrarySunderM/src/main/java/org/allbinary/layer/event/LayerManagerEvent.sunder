@@ -1,0 +1,102 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer.event
+# jclass LayerManagerEvent extends AllBinaryEventObject
+# jfield LayerManagerEvent layerInterface crud
+var LayerManagerEvent__sinit: s64 = 0s64;
+func LayerManagerEvent__clinit() s64 {
+    if (LayerManagerEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    LayerManagerEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerEvent__initFields(this: s64) s64 {
+    LayerManagerEvent__uset_layerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerEvent__init_2(this: s64, p_layerManager: s64, p_crud: s64) s64 {
+    var l_layerManager: s64 = p_layerManager;
+    var l_crud: s64 = p_crud;
+    AllBinaryEventObject__init_1(this, l_layerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerEvent__initFields(this);
+    LayerManagerEvent__uset_crud(this, l_crud);
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerEvent__new_2(p_layerManager: s64, p_crud: s64) s64 {
+    LayerManagerEvent__clinit();
+    var this: s64 = jnew(jcid_LayerManagerEvent, jsize_LayerManagerEvent);
+    LayerManagerEvent__init_2(this, p_layerManager, p_crud);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LayerManagerEvent__m_getLayerInterface_0(this: s64) s64 {
+    return LayerManagerEvent__uget_layerInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerEvent__m_setLayerInterface_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    LayerManagerEvent__uset_layerInterface(this, l_layerInterface);
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerEvent__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_99658d95bd0e, startof("LayerManagerEvent: \x0a\0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_81c0e21ebca3, startof("LayerInterface: \0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getLayerInterface_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_cad25fec9c9c, startof("\x0aCRUD: \0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, LayerManagerEvent__uget_crud(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_99658d95bd0e: s64 = 0s64;
+var jls_81c0e21ebca3: s64 = 0s64;
+var jls_cad25fec9c9c: s64 = 0s64;
+

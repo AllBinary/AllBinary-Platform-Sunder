@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.filter
+# jclass BasicFileFilterUtil extends Object
+var BasicFileFilterUtil__sinit: s64 = 0s64;
+func BasicFileFilterUtil__clinit() s64 {
+    if (BasicFileFilterUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicFileFilterUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicFileFilterUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicFileFilterUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicFileFilterUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicFileFilterUtil__new_0() s64 {
+    BasicFileFilterUtil__clinit();
+    var this: s64 = jnew(jcid_BasicFileFilterUtil, jsize_BasicFileFilterUtil);
+    BasicFileFilterUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicFileFilterUtil__s_getInstance_1__pS(p_extension: s64) s64 {
+    BasicFileFilterUtil__clinit();
+    var l_extension: s64 = p_extension;
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_vector, l_extension);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_includeFileExtensionsBooleanFileVisitor: s64 = IncludeFileExtensionsBooleanFileVisitor__new_1(l_vector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return VisitorFileFilter__new_1(l_includeFileExtensionsBooleanFileVisitor);
+    return 0s64;
+    return 0s64;
+}
+

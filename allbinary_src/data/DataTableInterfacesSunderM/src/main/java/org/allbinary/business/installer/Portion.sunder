@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.installer
+# jclass Portion extends Object
+# jfield Portion current total
+var Portion__sinit: s64 = 0s64;
+func Portion__clinit() s64 {
+    if (Portion__sinit != 0s64) {
+        return 0s64;
+    }
+    Portion__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func Portion__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func Portion__init_1(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Portion__initFields(this);
+    Portion__uset_current(this, jm_get_1__hS(l_hashMap, jr_literal(&jls_608b2d4169e7, startof("current\0"), 7s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Portion__uset_total(this, jm_get_1__hS(l_hashMap, jr_literal(&jls_9a68cc3ad1c2, startof("total\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func Portion__new_1(p_hashMap: s64) s64 {
+    Portion__clinit();
+    var this: s64 = jnew(jcid_Portion, jsize_Portion);
+    Portion__init_1(this, p_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func Portion__m_getCurrent_0(this: s64) s64 {
+    return Portion__uget_current(this);
+    return 0s64;
+    return 0s64;
+}
+func Portion__m_getTotal_0(this: s64) s64 {
+    return Portion__uget_total(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_608b2d4169e7: s64 = 0s64;
+var jls_9a68cc3ad1c2: s64 = 0s64;
+

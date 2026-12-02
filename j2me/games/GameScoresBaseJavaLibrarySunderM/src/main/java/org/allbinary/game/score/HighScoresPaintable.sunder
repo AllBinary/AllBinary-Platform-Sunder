@@ -1,0 +1,215 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass HighScoresPaintable extends Paintable implements ColorChangeListener UpdateMyFontInterface
+# jfield HighScoresPaintable displayInfoSingleton myFontProcessor basicColor highScores anchor charHeight
+var HighScoresPaintable__sinit: s64 = 0s64;
+func HighScoresPaintable__clinit() s64 {
+    if (HighScoresPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    HighScoresPaintable__sinit = 1s64;
+    Paintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HighScoresPaintable__initFields(this: s64) s64 {
+    HighScoresPaintable__uset_displayInfoSingleton(this, DisplayInfoSingleton__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HighScoresPaintable__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HighScoresPaintable__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HighScoresPaintable__uset_highScores(this, NullHighScoresSingletonFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HighScoresPaintable__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HighScoresPaintable__init_0(this: s64) s64 {
+    Paintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HighScoresPaintable__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HighScoresPaintable__new_0() s64 {
+    HighScoresPaintable__clinit();
+    var this: s64 = jnew(jcid_HighScoresPaintable, jsize_HighScoresPaintable);
+    HighScoresPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HighScoresPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_font: s64 = jm_getFont_0(l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HighScoresPaintable__uset_charHeight(this, jm_getHeight_0(l_font));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HighScoresPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HighScoresPaintable__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    var l_colorChangeEvent: s64 = l_eventObject;
+    HighScoresPaintable__uset_basicColor(this, jm_getBasicColorP_0(l_colorChangeEvent));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HighScoresPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    jm_process_1__hO(HighScoresPaintable__uget_myFontProcessor(this), l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_width: s64 = jm_getLastWidth_0(HighScoresPaintable__uget_displayInfoSingleton(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_height: s64 = jm_getLastHeight_0(HighScoresPaintable__uget_displayInfoSingleton(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setColor_1__hI(l_graphics, jm_intValue_0(jm_getBasicColorP_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_heading: s64 = jm_getHeading_0(HighScoresPaintable__uget_highScores(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_topScoresWidth: s64 = (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_heading), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_charHeight: s64 = HighScoresPaintable__uget_charHeight(this);
+    jm_drawString_4__hSIII(l_graphics, l_heading, ji(((jishr(l_width, 1s64)) -% l_topScoresWidth)), l_charHeight, HighScoresPaintable__uget_anchor(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_drawString_4__hSIII(l_graphics, jm_getColumnOneHeading_0(HighScoresPaintable__uget_highScores(this)), 10s64, ji((l_charHeight *% 3s64)), HighScoresPaintable__uget_anchor(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_columnTwoHeading: s64 = jm_getColumnTwoHeading_0(HighScoresPaintable__uget_highScores(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_columnTwoHeadingWidth: s64 = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), l_columnTwoHeading);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_drawString_4__hSIII(l_graphics, l_columnTwoHeading, ji((ji((l_width -% 10s64)) -% l_columnTwoHeadingWidth)), ji((l_charHeight *% 3s64)), HighScoresPaintable__uget_anchor(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_index: s64 = 4s64;
+    var l_largestSecondColumnWidth: s64 = l_columnTwoHeadingWidth;
+    var l_list: s64 = jm_getList_0(HighScoresPaintable__uget_highScores(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vectorIndex: s64 = 0s64;
+    var l_highScore: s64 = 0s64;
+    for (jt(jb((jt(jb((l_vectorIndex < l_size))) and jt(jb((ji((l_charHeight *% l_index)) < ji((l_height -% (ji((l_charHeight *% 2s64)))))))))))) {
+        l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_nextScoreWidth: s64 = jm_stringWidth_1__hS(jm_getFont_0(l_graphics), jm_getScoreString_0(l_highScore));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_nextScoreWidth > l_largestSecondColumnWidth))) {
+            l_largestSecondColumnWidth = l_nextScoreWidth;
+        }
+        l_vectorIndex = ji((l_vectorIndex +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_vectorIndex = 0s64;
+    for (jt(jb((jt(jb((l_vectorIndex < l_size))) and jt(jb((ji((l_charHeight *% l_index)) < ji((l_height -% (ji((l_charHeight *% 2s64)))))))))))) {
+        l_highScore = jr_aget(jgetf_objectArray(l_list), l_vectorIndex);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_drawString_4__hSIII(l_graphics, jm_getName_0(l_highScore), 10s64, ji((l_charHeight *% l_index)), HighScoresPaintable__uget_anchor(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_drawString_4__hSIII(l_graphics, jm_getScoreString_0(l_highScore), ji((ji((l_width -% 10s64)) -% l_largestSecondColumnWidth)), ji((l_charHeight *% l_index)), HighScoresPaintable__uget_anchor(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_index = ji((l_index +% 1s64));
+        l_vectorIndex = ji((l_vectorIndex +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HighScoresPaintable__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    HighScoresPaintable__uset_basicColor(this, l_basicColor);
+    return 0s64;
+    return 0s64;
+}
+func HighScoresPaintable__m_getBasicColorP_0(this: s64) s64 {
+    return HighScoresPaintable__uget_basicColor(this);
+    return 0s64;
+    return 0s64;
+}
+func HighScoresPaintable__m_setHighScores_1__pO(this: s64, p_highScores: s64) s64 {
+    var l_highScores: s64 = p_highScores;
+    HighScoresPaintable__uset_highScores(this, l_highScores);
+    return 0s64;
+    return 0s64;
+}
+

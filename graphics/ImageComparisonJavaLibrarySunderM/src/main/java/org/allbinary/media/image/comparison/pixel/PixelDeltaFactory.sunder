@@ -1,0 +1,135 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.pixel
+# jclass PixelDeltaFactory extends Object
+# jfield PixelDeltaFactory logUtil
+var PixelDeltaFactory__sinit: s64 = 0s64;
+var PixelDeltaFactory__sv_cacheInterface: s64 = 0s64;
+func PixelDeltaFactory__sget_cacheInterface() s64 {
+    PixelDeltaFactory__clinit();
+    return PixelDeltaFactory__sv_cacheInterface;
+    return 0s64;
+}
+func PixelDeltaFactory__sset_cacheInterface(v: s64) s64 {
+    PixelDeltaFactory__clinit();
+    PixelDeltaFactory__sv_cacheInterface = v;
+    return v;
+    return 0s64;
+}
+func PixelDeltaFactory__clinit() s64 {
+    if (PixelDeltaFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PixelDeltaFactory__sinit = 1s64;
+    Object__clinit();
+    PixelDeltaFactory__sv_cacheInterface = 0s64;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_STATIC_BLOCK: s64 = jr_literal(&jls_4e994bf9df16, startof("Static Block\0"), 12s64);
+    var l_instance: s64 = jr_literal(&jls_311d4b165042, startof("PixelDeltaFactory\0"), 17s64);
+    for true {
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if (jexc != 0s64) {
+            break;
+        }
+        PixelDeltaFactory__sset_cacheInterface(CacheInterfaceFactory__s_getInstance_2__hUU(jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PixelDeltaFactory__initFields(this: s64) s64 {
+    PixelDeltaFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PixelDeltaFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PixelDeltaFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PixelDeltaFactory__new_0() s64 {
+    PixelDeltaFactory__clinit();
+    var this: s64 = jnew(jcid_PixelDeltaFactory, jsize_PixelDeltaFactory);
+    PixelDeltaFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PixelDeltaFactory__s_getInstance_4__pIIII(p_x: s64, p_y: s64, p_rgb1: s64, p_rgb2: s64) s64 {
+    PixelDeltaFactory__clinit();
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_rgb1: s64 = p_rgb1;
+    var l_rgb2: s64 = p_rgb2;
+    var l_point: s64 = jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_x, l_y);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_colorDelta: s64 = ColorDeltaFactory__s_getInstance_2__hII(l_rgb1, l_rgb2);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_pixelDelta: s64 = jm_get_1__hU(PixelDeltaFactory__sget_cacheInterface(), PixelDelta__s_getKey_2__hOO(l_point, l_colorDelta));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_pixelDelta == 0s64))) {
+        l_pixelDelta = PixelDelta__new_2(l_point, l_colorDelta);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_pixelDelta;
+    return 0s64;
+    return 0s64;
+}
+var jls_4e994bf9df16: s64 = 0s64;
+var jls_311d4b165042: s64 = 0s64;
+

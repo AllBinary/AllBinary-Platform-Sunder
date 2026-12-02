@@ -1,0 +1,173 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context
+# jclass OverrideObjectConfigRootContextView extends HttpStoreComponentView
+# jfield OverrideObjectConfigRootContextView logUtil
+var OverrideObjectConfigRootContextView__sinit: s64 = 0s64;
+func OverrideObjectConfigRootContextView__clinit() s64 {
+    if (OverrideObjectConfigRootContextView__sinit != 0s64) {
+        return 0s64;
+    }
+    OverrideObjectConfigRootContextView__sinit = 1s64;
+    HttpStoreComponentView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func OverrideObjectConfigRootContextView__initFields(this: s64) s64 {
+    OverrideObjectConfigRootContextView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OverrideObjectConfigRootContextView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OverrideObjectConfigRootContextView__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_literal(&jls_446491775ae2, startof("View Name: \0"), 11s64), jm_getName_0(l_transformInfoInterface)), this, jr_literal(&jls_22ae57ba729b, startof("OverrideObjectRootContextView()\0"), 31s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func OverrideObjectConfigRootContextView__new_1(p_transformInfoInterface: s64) s64 {
+    OverrideObjectConfigRootContextView__clinit();
+    var this: s64 = jnew(jcid_OverrideObjectConfigRootContextView, jsize_OverrideObjectConfigRootContextView);
+    OverrideObjectConfigRootContextView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OverrideObjectConfigRootContextView__m_view_0(this: s64) s64 {
+    for true {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_literal(&jls_446491775ae2, startof("View Name: \0"), 11s64), jm_getName_0(jm_getTransformInfoInterface_0(this))), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_rootTransformInfoInterface: s64 = TransformInfoHttp__new_1(jm_getTransformInfoInterface_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_getStoreName_0(jm_getTransformInfoInterface_0(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_nameStart: s64 = jm_toString_0(l_stringBuffer);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_indexOf_1__hS(jm_getName_0(jm_getTransformInfoInterface_0(this)), GeneratorTransformInfoData__sget_NAME()) > 0s64))) {
+            jm_setName_1__hS(l_rootTransformInfoInterface, jr_concat(l_nameStart, GeneratorTransformInfoData__sget_NAME()));
+            if (jexc != 0s64) {
+                break;
+            }
+        } elif jt(jb((jm_indexOf_1__hS(jm_getName_0(jm_getTransformInfoInterface_0(this)), RootTransformInfoData__sget_NAME()) > 0s64))) {
+            jm_setName_1__hS(l_rootTransformInfoInterface, jr_concat(l_nameStart, RootTransformInfoData__sget_NAME()));
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+            jthrow(Exception__new_1(jr_literal(&jls_0cc7a5fc5c69, startof("Override Currently Not Supported\0"), 32s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_overrideObjectConfigDocument: s64 = jm_toXmlDoc_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_literal(&jls_6186273f826e, startof("Retrieved OverrideObjectConfig: \0"), 32s64), XmlDocumentHelper__s_toString_1__hO(l_overrideObjectConfigDocument)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_transformFactory: s64 = TransformFactory__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_rootComponentInterface: s64 = jm_getInstance_3__hUSO(l_transformFactory, OverrideObjectConfigRootContextView__uget_abeClientInformation(this), jm_getName_0(l_rootTransformInfoInterface), l_rootTransformInfoInterface);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_transformTemplateInterface: s64 = l_rootComponentInterface;
+        var l_componentInterface: s64 = jm_getInstance_3__hUSU(l_transformFactory, OverrideObjectConfigRootContextView__uget_abeClientInformation(this), jm_getName_0(l_transformTemplateInterface), jm_getTransformInfoInterface_0(l_rootComponentInterface));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_transformInfoObjectConfigInterface: s64 = jm_getInstance_3__hUUO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), OverrideObjectConfigRootContextView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(l_componentInterface), l_overrideObjectConfigDocument);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setObjectConfigInterface_1__hO(jm_getTransformInfoInterface_0(l_componentInterface), l_transformInfoObjectConfigInterface);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(OverrideObjectConfigRootContextView__uget_logUtil(this), jr_concat(jr_literal(&jls_1f44551aa87b, startof("Set OverrideObjectConfig: \0"), 26s64), jm_toString_0(jm_getObjectConfigInterface_0(jm_getTransformInfoInterface_0(l_componentInterface)))), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return jm_view_0(l_componentInterface);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(OverrideObjectConfigRootContextView__uget_logUtil(this), jgetf_EXCEPTION(OverrideObjectConfigRootContextView__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_446491775ae2: s64 = 0s64;
+var jls_22ae57ba729b: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+var jls_0cc7a5fc5c69: s64 = 0s64;
+var jls_6186273f826e: s64 = 0s64;
+var jls_1f44551aa87b: s64 = 0s64;
+

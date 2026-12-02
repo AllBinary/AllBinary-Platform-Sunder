@@ -1,0 +1,112 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.system
+# jclass Memory extends Object
+var Memory__sinit: s64 = 0s64;
+func Memory__clinit() s64 {
+    if (Memory__sinit != 0s64) {
+        return 0s64;
+    }
+    Memory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func Memory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func Memory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return Memory__initFields(this);
+    return 0s64;
+}
+func Memory__new_0() s64 {
+    Memory__clinit();
+    var this: s64 = jnew(jcid_Memory, jsize_Memory);
+    Memory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func Memory__s_getInfo_0() s64 {
+    Memory__clinit();
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_maxUtilizedMemoryAvailable: s64 = jm_maxMemory_0(Runtime__s_getRuntime_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_memoryUsed: s64 = jm_totalMemory_0(Runtime__s_getRuntime_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_74a2efbb5b40, startof("APK Memory: Available: \0"), 23s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendlong_1__hL(l_stringBuffer, l_maxUtilizedMemoryAvailable);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2c791a75f204, startof("/\0"), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendlong_1__hL(l_stringBuffer, jm_maxMemory_0(Runtime__s_getRuntime_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_337788c7b5d1, startof(" Used: \0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendlong_1__hL(l_stringBuffer, l_memoryUsed);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_0799d26e7ed1, startof(" Free: \0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendlong_1__hL(l_stringBuffer, jlsub(l_maxUtilizedMemoryAvailable, l_memoryUsed));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2c791a75f204, startof("/\0"), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendlong_1__hL(l_stringBuffer, jlsub(jm_maxMemory_0(Runtime__s_getRuntime_0()), l_memoryUsed));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_74a2efbb5b40: s64 = 0s64;
+var jls_2c791a75f204: s64 = 0s64;
+var jls_337788c7b5d1: s64 = 0s64;
+var jls_0799d26e7ed1: s64 = 0s64;
+

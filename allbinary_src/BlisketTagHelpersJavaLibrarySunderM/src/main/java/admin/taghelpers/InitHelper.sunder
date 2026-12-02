@@ -1,0 +1,213 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass InitHelper extends BasicTable
+# jfield InitHelper logUtil
+var InitHelper__sinit: s64 = 0s64;
+func InitHelper__clinit() s64 {
+    if (InitHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    InitHelper__sinit = 1s64;
+    BasicTable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func InitHelper__initFields(this: s64) s64 {
+    InitHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InitHelper__init_2(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    BasicTable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InitHelper__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func InitHelper__new_2(p_hashMap: s64, p_pageContext: s64) s64 {
+    InitHelper__clinit();
+    var this: s64 = jnew(jcid_InitHelper, jsize_InitHelper);
+    InitHelper__init_2(this, p_hashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InitHelper__m_drop_0(this: s64) s64 {
+    for true {
+        if jt(jm_dropTable_0(InitInfoEntity__new_0())) {
+            return jr_literal(&jls_908d4c560813, startof("Table Dropped Successfully\0"), 26s64);
+        } else {
+            return jr_literal(&jls_ffbd79900adf, startof("Failed To Drop Table\0"), 20s64);
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_5fc22a441ec2, startof("Failed to drop log table\0"), 24s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InitHelper__uget_logUtil(this), jgetf_EXCEPTION(InitHelper__uget_commonStrings(this)), this, jgetf_DROP(InitHelper__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InitHelper__m_create_0(this: s64) s64 {
+    for true {
+        return jm_createTable_0(InitInfoEntity__new_0());
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_0c262ba72fed, startof("Failed to create new log table\0"), 30s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InitHelper__uget_logUtil(this), jgetf_EXCEPTION(InitHelper__uget_commonStrings(this)), this, jr_literal(&jls_c9c07da94c5d, startof("create()\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InitHelper__m_view_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_c38bc242bcb3, startof("Fix Me\0"), 6s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InitHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_b6d72ec78f00, startof("Failed to view Log table\0"), 24s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InitHelper__uget_logUtil(this), jgetf_EXCEPTION(InitHelper__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InitHelper__m_restore_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_897af2134f56, startof("Restore Successful\0"), 18s64);
+        var l_result: s64 = jr_literal(&jls_c38bc242bcb3, startof("Fix Me\0"), 6s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InitHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_d9a15deca054, startof("restore()\0"), 9s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_result;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_11d6952fbd3b, startof("Failed to restore backup\0"), 24s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InitHelper__uget_logUtil(this), jgetf_EXCEPTION(InitHelper__uget_commonStrings(this)), this, jr_literal(&jls_d9a15deca054, startof("restore()\0"), 9s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InitHelper__m_backup_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_897af2134f56, startof("Restore Successful\0"), 18s64);
+        var l_result: s64 = jr_literal(&jls_c38bc242bcb3, startof("Fix Me\0"), 6s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InitHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_242b9ac6894b, startof("backup()\0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_result;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_915e3dec1f2e, startof("Failed to make backup\0"), 21s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InitHelper__uget_logUtil(this), jgetf_EXCEPTION(InitHelper__uget_commonStrings(this)), this, jr_literal(&jls_242b9ac6894b, startof("backup()\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_908d4c560813: s64 = 0s64;
+var jls_ffbd79900adf: s64 = 0s64;
+var jls_5fc22a441ec2: s64 = 0s64;
+var jls_0c262ba72fed: s64 = 0s64;
+var jls_c9c07da94c5d: s64 = 0s64;
+var jls_c38bc242bcb3: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+var jls_b6d72ec78f00: s64 = 0s64;
+var jls_897af2134f56: s64 = 0s64;
+var jls_d9a15deca054: s64 = 0s64;
+var jls_11d6952fbd3b: s64 = 0s64;
+var jls_242b9ac6894b: s64 = 0s64;
+var jls_915e3dec1f2e: s64 = 0s64;
+

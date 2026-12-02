@@ -1,0 +1,148 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.order
+# jclass OrderData extends Object
+var OrderData__sinit: s64 = 0s64;
+var OrderData__sv_ORDERS: s64 = 0s64;
+func OrderData__sget_ORDERS() s64 {
+    OrderData__clinit();
+    return OrderData__sv_ORDERS;
+    return 0s64;
+}
+func OrderData__sset_ORDERS(v: s64) s64 {
+    OrderData__clinit();
+    OrderData__sv_ORDERS = v;
+    return v;
+    return 0s64;
+}
+var OrderData__sv_ORDER: s64 = 0s64;
+func OrderData__sget_ORDER() s64 {
+    OrderData__clinit();
+    return OrderData__sv_ORDER;
+    return 0s64;
+}
+func OrderData__sset_ORDER(v: s64) s64 {
+    OrderData__clinit();
+    OrderData__sv_ORDER = v;
+    return v;
+    return 0s64;
+}
+var OrderData__sv_ID: s64 = 0s64;
+func OrderData__sget_ID() s64 {
+    OrderData__clinit();
+    return OrderData__sv_ID;
+    return 0s64;
+}
+func OrderData__sset_ID(v: s64) s64 {
+    OrderData__clinit();
+    OrderData__sv_ID = v;
+    return v;
+    return 0s64;
+}
+var OrderData__sv_CUSTOMERCOMMENT: s64 = 0s64;
+func OrderData__sget_CUSTOMERCOMMENT() s64 {
+    OrderData__clinit();
+    return OrderData__sv_CUSTOMERCOMMENT;
+    return 0s64;
+}
+func OrderData__sset_CUSTOMERCOMMENT(v: s64) s64 {
+    OrderData__clinit();
+    OrderData__sv_CUSTOMERCOMMENT = v;
+    return v;
+    return 0s64;
+}
+var OrderData__sv_CUSTOMERCANCELCOMMENT: s64 = 0s64;
+func OrderData__sget_CUSTOMERCANCELCOMMENT() s64 {
+    OrderData__clinit();
+    return OrderData__sv_CUSTOMERCANCELCOMMENT;
+    return 0s64;
+}
+func OrderData__sset_CUSTOMERCANCELCOMMENT(v: s64) s64 {
+    OrderData__clinit();
+    OrderData__sv_CUSTOMERCANCELCOMMENT = v;
+    return v;
+    return 0s64;
+}
+var OrderData__sv_STORECOMMENT: s64 = 0s64;
+func OrderData__sget_STORECOMMENT() s64 {
+    OrderData__clinit();
+    return OrderData__sv_STORECOMMENT;
+    return 0s64;
+}
+func OrderData__sset_STORECOMMENT(v: s64) s64 {
+    OrderData__clinit();
+    OrderData__sv_STORECOMMENT = v;
+    return v;
+    return 0s64;
+}
+var OrderData__sv_STORECANCELCOMMENT: s64 = 0s64;
+func OrderData__sget_STORECANCELCOMMENT() s64 {
+    OrderData__clinit();
+    return OrderData__sv_STORECANCELCOMMENT;
+    return 0s64;
+}
+func OrderData__sset_STORECANCELCOMMENT(v: s64) s64 {
+    OrderData__clinit();
+    OrderData__sv_STORECANCELCOMMENT = v;
+    return v;
+    return 0s64;
+}
+func OrderData__clinit() s64 {
+    if (OrderData__sinit != 0s64) {
+        return 0s64;
+    }
+    OrderData__sinit = 1s64;
+    Object__clinit();
+    OrderData__sv_ORDERS = jr_literal(&jls_91dc337845b3, startof("ORDERS\0"), 6s64);
+    OrderData__sv_ORDER = jr_literal(&jls_e43e1ad7776a, startof("ORDER\0"), 5s64);
+    OrderData__sv_ID = jr_literal(&jls_f2bba7f53a46, startof("ORDER_ID\0"), 8s64);
+    OrderData__sv_CUSTOMERCOMMENT = jr_literal(&jls_4715c97e52ca, startof("ORDER_CUSTOMER_COMMENT\0"), 22s64);
+    OrderData__sv_CUSTOMERCANCELCOMMENT = jr_literal(&jls_233bd4ba436d, startof("ORDER_CUSTOMER_CANCEL_COMMENT\0"), 29s64);
+    OrderData__sv_STORECOMMENT = jr_literal(&jls_b7a160cf75df, startof("ORDER_STORE_COMMENT\0"), 19s64);
+    OrderData__sv_STORECANCELCOMMENT = jr_literal(&jls_d7176b5e64fc, startof("ORDER_STORE_CANCEL_COMMENT\0"), 26s64);
+    return 0s64;
+    return 0s64;
+}
+func OrderData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OrderData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OrderData__initFields(this);
+    return 0s64;
+}
+func OrderData__new_0() s64 {
+    OrderData__clinit();
+    var this: s64 = jnew(jcid_OrderData, jsize_OrderData);
+    OrderData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_91dc337845b3: s64 = 0s64;
+var jls_e43e1ad7776a: s64 = 0s64;
+var jls_f2bba7f53a46: s64 = 0s64;
+var jls_4715c97e52ca: s64 = 0s64;
+var jls_233bd4ba436d: s64 = 0s64;
+var jls_b7a160cf75df: s64 = 0s64;
+var jls_d7176b5e64fc: s64 = 0s64;
+

@@ -1,0 +1,100 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.exception
+# jclass ExceptionUtil extends Object
+# jfield ExceptionUtil NONE
+var ExceptionUtil__sinit: s64 = 0s64;
+var ExceptionUtil__sv_instance: s64 = 0s64;
+func ExceptionUtil__sget_instance() s64 {
+    ExceptionUtil__clinit();
+    return ExceptionUtil__sv_instance;
+    return 0s64;
+}
+func ExceptionUtil__sset_instance(v: s64) s64 {
+    ExceptionUtil__clinit();
+    ExceptionUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+var ExceptionUtil__sv_PRETEND_EXCEPTION: s64 = 0s64;
+func ExceptionUtil__sget_PRETEND_EXCEPTION() s64 {
+    ExceptionUtil__clinit();
+    return ExceptionUtil__sv_PRETEND_EXCEPTION;
+    return 0s64;
+}
+func ExceptionUtil__sset_PRETEND_EXCEPTION(v: s64) s64 {
+    ExceptionUtil__clinit();
+    ExceptionUtil__sv_PRETEND_EXCEPTION = v;
+    return v;
+    return 0s64;
+}
+func ExceptionUtil__clinit() s64 {
+    if (ExceptionUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    ExceptionUtil__sinit = 1s64;
+    Object__clinit();
+    ExceptionUtil__sv_instance = ExceptionUtil__new_0();
+    ExceptionUtil__sv_PRETEND_EXCEPTION = Exception__new_1(jr_literal(&jls_7c4257d319c6, startof("Not Really An Exception\0"), 23s64));
+    return 0s64;
+    return 0s64;
+}
+func ExceptionUtil__initFields(this: s64) s64 {
+    ExceptionUtil__uset_NONE(this, jr_literal(&jls_2ac5db5b21f5, startof("No Stack Trace\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ExceptionUtil__s_getInstance_0() s64 {
+    ExceptionUtil__clinit();
+    return ExceptionUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ExceptionUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ExceptionUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ExceptionUtil__new_0() s64 {
+    ExceptionUtil__clinit();
+    var this: s64 = jnew(jcid_ExceptionUtil, jsize_ExceptionUtil);
+    ExceptionUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ExceptionUtil__m_getStackTrace_1__pO(this: s64, p_e: s64) s64 {
+    var l_e: s64 = p_e;
+    jm_printStackTrace_0(l_e);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ExceptionUtil__uget_NONE(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_7c4257d319c6: s64 = 0s64;
+var jls_2ac5db5b21f5: s64 = 0s64;
+

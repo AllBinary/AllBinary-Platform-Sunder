@@ -1,0 +1,70 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass AttackSound extends CompositeSound
+var AttackSound__sinit: s64 = 0s64;
+var AttackSound__sv_soundInterface: s64 = 0s64;
+func AttackSound__sget_soundInterface() s64 {
+    AttackSound__clinit();
+    return AttackSound__sv_soundInterface;
+    return 0s64;
+}
+func AttackSound__sset_soundInterface(v: s64) s64 {
+    AttackSound__clinit();
+    AttackSound__sv_soundInterface = v;
+    return v;
+    return 0s64;
+}
+func AttackSound__clinit() s64 {
+    if (AttackSound__sinit != 0s64) {
+        return 0s64;
+    }
+    AttackSound__sinit = 1s64;
+    CompositeSound__clinit();
+    AttackSound__sv_soundInterface = AttackSound__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AttackSound__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AttackSound__init_0(this: s64) s64 {
+    CompositeSound__init_1(this, jr_literal(&jls_3ec20e035fb6, startof("resource:/wav/attack.wav\0"), 24s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AttackSound__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AttackSound__new_0() s64 {
+    AttackSound__clinit();
+    var this: s64 = jnew(jcid_AttackSound, jsize_AttackSound);
+    AttackSound__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AttackSound__s_getInstance_0() s64 {
+    AttackSound__clinit();
+    return AttackSound__sget_soundInterface();
+    return 0s64;
+    return 0s64;
+}
+var jls_3ec20e035fb6: s64 = 0s64;
+

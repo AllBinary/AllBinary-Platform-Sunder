@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass AbFileOutputStream extends FileOutputStream
+var AbFileOutputStream__sinit: s64 = 0s64;
+func AbFileOutputStream__clinit() s64 {
+    if (AbFileOutputStream__sinit != 0s64) {
+        return 0s64;
+    }
+    AbFileOutputStream__sinit = 1s64;
+    FileOutputStream__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AbFileOutputStream__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AbFileOutputStream__s_createFromAbFile_1__pO(p_file: s64) s64 {
+    AbFileOutputStream__clinit();
+    var l_file: s64 = p_file;
+    return AbFileOutputStream__new_2(jm_getPath_0(l_file), 0s64);
+    return 0s64;
+    return 0s64;
+}
+func AbFileOutputStream__s_createFromAbFileAppend_2__pOZ(p_file: s64, p_append: s64) s64 {
+    AbFileOutputStream__clinit();
+    var l_file: s64 = p_file;
+    var l_append: s64 = p_append;
+    return AbFileOutputStream__new_2(jm_getPath_0(l_file), l_append);
+    return 0s64;
+    return 0s64;
+}
+func AbFileOutputStream__s_createFromFilePath_1__pS(p_name: s64) s64 {
+    AbFileOutputStream__clinit();
+    var l_name: s64 = p_name;
+    return AbFileOutputStream__new_2(l_name, 0s64);
+    return 0s64;
+    return 0s64;
+}
+func AbFileOutputStream__s_createFromFilePathAppend_2__pSZ(p_name: s64, p_append: s64) s64 {
+    AbFileOutputStream__clinit();
+    var l_name: s64 = p_name;
+    var l_append: s64 = p_append;
+    return AbFileOutputStream__new_2(l_name, l_append);
+    return 0s64;
+    return 0s64;
+}
+func AbFileOutputStream__init_2(this: s64, p_name: s64, p_append: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_append: s64 = p_append;
+    FileOutputStream__init_2(this, l_name, l_append);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbFileOutputStream__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AbFileOutputStream__new_2(p_name: s64, p_append: s64) s64 {
+    AbFileOutputStream__clinit();
+    var this: s64 = jnew(jcid_AbFileOutputStream, jsize_AbFileOutputStream);
+    AbFileOutputStream__init_2(this, p_name, p_append);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

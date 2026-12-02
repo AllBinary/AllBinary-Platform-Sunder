@@ -1,0 +1,92 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.text
+# jclass AdjustCustomTextAnimation extends CustomTextAnimation
+# jfield AdjustCustomTextAnimation dx dy
+var AdjustCustomTextAnimation__sinit: s64 = 0s64;
+func AdjustCustomTextAnimation__clinit() s64 {
+    if (AdjustCustomTextAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    AdjustCustomTextAnimation__sinit = 1s64;
+    CustomTextAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AdjustCustomTextAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AdjustCustomTextAnimation__init_5(this: s64, p_text: s64, p_fontSize: s64, p_dx: s64, p_dy: s64, p_animationBehavior: s64) s64 {
+    var l_text: s64 = p_text;
+    var l_fontSize: s64 = p_fontSize;
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    CustomTextAnimation__init_3(this, l_text, l_fontSize, l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdjustCustomTextAnimation__initFields(this);
+    AdjustCustomTextAnimation__uset_dx(this, l_dx);
+    AdjustCustomTextAnimation__uset_dy(this, l_dy);
+    return 0s64;
+    return 0s64;
+}
+func AdjustCustomTextAnimation__new_5(p_text: s64, p_fontSize: s64, p_dx: s64, p_dy: s64, p_animationBehavior: s64) s64 {
+    AdjustCustomTextAnimation__clinit();
+    var this: s64 = jnew(jcid_AdjustCustomTextAnimation, jsize_AdjustCustomTextAnimation);
+    AdjustCustomTextAnimation__init_5(this, p_text, p_fontSize, p_dx, p_dy, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AdjustCustomTextAnimation__m_getDx_0(this: s64) s64 {
+    return AdjustCustomTextAnimation__uget_dx(this);
+    return 0s64;
+    return 0s64;
+}
+func AdjustCustomTextAnimation__m_setDx_1__pI(this: s64, p_dx: s64) s64 {
+    var l_dx: s64 = p_dx;
+    AdjustCustomTextAnimation__uset_dx(this, l_dx);
+    return 0s64;
+    return 0s64;
+}
+func AdjustCustomTextAnimation__m_getDy_0(this: s64) s64 {
+    return AdjustCustomTextAnimation__uget_dy(this);
+    return 0s64;
+    return 0s64;
+}
+func AdjustCustomTextAnimation__m_setDy_1__pI(this: s64, p_dy: s64) s64 {
+    var l_dy: s64 = p_dy;
+    AdjustCustomTextAnimation__uset_dy(this, l_dy);
+    return 0s64;
+    return 0s64;
+}
+func AdjustCustomTextAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    CustomTextAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x +% AdjustCustomTextAnimation__uget_dx(this))), ji((l_y +% AdjustCustomTextAnimation__uget_dy(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

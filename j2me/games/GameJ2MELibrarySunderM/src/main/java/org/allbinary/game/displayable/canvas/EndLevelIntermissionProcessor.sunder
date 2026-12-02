@@ -1,0 +1,62 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass EndLevelIntermissionProcessor extends Processor
+# jfield EndLevelIntermissionProcessor gameCanvas
+var EndLevelIntermissionProcessor__sinit: s64 = 0s64;
+func EndLevelIntermissionProcessor__clinit() s64 {
+    if (EndLevelIntermissionProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    EndLevelIntermissionProcessor__sinit = 1s64;
+    Processor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func EndLevelIntermissionProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func EndLevelIntermissionProcessor__init_1(this: s64, p_gameCanvas: s64) s64 {
+    var l_gameCanvas: s64 = p_gameCanvas;
+    Processor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EndLevelIntermissionProcessor__initFields(this);
+    EndLevelIntermissionProcessor__uset_gameCanvas(this, l_gameCanvas);
+    return 0s64;
+    return 0s64;
+}
+func EndLevelIntermissionProcessor__new_1(p_gameCanvas: s64) s64 {
+    EndLevelIntermissionProcessor__clinit();
+    var this: s64 = jnew(jcid_EndLevelIntermissionProcessor, jsize_EndLevelIntermissionProcessor);
+    EndLevelIntermissionProcessor__init_1(this, p_gameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EndLevelIntermissionProcessor__m_process_0(this: s64) s64 {
+    jm_processEndLevelIntermissionGameState_0(EndLevelIntermissionProcessor__uget_gameCanvas(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

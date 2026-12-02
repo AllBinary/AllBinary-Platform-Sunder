@@ -1,0 +1,60 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass LockableFormPaintableFactory extends ItemPaintableFactory
+# jfield LockableFormPaintableFactory lockedIndex
+var LockableFormPaintableFactory__sinit: s64 = 0s64;
+func LockableFormPaintableFactory__clinit() s64 {
+    if (LockableFormPaintableFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    LockableFormPaintableFactory__sinit = 1s64;
+    ItemPaintableFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LockableFormPaintableFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LockableFormPaintableFactory__init_1(this: s64, p_lockedIndex: s64) s64 {
+    var l_lockedIndex: s64 = p_lockedIndex;
+    ItemPaintableFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LockableFormPaintableFactory__initFields(this);
+    LockableFormPaintableFactory__uset_lockedIndex(this, l_lockedIndex);
+    return 0s64;
+    return 0s64;
+}
+func LockableFormPaintableFactory__new_1(p_lockedIndex: s64) s64 {
+    LockableFormPaintableFactory__clinit();
+    var this: s64 = jnew(jcid_LockableFormPaintableFactory, jsize_LockableFormPaintableFactory);
+    LockableFormPaintableFactory__init_1(this, p_lockedIndex);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this: s64, p_paintableForm: s64) s64 {
+    var l_paintableForm: s64 = p_paintableForm;
+    return LockablePaintable__new_1(LockableFormPaintableFactory__uget_lockedIndex(this));
+    return 0s64;
+    return 0s64;
+}
+

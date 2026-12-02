@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.html.input
+# jclass HtmlRadioInput extends HtmlValueInput
+# jfield HtmlRadioInput CHECKED
+var HtmlRadioInput__sinit: s64 = 0s64;
+func HtmlRadioInput__clinit() s64 {
+    if (HtmlRadioInput__sinit != 0s64) {
+        return 0s64;
+    }
+    HtmlRadioInput__sinit = 1s64;
+    HtmlValueInput__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HtmlRadioInput__initFields(this: s64) s64 {
+    HtmlRadioInput__uset_CHECKED(this, jr_literal(&jls_47efecd984a5, startof("checked\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlRadioInput__init_4(this: s64, p_before: s64, p_name: s64, p_value: s64, p_after: s64) s64 {
+    var l_before: s64 = p_before;
+    var l_name: s64 = p_name;
+    var l_value: s64 = p_value;
+    var l_after: s64 = p_after;
+    HtmlValueInput__init_5(this, l_before, jgetf_RADIO(HtmlInputData__s_getInstance_0()), l_name, l_value, l_after);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlRadioInput__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HtmlRadioInput__new_4(p_before: s64, p_name: s64, p_value: s64, p_after: s64) s64 {
+    HtmlRadioInput__clinit();
+    var this: s64 = jnew(jcid_HtmlRadioInput, jsize_HtmlRadioInput);
+    HtmlRadioInput__init_4(this, p_before, p_name, p_value, p_after);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HtmlRadioInput__m_setSelected_0(this: s64) s64 {
+    HtmlValueInput__m_addAttribute_2__hSS(this, HtmlRadioInput__uget_CHECKED(this), jgetf_TRUE_STRING(BooleanFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_47efecd984a5: s64 = 0s64;
+

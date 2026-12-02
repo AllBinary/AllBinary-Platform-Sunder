@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form.item
+# jclass LimitCommandsVisitor extends Visitor
+# jfield LimitCommandsVisitor isNotSmallDisplay
+var LimitCommandsVisitor__sinit: s64 = 0s64;
+func LimitCommandsVisitor__clinit() s64 {
+    if (LimitCommandsVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    LimitCommandsVisitor__sinit = 1s64;
+    Visitor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LimitCommandsVisitor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LimitCommandsVisitor__init_0(this: s64) s64 {
+    Visitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LimitCommandsVisitor__initFields(this);
+    var l_displayInfo: s64 = DisplayInfoSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LimitCommandsVisitor__uset_isNotSmallDisplay(this, jb((jt((jb((jt(jm_isPortrait_0(l_displayInfo)) and jt(jb((jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_WIDTH(ScreenInfo__s_getInstance_0())))))))) or jt((jb((jt(jnot(jm_isPortrait_0(l_displayInfo))) and jt(jb((jm_getLastHeight_0(l_displayInfo) > jgetf_SMALL_HEIGHT(ScreenInfo__s_getInstance_0())))))))))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LimitCommandsVisitor__new_0() s64 {
+    LimitCommandsVisitor__clinit();
+    var this: s64 = jnew(jcid_LimitCommandsVisitor, jsize_LimitCommandsVisitor);
+    LimitCommandsVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LimitCommandsVisitor__m_visit_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    var l_command: s64 = l_anyType;
+    var l_booleanFactory: s64 = BooleanFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jb((jt(jb((jt(LimitCommandsVisitor__uget_isNotSmallDisplay(this)) or jt(jb((jm_getPriority_0(l_command) == 1s64)))))) or jt(jb((l_command == jgetf_EXIT_COMMAND(GameCommandsFactory__s_getInstance_0()))))))) or jt(jb((l_command == jgetf_EXIT_WITHOUT_PROGRESS_COMMAND(GameCommandsFactory__s_getInstance_0()))))))) {
+        return jgetf_TRUE(l_booleanFactory);
+    } else {
+        return jgetf_FALSE(l_booleanFactory);
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,126 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageRotationUtil extends Object
+# jfield ImageRotationUtil matrix anchor
+var ImageRotationUtil__sinit: s64 = 0s64;
+var ImageRotationUtil__sv_instance: s64 = 0s64;
+func ImageRotationUtil__sget_instance() s64 {
+    ImageRotationUtil__clinit();
+    return ImageRotationUtil__sv_instance;
+    return 0s64;
+}
+func ImageRotationUtil__sset_instance(v: s64) s64 {
+    ImageRotationUtil__clinit();
+    ImageRotationUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ImageRotationUtil__clinit() s64 {
+    if (ImageRotationUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageRotationUtil__sinit = 1s64;
+    Object__clinit();
+    ImageRotationUtil__sv_instance = ImageRotationUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ImageRotationUtil__initFields(this: s64) s64 {
+    ImageRotationUtil__uset_matrix(this, Matrix__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageRotationUtil__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageRotationUtil__s_getInstance_0() s64 {
+    ImageRotationUtil__clinit();
+    return ImageRotationUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ImageRotationUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageRotationUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageRotationUtil__new_0() s64 {
+    ImageRotationUtil__clinit();
+    var this: s64 = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil);
+    ImageRotationUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageRotationUtil__m_createRotatedImage_2__pOI(this: s64, p_originalImage: s64, p_rotationInDegrees: s64) s64 {
+    var l_originalImage: s64 = p_originalImage;
+    var l_rotationInDegrees: s64 = p_rotationInDegrees;
+    var l_image: s64 = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isMutable_0(l_image)) {
+        var l_bitmap: s64 = jm_getBitmap_0((l_image));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_width: s64 = jm_getWidth_0(l_bitmap);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_height: s64 = jm_getHeight_0(l_bitmap);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setRotate_3__hDDD(ImageRotationUtil__uget_matrix(this), jd2f(jl2d(l_rotationInDegrees)), jd2f(jl2d((jishr(l_width, 1s64)))), jd2f(jl2d((jishr(l_height, 1s64)))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_canvas: s64 = jm_getCanvas_0((l_image));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_concat_1__hO(l_canvas, ImageRotationUtil__uget_matrix(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0s64, 0s64, ImageRotationUtil__uget_anchor(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return l_image;
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_e3c3212694e2, startof("Not Mutable\0"), 11s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_e3c3212694e2: s64 = 0s64;
+

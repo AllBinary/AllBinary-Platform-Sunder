@@ -1,0 +1,1555 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation
+# jclass InputAutomationJFrame extends JFrame implements InputAutomationConfigurationModuleChangeListener InputAutomationRobotChangeListener HelpSetListener
+# jfield InputAutomationJFrame logUtil commonStrings inputAutomationModuleConfigurations inputAutomationModuleFactory inputAutomationModuleInterface runnableInterface thread helpSet uri aboutJMenuItem automationModuleConfigurationJPanel gameRobotJTabbedPane helpJMenuItem inputAutomationModuleJList inputAutomationModuleJPanel jScrollPane1 mainJMenuBar modulesJMenuItem noModuleSelectedJDialog noModuleSelectedJLabel optionsJMenu processingJMenu startJMenuItem stopJMenuItem stopOnFocusJCheckBoxMenuItem subscriptionJMenuItem toolsJMenu updatesJMenuItem
+var InputAutomationJFrame__sinit: s64 = 0s64;
+var InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME: s64 = 0s64;
+func InputAutomationJFrame__sget_INPUTAUTOMATION_JFRAME() s64 {
+    InputAutomationJFrame__clinit();
+    return InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME;
+    return 0s64;
+}
+func InputAutomationJFrame__sset_INPUTAUTOMATION_JFRAME(v: s64) s64 {
+    InputAutomationJFrame__clinit();
+    InputAutomationJFrame__sv_INPUTAUTOMATION_JFRAME = v;
+    return v;
+    return 0s64;
+}
+func InputAutomationJFrame__clinit() s64 {
+    if (InputAutomationJFrame__sinit != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__sinit = 1s64;
+    JFrame__clinit();
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__initFields(this: s64) s64 {
+    InputAutomationJFrame__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_inputAutomationModuleConfigurations(this, InputAutomationModuleConfigurations__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_uri(this, URI__new_1(jr_literal(&jls_0fd210ebd0bd, startof("http://geocities.com/allbinary/\0"), 31s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__init_0(this: s64) s64 {
+    JFrame__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__initFields(this);
+    jm_initComponents_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_url: s64 = jm_getResource_1__hS(jr_classNameOf(this), jr_literal(&jls_a6f553d981e1, startof("/help/Help.hs\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_concat(jr_literal(&jls_1edfa7ee496f, startof("URL: \0"), 5s64), jr_strOf(l_url)), this, jgetf_CONSTRUCTOR(InputAutomationJFrame__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_helpSet(this, jm_getHelpSet_1__hO(JavaHelpUtil__s_getInstance_0(), l_url));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_url = jm_getResource_1__hS(jr_classNameOf(this), jr_literal(&jls_35ef2c2a9ad5, startof("/resources/allbinaryicon8bit.jpg\0"), 32s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_imageIcon: s64 = ImageIcon__new_1(l_url);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setIconImage_1__hU(this, jm_getImage_0(l_imageIcon));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__new_0() s64 {
+    InputAutomationJFrame__clinit();
+    var this: s64 = jnew(jcid_InputAutomationJFrame, jsize_InputAutomationJFrame);
+    InputAutomationJFrame__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame__m_helpSetAdded_1__pO(this: s64, p_helpSetEvent: s64) s64 {
+    var l_helpSetEvent: s64 = p_helpSetEvent;
+    jm_add_1__hU(InputAutomationJFrame__uget_helpSet(this), jm_getHelpSet_0(l_helpSetEvent));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_helpSetRemoved_1__pO(this: s64, p_helpSetEvent: s64) s64 {
+    var l_helpSetEvent: s64 = p_helpSetEvent;
+    jm_remove_1__hU(InputAutomationJFrame__uget_helpSet(this), jm_getHelpSet_0(l_helpSetEvent));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_init_0(this: s64) s64 {
+    var l_inputAutomationConfigurationFactory: s64 = InputAutomationConfigurationFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_1__hU(l_inputAutomationConfigurationFactory, InputAutomationClientInformationFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_inputAutomationModuleConfigurationList: s64 = jm_getInputAutomationModuleConfigurationList_0(jgetf_inputAutomationConfiguration(l_inputAutomationConfigurationFactory));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_inputAutomationModuleConfigurationList == 0s64))) {
+    } else {
+        InputAutomationJFrame__uset_inputAutomationModuleConfigurations(this, InputAutomationModuleConfigurations__new_1(l_inputAutomationModuleConfigurationList));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    InputAutomationJFrame__uset_inputAutomationModuleFactory(this, InputAutomationModuleFactoryFactory__new_2(InputAutomationJFrame__uget_inputAutomationModuleConfigurations(this), this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_execute_0((JListSwingWorker__new_2(InputAutomationJFrame__uget_inputAutomationModuleJList(this), jm_getListModel_0(InputAutomationJFrame__uget_inputAutomationModuleFactory(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setEnabledAt_2__hIZ(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), 1s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setSelectedIndex_1__hI(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_initComponents_0(this: s64) s64 {
+    InputAutomationJFrame__uset_noModuleSelectedJDialog(this, JDialog__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_noModuleSelectedJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_gameRobotJTabbedPane(this, JTabbedPane__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_inputAutomationModuleJPanel(this, JPanel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_jScrollPane1(this, JScrollPane__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_inputAutomationModuleJList(this, JList__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_automationModuleConfigurationJPanel(this, JPanel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_mainJMenuBar(this, JMenuBar__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_processingJMenu(this, JMenu__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_startJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_stopJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_optionsJMenu(this, JMenu__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_stopOnFocusJCheckBoxMenuItem(this, JCheckBoxMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_toolsJMenu(this, JMenu__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_helpJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_updatesJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_subscriptionJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_modulesJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__uset_aboutJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), Dimension__new_2(200s64, 100s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_noModuleSelectedJLabel(this), jr_literal(&jls_7c9d2cfe0214, startof("Please Select A Module\0"), 22s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_noModuleSelectedJDialogLayout: s64 = GroupLayout__new_1(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(jm_getContentPane_0(InputAutomationJFrame__uget_noModuleSelectedJDialog(this)), l_noModuleSelectedJDialogLayout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_noModuleSelectedJDialogLayout)), InputAutomationJFrame__uget_noModuleSelectedJLabel(this)), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_noModuleSelectedJDialogLayout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_noModuleSelectedJDialogLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_noModuleSelectedJLabel(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 48s64, Short__sget_MAX_VALUE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_EXIT_ON_CLOSE());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinimumSize_1__hO(this, Dimension__new_2(325s64, 215s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__u_setResizable_1__hZ(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__u_addWindowFocusListener_1__hO(this, InputAutomationJFrame_1__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__u_addFocusListener_1__hO(this, InputAutomationJFrame_2__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), Dimension__new_2(320s64, 200s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinimumSize_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this), Dimension__new_2(200s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addListSelectionListener_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJList(this), InputAutomationJFrame_3__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setViewportView_1__hO(InputAutomationJFrame__uget_jScrollPane1(this), InputAutomationJFrame__uget_inputAutomationModuleJList(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_inputAutomationModuleJPanelLayout: s64 = GroupLayout__new_1(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(InputAutomationJFrame__uget_inputAutomationModuleJPanel(this), l_inputAutomationModuleJPanelLayout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 199s64, GroupLayout__sget_PREFERRED_SIZE()), 367s64, Short__sget_MAX_VALUE())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_inputAutomationModuleJPanelLayout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_inputAutomationModuleJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hUI(jm_addComponent_4__hOUIU(jm_createSequentialGroup_0(l_inputAutomationModuleJPanelLayout), InputAutomationJFrame__uget_jScrollPane1(this), GroupLayout__sget_PREFERRED_SIZE(), 330s64, GroupLayout__sget_PREFERRED_SIZE()), GroupLayout__sget_DEFAULT_SIZE(), Short__sget_MAX_VALUE())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_literal(&jls_322991d05bdb, startof("Modules\0"), 7s64), InputAutomationJFrame__uget_inputAutomationModuleJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_automationModuleConfigurationJPanelLayout: s64 = GroupLayout__new_1(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this), l_automationModuleConfigurationJPanelLayout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0s64, 566s64, Short__sget_MAX_VALUE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_automationModuleConfigurationJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0s64, 334s64, Short__sget_MAX_VALUE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addTab_2__hSO(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jr_literal(&jls_0709c2bbcd4b, startof("Configuration\0"), 13s64), InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_processingJMenu(this), jr_literal(&jls_af64c700d97b, startof("Processing\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setToolTipText_1__hS(InputAutomationJFrame__uget_processingJMenu(this), jr_literal(&jls_5802ef51687d, startof("Set module processing state\0"), 27s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_startJMenuItem(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_startJMenuItem(this), InputAutomationJFrame_4__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_processingJMenu(this), InputAutomationJFrame__uget_startJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_stopJMenuItem(this), jr_literal(&jls_38d958d1eb01, startof("Stop\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopJMenuItem(this), InputAutomationJFrame_5__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_processingJMenu(this), InputAutomationJFrame__uget_stopJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_mainJMenuBar(this), InputAutomationJFrame__uget_processingJMenu(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_optionsJMenu(this), jr_literal(&jls_70b4788236a6, startof("Options\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_optionsJMenu(this), InputAutomationJFrame_6__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setSelected_1__hZ(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setEnabled_1__hZ(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLabel_1__hS(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), jr_literal(&jls_c84a83447e54, startof("Stop Module On Focus\0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this), InputAutomationJFrame_7__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_optionsJMenu(this), InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_mainJMenuBar(this), InputAutomationJFrame__uget_optionsJMenu(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_toolsJMenu(this), jr_literal(&jls_73d6899640dd, startof("Help\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_helpJMenuItem(this), jr_literal(&jls_73d6899640dd, startof("Help\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_helpJMenuItem(this), InputAutomationJFrame_8__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_toolsJMenu(this), InputAutomationJFrame__uget_helpJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_updatesJMenuItem(this), jr_literal(&jls_34e747bc88d2, startof("Updates\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_updatesJMenuItem(this), InputAutomationJFrame_9__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_toolsJMenu(this), InputAutomationJFrame__uget_updatesJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_subscriptionJMenuItem(this), jr_literal(&jls_573c8d218da1, startof("Subscription\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_subscriptionJMenuItem(this), InputAutomationJFrame_10__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_toolsJMenu(this), InputAutomationJFrame__uget_subscriptionJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_modulesJMenuItem(this), jr_literal(&jls_717134744390, startof("Module Manager\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_modulesJMenuItem(this), InputAutomationJFrame_11__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_toolsJMenu(this), InputAutomationJFrame__uget_modulesJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(InputAutomationJFrame__uget_aboutJMenuItem(this), jr_literal(&jls_03d36b4583f6, startof("About\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(InputAutomationJFrame__uget_aboutJMenuItem(this), InputAutomationJFrame_12__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_toolsJMenu(this), InputAutomationJFrame__uget_aboutJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(InputAutomationJFrame__uget_mainJMenuBar(this), InputAutomationJFrame__uget_toolsJMenu(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__u_setJMenuBar_1__hO(this, InputAutomationJFrame__uget_mainJMenuBar(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_layout: s64 = GroupLayout__new_1(InputAutomationJFrame__u_getContentPane_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(InputAutomationJFrame__u_getContentPane_0(this), l_layout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 571s64, Short__sget_MAX_VALUE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_5__hOUUII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), InputAutomationJFrame__uget_gameRobotJTabbedPane(this), jgetf_TRAILING(GroupLayout__sget_Alignment()), GroupLayout__sget_DEFAULT_SIZE(), 359s64, Short__sget_MAX_VALUE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame__u_pack_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_subscriptionJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_browse_1__hO(Desktop__s_getDesktop_0(), InputAutomationJFrame__uget_uri(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_262e45449994, startof("subscriptionJMenuItemActionPerformed\0"), 36s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_updatesJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_browse_1__hO(Desktop__s_getDesktop_0(), InputAutomationJFrame__uget_uri(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_b44d8815ba5c, startof("updatesJMenuItemActionPerformed\0"), 31s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_aboutJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    var l_textJDialog: s64 = BasicTextJDialog__new_1(jr_literal(&jls_5ac61ed72adb, startof("Copyright (c) 2002-2007 AllBinary\0"), 33s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVisible_1__hZ(l_textJDialog, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLocationRelativeTo_1__hO(l_textJDialog, this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_modulesJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_start_0(DesktopBundle__new_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_cba9d03ea089, startof("modulesJMenuItemActionPerformed\0"), 31s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_helpJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_show_1__hO(JavaHelpUtil__s_getInstance_0(), InputAutomationJFrame__uget_helpSet(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_stopOnFocusJCheckBoxMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_optionsJMenuActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_formWindowLostFocus_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_literal(&jls_03be3f53ef7c, startof("Nothing\0"), 7s64), this, jr_literal(&jls_2d36c8ec4f52, startof("focusLost\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_formWindowGainedFocus_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    if jt(jm_isSelected_0(InputAutomationJFrame__uget_stopOnFocusJCheckBoxMenuItem(this))) {
+        jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_literal(&jls_76761d447406, startof("Stopping\0"), 8s64), this, jr_literal(&jls_73f241ddd683, startof("focusGained\0"), 11s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((InputAutomationJFrame__uget_runnableInterface(this) != 0s64))) {
+            jm_setRunning_1__hZ(InputAutomationJFrame__uget_runnableInterface(this), 0s64);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_formFocusLost_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_formFocusGained_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_inputAutomationModuleJListValueChanged_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        var l_gameAutomationRobotModuleNameString: s64 = jm_getSelectedValue_0(InputAutomationJFrame__uget_inputAutomationModuleJList(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_gameAutomationRobotModuleNameString != 0s64))) {
+            InputAutomationJFrame__uset_inputAutomationModuleInterface(this, jm_getInstance_1__hS(InputAutomationJFrame__uget_inputAutomationModuleFactory(this), l_gameAutomationRobotModuleNameString));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_removeAll_0(jm_getAutomationModuleConfigurationJPanel_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_layout: s64 = jm_getLayout_0(jm_getAutomationModuleConfigurationJPanel_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hUUUU(jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0s64, 395s64, Short__sget_MAX_VALUE()), jm_getConfigurationJPanel_0(InputAutomationJFrame__uget_inputAutomationModuleInterface(this)), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_4__hUUUU(jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0s64, 256s64, Short__sget_MAX_VALUE()), jm_getConfigurationJPanel_0(InputAutomationJFrame__uget_inputAutomationModuleInterface(this)), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setEnabledAt_2__hIZ(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), 1s64, 1s64);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_literal(&jls_842bd9b4ef61, startof("Setting Module: \0"), 16s64), l_gameAutomationRobotModuleNameString), jr_literal(&jls_f19806981b72, startof(" and Configuration JPanel\0"), 25s64)), this, jr_literal(&jls_ab8857b3aa43, startof("gameAutomationRobotModuleJListValueChanged\0"), 42s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+            jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_literal(&jls_219d4657cec3, startof("Module name was null\0"), 20s64), this, jr_literal(&jls_ab8857b3aa43, startof("gameAutomationRobotModuleJListValueChanged\0"), 42s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setEnabledAt_2__hIZ(InputAutomationJFrame__uget_gameRobotJTabbedPane(this), 1s64, 0s64);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_ab8857b3aa43, startof("gameAutomationRobotModuleJListValueChanged\0"), 42s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_stopJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    if jt(jb((InputAutomationJFrame__uget_runnableInterface(this) != 0s64))) {
+        jm_setRunning_1__hZ(InputAutomationJFrame__uget_runnableInterface(this), 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jm_setVisible_1__hZ(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), 1s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setLocationRelativeTo_1__hO(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_startJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_a800ac159cac, startof("startJMenuItemActionPerformed\0"), 29s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((InputAutomationJFrame__uget_inputAutomationModuleInterface(this) != 0s64))) {
+            InputAutomationJFrame__uset_runnableInterface(this, jm_getInstance_0(InputAutomationJFrame__uget_inputAutomationModuleInterface(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((InputAutomationJFrame__uget_runnableInterface(this) != 0s64))) {
+                InputAutomationJFrame__uset_thread(this, Thread__new_1(InputAutomationJFrame__uget_runnableInterface(this)));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_setPriority_1__hI(InputAutomationJFrame__uget_thread(this), ji((Thread__sget_MIN_PRIORITY() +% 1s64)));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_start_0(InputAutomationJFrame__uget_thread(this));
+                if (jexc != 0s64) {
+                    break;
+                }
+            } else {
+                jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_literal(&jls_7ef1c922392b, startof("Runnnable was null\0"), 18s64), this, jr_literal(&jls_a800ac159cac, startof("startJMenuItemActionPerformed\0"), 29s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_setVisible_1__hZ(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), 1s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_setLocationRelativeTo_1__hO(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), this);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        } else {
+            jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jr_literal(&jls_17c4434b21bf, startof("InputAutomationModuleInterface was null\0"), 39s64), this, jr_literal(&jls_a800ac159cac, startof("startJMenuItemActionPerformed\0"), 29s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setVisible_1__hZ(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), 1s64);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setLocationRelativeTo_1__hO(InputAutomationJFrame__uget_noModuleSelectedJDialog(this), this);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_a800ac159cac, startof("startJMenuItemActionPerformed\0"), 29s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__s_getInstance_0() s64 {
+    InputAutomationJFrame__clinit();
+    return InputAutomationJFrame__sget_INPUTAUTOMATION_JFRAME();
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__s_destroy_0() s64 {
+    InputAutomationJFrame__clinit();
+    jm_setVisible_1__hZ(InputAutomationJFrame__sget_INPUTAUTOMATION_JFRAME(), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__s_create_1__pO(p_inputAutomationBundleActivatorListenerInterface: s64) s64 {
+    InputAutomationJFrame__clinit();
+    var l_inputAutomationBundleActivatorListenerInterface: s64 = p_inputAutomationBundleActivatorListenerInterface;
+    LogConfigTypeFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_appUrlGlobals: s64 = AppUrlGlobals__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setWebappPath_1__hS(l_appUrlGlobals, jr_literal(&jls_09f80fd6fa93, startof("G:/mnt/bc/mydev/work_automation/automation/run/\0"), 47s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WebappClassLoaderInfo__s_setLoader_1__hU(jm_getClassLoader_0(jr_classNameOf(l_appUrlGlobals)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EventQueue__s_invokeLater_1__hO(InputAutomationJFrame_13__new_2(0s64, l_inputAutomationBundleActivatorListenerInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__s_main_1__pA(p_args: s64) s64 {
+    InputAutomationJFrame__clinit();
+    var l_args: s64 = p_args;
+    InputAutomationJFrame__s_create_1__hN(0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_getAutomationModuleConfigurationJPanel_0(this: s64) s64 {
+    return InputAutomationJFrame__uget_automationModuleConfigurationJPanel(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_setAutomationModuleConfigurationJPanel_1__pO(this: s64, p_automationModuleConfigurationJPanel: s64) s64 {
+    var l_automationModuleConfigurationJPanel: s64 = p_automationModuleConfigurationJPanel;
+    InputAutomationJFrame__uset_automationModuleConfigurationJPanel(this, l_automationModuleConfigurationJPanel);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_onAdd_1__pO(this: s64, p_inputAutomationRobotChangeEvent: s64) s64 {
+    var l_inputAutomationRobotChangeEvent: s64 = p_inputAutomationRobotChangeEvent;
+    for true {
+        jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_fce4ff2d8498, startof("onAdd\0"), 5s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(InputRobotFactory__s_getInstance_0(), jm_getInputRobotInterface_0(jm_getInputAutomationRobotInterfaceWrapper_0(l_inputAutomationRobotChangeEvent)));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_fce4ff2d8498, startof("onAdd\0"), 5s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_onRemove_1__pO(this: s64, p_inputAutomationRobotChangeEvent: s64) s64 {
+    var l_inputAutomationRobotChangeEvent: s64 = p_inputAutomationRobotChangeEvent;
+    for true {
+        jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_2d0b7b445855, startof("onRemove\0"), 8s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(InputRobotFactory__s_getInstance_0(), jm_getInputRobotInterface_0(jm_getInputAutomationRobotInterfaceWrapper_0(l_inputAutomationRobotChangeEvent)));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_2d0b7b445855, startof("onRemove\0"), 8s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_onAdd_1__pO(this: s64, p_inputAutomationConfigurationChangeEvent: s64) s64 {
+    var l_inputAutomationConfigurationChangeEvent: s64 = p_inputAutomationConfigurationChangeEvent;
+    for true {
+        jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_fce4ff2d8498, startof("onAdd\0"), 5s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(InputAutomationJFrame__uget_inputAutomationModuleConfigurations(this), jm_getInputAutomationModuleConfiguration_0(l_inputAutomationConfigurationChangeEvent));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_init_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_fce4ff2d8498, startof("onAdd\0"), 5s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame__m_onRemove_1__pO(this: s64, p_inputAutomationConfigurationChangeEvent: s64) s64 {
+    var l_inputAutomationConfigurationChangeEvent: s64 = p_inputAutomationConfigurationChangeEvent;
+    for true {
+        jm_putF_3__hSOS(InputAutomationJFrame__uget_logUtil(this), jgetf_START(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_2d0b7b445855, startof("onRemove\0"), 8s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_inputAutomationConfiguration: s64 = jgetf_inputAutomationConfiguration(InputAutomationConfigurationFactory__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_inputAutomationModuleConfigurationList: s64 = jm_getInputAutomationModuleConfigurationList_0(l_inputAutomationConfiguration);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_inputAutomationModuleConfigurationList == 0s64))) {
+            var l_logUtil: s64 = LogUtil__s_getInstance_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(l_logUtil, jr_concat(jr_literal(&jls_9054696cb907, startof("inputAutomationModuleConfigurationList: \0"), 40s64), jr_strOf(l_inputAutomationModuleConfigurationList)), this, jgetf_INIT(l_commonStrings));
+            if (jexc != 0s64) {
+                break;
+            }
+            jthrow(Exception__new_0());
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_inputAutomationModuleConfigurations: s64 = InputAutomationModuleConfigurations__new_1(jm_getInputAutomationModuleConfigurationList_0(l_inputAutomationConfiguration));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_remove_1__hU(l_inputAutomationModuleConfigurations, jm_getInputAutomationModuleConfiguration_0(l_inputAutomationConfigurationChangeEvent));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_init_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationJFrame__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationJFrame__uget_commonStrings(this)), this, jr_literal(&jls_2d0b7b445855, startof("onRemove\0"), 8s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_1 extends WindowFocusListener
+# jfield InputAutomationJFrame_1 jouter
+# jouter InputAutomationJFrame_1 InputAutomationJFrame
+func InputAutomationJFrame_1__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_1__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_1__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_1, jsize_InputAutomationJFrame_1);
+    InputAutomationJFrame_1__uset_jouter(this, p_jouter);
+    WindowFocusListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_1__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_1__m_windowGainedFocus_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_1__u_formWindowGainedFocus_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_1__m_windowLostFocus_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_1__u_formWindowLostFocus_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_2 extends FocusAdapter
+# jfield InputAutomationJFrame_2 jouter
+# jouter InputAutomationJFrame_2 InputAutomationJFrame
+func InputAutomationJFrame_2__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_2__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_2__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_2, jsize_InputAutomationJFrame_2);
+    InputAutomationJFrame_2__uset_jouter(this, p_jouter);
+    FocusAdapter__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_2__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_2__m_focusGained_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_2__u_formFocusGained_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_2__m_focusLost_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_2__u_formFocusLost_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_3 extends ListSelectionListener
+# jfield InputAutomationJFrame_3 jouter
+# jouter InputAutomationJFrame_3 InputAutomationJFrame
+func InputAutomationJFrame_3__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_3__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_3__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_3, jsize_InputAutomationJFrame_3);
+    InputAutomationJFrame_3__uset_jouter(this, p_jouter);
+    ListSelectionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_3__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_3__m_valueChanged_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_3__u_inputAutomationModuleJListValueChanged_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_4 extends ActionListener
+# jfield InputAutomationJFrame_4 jouter
+# jouter InputAutomationJFrame_4 InputAutomationJFrame
+func InputAutomationJFrame_4__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_4__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_4__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_4, jsize_InputAutomationJFrame_4);
+    InputAutomationJFrame_4__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_4__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_4__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_4__u_startJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_5 extends ActionListener
+# jfield InputAutomationJFrame_5 jouter
+# jouter InputAutomationJFrame_5 InputAutomationJFrame
+func InputAutomationJFrame_5__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_5__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_5__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_5, jsize_InputAutomationJFrame_5);
+    InputAutomationJFrame_5__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_5__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_5__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_5__u_stopJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_6 extends ActionListener
+# jfield InputAutomationJFrame_6 jouter
+# jouter InputAutomationJFrame_6 InputAutomationJFrame
+func InputAutomationJFrame_6__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_6__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_6__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_6, jsize_InputAutomationJFrame_6);
+    InputAutomationJFrame_6__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_6__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_6__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_6__u_optionsJMenuActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_7 extends ActionListener
+# jfield InputAutomationJFrame_7 jouter
+# jouter InputAutomationJFrame_7 InputAutomationJFrame
+func InputAutomationJFrame_7__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_7__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_7__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_7, jsize_InputAutomationJFrame_7);
+    InputAutomationJFrame_7__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_7__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_7__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_7__u_stopOnFocusJCheckBoxMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_8 extends ActionListener
+# jfield InputAutomationJFrame_8 jouter
+# jouter InputAutomationJFrame_8 InputAutomationJFrame
+func InputAutomationJFrame_8__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_8__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_8__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_8, jsize_InputAutomationJFrame_8);
+    InputAutomationJFrame_8__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_8__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_8__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_8__u_helpJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_9 extends ActionListener
+# jfield InputAutomationJFrame_9 jouter
+# jouter InputAutomationJFrame_9 InputAutomationJFrame
+func InputAutomationJFrame_9__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_9__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_9__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_9, jsize_InputAutomationJFrame_9);
+    InputAutomationJFrame_9__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_9__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_9__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_9__u_updatesJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_10 extends ActionListener
+# jfield InputAutomationJFrame_10 jouter
+# jouter InputAutomationJFrame_10 InputAutomationJFrame
+func InputAutomationJFrame_10__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_10__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_10__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_10, jsize_InputAutomationJFrame_10);
+    InputAutomationJFrame_10__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_10__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_10__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_10__u_subscriptionJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_11 extends ActionListener
+# jfield InputAutomationJFrame_11 jouter
+# jouter InputAutomationJFrame_11 InputAutomationJFrame
+func InputAutomationJFrame_11__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_11__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_11__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_11, jsize_InputAutomationJFrame_11);
+    InputAutomationJFrame_11__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_11__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_11__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_11__u_modulesJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_12 extends ActionListener
+# jfield InputAutomationJFrame_12 jouter
+# jouter InputAutomationJFrame_12 InputAutomationJFrame
+func InputAutomationJFrame_12__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_12__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_12__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_12, jsize_InputAutomationJFrame_12);
+    InputAutomationJFrame_12__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_12__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_12__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    InputAutomationJFrame_12__u_aboutJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass InputAutomationJFrame_13 extends ARunnable
+# jfield InputAutomationJFrame_13 jouter c_inputAutomationBundleActivatorListenerInterface
+# jouter InputAutomationJFrame_13 InputAutomationJFrame
+func InputAutomationJFrame_13__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_13__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationJFrame_13__new_2(p_jouter: s64, p_c_inputAutomationBundleActivatorListenerInterface: s64) s64 {
+    var this: s64 = jnew(jcid_InputAutomationJFrame_13, jsize_InputAutomationJFrame_13);
+    InputAutomationJFrame_13__uset_jouter(this, p_jouter);
+    InputAutomationJFrame_13__uset_c_inputAutomationBundleActivatorListenerInterface(this, p_c_inputAutomationBundleActivatorListenerInterface);
+    ARunnable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationJFrame_13__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationJFrame_13__m_run_0(this: s64) s64 {
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        jm_putF_3__hSOS(l_logUtil, jr_literal(&jls_0eba188d66e6, startof("Running\0"), 7s64), this, jgetf_RUN(l_commonStrings));
+        if (jexc != 0s64) {
+            break;
+        }
+        InputAutomationJFrame_13__uset_INPUTAUTOMATION_JFRAME(this, InputAutomationJFrame__new_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addListener_1__hU(InputRobotFactory__s_getInstance_0(), InputAutomationJFrame__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((InputAutomationJFrame_13__uget_c_inputAutomationBundleActivatorListenerInterface(this) != 0s64))) {
+            jm_registerAsService_0(InputAutomationJFrame_13__uget_c_inputAutomationBundleActivatorListenerInterface(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_useServices_0(InputAutomationJFrame_13__uget_c_inputAutomationBundleActivatorListenerInterface(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        jm_setVisible_1__hZ(InputAutomationJFrame_13__uget_INPUTAUTOMATION_JFRAME(this), 1s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_0fd210ebd0bd: s64 = 0s64;
+var jls_a6f553d981e1: s64 = 0s64;
+var jls_1edfa7ee496f: s64 = 0s64;
+var jls_35ef2c2a9ad5: s64 = 0s64;
+var jls_7c9d2cfe0214: s64 = 0s64;
+var jls_322991d05bdb: s64 = 0s64;
+var jls_0709c2bbcd4b: s64 = 0s64;
+var jls_af64c700d97b: s64 = 0s64;
+var jls_5802ef51687d: s64 = 0s64;
+var jls_38d958d1eb01: s64 = 0s64;
+var jls_70b4788236a6: s64 = 0s64;
+var jls_c84a83447e54: s64 = 0s64;
+var jls_73d6899640dd: s64 = 0s64;
+var jls_34e747bc88d2: s64 = 0s64;
+var jls_573c8d218da1: s64 = 0s64;
+var jls_717134744390: s64 = 0s64;
+var jls_03d36b4583f6: s64 = 0s64;
+var jls_262e45449994: s64 = 0s64;
+var jls_b44d8815ba5c: s64 = 0s64;
+var jls_5ac61ed72adb: s64 = 0s64;
+var jls_cba9d03ea089: s64 = 0s64;
+var jls_03be3f53ef7c: s64 = 0s64;
+var jls_2d36c8ec4f52: s64 = 0s64;
+var jls_76761d447406: s64 = 0s64;
+var jls_73f241ddd683: s64 = 0s64;
+var jls_842bd9b4ef61: s64 = 0s64;
+var jls_f19806981b72: s64 = 0s64;
+var jls_ab8857b3aa43: s64 = 0s64;
+var jls_219d4657cec3: s64 = 0s64;
+var jls_d937fab46999: s64 = 0s64;
+var jls_a800ac159cac: s64 = 0s64;
+var jls_7ef1c922392b: s64 = 0s64;
+var jls_17c4434b21bf: s64 = 0s64;
+var jls_09f80fd6fa93: s64 = 0s64;
+var jls_fce4ff2d8498: s64 = 0s64;
+var jls_2d0b7b445855: s64 = 0s64;
+var jls_9054696cb907: s64 = 0s64;
+var jls_0eba188d66e6: s64 = 0s64;
+

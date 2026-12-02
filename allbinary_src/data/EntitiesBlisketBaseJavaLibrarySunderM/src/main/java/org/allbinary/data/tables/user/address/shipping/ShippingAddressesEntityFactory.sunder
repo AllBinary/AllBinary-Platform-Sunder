@@ -1,0 +1,103 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.address.shipping
+# jclass ShippingAddressesEntityFactory extends Object
+# jfield ShippingAddressesEntityFactory logUtil
+var ShippingAddressesEntityFactory__sinit: s64 = 0s64;
+var ShippingAddressesEntityFactory__sv_instance: s64 = 0s64;
+func ShippingAddressesEntityFactory__sget_instance() s64 {
+    ShippingAddressesEntityFactory__clinit();
+    return ShippingAddressesEntityFactory__sv_instance;
+    return 0s64;
+}
+func ShippingAddressesEntityFactory__sset_instance(v: s64) s64 {
+    ShippingAddressesEntityFactory__clinit();
+    ShippingAddressesEntityFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ShippingAddressesEntityFactory__clinit() s64 {
+    if (ShippingAddressesEntityFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ShippingAddressesEntityFactory__sinit = 1s64;
+    Object__clinit();
+    ShippingAddressesEntityFactory__sv_instance = ShippingAddressesEntityFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ShippingAddressesEntityFactory__initFields(this: s64) s64 {
+    ShippingAddressesEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ShippingAddressesEntityFactory__s_getInstance_0() s64 {
+    ShippingAddressesEntityFactory__clinit();
+    return ShippingAddressesEntityFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ShippingAddressesEntityFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ShippingAddressesEntityFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ShippingAddressesEntityFactory__new_0() s64 {
+    ShippingAddressesEntityFactory__clinit();
+    var this: s64 = jnew(jcid_ShippingAddressesEntityFactory, jsize_ShippingAddressesEntityFactory);
+    ShippingAddressesEntityFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ShippingAddressesEntityFactory__m_getInstance_1__pS(this: s64, p_userName: s64) s64 {
+    var l_userName: s64 = p_userName;
+    for true {
+        return ShippingAddressesEntity__new_1(l_userName);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(ShippingAddressesEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_32a0c87ebb4c, startof("getShippingAddressesEntityInstance()\0"), 36s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_32a0c87ebb4c: s64 = 0s64;
+

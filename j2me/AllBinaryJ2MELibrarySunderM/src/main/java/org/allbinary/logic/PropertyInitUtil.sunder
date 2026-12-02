@@ -1,0 +1,83 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic
+# jclass PropertyInitUtil extends Object
+var PropertyInitUtil__sinit: s64 = 0s64;
+var PropertyInitUtil__sv_instance: s64 = 0s64;
+func PropertyInitUtil__sget_instance() s64 {
+    PropertyInitUtil__clinit();
+    return PropertyInitUtil__sv_instance;
+    return 0s64;
+}
+func PropertyInitUtil__sset_instance(v: s64) s64 {
+    PropertyInitUtil__clinit();
+    PropertyInitUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PropertyInitUtil__clinit() s64 {
+    if (PropertyInitUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    PropertyInitUtil__sinit = 1s64;
+    Object__clinit();
+    PropertyInitUtil__sv_instance = PropertyInitUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PropertyInitUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PropertyInitUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PropertyInitUtil__initFields(this);
+    return 0s64;
+}
+func PropertyInitUtil__new_0() s64 {
+    PropertyInitUtil__clinit();
+    var this: s64 = jnew(jcid_PropertyInitUtil, jsize_PropertyInitUtil);
+    PropertyInitUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PropertyInitUtil__s_getInstance_1__pI(p_value: s64) s64 {
+    PropertyInitUtil__clinit();
+    var l_value: s64 = p_value;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(l_logUtil, jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_f3dfd8a5d761, startof("PropertyInitUtil: \0"), 18s64)), l_value)), l_logUtil, jgetf_CONSTRUCTOR(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PropertyInitUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_f3dfd8a5d761: s64 = 0s64;
+

@@ -1,0 +1,120 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.tools
+# jclass MouseStrings extends Object
+# jfield MouseStrings MOUSE_PRESSED MOUSE_RELEASED MOUSE_CLICKED MOUSE_DRAGGED MOUSE_MOVED MOUSE_PRESSED_LABEL MOUSE_RELEASED_LABEL MOUSE_CLICKED_LABEL MOUSE_DRAGGED_LABEL MOUSE_MOVED_LABEL
+var MouseStrings__sinit: s64 = 0s64;
+var MouseStrings__sv_instance: s64 = 0s64;
+func MouseStrings__sget_instance() s64 {
+    MouseStrings__clinit();
+    return MouseStrings__sv_instance;
+    return 0s64;
+}
+func MouseStrings__sset_instance(v: s64) s64 {
+    MouseStrings__clinit();
+    MouseStrings__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func MouseStrings__clinit() s64 {
+    if (MouseStrings__sinit != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__sinit = 1s64;
+    Object__clinit();
+    MouseStrings__sv_instance = MouseStrings__new_0();
+    return 0s64;
+    return 0s64;
+}
+func MouseStrings__initFields(this: s64) s64 {
+    MouseStrings__uset_MOUSE_PRESSED(this, jr_literal(&jls_c75edf6b2883, startof("mousePressed\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_RELEASED(this, jr_literal(&jls_3505c1cd5247, startof("mouseReleased\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_CLICKED(this, jr_literal(&jls_d7038d6711df, startof("mouseClicked\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_DRAGGED(this, jr_literal(&jls_43fc97c7bea4, startof("mouseDragged\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_MOVED(this, jr_literal(&jls_6a099cbc2552, startof("mouseMoved\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_PRESSED_LABEL(this, jr_concat(jr_literal(&jls_08309e74c0b2, startof("MousePressed\0"), 12s64), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_RELEASED_LABEL(this, jr_concat(jr_literal(&jls_3eb30edaa0e4, startof("MouseReleased\0"), 13s64), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_CLICKED_LABEL(this, jr_concat(jr_literal(&jls_e1b5cbfdad87, startof("MouseClicked\0"), 12s64), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_DRAGGED_LABEL(this, jr_concat(jr_literal(&jls_d71072514f5c, startof("MouseDragged\0"), 12s64), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MouseStrings__uset_MOUSE_MOVED_LABEL(this, jr_concat(jr_literal(&jls_0f31de1a3215, startof("MouseMoved\0"), 10s64), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MouseStrings__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return MouseStrings__initFields(this);
+    return 0s64;
+}
+func MouseStrings__new_0() s64 {
+    MouseStrings__clinit();
+    var this: s64 = jnew(jcid_MouseStrings, jsize_MouseStrings);
+    MouseStrings__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MouseStrings__s_getInstance_0() s64 {
+    MouseStrings__clinit();
+    return MouseStrings__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_c75edf6b2883: s64 = 0s64;
+var jls_3505c1cd5247: s64 = 0s64;
+var jls_d7038d6711df: s64 = 0s64;
+var jls_43fc97c7bea4: s64 = 0s64;
+var jls_6a099cbc2552: s64 = 0s64;
+var jls_08309e74c0b2: s64 = 0s64;
+var jls_3eb30edaa0e4: s64 = 0s64;
+var jls_e1b5cbfdad87: s64 = 0s64;
+var jls_d71072514f5c: s64 = 0s64;
+var jls_0f31de1a3215: s64 = 0s64;
+

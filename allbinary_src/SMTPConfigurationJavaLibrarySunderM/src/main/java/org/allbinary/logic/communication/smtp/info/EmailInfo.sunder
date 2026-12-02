@@ -1,0 +1,138 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.info
+# jclass EmailInfo extends Object
+# jfield EmailInfo logUtil basicEmailInfo htmlAttachment contentBase
+var EmailInfo__sinit: s64 = 0s64;
+func EmailInfo__clinit() s64 {
+    if (EmailInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    EmailInfo__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func EmailInfo__initFields(this: s64) s64 {
+    EmailInfo__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EmailInfo__init_1(this: s64, p_basicEmailInfo: s64) s64 {
+    var l_basicEmailInfo: s64 = p_basicEmailInfo;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmailInfo__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(EmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_init_3__hONN(this, l_basicEmailInfo, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EmailInfo__new_1(p_basicEmailInfo: s64) s64 {
+    EmailInfo__clinit();
+    var this: s64 = jnew(jcid_EmailInfo, jsize_EmailInfo);
+    EmailInfo__init_1(this, p_basicEmailInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EmailInfo__init_3(this: s64, p_basicEmailInfo: s64, p_htmlAttachment: s64, p_contentBase: s64) s64 {
+    var l_basicEmailInfo: s64 = p_basicEmailInfo;
+    var l_htmlAttachment: s64 = p_htmlAttachment;
+    var l_contentBase: s64 = p_contentBase;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmailInfo__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(EmailInfo__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_init_3__hONN(this, l_basicEmailInfo, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EmailInfo__new_3(p_basicEmailInfo: s64, p_htmlAttachment: s64, p_contentBase: s64) s64 {
+    EmailInfo__clinit();
+    var this: s64 = jnew(jcid_EmailInfo, jsize_EmailInfo);
+    EmailInfo__init_3(this, p_basicEmailInfo, p_htmlAttachment, p_contentBase);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EmailInfo__m_init_3__pOSS(this: s64, p_basicEmailInfo: s64, p_htmlAttachment: s64, p_contentBase: s64) s64 {
+    var l_basicEmailInfo: s64 = p_basicEmailInfo;
+    var l_htmlAttachment: s64 = p_htmlAttachment;
+    var l_contentBase: s64 = p_contentBase;
+    EmailInfo__uset_basicEmailInfo(this, l_basicEmailInfo);
+    EmailInfo__uset_htmlAttachment(this, l_htmlAttachment);
+    EmailInfo__uset_contentBase(this, l_contentBase);
+    return 0s64;
+    return 0s64;
+}
+func EmailInfo__m_getBasicEmailInfo_0(this: s64) s64 {
+    return EmailInfo__uget_basicEmailInfo(this);
+    return 0s64;
+    return 0s64;
+}
+func EmailInfo__m_getHtmlAttachment_0(this: s64) s64 {
+    return EmailInfo__uget_htmlAttachment(this);
+    return 0s64;
+    return 0s64;
+}
+func EmailInfo__m_getContentBase_0(this: s64) s64 {
+    return EmailInfo__uget_contentBase(this);
+    return 0s64;
+    return 0s64;
+}
+func EmailInfo__m_toString_0(this: s64) s64 {
+    return jr_concat(jr_literal(&jls_857ac3013a85, startof("Email Info: \x0a \0"), 14s64), jm_toString_0(jm_getBasicEmailInfo_0(this)));
+    return 0s64;
+    return 0s64;
+}
+var jls_857ac3013a85: s64 = 0s64;
+

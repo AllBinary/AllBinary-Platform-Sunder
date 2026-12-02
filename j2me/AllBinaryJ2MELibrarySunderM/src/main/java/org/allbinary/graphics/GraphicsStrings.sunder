@@ -1,0 +1,110 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass GraphicsStrings extends Object
+# jfield GraphicsStrings ANIMATION ANGLE MOVEMENT_ANGLE ROTATION OPACITY HTML WIDTH HEIGHT
+var GraphicsStrings__sinit: s64 = 0s64;
+var GraphicsStrings__sv_instance: s64 = 0s64;
+func GraphicsStrings__sget_instance() s64 {
+    GraphicsStrings__clinit();
+    return GraphicsStrings__sv_instance;
+    return 0s64;
+}
+func GraphicsStrings__sset_instance(v: s64) s64 {
+    GraphicsStrings__clinit();
+    GraphicsStrings__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GraphicsStrings__clinit() s64 {
+    if (GraphicsStrings__sinit != 0s64) {
+        return 0s64;
+    }
+    GraphicsStrings__sinit = 1s64;
+    Object__clinit();
+    GraphicsStrings__sv_instance = GraphicsStrings__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GraphicsStrings__initFields(this: s64) s64 {
+    GraphicsStrings__uset_ANIMATION(this, jr_literal(&jls_854879deab85, startof("animation\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GraphicsStrings__uset_ANGLE(this, jr_literal(&jls_ac0272dd0c4c, startof("angle\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GraphicsStrings__uset_MOVEMENT_ANGLE(this, jr_literal(&jls_43b9531c2ba7, startof("movement_angle\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GraphicsStrings__uset_ROTATION(this, jr_literal(&jls_b3014b659850, startof("rotation\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GraphicsStrings__uset_OPACITY(this, jr_literal(&jls_a0b4e52ccdc6, startof("opacity\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GraphicsStrings__uset_HTML(this, jr_literal(&jls_013e6babfc82, startof("HTML\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GraphicsStrings__uset_WIDTH(this, jr_literal(&jls_4b6d1a9cf747, startof("width\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GraphicsStrings__uset_HEIGHT(this, jr_literal(&jls_1e5136d8edd5, startof("height\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GraphicsStrings__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GraphicsStrings__initFields(this);
+    return 0s64;
+}
+func GraphicsStrings__new_0() s64 {
+    GraphicsStrings__clinit();
+    var this: s64 = jnew(jcid_GraphicsStrings, jsize_GraphicsStrings);
+    GraphicsStrings__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GraphicsStrings__s_getInstance_0() s64 {
+    GraphicsStrings__clinit();
+    return GraphicsStrings__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_854879deab85: s64 = 0s64;
+var jls_ac0272dd0c4c: s64 = 0s64;
+var jls_43b9531c2ba7: s64 = 0s64;
+var jls_b3014b659850: s64 = 0s64;
+var jls_a0b4e52ccdc6: s64 = 0s64;
+var jls_013e6babfc82: s64 = 0s64;
+var jls_4b6d1a9cf747: s64 = 0s64;
+var jls_1e5136d8edd5: s64 = 0s64;
+

@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.thread
+# jclass ImageThreadPool extends ThreadPool
+# jfield ImageThreadPool logUtil
+var ImageThreadPool__sinit: s64 = 0s64;
+var ImageThreadPool__sv_instance: s64 = 0s64;
+func ImageThreadPool__sget_instance() s64 {
+    ImageThreadPool__clinit();
+    return ImageThreadPool__sv_instance;
+    return 0s64;
+}
+func ImageThreadPool__sset_instance(v: s64) s64 {
+    ImageThreadPool__clinit();
+    ImageThreadPool__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ImageThreadPool__clinit() s64 {
+    if (ImageThreadPool__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageThreadPool__sinit = 1s64;
+    ThreadPool__clinit();
+    ImageThreadPool__sv_instance = ImageThreadPool__new_3(jr_literal(&jls_01cae1579666, startof("ImageLoader\0"), 11s64), 1s64, ThreadPool__sget_NORMAL_PRIORITY());
+    return 0s64;
+    return 0s64;
+}
+func ImageThreadPool__initFields(this: s64) s64 {
+    ImageThreadPool__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageThreadPool__s_getInstance_0() s64 {
+    ImageThreadPool__clinit();
+    return ImageThreadPool__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ImageThreadPool__init_3(this: s64, p_poolName: s64, p_numThreads: s64, p_priority: s64) s64 {
+    var l_poolName: s64 = p_poolName;
+    var l_numThreads: s64 = p_numThreads;
+    var l_priority: s64 = p_priority;
+    ThreadPool__init_3(this, l_poolName, l_numThreads, l_priority);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageThreadPool__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageThreadPool__new_3(p_poolName: s64, p_numThreads: s64, p_priority: s64) s64 {
+    ImageThreadPool__clinit();
+    var this: s64 = jnew(jcid_ImageThreadPool, jsize_ImageThreadPool);
+    ImageThreadPool__init_3(this, p_poolName, p_numThreads, p_priority);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageThreadPool__m_runTask_1__pO(this: s64, p_task: s64) s64 {
+    var l_task: s64 = p_task;
+    ThreadPool__m_runTask_1__hO(this, l_task);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageThreadPool__m_startTask_1__pO(this: s64, p_task: s64) s64 {
+    var l_task: s64 = p_task;
+    return 0s64;
+    return 0s64;
+}
+func ImageThreadPool__m_completedTask_1__pO(this: s64, p_task: s64) s64 {
+    var l_task: s64 = p_task;
+    return 0s64;
+    return 0s64;
+}
+var jls_01cae1579666: s64 = 0s64;
+

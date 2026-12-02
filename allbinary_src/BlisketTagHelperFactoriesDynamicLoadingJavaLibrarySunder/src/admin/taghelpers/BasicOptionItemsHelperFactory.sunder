@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BasicOptionItemsHelperFactory extends Object implements TagHelperFactoryInterface
+var BasicOptionItemsHelperFactory__sinit: s64 = 0s64;
+var BasicOptionItemsHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func BasicOptionItemsHelperFactory__sget_CLASSNAME() s64 {
+    BasicOptionItemsHelperFactory__clinit();
+    return BasicOptionItemsHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func BasicOptionItemsHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    BasicOptionItemsHelperFactory__clinit();
+    BasicOptionItemsHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var BasicOptionItemsHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func BasicOptionItemsHelperFactory__sget_FACTORYNAME() s64 {
+    BasicOptionItemsHelperFactory__clinit();
+    return BasicOptionItemsHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func BasicOptionItemsHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    BasicOptionItemsHelperFactory__clinit();
+    BasicOptionItemsHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func BasicOptionItemsHelperFactory__clinit() s64 {
+    if (BasicOptionItemsHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicOptionItemsHelperFactory__sinit = 1s64;
+    Object__clinit();
+    BasicOptionItemsHelperFactory__sv_CLASSNAME = jr_literal(&jls_83fdae7537bf, startof("admin.taghelpers.BasicOptionItemsHelper\0"), 39s64);
+    BasicOptionItemsHelperFactory__sv_FACTORYNAME = jr_literal(&jls_ee00a2c5a300, startof("BasicOptionItemsHelperFactory\0"), 29s64);
+    return 0s64;
+    return 0s64;
+}
+func BasicOptionItemsHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicOptionItemsHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicOptionItemsHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicOptionItemsHelperFactory__new_0() s64 {
+    BasicOptionItemsHelperFactory__clinit();
+    var this: s64 = jnew(jcid_BasicOptionItemsHelperFactory, jsize_BasicOptionItemsHelperFactory);
+    BasicOptionItemsHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicOptionItemsHelperFactory__m_getInstance_2__pOO(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(BasicOptionItemsHelperFactory__uget_FACTORYNAME(this), BasicOptionItemsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_83fdae7537bf: s64 = 0s64;
+var jls_ee00a2c5a300: s64 = 0s64;
+

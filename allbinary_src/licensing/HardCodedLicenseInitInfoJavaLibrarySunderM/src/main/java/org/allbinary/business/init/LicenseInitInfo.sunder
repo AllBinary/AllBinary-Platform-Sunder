@@ -1,0 +1,122 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init
+# jclass LicenseInitInfo extends Object
+# jfield LicenseInitInfo id serverList
+var LicenseInitInfo__sinit: s64 = 0s64;
+func LicenseInitInfo__clinit() s64 {
+    if (LicenseInitInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    LicenseInitInfo__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__initFields(this: s64) s64 {
+    LicenseInitInfo__uset_id(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LicenseInitInfo__uset_serverList(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LicenseInitInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__new_0() s64 {
+    LicenseInitInfo__clinit();
+    var this: s64 = jnew(jcid_LicenseInitInfo, jsize_LicenseInitInfo);
+    LicenseInitInfo__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LicenseInitInfo__m_getLicenseId_0(this: s64) s64 {
+    return LicenseInitInfo__uget_id(this);
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__m_getServer_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    return jm_get_1__hI(LicenseInitInfo__uget_serverList(this), l_index);
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__m_getNumberOfServers_0(this: s64) s64 {
+    return jm_size_0(LicenseInitInfo__uget_serverList(this));
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__m_setLicenseId_1__pS(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    LicenseInitInfo__uset_id(this, l_value);
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__m_clearServers_0(this: s64) s64 {
+    jm_clear_0(LicenseInitInfo__uget_serverList(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__m_setServer_2__pSI(this: s64, p_value: s64, p_index: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_index: s64 = p_index;
+    jm_addAt_2__hIS(LicenseInitInfo__uget_serverList(this), l_index, l_value);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__m_addServer_1__pS(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    jm_add_1__hS(LicenseInitInfo__uget_serverList(this), l_value);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__m_getServerList_0(this: s64) s64 {
+    return LicenseInitInfo__uget_serverList(this);
+    return 0s64;
+    return 0s64;
+}
+func LicenseInitInfo__m_setServerList_1__pO(this: s64, p_servers: s64) s64 {
+    var l_servers: s64 = p_servers;
+    if jt(jb((DebugFactory__s_getInstance_0() == NoDebug__s_getInstance_0()))) {
+        LicenseInitInfo__uset_serverList(this, l_servers);
+    }
+    return 0s64;
+    return 0s64;
+}
+

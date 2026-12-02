@@ -1,0 +1,165 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic.configuration.profile
+# jclass GenericProfileDataWorkerType extends Object implements GenericProfileDataWorkerTypeInterface
+# jfield GenericProfileDataWorkerType name
+var GenericProfileDataWorkerType__sinit: s64 = 0s64;
+var GenericProfileDataWorkerType__sv_hashMap: s64 = 0s64;
+func GenericProfileDataWorkerType__sget_hashMap() s64 {
+    GenericProfileDataWorkerType__clinit();
+    return GenericProfileDataWorkerType__sv_hashMap;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__sset_hashMap(v: s64) s64 {
+    GenericProfileDataWorkerType__clinit();
+    GenericProfileDataWorkerType__sv_hashMap = v;
+    return v;
+    return 0s64;
+}
+var GenericProfileDataWorkerType__sv_SAVED_CAPTURE: s64 = 0s64;
+func GenericProfileDataWorkerType__sget_SAVED_CAPTURE() s64 {
+    GenericProfileDataWorkerType__clinit();
+    return GenericProfileDataWorkerType__sv_SAVED_CAPTURE;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__sset_SAVED_CAPTURE(v: s64) s64 {
+    GenericProfileDataWorkerType__clinit();
+    GenericProfileDataWorkerType__sv_SAVED_CAPTURE = v;
+    return v;
+    return 0s64;
+}
+var GenericProfileDataWorkerType__sv_SCREEN_CAPTURE: s64 = 0s64;
+func GenericProfileDataWorkerType__sget_SCREEN_CAPTURE() s64 {
+    GenericProfileDataWorkerType__clinit();
+    return GenericProfileDataWorkerType__sv_SCREEN_CAPTURE;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__sset_SCREEN_CAPTURE(v: s64) s64 {
+    GenericProfileDataWorkerType__clinit();
+    GenericProfileDataWorkerType__sv_SCREEN_CAPTURE = v;
+    return v;
+    return 0s64;
+}
+var GenericProfileDataWorkerType__sv_COMPARISON: s64 = 0s64;
+func GenericProfileDataWorkerType__sget_COMPARISON() s64 {
+    GenericProfileDataWorkerType__clinit();
+    return GenericProfileDataWorkerType__sv_COMPARISON;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__sset_COMPARISON(v: s64) s64 {
+    GenericProfileDataWorkerType__clinit();
+    GenericProfileDataWorkerType__sv_COMPARISON = v;
+    return v;
+    return 0s64;
+}
+var GenericProfileDataWorkerType__sv_MOTION: s64 = 0s64;
+func GenericProfileDataWorkerType__sget_MOTION() s64 {
+    GenericProfileDataWorkerType__clinit();
+    return GenericProfileDataWorkerType__sv_MOTION;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__sset_MOTION(v: s64) s64 {
+    GenericProfileDataWorkerType__clinit();
+    GenericProfileDataWorkerType__sv_MOTION = v;
+    return v;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__clinit() s64 {
+    if (GenericProfileDataWorkerType__sinit != 0s64) {
+        return 0s64;
+    }
+    GenericProfileDataWorkerType__sinit = 1s64;
+    Object__clinit();
+    GenericProfileDataWorkerType__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    GenericProfileDataWorkerType__sv_SAVED_CAPTURE = SavedCaptureGenericProfileDataWorkerType__sget_SAVED_CAPTURE();
+    GenericProfileDataWorkerType__sv_SCREEN_CAPTURE = GenericProfileDataWorkerType__new_1(jr_concat(jr_literal(&jls_a009db0cd4ad, startof("Screen \0"), 7s64), jm_getName_0(InputImageType__sget_CAPTURE())));
+    GenericProfileDataWorkerType__sv_COMPARISON = GenericProfileDataWorkerType__new_1(jm_getName_0(InputImageType__sget_COMPARISON()));
+    GenericProfileDataWorkerType__sv_MOTION = GenericProfileDataWorkerType__new_1(jm_getName_0(InputImageType__sget_MOTION()));
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__init_1(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileDataWorkerType__initFields(this);
+    jm_setName_1__hS(this, l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSO(GenericProfileDataWorkerType__sget_hashMap(), jm_getName_0(this), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__new_1(p_name: s64) s64 {
+    GenericProfileDataWorkerType__clinit();
+    var this: s64 = jnew(jcid_GenericProfileDataWorkerType, jsize_GenericProfileDataWorkerType);
+    GenericProfileDataWorkerType__init_1(this, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__m_getName_0(this: s64) s64 {
+    return GenericProfileDataWorkerType__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__m_setName_1__pS(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    GenericProfileDataWorkerType__uset_name(this, l_name);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = ModDomHelper__s_createTextNode_3__hOSS(l_document, GenericProfileDataWorkerData__sget_NAME(), GenericProfileDataWorkerType__uget_name(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__m_toString_0(this: s64) s64 {
+    return jr_concat(jr_literal(&jls_0b8a161ce2fa, startof("GenericProfileDataWorkerType: \0"), 30s64), jm_getName_0(this));
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileDataWorkerType__s_getInstance_1__pO(p_node: s64) s64 {
+    GenericProfileDataWorkerType__clinit();
+    var l_node: s64 = p_node;
+    var l_name: s64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_get_1__hS(GenericProfileDataWorkerType__sget_hashMap(), l_name);
+    return 0s64;
+    return 0s64;
+}
+var jls_a009db0cd4ad: s64 = 0s64;
+var jls_0b8a161ce2fa: s64 = 0s64;
+

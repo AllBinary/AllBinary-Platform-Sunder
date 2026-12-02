@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.motion.action
+# jclass SingleKeyPressGameKeyFromMotionGestureEventListener extends CompleteMotionGestureInputEventListener
+# jfield SingleKeyPressGameKeyFromMotionGestureEventListener logUtil
+var SingleKeyPressGameKeyFromMotionGestureEventListener__sinit: s64 = 0s64;
+func SingleKeyPressGameKeyFromMotionGestureEventListener__clinit() s64 {
+    if (SingleKeyPressGameKeyFromMotionGestureEventListener__sinit != 0s64) {
+        return 0s64;
+    }
+    SingleKeyPressGameKeyFromMotionGestureEventListener__sinit = 1s64;
+    CompleteMotionGestureInputEventListener__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SingleKeyPressGameKeyFromMotionGestureEventListener__initFields(this: s64) s64 {
+    SingleKeyPressGameKeyFromMotionGestureEventListener__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SingleKeyPressGameKeyFromMotionGestureEventListener__init_0(this: s64) s64 {
+    CompleteMotionGestureInputEventListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return SingleKeyPressGameKeyFromMotionGestureEventListener__initFields(this);
+    return 0s64;
+}
+func SingleKeyPressGameKeyFromMotionGestureEventListener__new_0() s64 {
+    SingleKeyPressGameKeyFromMotionGestureEventListener__clinit();
+    var this: s64 = jnew(jcid_SingleKeyPressGameKeyFromMotionGestureEventListener, jsize_SingleKeyPressGameKeyFromMotionGestureEventListener);
+    SingleKeyPressGameKeyFromMotionGestureEventListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SingleKeyPressGameKeyFromMotionGestureEventListener__m_onCompleteMotionGestureInputEvent_1__pO(this: s64, p_completeMotionGestureInputEvent: s64) s64 {
+    var l_completeMotionGestureInputEvent: s64 = p_completeMotionGestureInputEvent;
+    for true {
+        var l_gameKeyCompleteMotionGestureInputEvent: s64 = l_completeMotionGestureInputEvent;
+        var l_gameKeyEvent: s64 = jm_getGameKeyEvent_0(l_gameKeyCompleteMotionGestureInputEvent);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_fireEvent_1__hO(PressGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(SingleKeyPressGameKeyFromMotionGestureEventListener__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_4c4ab3e6b2b4, startof("onCompleteMotionGestureInputEvent\0"), 33s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_4c4ab3e6b2b4: s64 = 0s64;
+

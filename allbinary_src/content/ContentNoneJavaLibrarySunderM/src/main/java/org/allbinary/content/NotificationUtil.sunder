@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.content
+# jclass NotificationUtil extends Object
+var NotificationUtil__sinit: s64 = 0s64;
+var NotificationUtil__sv_SINGLETON: s64 = 0s64;
+func NotificationUtil__sget_SINGLETON() s64 {
+    NotificationUtil__clinit();
+    return NotificationUtil__sv_SINGLETON;
+    return 0s64;
+}
+func NotificationUtil__sset_SINGLETON(v: s64) s64 {
+    NotificationUtil__clinit();
+    NotificationUtil__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func NotificationUtil__clinit() s64 {
+    if (NotificationUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    NotificationUtil__sinit = 1s64;
+    Object__clinit();
+    NotificationUtil__sv_SINGLETON = NotificationUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NotificationUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NotificationUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NotificationUtil__initFields(this);
+    return 0s64;
+}
+func NotificationUtil__new_0() s64 {
+    NotificationUtil__clinit();
+    var this: s64 = jnew(jcid_NotificationUtil, jsize_NotificationUtil);
+    NotificationUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NotificationUtil__s_getInstance_0() s64 {
+    NotificationUtil__clinit();
+    return NotificationUtil__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func NotificationUtil__m_notify_3__pOSS(this: s64, p_command: s64, p_resource: s64, p_message: s64) s64 {
+    var l_command: s64 = p_command;
+    var l_resource: s64 = p_resource;
+    var l_message: s64 = p_message;
+    return 0s64;
+    return 0s64;
+}
+

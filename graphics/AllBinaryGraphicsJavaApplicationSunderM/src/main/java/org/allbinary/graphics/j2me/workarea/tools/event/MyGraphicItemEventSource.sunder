@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea.tools.event
+# jclass MyGraphicItemEventSource extends Object
+# jfield MyGraphicItemEventSource command treeNode angle
+var MyGraphicItemEventSource__sinit: s64 = 0s64;
+func MyGraphicItemEventSource__clinit() s64 {
+    if (MyGraphicItemEventSource__sinit != 0s64) {
+        return 0s64;
+    }
+    MyGraphicItemEventSource__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func MyGraphicItemEventSource__initFields(this: s64) s64 {
+    MyGraphicItemEventSource__uset_angle(this, jd(0.0f64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MyGraphicItemEventSource__init_2(this: s64, p_command: s64, p_treeNode: s64) s64 {
+    var l_command: s64 = p_command;
+    var l_treeNode: s64 = p_treeNode;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MyGraphicItemEventSource__initFields(this);
+    MyGraphicItemEventSource__uset_command(this, l_command);
+    MyGraphicItemEventSource__uset_treeNode(this, l_treeNode);
+    return 0s64;
+    return 0s64;
+}
+func MyGraphicItemEventSource__new_2(p_command: s64, p_treeNode: s64) s64 {
+    MyGraphicItemEventSource__clinit();
+    var this: s64 = jnew(jcid_MyGraphicItemEventSource, jsize_MyGraphicItemEventSource);
+    MyGraphicItemEventSource__init_2(this, p_command, p_treeNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MyGraphicItemEventSource__init_3(this: s64, p_command: s64, p_angle: s64, p_treeNode: s64) s64 {
+    var l_command: s64 = p_command;
+    var l_angle: s64 = p_angle;
+    var l_treeNode: s64 = p_treeNode;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MyGraphicItemEventSource__initFields(this);
+    MyGraphicItemEventSource__uset_command(this, l_command);
+    MyGraphicItemEventSource__uset_treeNode(this, l_treeNode);
+    jm_setAngle_1__hD(this, l_angle);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MyGraphicItemEventSource__new_3(p_command: s64, p_angle: s64, p_treeNode: s64) s64 {
+    MyGraphicItemEventSource__clinit();
+    var this: s64 = jnew(jcid_MyGraphicItemEventSource, jsize_MyGraphicItemEventSource);
+    MyGraphicItemEventSource__init_3(this, p_command, p_angle, p_treeNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MyGraphicItemEventSource__m_getCommand_0(this: s64) s64 {
+    return MyGraphicItemEventSource__uget_command(this);
+    return 0s64;
+    return 0s64;
+}
+func MyGraphicItemEventSource__m_getTreeNode_0(this: s64) s64 {
+    return MyGraphicItemEventSource__uget_treeNode(this);
+    return 0s64;
+    return 0s64;
+}
+func MyGraphicItemEventSource__m_getAngle_0(this: s64) s64 {
+    return MyGraphicItemEventSource__uget_angle(this);
+    return 0s64;
+    return 0s64;
+}
+func MyGraphicItemEventSource__m_setAngle_1__pD(this: s64, p_angle: s64) s64 {
+    var l_angle: s64 = p_angle;
+    MyGraphicItemEventSource__uset_angle(this, l_angle);
+    return 0s64;
+    return 0s64;
+}
+

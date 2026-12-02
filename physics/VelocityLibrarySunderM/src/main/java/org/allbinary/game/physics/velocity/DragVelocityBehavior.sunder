@@ -1,0 +1,140 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.physics.velocity
+# jclass DragVelocityBehavior extends VelocityBehaviorBase
+var DragVelocityBehavior__sinit: s64 = 0s64;
+var DragVelocityBehavior__sv_instance: s64 = 0s64;
+func DragVelocityBehavior__sget_instance() s64 {
+    DragVelocityBehavior__clinit();
+    return DragVelocityBehavior__sv_instance;
+    return 0s64;
+}
+func DragVelocityBehavior__sset_instance(v: s64) s64 {
+    DragVelocityBehavior__clinit();
+    DragVelocityBehavior__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func DragVelocityBehavior__clinit() s64 {
+    if (DragVelocityBehavior__sinit != 0s64) {
+        return 0s64;
+    }
+    DragVelocityBehavior__sinit = 1s64;
+    VelocityBehaviorBase__clinit();
+    DragVelocityBehavior__sv_instance = DragVelocityBehavior__new_0();
+    return 0s64;
+    return 0s64;
+}
+func DragVelocityBehavior__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DragVelocityBehavior__init_0(this: s64) s64 {
+    VelocityBehaviorBase__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return DragVelocityBehavior__initFields(this);
+    return 0s64;
+}
+func DragVelocityBehavior__new_0() s64 {
+    DragVelocityBehavior__clinit();
+    var this: s64 = jnew(jcid_DragVelocityBehavior, jsize_DragVelocityBehavior);
+    DragVelocityBehavior__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DragVelocityBehavior__m_reduce_3__pOII(this: s64, p_velocityProperties: s64, p_nominator: s64, p_denominator: s64) s64 {
+    var l_velocityProperties: s64 = p_velocityProperties;
+    var l_nominator: s64 = p_nominator;
+    var l_denominator: s64 = p_denominator;
+    if jt(jb((jm_getUnscaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)) != 0s64))) {
+        var l_basicDecimal: s64 = jm_getVelocityXBasicDecimalP_0(l_velocityProperties);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_divideint_1__hI(l_basicDecimal, l_denominator);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0s64))) {
+        var l_basicDecimal: s64 = jm_getVelocityYBasicDecimalP_0(l_velocityProperties);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_divideint_1__hI(l_basicDecimal, l_denominator);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func DragVelocityBehavior__m_reduceX_3__pOII(this: s64, p_velocityProperties: s64, p_nominator: s64, p_denominator: s64) s64 {
+    var l_velocityProperties: s64 = p_velocityProperties;
+    var l_nominator: s64 = p_nominator;
+    var l_denominator: s64 = p_denominator;
+    var l_basicDecimal: s64 = jm_getVelocityXBasicDecimalP_0(l_velocityProperties);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_getUnscaled_0(l_basicDecimal) != 0s64))) {
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_divideint_1__hI(l_basicDecimal, l_denominator);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func DragVelocityBehavior__m_reduceY_3__pOII(this: s64, p_velocityProperties: s64, p_nominator: s64, p_denominator: s64) s64 {
+    var l_velocityProperties: s64 = p_velocityProperties;
+    var l_nominator: s64 = p_nominator;
+    var l_denominator: s64 = p_denominator;
+    if jt(jb((jm_getUnscaled_0(jm_getVelocityYBasicDecimalP_0(l_velocityProperties)) != 0s64))) {
+        var l_basicDecimal: s64 = jm_getVelocityYBasicDecimalP_0(l_velocityProperties);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_multiplyint_1__hI(l_basicDecimal, l_nominator);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_divideint_1__hI(l_basicDecimal, l_denominator);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+

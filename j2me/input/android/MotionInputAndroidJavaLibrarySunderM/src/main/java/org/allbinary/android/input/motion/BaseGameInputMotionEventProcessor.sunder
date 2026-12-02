@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2009 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.input.motion
+# jclass BaseGameInputMotionEventProcessor extends MotionEventProcessor
+# jfield BaseGameInputMotionEventProcessor commonStrings gameMotionGestureListener
+var BaseGameInputMotionEventProcessor__sinit: s64 = 0s64;
+func BaseGameInputMotionEventProcessor__clinit() s64 {
+    if (BaseGameInputMotionEventProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    BaseGameInputMotionEventProcessor__sinit = 1s64;
+    MotionEventProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BaseGameInputMotionEventProcessor__initFields(this: s64) s64 {
+    BaseGameInputMotionEventProcessor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseGameInputMotionEventProcessor__init_0(this: s64) s64 {
+    MotionEventProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseGameInputMotionEventProcessor__initFields(this);
+    BaseGameInputMotionEventProcessor__uset_gameMotionGestureListener(this, GameMotionGestureListener__new_1(MotionGestureReceiveInterfaceFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addListener_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseGameInputMotionEventProcessor__new_0() s64 {
+    BaseGameInputMotionEventProcessor__clinit();
+    var this: s64 = jnew(jcid_BaseGameInputMotionEventProcessor, jsize_BaseGameInputMotionEventProcessor);
+    BaseGameInputMotionEventProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BaseGameInputMotionEventProcessor__m_process_1__pO(this: s64, p_motionEvent: s64) s64 {
+    var l_motionEvent: s64 = p_motionEvent;
+    return 0s64;
+    return 0s64;
+}
+func BaseGameInputMotionEventProcessor__m_addListener_0(this: s64) s64 {
+    var l_motionGesturesHandler: s64 = BasicMotionGesturesHandler__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addListenerInterface_1__hO(l_motionGesturesHandler, BaseGameInputMotionEventProcessor__uget_gameMotionGestureListener(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

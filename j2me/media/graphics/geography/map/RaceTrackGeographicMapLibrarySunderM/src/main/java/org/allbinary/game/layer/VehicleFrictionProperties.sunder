@@ -1,0 +1,92 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass VehicleFrictionProperties extends FrictionProperties
+# jfield VehicleFrictionProperties TIRE_FRICTION_NOMINATOR BRAKE_FRICTION_NOMINATOR AIR_FRICTION_NOMINATOR CRASH_FRICTION_NOMINATOR
+var VehicleFrictionProperties__sinit: s64 = 0s64;
+func VehicleFrictionProperties__clinit() s64 {
+    if (VehicleFrictionProperties__sinit != 0s64) {
+        return 0s64;
+    }
+    VehicleFrictionProperties__sinit = 1s64;
+    FrictionProperties__clinit();
+    return 0s64;
+    return 0s64;
+}
+func VehicleFrictionProperties__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func VehicleFrictionProperties__init_4(this: s64, p_tireFriction: s64, p_brakeFriction: s64, p_airFriction: s64, p_crashFriction: s64) s64 {
+    var l_tireFriction: s64 = p_tireFriction;
+    var l_brakeFriction: s64 = p_brakeFriction;
+    var l_airFriction: s64 = p_airFriction;
+    var l_crashFriction: s64 = p_crashFriction;
+    FrictionProperties__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VehicleFrictionProperties__initFields(this);
+    VehicleFrictionProperties__uset_TIRE_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() -% l_tireFriction)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VehicleFrictionProperties__uset_BRAKE_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() -% l_brakeFriction)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VehicleFrictionProperties__uset_AIR_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() -% l_airFriction)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VehicleFrictionProperties__uset_CRASH_FRICTION_NOMINATOR(this, ji((FrictionData__s_getFrictionDenominator_0() -% l_crashFriction)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func VehicleFrictionProperties__new_4(p_tireFriction: s64, p_brakeFriction: s64, p_airFriction: s64, p_crashFriction: s64) s64 {
+    VehicleFrictionProperties__clinit();
+    var this: s64 = jnew(jcid_VehicleFrictionProperties, jsize_VehicleFrictionProperties);
+    VehicleFrictionProperties__init_4(this, p_tireFriction, p_brakeFriction, p_airFriction, p_crashFriction);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func VehicleFrictionProperties__m_getTireFrictionNominator_0(this: s64) s64 {
+    return VehicleFrictionProperties__uget_TIRE_FRICTION_NOMINATOR(this);
+    return 0s64;
+    return 0s64;
+}
+func VehicleFrictionProperties__m_getBrakeFrictionNominator_0(this: s64) s64 {
+    return VehicleFrictionProperties__uget_BRAKE_FRICTION_NOMINATOR(this);
+    return 0s64;
+    return 0s64;
+}
+func VehicleFrictionProperties__m_getAirFrictionNominator_0(this: s64) s64 {
+    return VehicleFrictionProperties__uget_AIR_FRICTION_NOMINATOR(this);
+    return 0s64;
+    return 0s64;
+}
+func VehicleFrictionProperties__m_getCrashFrictionNominator_0(this: s64) s64 {
+    return VehicleFrictionProperties__uget_CRASH_FRICTION_NOMINATOR(this);
+    return 0s64;
+    return 0s64;
+}
+

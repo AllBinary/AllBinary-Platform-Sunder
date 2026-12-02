@@ -1,0 +1,158 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info
+# jclass TransformInfoDomNodeView extends TransformInfoDomNode implements DomNodeInterface
+var TransformInfoDomNodeView__sinit: s64 = 0s64;
+func TransformInfoDomNodeView__clinit() s64 {
+    if (TransformInfoDomNodeView__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformInfoDomNodeView__sinit = 1s64;
+    TransformInfoDomNode__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoDomNodeView__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoDomNodeView__init_2(this: s64, p_transformInfoInterface: s64, p_mapping: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_mapping: s64 = p_mapping;
+    TransformInfoDomNode__init_2(this, l_transformInfoInterface, l_mapping);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoDomNodeView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoDomNodeView__new_2(p_transformInfoInterface: s64, p_mapping: s64) s64 {
+    TransformInfoDomNodeView__clinit();
+    var this: s64 = jnew(jcid_TransformInfoDomNodeView, jsize_TransformInfoDomNodeView);
+    TransformInfoDomNodeView__init_2(this, p_transformInfoInterface, p_mapping);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoDomNodeView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    TransformInfoDomNode__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoDomNodeView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoDomNodeView__new_1(p_transformInfoInterface: s64) s64 {
+    TransformInfoDomNodeView__clinit();
+    var this: s64 = jnew(jcid_TransformInfoDomNodeView, jsize_TransformInfoDomNodeView);
+    TransformInfoDomNodeView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoDomNodeView__init_b_2(this: s64, p_name: s64, p_mappedName: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_mappedName: s64 = p_mappedName;
+    TransformInfoDomNode__init_2(this, l_name, l_mappedName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoDomNodeView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoDomNodeView__new_b_2(p_name: s64, p_mappedName: s64) s64 {
+    TransformInfoDomNodeView__clinit();
+    var this: s64 = jnew(jcid_TransformInfoDomNodeView, jsize_TransformInfoDomNodeView);
+    TransformInfoDomNodeView__init_b_2(this, p_name, p_mappedName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoDomNodeView__init_b_1(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    TransformInfoDomNode__init_2(this, l_name, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoDomNodeView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoDomNodeView__new_b_1(p_name: s64) s64 {
+    TransformInfoDomNodeView__clinit();
+    var this: s64 = jnew(jcid_TransformInfoDomNodeView, jsize_TransformInfoDomNodeView);
+    TransformInfoDomNodeView__init_b_1(this, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoDomNodeView__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_transformInfoData: s64 = TransformInfoData__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_subViewNode: s64 = jm_createElement_1__hS(l_document, jgetf_NAME(l_transformInfoData));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_viewNameAttr: s64 = jm_createAttribute_1__hS(l_document, jgetf_NAME(l_transformInfoData));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setValue_1__hS(l_viewNameAttr, jm_getName_0(jm_getTransformInfoInterface_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_componentNodeAttributes: s64 = jm_getAttributes_0(l_subViewNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setNamedItem_1__hO(l_componentNodeAttributes, l_viewNameAttr);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_getMappedName_0(this) != 0s64))) {
+        var l_mappedNameAttr: s64 = jm_createAttribute_1__hS(l_document, jgetf_MAPPED(l_transformInfoData));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setValue_1__hU(l_mappedNameAttr, jm_getMappedName_0(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setNamedItem_1__hO(l_componentNodeAttributes, l_mappedNameAttr);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_subViewNode;
+    return 0s64;
+    return 0s64;
+}
+

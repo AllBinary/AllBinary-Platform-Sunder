@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.directory
+# jclass DirectoryOrIncludeFileExtensionBooleanFileVisitor extends IncludeFileExtensionsBooleanFileVisitor
+# jfield DirectoryOrIncludeFileExtensionBooleanFileVisitor includesString
+var DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit: s64 = 0s64;
+func DirectoryOrIncludeFileExtensionBooleanFileVisitor__clinit() s64 {
+    if (DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__sinit = 1s64;
+    IncludeFileExtensionsBooleanFileVisitor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionBooleanFileVisitor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionBooleanFileVisitor__init_1(this: s64, p_filterStringBasicArrayList: s64) s64 {
+    var l_filterStringBasicArrayList: s64 = p_filterStringBasicArrayList;
+    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__initFields(this);
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__uset_includesString(this, 0s64);
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_1(p_filterStringBasicArrayList: s64) s64 {
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__clinit();
+    var this: s64 = jnew(jcid_DirectoryOrIncludeFileExtensionBooleanFileVisitor, jsize_DirectoryOrIncludeFileExtensionBooleanFileVisitor);
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__init_1(this, p_filterStringBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionBooleanFileVisitor__init_2(this: s64, p_filterStringBasicArrayList: s64, p_includesString: s64) s64 {
+    var l_filterStringBasicArrayList: s64 = p_filterStringBasicArrayList;
+    var l_includesString: s64 = p_includesString;
+    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__initFields(this);
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__uset_includesString(this, l_includesString);
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionBooleanFileVisitor__new_2(p_filterStringBasicArrayList: s64, p_includesString: s64) s64 {
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__clinit();
+    var this: s64 = jnew(jcid_DirectoryOrIncludeFileExtensionBooleanFileVisitor, jsize_DirectoryOrIncludeFileExtensionBooleanFileVisitor);
+    DirectoryOrIncludeFileExtensionBooleanFileVisitor__init_2(this, p_filterStringBasicArrayList, p_includesString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionBooleanFileVisitor__m_visit_1__pO(this: s64, p_file: s64) s64 {
+    var l_file: s64 = p_file;
+    if jt(jm_isDirectory_0(l_file)) {
+        return 1s64;
+    }
+    if jt(jb((jt(jb((DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this) == 0s64))) or jt(jb((jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionBooleanFileVisitor__uget_includesString(this)) >= 0s64)))))) {
+        return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file);
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass GPointCircularPool extends BaseCircularPool
+var GPointCircularPool__sinit: s64 = 0s64;
+func GPointCircularPool__clinit() s64 {
+    if (GPointCircularPool__sinit != 0s64) {
+        return 0s64;
+    }
+    GPointCircularPool__sinit = 1s64;
+    BaseCircularPool__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GPointCircularPool__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GPointCircularPool__init_1(this: s64, p_size: s64) s64 {
+    var l_size: s64 = p_size;
+    BaseCircularPool__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GPointCircularPool__initFields(this);
+    GPointCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(l_size));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GPointCircularPool__uset_OBJECT_ARRAY(this, jr_newArray(l_size));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = ji((l_size -% 1s64));
+        var jfirst_N66444: bool = true;
+        for true {
+            if (not jfirst_N66444) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N66444 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            jr_aset(GPointCircularPool__uget_OBJECT_ARRAY(this), l_index, CustomGPoint__s_getInstance3_2__hII(0s64, 0s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GPointCircularPool__new_1(p_size: s64) s64 {
+    GPointCircularPool__clinit();
+    var this: s64 = jnew(jcid_GPointCircularPool, jsize_GPointCircularPool);
+    GPointCircularPool__init_1(this, p_size);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

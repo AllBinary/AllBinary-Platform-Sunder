@@ -1,0 +1,100 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score.remote
+# jclass RemoteHighScoresData extends Object
+# jfield RemoteHighScoresData HIGH_SCORES CUSTOMER_USER_NAME DISPLAY_NAME SCORE GAME_INFO GAME_CONFIGURATION
+var RemoteHighScoresData__sinit: s64 = 0s64;
+var RemoteHighScoresData__sv_SINGLETON: s64 = 0s64;
+func RemoteHighScoresData__sget_SINGLETON() s64 {
+    RemoteHighScoresData__clinit();
+    return RemoteHighScoresData__sv_SINGLETON;
+    return 0s64;
+}
+func RemoteHighScoresData__sset_SINGLETON(v: s64) s64 {
+    RemoteHighScoresData__clinit();
+    RemoteHighScoresData__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func RemoteHighScoresData__clinit() s64 {
+    if (RemoteHighScoresData__sinit != 0s64) {
+        return 0s64;
+    }
+    RemoteHighScoresData__sinit = 1s64;
+    Object__clinit();
+    RemoteHighScoresData__sv_SINGLETON = RemoteHighScoresData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func RemoteHighScoresData__initFields(this: s64) s64 {
+    RemoteHighScoresData__uset_HIGH_SCORES(this, jr_literal(&jls_c328a7a18289, startof("HIGH_SCORES\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RemoteHighScoresData__uset_CUSTOMER_USER_NAME(this, jr_literal(&jls_e15827a0ed23, startof("CUSTOMER_USER_NAME\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RemoteHighScoresData__uset_DISPLAY_NAME(this, jr_literal(&jls_18892f40b6f8, startof("DISPLAY_NAME\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RemoteHighScoresData__uset_SCORE(this, jr_literal(&jls_a23493cd8e58, startof("SCORE\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RemoteHighScoresData__uset_GAME_INFO(this, jr_literal(&jls_2f16ac8f2f59, startof("GAME_INFO\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RemoteHighScoresData__uset_GAME_CONFIGURATION(this, jr_literal(&jls_28ab7c452da4, startof("GAME_CONFIGURATION\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RemoteHighScoresData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return RemoteHighScoresData__initFields(this);
+    return 0s64;
+}
+func RemoteHighScoresData__new_0() s64 {
+    RemoteHighScoresData__clinit();
+    var this: s64 = jnew(jcid_RemoteHighScoresData, jsize_RemoteHighScoresData);
+    RemoteHighScoresData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RemoteHighScoresData__s_getInstance_0() s64 {
+    RemoteHighScoresData__clinit();
+    return RemoteHighScoresData__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+var jls_c328a7a18289: s64 = 0s64;
+var jls_e15827a0ed23: s64 = 0s64;
+var jls_18892f40b6f8: s64 = 0s64;
+var jls_a23493cd8e58: s64 = 0s64;
+var jls_2f16ac8f2f59: s64 = 0s64;
+var jls_28ab7c452da4: s64 = 0s64;
+

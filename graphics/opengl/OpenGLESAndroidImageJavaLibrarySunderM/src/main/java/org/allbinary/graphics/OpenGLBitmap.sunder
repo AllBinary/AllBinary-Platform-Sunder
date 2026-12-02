@@ -1,0 +1,88 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics
+# jclass OpenGLBitmap extends PlatformBitmapBase
+# jfield OpenGLBitmap bitmap
+var OpenGLBitmap__sinit: s64 = 0s64;
+func OpenGLBitmap__clinit() s64 {
+    if (OpenGLBitmap__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLBitmap__sinit = 1s64;
+    PlatformBitmapBase__clinit();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLBitmap__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLBitmap__init_1(this: s64, p_bitmap: s64) s64 {
+    var l_bitmap: s64 = p_bitmap;
+    PlatformBitmapBase__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLBitmap__initFields(this);
+    OpenGLBitmap__uset_bitmap(this, l_bitmap);
+    return 0s64;
+    return 0s64;
+}
+func OpenGLBitmap__new_1(p_bitmap: s64) s64 {
+    OpenGLBitmap__clinit();
+    var this: s64 = jnew(jcid_OpenGLBitmap, jsize_OpenGLBitmap);
+    OpenGLBitmap__init_1(this, p_bitmap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLBitmap__m_getPixels_7__pAIIIIII(this: s64, p_pixels: s64, p_offset: s64, p_stride: s64, p_x: s64, p_y: s64, p_width: s64, p_height: s64) s64 {
+    var l_pixels: s64 = p_pixels;
+    var l_offset: s64 = p_offset;
+    var l_stride: s64 = p_stride;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    jm_getPixels_7__hAIIIIII(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLBitmap__m_setPixels_7__pAIIIIII(this: s64, p_pixels: s64, p_offset: s64, p_stride: s64, p_x: s64, p_y: s64, p_width: s64, p_height: s64) s64 {
+    var l_pixels: s64 = p_pixels;
+    var l_offset: s64 = p_offset;
+    var l_stride: s64 = p_stride;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    jm_setPixels_7__hAIIIIII(OpenGLBitmap__uget_bitmap(this), l_pixels, l_offset, l_stride, l_x, l_y, l_width, l_height);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLBitmap__m_getWidth_0(this: s64) s64 {
+    return jm_getWidth_0(OpenGLBitmap__uget_bitmap(this));
+    return 0s64;
+    return 0s64;
+}
+func OpenGLBitmap__m_getHeight_0(this: s64) s64 {
+    return jm_getHeight_0(OpenGLBitmap__uget_bitmap(this));
+    return 0s64;
+    return 0s64;
+}
+func OpenGLBitmap__m_recycle_0(this: s64) s64 {
+    jm_recycle_0(OpenGLBitmap__uget_bitmap(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

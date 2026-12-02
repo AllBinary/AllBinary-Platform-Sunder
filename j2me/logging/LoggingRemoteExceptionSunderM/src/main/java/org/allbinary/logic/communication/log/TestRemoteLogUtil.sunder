@@ -1,0 +1,94 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass TestRemoteLogUtil extends Object
+var TestRemoteLogUtil__sinit: s64 = 0s64;
+var TestRemoteLogUtil__sv_PATH: s64 = 0s64;
+func TestRemoteLogUtil__sget_PATH() s64 {
+    TestRemoteLogUtil__clinit();
+    return TestRemoteLogUtil__sv_PATH;
+    return 0s64;
+}
+func TestRemoteLogUtil__sset_PATH(v: s64) s64 {
+    TestRemoteLogUtil__clinit();
+    TestRemoteLogUtil__sv_PATH = v;
+    return v;
+    return 0s64;
+}
+func TestRemoteLogUtil__clinit() s64 {
+    if (TestRemoteLogUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    TestRemoteLogUtil__sinit = 1s64;
+    Object__clinit();
+    TestRemoteLogUtil__sv_PATH = jr_literal(&jls_d67cc4fa270e, startof("G:\\mnt\\bc\\mydev\\work\\allbinary_src\\licensing\\data\\\0"), 50s64);
+    return 0s64;
+    return 0s64;
+}
+func TestRemoteLogUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TestRemoteLogUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TestRemoteLogUtil__initFields(this);
+    jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), TestRemoteLogUtil__sget_PATH());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_4__hSSSO(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_literal(&jls_9a2dd4f32b97, startof("Test\0"), 4s64), jr_literal(&jls_757f748ebb7b, startof("TestClass\0"), 9s64), Exception__new_1(jr_literal(&jls_06ee0b1dd953, startof("Pretend Exception\0"), 17s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TestRemoteLogUtil__new_0() s64 {
+    TestRemoteLogUtil__clinit();
+    var this: s64 = jnew(jcid_TestRemoteLogUtil, jsize_TestRemoteLogUtil);
+    TestRemoteLogUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TestRemoteLogUtil__s_main_1__pA(p_args: s64) s64 {
+    TestRemoteLogUtil__clinit();
+    var l_args: s64 = p_args;
+    TestRemoteLogUtil__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_d67cc4fa270e: s64 = 0s64;
+var jls_9a2dd4f32b97: s64 = 0s64;
+var jls_757f748ebb7b: s64 = 0s64;
+var jls_06ee0b1dd953: s64 = 0s64;
+

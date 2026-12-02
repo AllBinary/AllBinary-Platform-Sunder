@@ -1,0 +1,536 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass LazyImageRotationAnimation extends RotationAnimation
+# jfield LazyImageRotationAnimation logUtil layoutIndex instanceId animationInterfaceFactoryInterface NULL_INDEX_ANIMATION animation scaleProperties
+var LazyImageRotationAnimation__sinit: s64 = 0s64;
+var LazyImageRotationAnimation__sv_SET_REAL_ANIMATION: s64 = 0s64;
+func LazyImageRotationAnimation__sget_SET_REAL_ANIMATION() s64 {
+    LazyImageRotationAnimation__clinit();
+    return LazyImageRotationAnimation__sv_SET_REAL_ANIMATION;
+    return 0s64;
+}
+func LazyImageRotationAnimation__sset_SET_REAL_ANIMATION(v: s64) s64 {
+    LazyImageRotationAnimation__clinit();
+    LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = v;
+    return v;
+    return 0s64;
+}
+func LazyImageRotationAnimation__clinit() s64 {
+    if (LazyImageRotationAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    LazyImageRotationAnimation__sinit = 1s64;
+    RotationAnimation__clinit();
+    LazyImageRotationAnimation__sv_SET_REAL_ANIMATION = jr_literal(&jls_56602142dc2f, startof("setRealAnimation\0"), 16s64);
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__initFields(this: s64) s64 {
+    LazyImageRotationAnimation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LazyImageRotationAnimation__uset_scaleProperties(this, ScaleProperties__sget_instance());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__init_5(this: s64, p_layoutIndex: s64, p_instanceId: s64, p_scaleProperties: s64, p_animationInterfaceFactoryInterface: s64, p_animationBehavior: s64) s64 {
+    var l_layoutIndex: s64 = p_layoutIndex;
+    var l_instanceId: s64 = p_instanceId;
+    var l_scaleProperties: s64 = p_scaleProperties;
+    var l_animationInterfaceFactoryInterface: s64 = p_animationInterfaceFactoryInterface;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4s64), l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LazyImageRotationAnimation__initFields(this);
+    LazyImageRotationAnimation__uset_layoutIndex(this, l_layoutIndex);
+    LazyImageRotationAnimation__uset_instanceId(this, l_instanceId);
+    LazyImageRotationAnimation__uset_animationInterfaceFactoryInterface(this, l_animationInterfaceFactoryInterface);
+    var l_imageCache: s64 = ImageCacheFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(l_imageCache, this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LazyImageRotationAnimation__uset_scaleProperties(this, l_scaleProperties);
+    LazyImageRotationAnimation__uset_NULL_INDEX_ANIMATION(this, jm_getInstance_1__hI(NullRotationAnimationFactory__s_getFactoryInstance_0(), 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    # local class ActualRotationAnimation
+    LazyImageRotationAnimation__uset_animation(this, ActualRotationAnimation__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__new_5(p_layoutIndex: s64, p_instanceId: s64, p_scaleProperties: s64, p_animationInterfaceFactoryInterface: s64, p_animationBehavior: s64) s64 {
+    LazyImageRotationAnimation__clinit();
+    var this: s64 = jnew(jcid_LazyImageRotationAnimation, jsize_LazyImageRotationAnimation);
+    LazyImageRotationAnimation__init_5(this, p_layoutIndex, p_instanceId, p_scaleProperties, p_animationInterfaceFactoryInterface, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setRealAnimation_0(this: s64) s64 {
+    for true {
+        var l_animation: s64 = LazyImageRotationAnimation__uget_animation(this);
+        jm_setInitialScale_1__hO(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_scaleProperties(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        LazyImageRotationAnimation__uset_animation(this, jm_getInstance_1__hI(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this), LazyImageRotationAnimation__uget_instanceId(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setState_1__hO(LazyImageRotationAnimation__uget_animation(this), l_animation);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, LazyImageRotationAnimation__sget_SET_REAL_ANIMATION(), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setScale_2__pDD(this: s64, p_scaleX: s64, p_scaleY: s64) s64 {
+    var l_scaleX: s64 = p_scaleX;
+    var l_scaleY: s64 = p_scaleY;
+    jm_setScale_2__hDD(LazyImageRotationAnimation__uget_animation(this), l_scaleX, l_scaleY);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getAnimationBehavior_0(this: s64) s64 {
+    return jm_getAnimationBehavior_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_set_1__pO(this: s64, p_gl: s64) s64 {
+    var l_gl: s64 = p_gl;
+    jm_set_1__hO(LazyImageRotationAnimation__uget_animation(this), l_gl);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setAlpha_1__pI(this: s64, p_alpha: s64) s64 {
+    var l_alpha: s64 = p_alpha;
+    jm_setAlpha_1__hI(LazyImageRotationAnimation__uget_animation(this), l_alpha);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setDx_1__pI(this: s64, p_dx: s64) s64 {
+    var l_dx: s64 = p_dx;
+    jm_setDx_1__hI(LazyImageRotationAnimation__uget_animation(this), l_dx);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setDy_1__pI(this: s64, p_dy: s64) s64 {
+    var l_dy: s64 = p_dy;
+    jm_setDy_1__hI(LazyImageRotationAnimation__uget_animation(this), l_dy);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setMaxScale_2__pDD(this: s64, p_maxScaleX: s64, p_maxScaleY: s64) s64 {
+    var l_maxScaleX: s64 = p_maxScaleX;
+    var l_maxScaleY: s64 = p_maxScaleY;
+    jm_setMaxScale_2__hDD(LazyImageRotationAnimation__uget_animation(this), l_maxScaleX, l_maxScaleY);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_nextRotation_0(this: s64) s64 {
+    var l_rotationAnimation: s64 = (LazyImageRotationAnimation__uget_animation(this));
+    jm_nextRotation_0(l_rotationAnimation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_previousRotation_0(this: s64) s64 {
+    var l_rotationAnimation: s64 = (LazyImageRotationAnimation__uget_animation(this));
+    jm_previousRotation_0(l_rotationAnimation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_nextRotationX_0(this: s64) s64 {
+    var l_rotationAnimation: s64 = (LazyImageRotationAnimation__uget_animation(this));
+    jm_nextRotationX_0(l_rotationAnimation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_previousRotationX_0(this: s64) s64 {
+    var l_rotationAnimation: s64 = (LazyImageRotationAnimation__uget_animation(this));
+    jm_previousRotationX_0(l_rotationAnimation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_nextRotationZ_0(this: s64) s64 {
+    var l_rotationAnimation: s64 = (LazyImageRotationAnimation__uget_animation(this));
+    jm_nextRotationZ_0(l_rotationAnimation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_previousRotationZ_0(this: s64) s64 {
+    var l_rotationAnimation: s64 = (LazyImageRotationAnimation__uget_animation(this));
+    jm_previousRotationZ_0(l_rotationAnimation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_changeBasicColor_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    jm_changeBasicColor_1__hO(LazyImageRotationAnimation__uget_animation(this), l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getBasicColorP_0(this: s64) s64 {
+    return jm_getBasicColorP_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getChangeBasicColor_0(this: s64) s64 {
+    return jm_getChangeBasicColor_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getChangeColor_0(this: s64) s64 {
+    return jm_getChangeColor_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getColor_0(this: s64) s64 {
+    return jm_getColor_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getDx_0(this: s64) s64 {
+    return jm_getDx_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getDy_0(this: s64) s64 {
+    return jm_getDy_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_isThreed_0(this: s64) s64 {
+    return jm_isThreed_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_nextFrame_0(this: s64) s64 {
+    jm_nextFrame_0(LazyImageRotationAnimation__uget_animation(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_reset_0(this: s64) s64 {
+    jm_reset_0(LazyImageRotationAnimation__uget_animation(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setFrame_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    jm_setFrame_1__hI(LazyImageRotationAnimation__uget_animation(this), l_index);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getFrame_0(this: s64) s64 {
+    return jm_getFrame_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getAnimationSize_0(this: s64) s64 {
+    return jm_getAnimationSize_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getSize_0(this: s64) s64 {
+    return jm_getSize_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_previousFrame_0(this: s64) s64 {
+    jm_previousFrame_0(LazyImageRotationAnimation__uget_animation(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_isLastFrame_0(this: s64) s64 {
+    return jm_isLastFrame_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+    var l_sequence: s64 = p_sequence;
+    jm_setSequence_1__hA(LazyImageRotationAnimation__uget_animation(this), l_sequence);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getSequence_0(this: s64) s64 {
+    return jm_getSequence_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getWidth_0(this: s64) s64 {
+    return jm_getWidth_0(LazyImageRotationAnimation__uget_animation(this));
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    for true {
+        jm_paintXY_3__hOII(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_z: s64 = p_z;
+    for true {
+        jm_paintThreedXYZ_4__hOIII(LazyImageRotationAnimation__uget_animation(this), l_graphics, l_x, l_y, l_z);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(LazyImageRotationAnimation__uget_logUtil(this), jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_toString_0(this: s64) s64 {
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_image: s64 = jm_getImage_0(LazyImageRotationAnimation__uget_animationInterfaceFactoryInterface(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hU(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), RotationAnimation__m_toString_0(this)), jgetf_SPACE(l_commonSeps)), jm_getName_0(l_image)), jgetf_SPACE(l_commonSeps)), ji(jm_getWidth_0(l_image))), jgetf_SPACE(l_commonSeps)), jm_getHeight_0(l_image)));
+    return 0s64;
+    return 0s64;
+}
+# jclass ActualRotationAnimation extends RotationAnimation
+# jfield ActualRotationAnimation lazyImageRotationAnimation index
+# jouter ActualRotationAnimation LazyImageRotationAnimation
+var ActualRotationAnimation__sinit: s64 = 0s64;
+func ActualRotationAnimation__clinit() s64 {
+    if (ActualRotationAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    ActualRotationAnimation__sinit = 1s64;
+    RotationAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ActualRotationAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__init_1(this: s64, p_lazyImageRotationAnimation: s64) s64 {
+    var l_lazyImageRotationAnimation: s64 = p_lazyImageRotationAnimation;
+    RotationAnimation__init_3(this, AngleInfo__s_getInstance_1__hI(jgetf_QUARTER_TOTAL_ANGLE(AngleFactory__s_getInstance_0())), CircularIndexUtil__s_createInstance_1__hI(4s64), LazyImageRotationAnimation__uget_animationBehavior(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LazyImageRotationAnimation__initFields(this);
+    LazyImageRotationAnimation__uset_lazyImageRotationAnimation(this, l_lazyImageRotationAnimation);
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__new_1(p_lazyImageRotationAnimation: s64) s64 {
+    LazyImageRotationAnimation__clinit();
+    var this: s64 = jnew(jcid_LazyImageRotationAnimation, jsize_LazyImageRotationAnimation);
+    LazyImageRotationAnimation__init_1(this, p_lazyImageRotationAnimation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_setFrame_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    LazyImageRotationAnimation__uset_index(this, l_index);
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_getFrame_0(this: s64) s64 {
+    return LazyImageRotationAnimation__uget_index(this);
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    for true {
+        jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), this);
+        if (jexc != 0s64) {
+            break;
+        }
+        jsetf_animation(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this)));
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_logUtil: s64 = LogUtil__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LazyImageRotationAnimation__m_paintThreedXYZ_4__pOIII(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_z: s64 = p_z;
+    for true {
+        jm_insertFirst_1__hO(ImageCacheFactory__s_getInstance_0(), this);
+        if (jexc != 0s64) {
+            break;
+        }
+        jsetf_animation(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this), jgetf_NULL_INDEX_ANIMATION(LazyImageRotationAnimation__uget_lazyImageRotationAnimation(this)));
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_logUtil: s64 = LogUtil__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(LazyImageRotationAnimation__uget_commonStrings(this)), this, jgetf_PROCESS(LazyImageRotationAnimation__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_56602142dc2f: s64 = 0s64;
+

@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass LicenseInterfaceSingleton extends Object
+var LicenseInterfaceSingleton__sinit: s64 = 0s64;
+var LicenseInterfaceSingleton__sv_licenseInterface: s64 = 0s64;
+func LicenseInterfaceSingleton__sget_licenseInterface() s64 {
+    LicenseInterfaceSingleton__clinit();
+    return LicenseInterfaceSingleton__sv_licenseInterface;
+    return 0s64;
+}
+func LicenseInterfaceSingleton__sset_licenseInterface(v: s64) s64 {
+    LicenseInterfaceSingleton__clinit();
+    LicenseInterfaceSingleton__sv_licenseInterface = v;
+    return v;
+    return 0s64;
+}
+func LicenseInterfaceSingleton__clinit() s64 {
+    if (LicenseInterfaceSingleton__sinit != 0s64) {
+        return 0s64;
+    }
+    LicenseInterfaceSingleton__sinit = 1s64;
+    Object__clinit();
+    LicenseInterfaceSingleton__sv_licenseInterface = AbeNoLicense__s_getInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func LicenseInterfaceSingleton__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LicenseInterfaceSingleton__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return LicenseInterfaceSingleton__initFields(this);
+    return 0s64;
+}
+func LicenseInterfaceSingleton__new_0() s64 {
+    LicenseInterfaceSingleton__clinit();
+    var this: s64 = jnew(jcid_LicenseInterfaceSingleton, jsize_LicenseInterfaceSingleton);
+    LicenseInterfaceSingleton__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LicenseInterfaceSingleton__s_getInstance_0() s64 {
+    LicenseInterfaceSingleton__clinit();
+    return LicenseInterfaceSingleton__sget_licenseInterface();
+    return 0s64;
+    return 0s64;
+}
+func LicenseInterfaceSingleton__s_init_1__pO(p_licenseInterface: s64) s64 {
+    LicenseInterfaceSingleton__clinit();
+    var l_licenseInterface: s64 = p_licenseInterface;
+    if jt(jb((l_licenseInterface != 0s64))) {
+        LicenseInterfaceSingleton__sset_licenseInterface(l_licenseInterface);
+    }
+    return 0s64;
+    return 0s64;
+}
+

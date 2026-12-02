@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category
+# jclass CategoryComponent extends CategoryView implements TransformInterface
+# jfield CategoryComponent NO_TYPE
+var CategoryComponent__sinit: s64 = 0s64;
+func CategoryComponent__clinit() s64 {
+    if (CategoryComponent__sinit != 0s64) {
+        return 0s64;
+    }
+    CategoryComponent__sinit = 1s64;
+    CategoryView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CategoryComponent__initFields(this: s64) s64 {
+    CategoryComponent__uset_NO_TYPE(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CategoryComponent__init_1(this: s64, p_categoryInterface: s64) s64 {
+    var l_categoryInterface: s64 = p_categoryInterface;
+    CategoryView__init_1(this, l_categoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CategoryComponent__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CategoryComponent__new_1(p_categoryInterface: s64) s64 {
+    CategoryComponent__clinit();
+    var this: s64 = jnew(jcid_CategoryComponent, jsize_CategoryComponent);
+    CategoryComponent__init_1(this, p_categoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CategoryComponent__m_getTypeId_0(this: s64) s64 {
+    return CategoryComponent__uget_NO_TYPE(this);
+    return 0s64;
+    return 0s64;
+}
+func CategoryComponent__m_getTransformDocumentInterface_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func CategoryComponent__m_getTransformInfoInterface_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func CategoryComponent__m_setTransformDocumentInterface_1__pO(this: s64, p_viewDocumentInterface: s64) s64 {
+    var l_viewDocumentInterface: s64 = p_viewDocumentInterface;
+    return 0s64;
+    return 0s64;
+}
+func CategoryComponent__m_toXmlDoc_0(this: s64) s64 {
+    var l_document: s64 = DomDocumentHelper__s_create_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hU(l_document, jm_toXmlNode_1__hO(CategoryView__new_1(jm_getCategoryInterface_0(this)), l_document));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_document;
+    return 0s64;
+    return 0s64;
+}
+func CategoryComponent__m_view_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+

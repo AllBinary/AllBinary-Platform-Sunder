@@ -1,0 +1,168 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.math
+# jclass MathUtil extends Object
+# jfield MathUtil ACCURACY
+var MathUtil__sinit: s64 = 0s64;
+var MathUtil__sv_instance: s64 = 0s64;
+func MathUtil__sget_instance() s64 {
+    MathUtil__clinit();
+    return MathUtil__sv_instance;
+    return 0s64;
+}
+func MathUtil__sset_instance(v: s64) s64 {
+    MathUtil__clinit();
+    MathUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func MathUtil__clinit() s64 {
+    if (MathUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    MathUtil__sinit = 1s64;
+    Object__clinit();
+    MathUtil__sv_instance = MathUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__initFields(this: s64) s64 {
+    MathUtil__uset_ACCURACY(this, 100s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return MathUtil__initFields(this);
+    return 0s64;
+}
+func MathUtil__new_0() s64 {
+    MathUtil__clinit();
+    var this: s64 = jnew(jcid_MathUtil, jsize_MathUtil);
+    MathUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MathUtil__s_getInstance_0() s64 {
+    MathUtil__clinit();
+    return MathUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__m_getTotalDigits_1__pI(this: s64, p_digits: s64) s64 {
+    var l_digits: s64 = p_digits;
+    var l_total: s64 = 0s64;
+    for (jt(jb((l_digits > 0s64)))) {
+        l_digits = jidiv(l_digits, 10s64);
+        l_total = ji((l_total +% 1s64));
+    }
+    return l_total;
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__m_sqrt_1__pI(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    if jt(jb((l_value <= 1s64))) {
+        return l_value;
+    }
+    var l_accumulated: s64 = jishr(l_value, 1s64);
+    var l_result: s64 = jishr((ji((l_accumulated +% (jidiv(l_value, l_accumulated))))), 1s64);
+    var jfirst_N66096: bool = true;
+    for true {
+        if ((not jfirst_N66096) and (not jt(jb((l_accumulated > l_result))))) {
+            break;
+        }
+        jfirst_N66096 = false;
+        l_accumulated = l_result;
+        l_result = jishr((ji((l_accumulated +% (jidiv(l_value, l_accumulated))))), 1s64);
+    }
+    return l_accumulated;
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__m_sqrtd_1__pI(this: s64, p_x: s64) s64 {
+    var l_x: s64 = p_x;
+    if jt(jb((l_x == 0s64))) {
+        return jd(0.0f64);
+    }
+    if jt(jb((l_x < 0s64))) {
+        return jd((0.0f64 - jf(jd(1.0f64))));
+    }
+    var l_result: s64 = jl2d(l_x);
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N66452: bool = true;
+        for true {
+            if (not jfirst_N66452) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N66452 = false;
+            if (not jt(jb((l_index < MathUtil__uget_ACCURACY(this))))) {
+                break;
+            }
+            l_result = jd((jf((jd((jf(l_result) + jf((jd((jf(jl2d(l_x)) / jf(l_result))))))))) / jf(jd(2.0f64))));
+        }
+    }
+    return l_result;
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__m_abs_1__pI(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    var jif1: s64 = 0s64;
+    if jt((jb((l_value < 0s64)))) {
+        jif1 = ji((0s64 -% l_value));
+    } else {
+        jif1 = l_value;
+    }
+    return jif1;
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__m_abslong_1__pL(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    var jif1: s64 = 0s64;
+    if jt((jb((l_value < 0s64)))) {
+        jif1 = jlneg(l_value);
+    } else {
+        jif1 = l_value;
+    }
+    return jif1;
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__m_min_2__pII(this: s64, p_value: s64, p_value2: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_value2: s64 = p_value2;
+    var jif1: s64 = 0s64;
+    if jt((jb((l_value <= l_value2)))) {
+        jif1 = l_value;
+    } else {
+        jif1 = l_value2;
+    }
+    return jif1;
+    return 0s64;
+    return 0s64;
+}
+func MathUtil__m_max_2__pII(this: s64, p_value: s64, p_value2: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_value2: s64 = p_value2;
+    var jif1: s64 = 0s64;
+    if jt((jb((l_value >= l_value2)))) {
+        jif1 = l_value;
+    } else {
+        jif1 = l_value2;
+    }
+    return jif1;
+    return 0s64;
+    return 0s64;
+}
+

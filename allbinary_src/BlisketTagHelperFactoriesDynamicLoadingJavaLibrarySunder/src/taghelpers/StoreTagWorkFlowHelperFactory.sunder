@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers
+# jclass StoreTagWorkFlowHelperFactory extends Object implements TagHelperFactoryInterface
+var StoreTagWorkFlowHelperFactory__sinit: s64 = 0s64;
+var StoreTagWorkFlowHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func StoreTagWorkFlowHelperFactory__sget_CLASSNAME() s64 {
+    StoreTagWorkFlowHelperFactory__clinit();
+    return StoreTagWorkFlowHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func StoreTagWorkFlowHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    StoreTagWorkFlowHelperFactory__clinit();
+    StoreTagWorkFlowHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var StoreTagWorkFlowHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func StoreTagWorkFlowHelperFactory__sget_FACTORYNAME() s64 {
+    StoreTagWorkFlowHelperFactory__clinit();
+    return StoreTagWorkFlowHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func StoreTagWorkFlowHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    StoreTagWorkFlowHelperFactory__clinit();
+    StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func StoreTagWorkFlowHelperFactory__clinit() s64 {
+    if (StoreTagWorkFlowHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    StoreTagWorkFlowHelperFactory__sinit = 1s64;
+    Object__clinit();
+    StoreTagWorkFlowHelperFactory__sv_CLASSNAME = jr_literal(&jls_8b28aa6dd83c, startof("taghelpers.StoreTagWorkFlowHelper\0"), 33s64);
+    StoreTagWorkFlowHelperFactory__sv_FACTORYNAME = jr_literal(&jls_f57ddf50adb8, startof("taghelpers.StoreTagWorkFlowHelperFactory\0"), 40s64);
+    return 0s64;
+    return 0s64;
+}
+func StoreTagWorkFlowHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StoreTagWorkFlowHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreTagWorkFlowHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func StoreTagWorkFlowHelperFactory__new_0() s64 {
+    StoreTagWorkFlowHelperFactory__clinit();
+    var this: s64 = jnew(jcid_StoreTagWorkFlowHelperFactory, jsize_StoreTagWorkFlowHelperFactory);
+    StoreTagWorkFlowHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreTagWorkFlowHelperFactory__m_getInstance_2__pOO(this: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(StoreTagWorkFlowHelperFactory__uget_FACTORYNAME(this), StoreTagWorkFlowHelperFactory__uget_CLASSNAME(this), l_propertiesHashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_8b28aa6dd83c: s64 = 0s64;
+var jls_f57ddf50adb8: s64 = 0s64;
+

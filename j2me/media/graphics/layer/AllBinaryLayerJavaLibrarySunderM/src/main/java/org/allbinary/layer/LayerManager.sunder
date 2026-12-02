@@ -1,0 +1,274 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass LayerManager extends Object
+# jfield LayerManager logUtil commonStrings systemWrapper tsUtil layerManagerLogging list anyType
+var LayerManager__sinit: s64 = 0s64;
+func LayerManager__clinit() s64 {
+    if (LayerManager__sinit != 0s64) {
+        return 0s64;
+    }
+    LayerManager__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__initFields(this: s64) s64 {
+    LayerManager__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManager__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManager__uset_systemWrapper(this, ABSystemWrapper__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManager__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManager__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManager__uset_anyType(this, SynchObject__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__init_1(this: s64, p_layerManagerLogging: s64) s64 {
+    var l_layerManagerLogging: s64 = p_layerManagerLogging;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManager__initFields(this);
+    jm_putF_3__hSOS(LayerManager__uget_logUtil(this), jgetf_START(LayerManager__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(LayerManager__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManager__uset_layerManagerLogging(this, l_layerManagerLogging);
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__new_1(p_layerManagerLogging: s64) s64 {
+    LayerManager__clinit();
+    var this: s64 = jnew(jcid_LayerManager, jsize_LayerManager);
+    LayerManager__init_1(this, p_layerManagerLogging);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LayerManager__m_contains_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    return jm_contains_1__hO(LayerManager__uget_list(this), l_layerInterface);
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_update_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_had: s64 = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(l_had) {
+        var l_nextLayerInterface: s64 = 0s64;
+        var l_size: s64 = jm_size_0(LayerManager__uget_list(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N71513: bool = true;
+            for true {
+                if (not jfirst_N71513) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N71513 = false;
+                if (not jt(jb((l_index < l_size)))) {
+                    break;
+                }
+                l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)))) {
+                    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    return 0s64;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_insert_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_nextLayerInterface: s64 = 0s64;
+    var l_size: s64 = jm_size_0(LayerManager__uget_list(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N71915: bool = true;
+        for true {
+            if (not jfirst_N71915) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N71915 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_nextLayerInterface = jm_get_1__hI(LayerManager__uget_list(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_getZP_0(l_layerInterface) > jm_getZP_0(l_nextLayerInterface)))) {
+                jm_appendAt_2__hOI(this, l_layerInterface, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                return 0s64;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hO(this, l_layerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_append_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    jm_append_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(LayerManager__uget_list(this), l_layerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_appendAt_2__pOI(this: s64, p_layerInterface: s64, p_index: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_index: s64 = p_index;
+    jm_appendAt_2__hOI(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addAt_2__hIO(LayerManager__uget_list(this), l_index, l_layerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_remove_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    if true {
+        jm_remove_1__hO(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_result: s64 = jm_remove_1__hO(LayerManager__uget_list(this), l_layerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_removeResult_3__hOOZ(LayerManager__uget_layerManagerLogging(this), this, l_layerInterface, l_result);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_getLayerAt_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    return jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index);
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_getSize_0(this: s64) s64 {
+    return jm_size_0(LayerManager__uget_list(this));
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_cleanup_0(this: s64) s64 {
+    if true {
+        jm_clear_0(LayerManager__uget_list(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_clear_0(LayerManager__uget_layerManagerLogging(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_gc_0(LayerManager__uget_tsUtil(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_gc_0(LayerManager__uget_tsUtil(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManager__m_paint_3__pOII(this: s64, p_g: s64, p_x: s64, p_y: s64) s64 {
+    var l_g: s64 = p_g;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    if true {
+        var l_comp: s64 = 0s64;
+        if true {
+            var l_index: s64 = jm_size_0(LayerManager__uget_list(this));
+            var jfirst_N73086: bool = true;
+            for true {
+                jfirst_N73086 = false;
+                if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
+                    break;
+                }
+                l_comp = jr_aget(jgetf_objectArray(LayerManager__uget_list(this)), l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((jt(jb((l_comp != 0s64))) and jt(jm_isVisible_0(l_comp))))) {
+                    jm_paint_1__hO(l_comp, l_g);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+

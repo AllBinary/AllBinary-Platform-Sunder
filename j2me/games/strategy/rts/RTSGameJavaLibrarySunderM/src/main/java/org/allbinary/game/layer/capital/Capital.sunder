@@ -1,0 +1,69 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.capital
+# jclass Capital extends Object
+# jfield Capital value
+var Capital__sinit: s64 = 0s64;
+func Capital__clinit() s64 {
+    if (Capital__sinit != 0s64) {
+        return 0s64;
+    }
+    Capital__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func Capital__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func Capital__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Capital__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func Capital__new_0() s64 {
+    Capital__clinit();
+    var this: s64 = jnew(jcid_Capital, jsize_Capital);
+    Capital__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func Capital__m_getTotalMoney_0(this: s64) s64 {
+    return Capital__uget_value(this);
+    return 0s64;
+    return 0s64;
+}
+func Capital__m_removeMoney_1__pI(this: s64, p_points: s64) s64 {
+    var l_points: s64 = p_points;
+    Capital__uset_value(this, ji((Capital__uget_value(this) -% l_points)));
+    return 0s64;
+    return 0s64;
+}
+func Capital__m_addMoney_1__pI(this: s64, p_points: s64) s64 {
+    var l_points: s64 = p_points;
+    Capital__uset_value(this, ji((Capital__uget_value(this) +% l_points)));
+    return 0s64;
+    return 0s64;
+}
+

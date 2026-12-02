@@ -1,0 +1,203 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context.modules.storefront.customizer.includes.style.theme
+# jclass InsertThemeValidationView extends ThemeCustomizerView implements ValidationComponentInterface
+# jfield InsertThemeValidationView logUtil requestHashMap
+var InsertThemeValidationView__sinit: s64 = 0s64;
+func InsertThemeValidationView__clinit() s64 {
+    if (InsertThemeValidationView__sinit != 0s64) {
+        return 0s64;
+    }
+    InsertThemeValidationView__sinit = 1s64;
+    ThemeCustomizerView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__initFields(this: s64) s64 {
+    InsertThemeValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    ThemeCustomizerView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InsertThemeValidationView__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(InsertThemeValidationView__uget_logUtil(this), jgetf_CONSTRUCTOR(InsertThemeValidationView__uget_commonStrings(this)), this, jr_literal(&jls_69d4a55664d3, startof("started\0"), 7s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    InsertThemeValidationView__uset_requestHashMap(this, jm_toHashMap_0(NameSpaceRequestParams__new_1(jm_getPageContext_0(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(InsertThemeValidationView__uget_logUtil(this), jgetf_CONSTRUCTOR(InsertThemeValidationView__uget_commonStrings(this)), this, jr_literal(&jls_c3a024aeda8f, startof("begin loading theme\0"), 19s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__new_1(p_transformInfoInterface: s64) s64 {
+    InsertThemeValidationView__clinit();
+    var this: s64 = jnew(jcid_InsertThemeValidationView, jsize_InsertThemeValidationView);
+    InsertThemeValidationView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InsertThemeValidationView__m_toXmlDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__m_isValid_0(this: s64) s64 {
+    for true {
+        var l_isValid: s64 = 1s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(InsertThemeValidationView__uget_logUtil(this), jr_literal(&jls_cc23cc5b6c74, startof("Started Validation\0"), 18s64), this, jgetf_IS_VALID(InsertThemeValidationView__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_themeValidation: s64 = ThemeValidation__new_2(jm_getTransformInfoInterface_0(this), InsertThemeValidationView__uget_requestHashMap(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_isValid_0(l_themeValidation) == 0s64))) {
+            l_isValid = 0s64;
+        }
+        InsertThemeValidationView__uset_validationInterface(this, jm_getCssStyleValidation_0(l_themeValidation));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_isValid = jm_isValid_0(InsertThemeValidationView__uget_validationInterface(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_isValid == 1s64))) {
+            jm_insert_2(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), jr_strOf(InsertThemeValidationView__uget_validationInterface(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_isValid;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InsertThemeValidationView__uget_logUtil(this), jr_literal(&jls_255e8f3f7ceb, startof("Failed to validate\0"), 18s64), this, jgetf_IS_VALID(InsertThemeValidationView__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__m_validationInfo_0(this: s64) s64 {
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InsertThemeValidationView__uget_logUtil(this), jr_literal(&jls_48e7b31bb9b7, startof("Failed to generate validation error info\0"), 40s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_b7379781ce26, startof("Error Getting Validation Info\0"), 29s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__m_view_0(this: s64) s64 {
+    for true {
+        return jm_generate_2__hUO(StoreCustomizerComponentUtil__s_getInstance_0(), InsertThemeValidationView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this));
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(InsertThemeValidationView__uget_logUtil(this), jgetf_EXCEPTION(InsertThemeValidationView__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InsertThemeValidationView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return ThemeCustomizerView__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_69d4a55664d3: s64 = 0s64;
+var jls_c3a024aeda8f: s64 = 0s64;
+var jls_cc23cc5b6c74: s64 = 0s64;
+var jls_255e8f3f7ceb: s64 = 0s64;
+var jls_48e7b31bb9b7: s64 = 0s64;
+var jls_ac2c9841e1b7: s64 = 0s64;
+var jls_b7379781ce26: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+

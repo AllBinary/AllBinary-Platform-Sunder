@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.thirdparty.store
+# jclass ThirdPartyMessageFactory extends Object
+# jfield ThirdPartyMessageFactory AUTHORIZED NOT_AUTHORIZED LINKAGE_ERROR
+var ThirdPartyMessageFactory__sinit: s64 = 0s64;
+var ThirdPartyMessageFactory__sv_instance: s64 = 0s64;
+func ThirdPartyMessageFactory__sget_instance() s64 {
+    ThirdPartyMessageFactory__clinit();
+    return ThirdPartyMessageFactory__sv_instance;
+    return 0s64;
+}
+func ThirdPartyMessageFactory__sset_instance(v: s64) s64 {
+    ThirdPartyMessageFactory__clinit();
+    ThirdPartyMessageFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ThirdPartyMessageFactory__clinit() s64 {
+    if (ThirdPartyMessageFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ThirdPartyMessageFactory__sinit = 1s64;
+    Object__clinit();
+    ThirdPartyMessageFactory__sv_instance = ThirdPartyMessageFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ThirdPartyMessageFactory__initFields(this: s64) s64 {
+    ThirdPartyMessageFactory__uset_AUTHORIZED(this, jr_literal(&jls_352a8242fc1d, startof("Authorized\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThirdPartyMessageFactory__uset_NOT_AUTHORIZED(this, jr_literal(&jls_9497cf352605, startof("Not Authorized\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThirdPartyMessageFactory__uset_LINKAGE_ERROR(this, jr_literal(&jls_3f0f1fba26c7, startof("Linkage Error\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThirdPartyMessageFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ThirdPartyMessageFactory__initFields(this);
+    return 0s64;
+}
+func ThirdPartyMessageFactory__new_0() s64 {
+    ThirdPartyMessageFactory__clinit();
+    var this: s64 = jnew(jcid_ThirdPartyMessageFactory, jsize_ThirdPartyMessageFactory);
+    ThirdPartyMessageFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ThirdPartyMessageFactory__s_getInstance_0() s64 {
+    ThirdPartyMessageFactory__clinit();
+    return ThirdPartyMessageFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_352a8242fc1d: s64 = 0s64;
+var jls_9497cf352605: s64 = 0s64;
+var jls_3f0f1fba26c7: s64 = 0s64;
+

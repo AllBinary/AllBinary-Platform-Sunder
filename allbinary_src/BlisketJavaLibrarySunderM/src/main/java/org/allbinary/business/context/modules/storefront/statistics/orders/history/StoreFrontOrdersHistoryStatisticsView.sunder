@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.modules.storefront.statistics.orders.history
+# jclass StoreFrontOrdersHistoryStatisticsView extends Object implements DomNodeInterface
+# jfield StoreFrontOrdersHistoryStatisticsView storeFrontOrdersHistoryStatisticsInterface
+var StoreFrontOrdersHistoryStatisticsView__sinit: s64 = 0s64;
+func StoreFrontOrdersHistoryStatisticsView__clinit() s64 {
+    if (StoreFrontOrdersHistoryStatisticsView__sinit != 0s64) {
+        return 0s64;
+    }
+    StoreFrontOrdersHistoryStatisticsView__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontOrdersHistoryStatisticsView__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontOrdersHistoryStatisticsView__init_1(this: s64, p_storeFrontOrdersHistoryStatisticsInterface: s64) s64 {
+    var l_storeFrontOrdersHistoryStatisticsInterface: s64 = p_storeFrontOrdersHistoryStatisticsInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreFrontOrdersHistoryStatisticsView__initFields(this);
+    StoreFrontOrdersHistoryStatisticsView__uset_storeFrontOrdersHistoryStatisticsInterface(this, l_storeFrontOrdersHistoryStatisticsInterface);
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontOrdersHistoryStatisticsView__new_1(p_storeFrontOrdersHistoryStatisticsInterface: s64) s64 {
+    StoreFrontOrdersHistoryStatisticsView__clinit();
+    var this: s64 = jnew(jcid_StoreFrontOrdersHistoryStatisticsView, jsize_StoreFrontOrdersHistoryStatisticsView);
+    StoreFrontOrdersHistoryStatisticsView__init_1(this, p_storeFrontOrdersHistoryStatisticsInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreFrontOrdersHistoryStatisticsView__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_hashMap: s64 = jm_toHashMap_0(StoreFrontOrdersHistoryStatisticsView__uget_storeFrontOrdersHistoryStatisticsInterface(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_node: s64 = ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(StoreFrontOrdersHistoryStatisticsData__s_getInstance_0()), l_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+

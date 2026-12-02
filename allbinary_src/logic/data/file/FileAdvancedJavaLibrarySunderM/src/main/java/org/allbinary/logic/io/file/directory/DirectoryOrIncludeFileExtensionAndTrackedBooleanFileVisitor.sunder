@@ -1,0 +1,149 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.directory
+# jclass DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor extends IncludeFileExtensionsBooleanFileVisitor
+# jfield DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor trackedStrings gitProcessHelper includesString
+var DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit: s64 = 0s64;
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit() s64 {
+    if (DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__sinit = 1s64;
+    IncludeFileExtensionsBooleanFileVisitor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this: s64) s64 {
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_trackedStrings(this, TrackedStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_gitProcessHelper(this, GitProcessHelper__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1(this: s64, p_filterStringBasicArrayList: s64) s64 {
+    var l_filterStringBasicArrayList: s64 = p_filterStringBasicArrayList;
+    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this);
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString(this, 0s64);
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(p_filterStringBasicArrayList: s64) s64 {
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    var this: s64 = jnew(jcid_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor, jsize_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor);
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_1(this, p_filterStringBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2(this: s64, p_filterStringBasicArrayList: s64, p_includesString: s64) s64 {
+    var l_filterStringBasicArrayList: s64 = p_filterStringBasicArrayList;
+    var l_includesString: s64 = p_includesString;
+    IncludeFileExtensionsBooleanFileVisitor__init_1(this, l_filterStringBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__initFields(this);
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uset_includesString(this, l_includesString);
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_2(p_filterStringBasicArrayList: s64, p_includesString: s64) s64 {
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    var this: s64 = jnew(jcid_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor, jsize_DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor);
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__init_2(this, p_filterStringBasicArrayList, p_includesString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_1__pO(this: s64, p_file: s64) s64 {
+    var l_file: s64 = p_file;
+    if jt(jm_isDirectory_0(l_file)) {
+        return 1s64;
+    }
+    if jt(jb((jt(jb((DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this) == 0s64))) or jt(jb((jm_indexOf_1__hS(jm_getAbsolutePath_0(l_file), DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_includesString(this)) >= 0s64)))))) {
+        return IncludeFileExtensionsBooleanFileVisitor__m_visit_1__hO(this, l_file);
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__m_visit_2__pOS(this: s64, p_file: s64, p_fileNameString: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_fileNameString: s64 = p_fileNameString;
+    var l_filePath: s64 = jm_getPath_0(l_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(IncludeFileExtensionsBooleanFileVisitor__m_visit_2__hOS(this, l_file, l_fileNameString)) {
+        if jt(jnot((jb((jt(jb((jt(jm_contains_1__hS(l_filePath, jgetf_APPLICATION(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) or jt(jm_contains_1__hS(l_filePath, jgetf_APP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))) or jt(jm_contains_1__hS(l_filePath, jgetf_HTML_TEMP(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))))) {
+            if jt(jnot((jb((jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_WINDOWS(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this)))) or jt(jm_contains_1__hS(l_filePath, jgetf_TARGET_PATH_UNIX(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_trackedStrings(this))))))))) {
+                if jt(jm_isTracked_1__hO(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__uget_gitProcessHelper(this), l_file)) {
+                    return 1s64;
+                } else {
+                }
+            } else {
+            }
+        } else {
+        }
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__s_main_1__pA(p_args: s64) s64 {
+    DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__clinit();
+    var l_args: s64 = p_args;
+    var l_commonFileStrings: s64 = CommonDataFileStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_list: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_JAVA(l_commonFileStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_filePath: s64 = jr_literal(&jls_cf3480486af6, startof("G:\\mnt\\bc\\mydev\\games\\ZeptoRacer\\platform\\j2se\\ZeptoRacerStaticPathsJ2SEM\\target\\dependency\\org\\allbinary\\logic\\system\\security\\licensing\\ZeptoRacerPCClientInformation.java\0"), 172s64);
+    var l_result: s64 = jm_visit_1__hU(DirectoryOrIncludeFileExtensionAndTrackedBooleanFileVisitor__new_1(l_list), AbFile__s_createAbFileFromRawPath_1__hS(l_filePath));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_println(jr_concat(jr_concat(l_filePath, jr_literal(&jls_094444ffa6da, startof(" is Tracked: \0"), 13s64)), jr_strOfBool(l_result)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_cf3480486af6: s64 = 0s64;
+var jls_094444ffa6da: s64 = 0s64;
+

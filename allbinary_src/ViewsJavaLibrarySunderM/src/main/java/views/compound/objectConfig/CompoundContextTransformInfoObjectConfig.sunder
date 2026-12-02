@@ -1,0 +1,297 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.compound.objectConfig
+# jclass CompoundContextTransformInfoObjectConfig extends GenericStoreTransformInfoObjectConfig
+# jfield CompoundContextTransformInfoObjectConfig logUtil
+var CompoundContextTransformInfoObjectConfig__sinit: s64 = 0s64;
+func CompoundContextTransformInfoObjectConfig__clinit() s64 {
+    if (CompoundContextTransformInfoObjectConfig__sinit != 0s64) {
+        return 0s64;
+    }
+    CompoundContextTransformInfoObjectConfig__sinit = 1s64;
+    GenericStoreTransformInfoObjectConfig__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__initFields(this: s64) s64 {
+    CompoundContextTransformInfoObjectConfig__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__init_2(this: s64, p_abeClientInformation: s64, p_transformInfoInterface: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    GenericStoreTransformInfoObjectConfig__init_2(this, l_abeClientInformation, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompoundContextTransformInfoObjectConfig__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__new_2(p_abeClientInformation: s64, p_transformInfoInterface: s64) s64 {
+    CompoundContextTransformInfoObjectConfig__clinit();
+    var this: s64 = jnew(jcid_CompoundContextTransformInfoObjectConfig, jsize_CompoundContextTransformInfoObjectConfig);
+    CompoundContextTransformInfoObjectConfig__init_2(this, p_abeClientInformation, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__init_3(this: s64, p_abeClientInformation: s64, p_transformInfoInterface: s64, p_document: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_document: s64 = p_document;
+    GenericStoreTransformInfoObjectConfig__init_3(this, l_abeClientInformation, l_transformInfoInterface, l_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompoundContextTransformInfoObjectConfig__initFields(this);
+    jm_setDocument_1__hU(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__new_3(p_abeClientInformation: s64, p_transformInfoInterface: s64, p_document: s64) s64 {
+    CompoundContextTransformInfoObjectConfig__clinit();
+    var this: s64 = jnew(jcid_CompoundContextTransformInfoObjectConfig, jsize_CompoundContextTransformInfoObjectConfig);
+    CompoundContextTransformInfoObjectConfig__init_3(this, p_abeClientInformation, p_transformInfoInterface, p_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__init_4(this: s64, p_abeClientInformation: s64, p_transformInfoInterface: s64, p_name: s64, p_type: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_name: s64 = p_name;
+    var l_type: s64 = p_type;
+    GenericStoreTransformInfoObjectConfig__init_4(this, l_abeClientInformation, l_transformInfoInterface, l_name, l_type);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompoundContextTransformInfoObjectConfig__initFields(this);
+    jm_setDocument_1__hU(this, jm_generate_1__hU(this, jm_toXmlDoc_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__new_4(p_abeClientInformation: s64, p_transformInfoInterface: s64, p_name: s64, p_type: s64) s64 {
+    CompoundContextTransformInfoObjectConfig__clinit();
+    var this: s64 = jnew(jcid_CompoundContextTransformInfoObjectConfig, jsize_CompoundContextTransformInfoObjectConfig);
+    CompoundContextTransformInfoObjectConfig__init_4(this, p_abeClientInformation, p_transformInfoInterface, p_name, p_type);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__m_get_0(this: s64) s64 {
+    var l_storeName: s64 = jm_getStoreName_0(jm_getTransformInfoInterface_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_httpTransformInfoInterface: s64 = jm_getTransformInfoInterface_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_templateNameOverride: s64 = jm_getNonNull_1__hO(StringUtil__s_getInstance_0(), jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jgetf_PARTIAL(TransformInfoData__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_storeName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_templateNameOverride);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, RootTransformInfoData__sget_NAME());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_rootComponentInterface: s64 = jm_getInstance_3__hUSU(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_toString_0(l_stringBuffer), jm_getTransformInfoInterface_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_viewVector: s64 = jm_getTransformDomNodes_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_literal(&jls_4d7612b78938, startof("Root View Called with: \0"), 23s64), jr_strOfLong(jm_size_0(l_viewVector))), this, jr_literal(&jls_2ba9d0267849, startof("get(transformInfoInterface)\0"), 27s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_rootView: s64 = jm_view_0(l_rootComponentInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_startXMLHeader: s64 = jr_literal(&jls_2f10123d855a, startof("<xsl:text disable-output-escaping=\"yes\" ><![CDATA[\0"), 50s64);
+    var l_endXMLHeader: s64 = jr_literal(&jls_4136e2c616ab, startof("]]></xsl:text>\0"), 14s64);
+    var l_size: s64 = jm_size_0(l_viewVector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N73973: bool = true;
+        for true {
+            if (not jfirst_N73973) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N73973 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_objectConfigTransformInfoDomNode: s64 = jm_get_1__hI(l_viewVector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_templateKey: s64 = jm_getReplaceKey_0(l_objectConfigTransformInfoDomNode);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_componentInterface: s64 = jm_getInstance_3__hUSU(TransformFactory__s_getInstance_0(), CompoundContextTransformInfoObjectConfig__uget_abeClientInformation(this), jm_getName_0(jm_getTransformInfoInterface_0(l_objectConfigTransformInfoDomNode)), jm_getTransformInfoInterface_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_replacementViewString: s64 = jm_view_0(l_componentInterface);
+            if (jexc != 0s64) {
+                break;
+            }
+            l_replacementViewString = DocumentToNode__s_convertDocumentToNodeString_1__hS(l_replacementViewString);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_startXMLHeader);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_replacementViewString);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_endXMLHeader);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_templateValue: s64 = jm_toString_0(l_stringBuffer);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_30f464470a88, startof("Replacing: \0"), 11s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, l_templateKey);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_792e4d1452ac, startof(" with \0"), 6s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_append_1__hS(l_stringBuffer, l_templateValue);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_3d9d2aba9437, startof("get()\0"), 5s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            var l_replace: s64 = Replace__new_2(l_templateKey, l_templateValue);
+            if (jexc != 0s64) {
+                break;
+            }
+            l_rootView = jm_all_1__hS(l_replace, l_rootView);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_literal(&jls_fbad24973024, startof("End: Result of a compound view: \0"), 32s64), l_rootView), this, jr_literal(&jls_3d9d2aba9437, startof("get()\0"), 5s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_rootView;
+    return 0s64;
+    return 0s64;
+}
+func CompoundContextTransformInfoObjectConfig__m_createInputStream_0(this: s64) s64 {
+    var l_completeTemplateViewBytes: s64 = jm_getBytes_0(jm_get_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bais: s64 = ByteArrayInputStream__new_1(l_completeTemplateViewBytes);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CompoundContextTransformInfoObjectConfig__uget_logUtil(this), jr_concat(jr_literal(&jls_f3d475e8de1c, startof("Template: \0"), 10s64), jm_toString_0(jr_newString1(l_completeTemplateViewBytes))), this, jr_literal(&jls_311b5097d6be, startof("createInputStream()\0"), 19s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_bais;
+    return 0s64;
+    return 0s64;
+}
+var jls_4d7612b78938: s64 = 0s64;
+var jls_2ba9d0267849: s64 = 0s64;
+var jls_2f10123d855a: s64 = 0s64;
+var jls_4136e2c616ab: s64 = 0s64;
+var jls_30f464470a88: s64 = 0s64;
+var jls_792e4d1452ac: s64 = 0s64;
+var jls_3d9d2aba9437: s64 = 0s64;
+var jls_fbad24973024: s64 = 0s64;
+var jls_f3d475e8de1c: s64 = 0s64;
+var jls_311b5097d6be: s64 = 0s64;
+

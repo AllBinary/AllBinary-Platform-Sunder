@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BasicTextEmailHelperFactory extends Object implements TagHelperFactoryInterface
+var BasicTextEmailHelperFactory__sinit: s64 = 0s64;
+var BasicTextEmailHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func BasicTextEmailHelperFactory__sget_CLASSNAME() s64 {
+    BasicTextEmailHelperFactory__clinit();
+    return BasicTextEmailHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func BasicTextEmailHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    BasicTextEmailHelperFactory__clinit();
+    BasicTextEmailHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var BasicTextEmailHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func BasicTextEmailHelperFactory__sget_FACTORYNAME() s64 {
+    BasicTextEmailHelperFactory__clinit();
+    return BasicTextEmailHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func BasicTextEmailHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    BasicTextEmailHelperFactory__clinit();
+    BasicTextEmailHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func BasicTextEmailHelperFactory__clinit() s64 {
+    if (BasicTextEmailHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicTextEmailHelperFactory__sinit = 1s64;
+    Object__clinit();
+    BasicTextEmailHelperFactory__sv_CLASSNAME = jr_literal(&jls_58ec3275058f, startof("admin.taghelpers.BasicTextEmailHelper\0"), 37s64);
+    BasicTextEmailHelperFactory__sv_FACTORYNAME = jr_literal(&jls_183aa31124fa, startof("BasicTextEmailHelperFactory\0"), 27s64);
+    return 0s64;
+    return 0s64;
+}
+func BasicTextEmailHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicTextEmailHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTextEmailHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicTextEmailHelperFactory__new_0() s64 {
+    BasicTextEmailHelperFactory__clinit();
+    var this: s64 = jnew(jcid_BasicTextEmailHelperFactory, jsize_BasicTextEmailHelperFactory);
+    BasicTextEmailHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicTextEmailHelperFactory__m_getInstance_2__pOO(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(BasicTextEmailHelperFactory__uget_FACTORYNAME(this), BasicTextEmailHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_58ec3275058f: s64 = 0s64;
+var jls_183aa31124fa: s64 = 0s64;
+

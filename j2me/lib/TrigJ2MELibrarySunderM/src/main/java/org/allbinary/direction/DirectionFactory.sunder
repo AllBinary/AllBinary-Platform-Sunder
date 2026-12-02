@@ -1,0 +1,161 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.direction
+# jclass DirectionFactory extends Object
+# jfield DirectionFactory NAME LEFT RIGHT DOWN UP UP_LEFT UP_RIGHT DOWN_LEFT DOWN_RIGHT NOT_BORDERED_WITH NO_DIRECTION TOP BOTTOM ALL_DIRECTION
+var DirectionFactory__sinit: s64 = 0s64;
+var DirectionFactory__sv_instance: s64 = 0s64;
+func DirectionFactory__sget_instance() s64 {
+    DirectionFactory__clinit();
+    return DirectionFactory__sv_instance;
+    return 0s64;
+}
+func DirectionFactory__sset_instance(v: s64) s64 {
+    DirectionFactory__clinit();
+    DirectionFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func DirectionFactory__clinit() s64 {
+    if (DirectionFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__sinit = 1s64;
+    Object__clinit();
+    DirectionFactory__sv_instance = DirectionFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func DirectionFactory__initFields(this: s64) s64 {
+    DirectionFactory__uset_NAME(this, jr_literal(&jls_be7ce4cc1b10, startof("DIRECTION\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_LEFT(this, Direction__new_4(jgetf_LEFT(CommonPhoneStrings__s_getInstance_0()), jr_literal(&jls_88ab5085b3ad, startof("WEST\0"), 4s64), 0s64, 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_RIGHT(this, Direction__new_4(jgetf_RIGHT(CommonPhoneStrings__s_getInstance_0()), jr_literal(&jls_447c76735d93, startof("EAST\0"), 4s64), 1s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_DOWN(this, Direction__new_4(jgetf_DOWN(CommonPhoneStrings__s_getInstance_0()), jr_literal(&jls_1504e2a21500, startof("SOUTH\0"), 5s64), 2s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_UP(this, Direction__new_4(jgetf_UP(CommonPhoneStrings__s_getInstance_0()), jr_literal(&jls_da35b491569a, startof("NORTH\0"), 5s64), 3s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_NOT_BORDERED_WITH(this, Direction__new_4(jr_literal(&jls_b735c67b63a2, startof("NOT_BORDERED_WITH\0"), 17s64), jr_literal(&jls_b735c67b63a2, startof("NOT_BORDERED_WITH\0"), 17s64), 8s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_NO_DIRECTION(this, Direction__new_4(jr_literal(&jls_d03f14166d2e, startof("NO_DIRECTION\0"), 12s64), jr_literal(&jls_d03f14166d2e, startof("NO_DIRECTION\0"), 12s64), 9s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_TOP(this, Direction__new_4(jr_literal(&jls_d4e27ca15810, startof("TOP\0"), 3s64), jr_literal(&jls_d4e27ca15810, startof("TOP\0"), 3s64), 10s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_BOTTOM(this, Direction__new_4(jr_literal(&jls_9da5fdca7141, startof("BOTTOM\0"), 6s64), jr_literal(&jls_9da5fdca7141, startof("BOTTOM\0"), 6s64), 11s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_ALL_DIRECTION(this, Direction__new_4(jr_literal(&jls_8a3ff1caba34, startof("ALL_DIRECTION\0"), 13s64), jr_literal(&jls_8a3ff1caba34, startof("ALL_DIRECTION\0"), 13s64), 12s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DirectionFactory__s_getInstance_0() s64 {
+    DirectionFactory__clinit();
+    return DirectionFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func DirectionFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__initFields(this);
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_UP_LEFT(this, Direction__new_4(jr_literal(&jls_92cf7468e11b, startof("UP LEFT\0"), 7s64), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this)))), 4s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_UP_RIGHT(this, Direction__new_4(jr_literal(&jls_b26ccca0c50a, startof("UP RIGHT\0"), 8s64), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_UP(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this)))), 5s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_DOWN_LEFT(this, Direction__new_4(jr_literal(&jls_41462a064e27, startof("DOWN LEFT\0"), 9s64), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_LEFT(this)))), 6s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectionFactory__uset_DOWN_RIGHT(this, Direction__new_4(jr_literal(&jls_d7f7a286956c, startof("DOWN RIGHT\0"), 10s64), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jm_getOtherName_0(DirectionFactory__uget_DOWN(this))), jgetf_SPACE(l_commonSeps)), jm_getOtherName_0(DirectionFactory__uget_RIGHT(this)))), 7s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DirectionFactory__new_0() s64 {
+    DirectionFactory__clinit();
+    var this: s64 = jnew(jcid_DirectionFactory, jsize_DirectionFactory);
+    DirectionFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_be7ce4cc1b10: s64 = 0s64;
+var jls_88ab5085b3ad: s64 = 0s64;
+var jls_447c76735d93: s64 = 0s64;
+var jls_1504e2a21500: s64 = 0s64;
+var jls_da35b491569a: s64 = 0s64;
+var jls_b735c67b63a2: s64 = 0s64;
+var jls_d03f14166d2e: s64 = 0s64;
+var jls_d4e27ca15810: s64 = 0s64;
+var jls_9da5fdca7141: s64 = 0s64;
+var jls_8a3ff1caba34: s64 = 0s64;
+var jls_92cf7468e11b: s64 = 0s64;
+var jls_b26ccca0c50a: s64 = 0s64;
+var jls_41462a064e27: s64 = 0s64;
+var jls_d7f7a286956c: s64 = 0s64;
+

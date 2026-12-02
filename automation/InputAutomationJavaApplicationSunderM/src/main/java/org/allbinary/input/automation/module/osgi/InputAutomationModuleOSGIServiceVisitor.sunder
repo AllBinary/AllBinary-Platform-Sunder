@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.osgi
+# jclass InputAutomationModuleOSGIServiceVisitor extends Object implements OSGIServiceVisitorInterface
+# jfield InputAutomationModuleOSGIServiceVisitor logUtil commonStrings
+var InputAutomationModuleOSGIServiceVisitor__sinit: s64 = 0s64;
+func InputAutomationModuleOSGIServiceVisitor__clinit() s64 {
+    if (InputAutomationModuleOSGIServiceVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    InputAutomationModuleOSGIServiceVisitor__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleOSGIServiceVisitor__initFields(this: s64) s64 {
+    InputAutomationModuleOSGIServiceVisitor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationModuleOSGIServiceVisitor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleOSGIServiceVisitor__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationModuleOSGIServiceVisitor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleOSGIServiceVisitor__new_0() s64 {
+    InputAutomationModuleOSGIServiceVisitor__clinit();
+    var this: s64 = jnew(jcid_InputAutomationModuleOSGIServiceVisitor, jsize_InputAutomationModuleOSGIServiceVisitor);
+    InputAutomationModuleOSGIServiceVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    return jm_visit_1__hO(this, l_anyType);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleOSGIServiceVisitor__m_visit_1__pO(this: s64, p_osgiServiceInterface: s64) s64 {
+    var l_osgiServiceInterface: s64 = p_osgiServiceInterface;
+    for true {
+        var l_inputAutomationModuleService: s64 = l_osgiServiceInterface;
+        var l_inputAutomationModuleInterfaceArray: s64 = jm_getInputAutomationModuleInterfaceArray_0(l_inputAutomationModuleService);
+        if (jexc != 0s64) {
+            break;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N68828: bool = true;
+            for true {
+                if (not jfirst_N68828) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N68828 = false;
+                if (not jt(jb((l_index < jr_alen(l_inputAutomationModuleInterfaceArray))))) {
+                    break;
+                }
+                jm_onAdd_1__hU(InputAutomationJFrame__s_getInstance_0(), InputAutomationConfigurationUtil__s_getChangeEvent_1__hO(jr_aget(l_inputAutomationModuleInterfaceArray, l_index)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        return 1s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(InputAutomationModuleOSGIServiceVisitor__uget_logUtil(this), jgetf_EXCEPTION(InputAutomationModuleOSGIServiceVisitor__uget_commonStrings(this)), this, jr_literal(&jls_f8f9c7597695, startof("visit\0"), 5s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_f8f9c7597695: s64 = 0s64;
+

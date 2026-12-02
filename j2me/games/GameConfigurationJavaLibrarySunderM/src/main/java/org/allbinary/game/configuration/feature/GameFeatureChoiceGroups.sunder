@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass GameFeatureChoiceGroups extends Object
+# jfield GameFeatureChoiceGroups hashtable
+var GameFeatureChoiceGroups__sinit: s64 = 0s64;
+var GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive: s64 = 0s64;
+func GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive() s64 {
+    GameFeatureChoiceGroups__clinit();
+    return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsExclusive(v: s64) s64 {
+    GameFeatureChoiceGroups__clinit();
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = v;
+    return v;
+    return 0s64;
+}
+var GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple: s64 = 0s64;
+func GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple() s64 {
+    GameFeatureChoiceGroups__clinit();
+    return GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__sset_gameFeatureChoiceGroupsMultiple(v: s64) s64 {
+    GameFeatureChoiceGroups__clinit();
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = v;
+    return v;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__clinit() s64 {
+    if (GameFeatureChoiceGroups__sinit != 0s64) {
+        return 0s64;
+    }
+    GameFeatureChoiceGroups__sinit = 1s64;
+    Object__clinit();
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsExclusive = GameFeatureChoiceGroups__new_0();
+    GameFeatureChoiceGroups__sv_gameFeatureChoiceGroupsMultiple = GameFeatureChoiceGroups__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__initFields(this: s64) s64 {
+    GameFeatureChoiceGroups__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameFeatureChoiceGroups__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__new_0() s64 {
+    GameFeatureChoiceGroups__clinit();
+    var this: s64 = jnew(jcid_GameFeatureChoiceGroups, jsize_GameFeatureChoiceGroups);
+    GameFeatureChoiceGroups__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__s_getExclusiveInstance_0() s64 {
+    GameFeatureChoiceGroups__clinit();
+    return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsExclusive();
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__s_getMultipleInstance_0() s64 {
+    GameFeatureChoiceGroups__clinit();
+    return GameFeatureChoiceGroups__sget_gameFeatureChoiceGroupsMultiple();
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__m_get_0(this: s64) s64 {
+    return GameFeatureChoiceGroups__uget_hashtable(this);
+    return 0s64;
+    return 0s64;
+}
+func GameFeatureChoiceGroups__m_add_2__pSO(this: s64, p_name: s64, p_list: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_list: s64 = p_list;
+    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

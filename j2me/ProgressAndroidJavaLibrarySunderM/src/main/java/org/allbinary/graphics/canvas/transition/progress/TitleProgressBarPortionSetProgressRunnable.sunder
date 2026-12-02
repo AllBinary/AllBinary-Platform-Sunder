@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.canvas.transition.progress
+# jclass TitleProgressBarPortionSetProgressRunnable extends ProgressRunnable
+# jfield TitleProgressBarPortionSetProgressRunnable logUtil
+var TitleProgressBarPortionSetProgressRunnable__sinit: s64 = 0s64;
+func TitleProgressBarPortionSetProgressRunnable__clinit() s64 {
+    if (TitleProgressBarPortionSetProgressRunnable__sinit != 0s64) {
+        return 0s64;
+    }
+    TitleProgressBarPortionSetProgressRunnable__sinit = 1s64;
+    ProgressRunnable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TitleProgressBarPortionSetProgressRunnable__initFields(this: s64) s64 {
+    TitleProgressBarPortionSetProgressRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TitleProgressBarPortionSetProgressRunnable__init_2(this: s64, p_midletActivity: s64, p_progressCanvas: s64) s64 {
+    var l_midletActivity: s64 = p_midletActivity;
+    var l_progressCanvas: s64 = p_progressCanvas;
+    ProgressRunnable__init_2(this, l_midletActivity, l_progressCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TitleProgressBarPortionSetProgressRunnable__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TitleProgressBarPortionSetProgressRunnable__new_2(p_midletActivity: s64, p_progressCanvas: s64) s64 {
+    TitleProgressBarPortionSetProgressRunnable__clinit();
+    var this: s64 = jnew(jcid_TitleProgressBarPortionSetProgressRunnable, jsize_TitleProgressBarPortionSetProgressRunnable);
+    TitleProgressBarPortionSetProgressRunnable__init_2(this, p_midletActivity, p_progressCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TitleProgressBarPortionSetProgressRunnable__m_run_0(this: s64) s64 {
+    for true {
+        var l_progressCanvas: s64 = TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this);
+        jm_onSetProgress_2__hIS(TitleProgressBarPortionSetProgressRunnable__uget_midletActivity(this), jr_d2i((jd2f(jd((jf(jm_getValue_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this))) + jf(jd2f(jd((jf(jm_getMaxValue_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this))) / jf(jd2f(jl2d(jm_getPortion_0(l_progressCanvas))))))))))))), jm_getText_0(TitleProgressBarPortionSetProgressRunnable__uget_progressCanvas(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(TitleProgressBarPortionSetProgressRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

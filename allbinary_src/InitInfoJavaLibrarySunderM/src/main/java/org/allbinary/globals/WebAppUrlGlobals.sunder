@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.globals
+# jclass WebAppUrlGlobals extends UrlGlobalsInterface
+# jfield WebAppUrlGlobals path isWebappPathSet
+var WebAppUrlGlobals__sinit: s64 = 0s64;
+func WebAppUrlGlobals__clinit() s64 {
+    if (WebAppUrlGlobals__sinit != 0s64) {
+        return 0s64;
+    }
+    WebAppUrlGlobals__sinit = 1s64;
+    UrlGlobalsInterface__clinit();
+    return 0s64;
+    return 0s64;
+}
+func WebAppUrlGlobals__initFields(this: s64) s64 {
+    WebAppUrlGlobals__uset_isWebappPathSet(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WebAppUrlGlobals__init_0(this: s64) s64 {
+    UrlGlobalsInterface__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return WebAppUrlGlobals__initFields(this);
+    return 0s64;
+}
+func WebAppUrlGlobals__new_0() s64 {
+    WebAppUrlGlobals__clinit();
+    var this: s64 = jnew(jcid_WebAppUrlGlobals, jsize_WebAppUrlGlobals);
+    WebAppUrlGlobals__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WebAppUrlGlobals__m_isTestingMode_0(this: s64) s64 {
+    return jm_isTesting_0(InitInfo__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func WebAppUrlGlobals__m_getWebappPath_0(this: s64) s64 {
+    return WebAppUrlGlobals__uget_path(this);
+    return 0s64;
+    return 0s64;
+}
+func WebAppUrlGlobals__m_setWebappPath_1__pS(this: s64, p_path: s64) s64 {
+    var l_path: s64 = p_path;
+    l_path = l_path;
+    WebAppUrlGlobals__uset_isWebappPathSet(this, 1s64);
+    return 0s64;
+    return 0s64;
+}
+func WebAppUrlGlobals__m_getTestHtmlPath_0(this: s64) s64 {
+    return jm_getTestHtmlPath_0(InitInfo__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func WebAppUrlGlobals__m_getMainPath_0(this: s64) s64 {
+    var l_mainPath: s64 = jm_getMainPath_0(InitInfo__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jnot(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_mainPath))) {
+        return l_mainPath;
+    } elif jt(WebAppUrlGlobals__uget_isWebappPathSet(this)) {
+        return jm_getWebappPath_0(this);
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_953321daf621, startof("Webapp Path is not set\0"), 22s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_953321daf621: s64 = 0s64;
+

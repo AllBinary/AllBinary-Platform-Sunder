@@ -1,0 +1,124 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.media.image.capture
+# jclass CapturedImageInputOutput extends Object implements ImageIOInterface
+# jfield CapturedImageInputOutput logUtil
+var CapturedImageInputOutput__sinit: s64 = 0s64;
+func CapturedImageInputOutput__clinit() s64 {
+    if (CapturedImageInputOutput__sinit != 0s64) {
+        return 0s64;
+    }
+    CapturedImageInputOutput__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CapturedImageInputOutput__initFields(this: s64) s64 {
+    CapturedImageInputOutput__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CapturedImageInputOutput__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return CapturedImageInputOutput__initFields(this);
+    return 0s64;
+}
+func CapturedImageInputOutput__new_0() s64 {
+    CapturedImageInputOutput__clinit();
+    var this: s64 = jnew(jcid_CapturedImageInputOutput, jsize_CapturedImageInputOutput);
+    CapturedImageInputOutput__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CapturedImageInputOutput__m_save_1__pO(this: s64, p_frame: s64) s64 {
+    var l_frame: s64 = p_frame;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_capturedBufferedImageCacheable: s64 = (jm_get_1__hO((CapturedBufferedImagesCacheSingleton__s_getInstance_0()), l_frame));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_literal(&jls_66fbd8c9ccb8, startof("Saving: \0"), 8s64), jm_toString_0(l_capturedBufferedImageCacheable))), this, jgetf_SAVE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_save_2__hUO(this, jm_getBufferedImage_0(l_capturedBufferedImageCacheable), l_frame);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CapturedImageInputOutput__m_save_2__pOO(this: s64, p_bufferedImage: s64, p_frame: s64) s64 {
+    var l_bufferedImage: s64 = p_bufferedImage;
+    var l_frame: s64 = p_frame;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_imageUtil: s64 = ImageUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_filePathStringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_filePathStringBuffer, ImageOutputData__sget_SAVE_PATH());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_filePathStringBuffer, LongUtil__s_fillIn_1__hS(jm_toString_0(l_frame)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_filePathStringBuffer, jm_getExtension_0(jgetf_JPG(MediaDataFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_filePath: s64 = jm_toString_0(l_filePathStringBuffer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(CapturedImageInputOutput__uget_logUtil(this), (jr_concat(jr_concat(jr_literal(&jls_9d89a0d3621b, startof("Image File Path: \0"), 17s64), l_filePath), jm_toString_1__hO(l_imageUtil, l_bufferedImage))), this, jgetf_SAVE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_imagePersistanceUtil: s64 = ImagePersistanceUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_saveWithImageIO_2__hSO(l_imagePersistanceUtil, l_filePath, l_bufferedImage);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_66fbd8c9ccb8: s64 = 0s64;
+var jls_9d89a0d3621b: s64 = 0s64;
+

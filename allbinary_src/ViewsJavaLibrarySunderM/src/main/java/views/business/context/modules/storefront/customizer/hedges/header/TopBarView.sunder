@@ -1,0 +1,122 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.business.context.modules.storefront.customizer.hedges.header
+# jclass TopBarView extends HttpStoreComponentView implements DomNodeInterface
+# jfield TopBarView logUtil heading
+var TopBarView__sinit: s64 = 0s64;
+func TopBarView__clinit() s64 {
+    if (TopBarView__sinit != 0s64) {
+        return 0s64;
+    }
+    TopBarView__sinit = 1s64;
+    HttpStoreComponentView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TopBarView__initFields(this: s64) s64 {
+    TopBarView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TopBarView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TopBarView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TopBarView__new_1(p_transformInfoInterface: s64) s64 {
+    TopBarView__clinit();
+    var this: s64 = jnew(jcid_TopBarView, jsize_TopBarView);
+    TopBarView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TopBarView__m_addDomNodeInterfaces_0(this: s64) s64 {
+    jm_addDomNodeInterface_1__hO(this, this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TopBarView__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    for true {
+        return jm_toXmlNode_1__hO(TopBarView__uget_heading(this), l_document);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TopBarView__uget_logUtil(this), jgetf_FAILURE(TopBarView__uget_commonStrings(this)), this, jr_literal(&jls_b52ed93c601f, startof("toXmlNode\0"), 9s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TopBarView__m_view_0(this: s64) s64 {
+    for true {
+        jm_addDomNodeInterfaces_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        return HttpStoreComponentView__m_view_0(this);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TopBarView__uget_logUtil(this), jgetf_EXCEPTION(TopBarView__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_b52ed93c601f: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+

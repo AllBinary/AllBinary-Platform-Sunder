@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.terrain
+# jclass BasicTerrainInfo extends Object
+# jfield BasicTerrainInfo angle
+var BasicTerrainInfo__sinit: s64 = 0s64;
+var BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO: s64 = 0s64;
+func BasicTerrainInfo__sget_NULL_BASIC_TERRAIN_INFO() s64 {
+    BasicTerrainInfo__clinit();
+    return BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO;
+    return 0s64;
+}
+func BasicTerrainInfo__sset_NULL_BASIC_TERRAIN_INFO(v: s64) s64 {
+    BasicTerrainInfo__clinit();
+    BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = v;
+    return v;
+    return 0s64;
+}
+func BasicTerrainInfo__clinit() s64 {
+    if (BasicTerrainInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicTerrainInfo__sinit = 1s64;
+    Object__clinit();
+    BasicTerrainInfo__sv_NULL_BASIC_TERRAIN_INFO = BasicTerrainInfo__new_1(jgetf_NOT_ANGLE(AngleFactory__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+func BasicTerrainInfo__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicTerrainInfo__init_1(this: s64, p_angle: s64) s64 {
+    var l_angle: s64 = p_angle;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTerrainInfo__initFields(this);
+    BasicTerrainInfo__uset_angle(this, l_angle);
+    return 0s64;
+    return 0s64;
+}
+func BasicTerrainInfo__new_1(p_angle: s64) s64 {
+    BasicTerrainInfo__clinit();
+    var this: s64 = jnew(jcid_BasicTerrainInfo, jsize_BasicTerrainInfo);
+    BasicTerrainInfo__init_1(this, p_angle);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicTerrainInfo__m_getAngle_0(this: s64) s64 {
+    return BasicTerrainInfo__uget_angle(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicTerrainInfo__m_setAngle_1__pO(this: s64, p_angle: s64) s64 {
+    var l_angle: s64 = p_angle;
+    BasicTerrainInfo__uset_angle(this, l_angle);
+    return 0s64;
+    return 0s64;
+}
+

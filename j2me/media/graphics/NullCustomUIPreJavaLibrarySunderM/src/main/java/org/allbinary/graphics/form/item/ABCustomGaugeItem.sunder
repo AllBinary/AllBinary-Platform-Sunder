@@ -1,0 +1,55 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form.item
+# jclass ABCustomGaugeItem extends ABCustomItem
+var ABCustomGaugeItem__sinit: s64 = 0s64;
+var ABCustomGaugeItem__sv_NULL_GAUGE_ITEM: s64 = 0s64;
+func ABCustomGaugeItem__sget_NULL_GAUGE_ITEM() s64 {
+    ABCustomGaugeItem__clinit();
+    return ABCustomGaugeItem__sv_NULL_GAUGE_ITEM;
+    return 0s64;
+}
+func ABCustomGaugeItem__sset_NULL_GAUGE_ITEM(v: s64) s64 {
+    ABCustomGaugeItem__clinit();
+    ABCustomGaugeItem__sv_NULL_GAUGE_ITEM = v;
+    return v;
+    return 0s64;
+}
+func ABCustomGaugeItem__clinit() s64 {
+    if (ABCustomGaugeItem__sinit != 0s64) {
+        return 0s64;
+    }
+    ABCustomGaugeItem__sinit = 1s64;
+    ABCustomItem__clinit();
+    ABCustomGaugeItem__sv_NULL_GAUGE_ITEM = ABCustomGaugeItem__new_5(jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), 1s64, 0s64, jgetf_BLACK(BasicColorFactory__s_getInstance_0()), jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+func ABCustomGaugeItem__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ABCustomGaugeItem__init_5(this: s64, p_label: s64, p_maxValue: s64, p_initialValue: s64, p_backgroundBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    var l_label: s64 = p_label;
+    var l_maxValue: s64 = p_maxValue;
+    var l_initialValue: s64 = p_initialValue;
+    var l_backgroundBasicColor: s64 = p_backgroundBasicColor;
+    var l_foregroundBasicColor: s64 = p_foregroundBasicColor;
+    ABCustomItem__init_3(this, l_label, l_backgroundBasicColor, l_foregroundBasicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ABCustomGaugeItem__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ABCustomGaugeItem__new_5(p_label: s64, p_maxValue: s64, p_initialValue: s64, p_backgroundBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    ABCustomGaugeItem__clinit();
+    var this: s64 = jnew(jcid_ABCustomGaugeItem, jsize_ABCustomGaugeItem);
+    ABCustomGaugeItem__init_5(this, p_label, p_maxValue, p_initialValue, p_backgroundBasicColor, p_foregroundBasicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

@@ -1,0 +1,61 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.physics
+# jclass FrictionProperties extends Object
+var FrictionProperties__sinit: s64 = 0s64;
+func FrictionProperties__clinit() s64 {
+    if (FrictionProperties__sinit != 0s64) {
+        return 0s64;
+    }
+    FrictionProperties__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func FrictionProperties__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func FrictionProperties__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FrictionProperties__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FrictionProperties__new_0() s64 {
+    FrictionProperties__clinit();
+    var this: s64 = jnew(jcid_FrictionProperties, jsize_FrictionProperties);
+    FrictionProperties__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FrictionProperties__m_friction_2__pOI(this: s64, p_velocityProperties: s64, p_nominator: s64) s64 {
+    var l_velocityProperties: s64 = p_velocityProperties;
+    var l_nominator: s64 = p_nominator;
+    jm_reduce_3__hOII(DragVelocityBehavior__sget_instance(), l_velocityProperties, l_nominator, FrictionData__s_getFrictionDenominator_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

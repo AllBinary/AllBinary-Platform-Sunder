@@ -1,0 +1,206 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info
+# jclass TransformInfoHttpStore extends TransformInfoHttp implements TransformInfoHttpStoreInterface
+# jfield TransformInfoHttpStore logUtil
+var TransformInfoHttpStore__sinit: s64 = 0s64;
+func TransformInfoHttpStore__clinit() s64 {
+    if (TransformInfoHttpStore__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformInfoHttpStore__sinit = 1s64;
+    TransformInfoHttp__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__initFields(this: s64) s64 {
+    TransformInfoHttpStore__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__init_2(this: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    TransformInfoHttp__init_3(this, l_propertiesHashMap, l_pageContext, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoHttpStore__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_literal(&jls_fa188c8c19e0, startof("Properties HashMap: \0"), 20s64), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__new_2(p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    TransformInfoHttpStore__clinit();
+    var this: s64 = jnew(jcid_TransformInfoHttpStore, jsize_TransformInfoHttpStore);
+    TransformInfoHttpStore__init_2(this, p_propertiesHashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoHttpStore__init_3(this: s64, p_databaseHashMap: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_databaseHashMap: s64 = p_databaseHashMap;
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    TransformInfoHttp__init_3(this, l_databaseHashMap, l_propertiesHashMap, l_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoHttpStore__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_4e5bbd8ed520, startof("Database HashMap: \0"), 18s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_databaseHashMap));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_fa67416a2def, startof("\x0aProperties HashMap: \0"), 21s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_toString_0(l_propertiesHashMap));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_9b048486cf09, startof("Constructor(HashMap, HashMap , PageContext)\0"), 43s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_setStoreName_1__hO(this, jm_get_1__hS(l_databaseHashMap, jgetf_NAME(StoreFrontData__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__new_3(p_databaseHashMap: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    TransformInfoHttpStore__clinit();
+    var this: s64 = jnew(jcid_TransformInfoHttpStore, jsize_TransformInfoHttpStore);
+    TransformInfoHttpStore__init_3(this, p_databaseHashMap, p_propertiesHashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoHttpStore__init_b_3(this: s64, p_storeFrontInterface: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_storeFrontInterface: s64 = p_storeFrontInterface;
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    TransformInfoHttp__init_2(this, l_propertiesHashMap, l_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoHttpStore__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformInfoHttpStore__uget_logUtil(this), jr_concat(jr_literal(&jls_fa188c8c19e0, startof("Properties HashMap: \0"), 20s64), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(TransformInfoHttpStore__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_setStoreName_1__hS(this, jm_getName_0(l_storeFrontInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__new_b_3(p_storeFrontInterface: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    TransformInfoHttpStore__clinit();
+    var this: s64 = jnew(jcid_TransformInfoHttpStore, jsize_TransformInfoHttpStore);
+    TransformInfoHttpStore__init_b_3(this, p_storeFrontInterface, p_propertiesHashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoHttpStore__m_getPath_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_XSLPATH(FREEBLISKET_PATH_GLOBALS__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1(l_stringBuffer, jr_strOf(jm_getStoreName_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__m_getTemplateFilePath_0(this: s64) s64 {
+    return AbPath__new_2(jm_getPath_0(this), jm_getTemplateFile_0(this));
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__m_getObjectConfigFilePath_0(this: s64) s64 {
+    return AbPath__new_2(jm_getPath_0(this), jm_getObjectConfigFile_0(this));
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__m_getDataFilePath_0(this: s64) s64 {
+    return AbPath__new_2(jm_getPath_0(this), jm_getDataFile_0(this));
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__m_setStoreName_1__pS(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    TransformInfoHttp__m_setStoreName_1__hS(this, l_value);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoHttpStore__m_getStoreName_0(this: s64) s64 {
+    return TransformInfoHttp__m_getStoreName_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_fa188c8c19e0: s64 = 0s64;
+var jls_4e5bbd8ed520: s64 = 0s64;
+var jls_fa67416a2def: s64 = 0s64;
+var jls_9b048486cf09: s64 = 0s64;
+

@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.midlet
+# jclass GameMidletEventHandler extends BasicEventHandler
+var GameMidletEventHandler__sinit: s64 = 0s64;
+var GameMidletEventHandler__sv_gameKeyEventHandler: s64 = 0s64;
+func GameMidletEventHandler__sget_gameKeyEventHandler() s64 {
+    GameMidletEventHandler__clinit();
+    return GameMidletEventHandler__sv_gameKeyEventHandler;
+    return 0s64;
+}
+func GameMidletEventHandler__sset_gameKeyEventHandler(v: s64) s64 {
+    GameMidletEventHandler__clinit();
+    GameMidletEventHandler__sv_gameKeyEventHandler = v;
+    return v;
+    return 0s64;
+}
+func GameMidletEventHandler__clinit() s64 {
+    if (GameMidletEventHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    GameMidletEventHandler__sinit = 1s64;
+    BasicEventHandler__clinit();
+    GameMidletEventHandler__sv_gameKeyEventHandler = GameMidletEventHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameMidletEventHandler__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameMidletEventHandler__init_0(this: s64) s64 {
+    BasicEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameMidletEventHandler__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameMidletEventHandler__new_0() s64 {
+    GameMidletEventHandler__clinit();
+    var this: s64 = jnew(jcid_GameMidletEventHandler, jsize_GameMidletEventHandler);
+    GameMidletEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameMidletEventHandler__s_getInstance_0() s64 {
+    GameMidletEventHandler__clinit();
+    return GameMidletEventHandler__sget_gameKeyEventHandler();
+    return 0s64;
+    return 0s64;
+}
+func GameMidletEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    var l_gameMidletEventListener: s64 = l_eventListenerInterface;
+    jm_onGameEnd_1__hO(l_gameMidletEventListener, l_eventObject);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

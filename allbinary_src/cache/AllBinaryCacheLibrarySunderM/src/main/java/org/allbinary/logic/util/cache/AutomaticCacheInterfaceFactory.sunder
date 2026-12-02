@@ -1,0 +1,64 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2007 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass AutomaticCacheInterfaceFactory extends Object
+var AutomaticCacheInterfaceFactory__sinit: s64 = 0s64;
+func AutomaticCacheInterfaceFactory__clinit() s64 {
+    if (AutomaticCacheInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AutomaticCacheInterfaceFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AutomaticCacheInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AutomaticCacheInterfaceFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AutomaticCacheInterfaceFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AutomaticCacheInterfaceFactory__new_0() s64 {
+    AutomaticCacheInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_AutomaticCacheInterfaceFactory, jsize_AutomaticCacheInterfaceFactory);
+    AutomaticCacheInterfaceFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AutomaticCacheInterfaceFactory__s_getInstance_3__pOOO(p_cacheableInterfaceFactoryInterface: s64, p_cacheType: s64, p_cachePolicy: s64) s64 {
+    AutomaticCacheInterfaceFactory__clinit();
+    var l_cacheableInterfaceFactoryInterface: s64 = p_cacheableInterfaceFactoryInterface;
+    var l_cacheType: s64 = p_cacheType;
+    var l_cachePolicy: s64 = p_cachePolicy;
+    jthrow(Exception__new_1(jr_concat(jr_literal(&jls_ebbbc683dd9b, startof("No such \0"), 8s64), jm_toString_0(l_cacheType))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_ebbbc683dd9b: s64 = 0s64;
+

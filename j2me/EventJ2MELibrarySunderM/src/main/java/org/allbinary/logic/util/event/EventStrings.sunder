@@ -1,0 +1,90 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.event
+# jclass EventStrings extends Object
+# jfield EventStrings PERFORMANCE_MESSAGE TOTAL_LISTENERS LISTENER_LABEL FIRE_EVENT
+var EventStrings__sinit: s64 = 0s64;
+var EventStrings__sv_instance: s64 = 0s64;
+func EventStrings__sget_instance() s64 {
+    EventStrings__clinit();
+    return EventStrings__sv_instance;
+    return 0s64;
+}
+func EventStrings__sset_instance(v: s64) s64 {
+    EventStrings__clinit();
+    EventStrings__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func EventStrings__clinit() s64 {
+    if (EventStrings__sinit != 0s64) {
+        return 0s64;
+    }
+    EventStrings__sinit = 1s64;
+    Object__clinit();
+    EventStrings__sv_instance = EventStrings__new_0();
+    return 0s64;
+    return 0s64;
+}
+func EventStrings__initFields(this: s64) s64 {
+    EventStrings__uset_PERFORMANCE_MESSAGE(this, jr_literal(&jls_8e19d9634cc5, startof("Use Custom onEvent Methods for needed optimization\0"), 50s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EventStrings__uset_TOTAL_LISTENERS(this, jr_literal(&jls_79bf8f6804d8, startof("Total Listeners: \0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EventStrings__uset_LISTENER_LABEL(this, jr_literal(&jls_4e8cc3966982, startof(" Listener: \0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EventStrings__uset_FIRE_EVENT(this, jr_literal(&jls_e0c70447404f, startof("fireEvent\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EventStrings__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return EventStrings__initFields(this);
+    return 0s64;
+}
+func EventStrings__new_0() s64 {
+    EventStrings__clinit();
+    var this: s64 = jnew(jcid_EventStrings, jsize_EventStrings);
+    EventStrings__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EventStrings__s_getInstance_0() s64 {
+    EventStrings__clinit();
+    return EventStrings__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_8e19d9634cc5: s64 = 0s64;
+var jls_79bf8f6804d8: s64 = 0s64;
+var jls_4e8cc3966982: s64 = 0s64;
+var jls_e0c70447404f: s64 = 0s64;
+

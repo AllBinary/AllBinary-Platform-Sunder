@@ -1,0 +1,384 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass StoreFrontsRequestHelper extends ModifyTable
+# jfield StoreFrontsRequestHelper logUtil abeClientInformation pageContext request weblisketSession storeName modifyingStoreFrontInterface portion
+var StoreFrontsRequestHelper__sinit: s64 = 0s64;
+func StoreFrontsRequestHelper__clinit() s64 {
+    if (StoreFrontsRequestHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    StoreFrontsRequestHelper__sinit = 1s64;
+    ModifyTable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__initFields(this: s64) s64 {
+    StoreFrontsRequestHelper__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreFrontsRequestHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__init_2(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    ModifyTable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreFrontsRequestHelper__initFields(this);
+    StoreFrontsRequestHelper__uset_pageContext(this, l_pageContext);
+    StoreFrontsRequestHelper__uset_request(this, jm_getRequest_0(l_pageContext));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreFrontsRequestHelper__uset_weblisketSession(this, WeblisketSession__new_2(l_hashMap, l_pageContext));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreFrontsRequestHelper__uset_portion(this, Portion__new_1(l_hashMap));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_getFormData_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__new_2(p_hashMap: s64, p_pageContext: s64) s64 {
+    StoreFrontsRequestHelper__clinit();
+    var this: s64 = jnew(jcid_StoreFrontsRequestHelper, jsize_StoreFrontsRequestHelper);
+    StoreFrontsRequestHelper__init_2(this, p_hashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__m_getFormData_0(this: s64) s64 {
+    StoreFrontsRequestHelper__uset_storeName(this, jm_getStoreName_0(StoreFrontsRequestHelper__uget_weblisketSession(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreFrontsRequestHelper__uset_modifyingStoreFrontInterface(this, StoreFront__new_1(StoreFrontsRequestHelper__uget_request(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__m_update_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_f620eb7482d0, startof("Updated Successfully\0"), 20s64);
+        var l_hashMapData: s64 = jm_toHashMap_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_update_1__hO(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_hashMapData);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_db10704d4766, startof("update()\0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_661b3e7acdc1, startof("Failed to update storefronts table\0"), 34s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_literal(&jls_db10704d4766, startof("update()\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__m_sendStoreCreatedEmails_0(this: s64) s64 {
+    var l_storeManagerEmailSubject: s64 = jr_concat(jr_literal(&jls_3e6491dda10a, startof("Store Manager Nofification For Store: \0"), 38s64), jm_getName_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminEmailSubject: s64 = jr_concat(jr_literal(&jls_cd5cf28ebe29, startof("Admin Notification For Store: \0"), 30s64), jm_getName_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5354bfb8fb0e, startof("Store Created: \0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_323b2b9621cb, startof("\x0a\x0a\0"), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_afd1bf42e600, startof("Click here for the Admin Interface:\x0a\0"), 36s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getCurrentHomeHostName_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_f6409a54119f, startof("/admin/login.jsp\x0a\x0a\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_7e4e97c4f08d, startof("Goto Your Store:\x0a\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getCurrentHomeHostName_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_31c416f6bfc2, startof("/index.jsp\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_323b2b9621cb, startof("\x0a\x0a\0"), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_2b98826a94fa, startof("UserName: \0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getUserName_0(StoreFrontsRequestHelper__uget_weblisketSession(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminEmailTextBody: s64 = jm_toString_0(l_stringBuffer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminBasicEmailInfo: s64 = AdminEmailInfo__new_2(l_adminEmailSubject, l_adminEmailTextBody);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_storeAdminBasicEmailInfo: s64 = StoreEmailInfo__new_3(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this), l_storeManagerEmailSubject, l_adminEmailTextBody);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_storeAdminEmailInfo: s64 = EmailInfo__new_1(l_storeAdminBasicEmailInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminEmailInfo: s64 = EmailInfo__new_1(l_adminBasicEmailInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminUserEmailEventHandler: s64 = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), StoreFrontsRequestHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_STORECREATED());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_storeAdminUserEmailEventHandler: s64 = jm_getInstance_3__hUOO(StoreAdminUserEmailEventHandlerSingletons__s_getInstance_0(), UserEmailEventNameData__sget_STORECREATED(), StoreFrontsRequestHelper__uget_abeClientInformation(this), StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_receiveEmailInfo_2__hUO(l_storeAdminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_storeAdminEmailInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_STORECREATED(), l_adminEmailInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__m_install_0(this: s64) s64 {
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_79438028413f, startof("Intall StoreFront Successfully: \0"), 32s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e8e861542fc6, startof(" of \0"), 4s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendint_1__hI(l_stringBuffer, jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_success: s64 = jm_toString_0(l_stringBuffer);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_install_2__hII(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this), jm_intValue_0(jm_getCurrent_0(StoreFrontsRequestHelper__uget_portion(this))), jm_intValue_0(jm_getTotal_0(StoreFrontsRequestHelper__uget_portion(this))));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_ba1dd564c5c0, startof("install()\0"), 9s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_d11a72477613, startof("Failed to Install storefront\0"), 28s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_literal(&jls_ba1dd564c5c0, startof("install()\0"), 9s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__m_insert_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_83fadfdca55b, startof("Added Successfully\0"), 18s64);
+        var l_values: s64 = jm_toVector_0(StoreFrontsRequestHelper__uget_modifyingStoreFrontInterface(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_insert_1__hO(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), l_values);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_d5132a90669c, startof("insert()\0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_af04ba5690b4, startof("Failed to add storefront\0"), 24s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_literal(&jls_d5132a90669c, startof("insert()\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsRequestHelper__m_delete_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = jr_literal(&jls_b6fbcb3bac73, startof("Delete Successfully\0"), 19s64);
+        jm_delete_1__hS(jm_getStoreFrontsEntityInstance_0(StoreFrontsEntityFactory__s_getInstance_0()), StoreFrontsRequestHelper__uget_storeName(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGS(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(StoreFrontsRequestHelper__uget_logUtil(this), l_success, this, jr_literal(&jls_3f7664dcae79, startof("delete()\0"), 8s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_success;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_26130fabfab2, startof("Failed to delete storefronts table\0"), 34s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hUOSU(StoreFrontsRequestHelper__uget_logUtil(this), jgetf_EXCEPTION(StoreFrontsRequestHelper__uget_commonStrings(this)), this, jr_literal(&jls_3f7664dcae79, startof("delete()\0"), 8s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_f620eb7482d0: s64 = 0s64;
+var jls_db10704d4766: s64 = 0s64;
+var jls_661b3e7acdc1: s64 = 0s64;
+var jls_3e6491dda10a: s64 = 0s64;
+var jls_cd5cf28ebe29: s64 = 0s64;
+var jls_5354bfb8fb0e: s64 = 0s64;
+var jls_323b2b9621cb: s64 = 0s64;
+var jls_afd1bf42e600: s64 = 0s64;
+var jls_f6409a54119f: s64 = 0s64;
+var jls_7e4e97c4f08d: s64 = 0s64;
+var jls_31c416f6bfc2: s64 = 0s64;
+var jls_2b98826a94fa: s64 = 0s64;
+var jls_79438028413f: s64 = 0s64;
+var jls_e8e861542fc6: s64 = 0s64;
+var jls_ba1dd564c5c0: s64 = 0s64;
+var jls_d11a72477613: s64 = 0s64;
+var jls_83fadfdca55b: s64 = 0s64;
+var jls_d5132a90669c: s64 = 0s64;
+var jls_af04ba5690b4: s64 = 0s64;
+var jls_b6fbcb3bac73: s64 = 0s64;
+var jls_3f7664dcae79: s64 = 0s64;
+var jls_26130fabfab2: s64 = 0s64;
+

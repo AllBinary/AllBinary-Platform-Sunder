@@ -1,0 +1,134 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass FileStreamFactory extends Object
+var FileStreamFactory__sinit: s64 = 0s64;
+var FileStreamFactory__sv_SINGLETON: s64 = 0s64;
+func FileStreamFactory__sget_SINGLETON() s64 {
+    FileStreamFactory__clinit();
+    return FileStreamFactory__sv_SINGLETON;
+    return 0s64;
+}
+func FileStreamFactory__sset_SINGLETON(v: s64) s64 {
+    FileStreamFactory__clinit();
+    FileStreamFactory__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func FileStreamFactory__clinit() s64 {
+    if (FileStreamFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    FileStreamFactory__sinit = 1s64;
+    Object__clinit();
+    FileStreamFactory__sv_SINGLETON = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func FileStreamFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func FileStreamFactory__s_getInstance_0() s64 {
+    FileStreamFactory__clinit();
+    if jt(jb((FileStreamFactory__sget_SINGLETON() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        FileStreamFactory__sset_SINGLETON(FileStreamFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return FileStreamFactory__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func FileStreamFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FileStreamFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FileStreamFactory__new_0() s64 {
+    FileStreamFactory__clinit();
+    var this: s64 = jnew(jcid_FileStreamFactory, jsize_FileStreamFactory);
+    FileStreamFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FileStreamFactory__m_getFileInputStreamInstance_2__pSS(this: s64, p_path: s64, p_fileName: s64) s64 {
+    var l_path: s64 = p_path;
+    var l_fileName: s64 = p_fileName;
+    var l_FILEABPATH: s64 = AbPath__new_2(l_path, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_file: s64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AbFileInputStream__s_createFromAbFile_1__hO(l_file);
+    return 0s64;
+    return 0s64;
+}
+func FileStreamFactory__m_getFileOutputStreamInstance_2__pSS(this: s64, p_path: s64, p_fileName: s64) s64 {
+    var l_path: s64 = p_path;
+    var l_fileName: s64 = p_fileName;
+    var l_FILEABPATH: s64 = AbPath__new_2(l_path, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_file: s64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_exists_0(l_file)) {
+        jm_delete_0(l_file);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_createNewFile_0(l_file);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+    return 0s64;
+    return 0s64;
+}
+func FileStreamFactory__m_delete_2__pSS(this: s64, p_path: s64, p_fileName: s64) s64 {
+    var l_path: s64 = p_path;
+    var l_fileName: s64 = p_fileName;
+    var l_FILEABPATH: s64 = AbPath__new_2(l_path, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_file: s64 = AbFile__s_createAbFileFromAbPath_1__hO(l_FILEABPATH);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_0(l_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log
+# jclass LogData extends Object
+# jfield LogData MAX extension backupFileExt ALLBINARY NAME DESCRIPTION
+var LogData__sinit: s64 = 0s64;
+func LogData__clinit() s64 {
+    if (LogData__sinit != 0s64) {
+        return 0s64;
+    }
+    LogData__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LogData__initFields(this: s64) s64 {
+    LogData__uset_MAX(this, 5000000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogData__uset_extension(this, jr_literal(&jls_4b0eb1e9999d, startof("log\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogData__uset_backupFileExt(this, jr_concat(jr_concat(jr_concat(jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), jr_literal(&jls_d15b6167331b, startof("bak\0"), 3s64)), jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0())), jr_literal(&jls_14c036165bba, startof("txt\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogData__uset_ALLBINARY(this, jr_literal(&jls_6fc76866de94, startof("allbinary\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogData__uset_NAME(this, jr_literal(&jls_8147b7dc66a2, startof("LOG_NAME\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogData__uset_DESCRIPTION(this, jr_literal(&jls_56bf9902eff3, startof("LOG_DESCRIPTION\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LogData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return LogData__initFields(this);
+    return 0s64;
+}
+func LogData__new_0() s64 {
+    LogData__clinit();
+    var this: s64 = jnew(jcid_LogData, jsize_LogData);
+    LogData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_4b0eb1e9999d: s64 = 0s64;
+var jls_d15b6167331b: s64 = 0s64;
+var jls_14c036165bba: s64 = 0s64;
+var jls_6fc76866de94: s64 = 0s64;
+var jls_8147b7dc66a2: s64 = 0s64;
+var jls_56bf9902eff3: s64 = 0s64;
+

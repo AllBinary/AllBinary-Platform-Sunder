@@ -1,0 +1,225 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.resource
+# jclass ResourceUtil extends Object
+# jfield ResourceUtil logUtil context resources hashMap
+var ResourceUtil__sinit: s64 = 0s64;
+var ResourceUtil__sv_instance: s64 = 0s64;
+func ResourceUtil__sget_instance() s64 {
+    ResourceUtil__clinit();
+    return ResourceUtil__sv_instance;
+    return 0s64;
+}
+func ResourceUtil__sset_instance(v: s64) s64 {
+    ResourceUtil__clinit();
+    ResourceUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ResourceUtil__clinit() s64 {
+    if (ResourceUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__sinit = 1s64;
+    Object__clinit();
+    ResourceUtil__sv_instance = ResourceUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__initFields(this: s64) s64 {
+    ResourceUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__uset_context(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__uset_resources(this, jgetf_NULL_OBJECT(NullUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__uset_hashMap(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__s_getInstance_0() s64 {
+    ResourceUtil__clinit();
+    return ResourceUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__new_0() s64 {
+    ResourceUtil__clinit();
+    var this: s64 = jnew(jcid_ResourceUtil, jsize_ResourceUtil);
+    ResourceUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ResourceUtil__m_setLoadingPaths_2__pSS(this: s64, p_path: s64, p_ext: s64) s64 {
+    var l_path: s64 = p_path;
+    var l_ext: s64 = p_ext;
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_literal(&jls_13d712c62d32, startof("setLoadingPaths\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_getContext_0(this: s64) s64 {
+    return ResourceUtil__uget_context(this);
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_setContextFromActivity_1__pO(this: s64, p_activity: s64) s64 {
+    var l_activity: s64 = p_activity;
+    ResourceUtil__uset_context(this, l_activity);
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_setContext_1__pO(this: s64, p_aContext: s64) s64 {
+    var l_aContext: s64 = p_aContext;
+    ResourceUtil__uset_context(this, l_aContext);
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_getResourceId_1__pS(this: s64, p_resource: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_value: s64 = jm_get_1__hS(ResourceUtil__uget_hashMap(this), l_resource);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) {
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_literal(&jls_c429b9b301a8, startof("getResourceId\0"), 13s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_value;
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_addResource_2__pSO(this: s64, p_resource: s64, p_value: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_value: s64 = p_value;
+    if jt(jb((DebugFactory__s_getInstance_0() != NoDebug__s_getInstance_0()))) {
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_resource), jgetf_COLON(CommonSeps__s_getInstance_0())), jm_toString_0(l_value))), this, jr_literal(&jls_8d5f666ab602, startof("addResource\0"), 11s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_containsDuplicate_2__hSO(this, l_resource, l_value)) {
+            ForcedLogUtil__s_log_2__hSO(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_28fbcc7017cc, startof("Found Duplicate Resource: \0"), 26s64)), l_resource)), this);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    jm_put_2__hSO(ResourceUtil__uget_hashMap(this), l_resource, l_value);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_containsDuplicate_2__pSO(this: s64, p_resource: s64, p_value: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_value: s64 = p_value;
+    var l_objectArray: s64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), ResourceUtil__uget_hashMap(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = jr_alen(l_objectArray);
+        var jfirst_N72382: bool = true;
+        for true {
+            jfirst_N72382 = false;
+            if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
+                break;
+            }
+            var l_integer: s64 = jm_get_1__hO(ResourceUtil__uget_hashMap(this), jr_aget(l_objectArray, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_resource != jr_aget(l_objectArray, l_index)))) {
+                if jt(jb((l_value != l_integer))) {
+                    if jt(jb((jm_intValue_0(l_value) == jm_intValue_0(l_integer)))) {
+                        return 1s64;
+                    }
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_setResources_1__pO(this: s64, p_resources: s64) s64 {
+    var l_resources: s64 = p_resources;
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_8b2ee9daff9c, startof("Resource Loader: \0"), 17s64)), jr_classNameOf(l_resources))), this, jr_literal(&jls_c8edd7260c2d, startof("setResources\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__uset_resources(this, l_resources);
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_getResourceAsStream_1__pS(this: s64, p_resource: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_integer: s64 = jm_get_1__hS(ResourceUtil__uget_hashMap(this), l_resource);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_id: s64 = jm_intValue_0(l_integer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_resources: s64 = (ResourceUtil__uget_resources(this));
+    var l_inputStream: s64 = jm_openRawResource_1__hI(l_resources, l_id);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_inputStream != 0s64))) {
+        return l_inputStream;
+    }
+    return l_inputStream;
+    return 0s64;
+    return 0s64;
+}
+var jls_13d712c62d32: s64 = 0s64;
+var jls_c429b9b301a8: s64 = 0s64;
+var jls_8d5f666ab602: s64 = 0s64;
+var jls_28fbcc7017cc: s64 = 0s64;
+var jls_8b2ee9daff9c: s64 = 0s64;
+var jls_c8edd7260c2d: s64 = 0s64;
+

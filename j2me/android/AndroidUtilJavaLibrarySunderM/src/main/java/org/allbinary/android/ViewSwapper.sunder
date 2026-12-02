@@ -1,0 +1,175 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android
+# jclass ViewSwapper extends Object
+# jfield ViewSwapper rootViewId activity currentMainViewId mainViewArray topViewArray
+var ViewSwapper__sinit: s64 = 0s64;
+var ViewSwapper__sv_NULL_VIEW_ARRAY: s64 = 0s64;
+func ViewSwapper__sget_NULL_VIEW_ARRAY() s64 {
+    ViewSwapper__clinit();
+    return ViewSwapper__sv_NULL_VIEW_ARRAY;
+    return 0s64;
+}
+func ViewSwapper__sset_NULL_VIEW_ARRAY(v: s64) s64 {
+    ViewSwapper__clinit();
+    ViewSwapper__sv_NULL_VIEW_ARRAY = v;
+    return v;
+    return 0s64;
+}
+func ViewSwapper__clinit() s64 {
+    if (ViewSwapper__sinit != 0s64) {
+        return 0s64;
+    }
+    ViewSwapper__sinit = 1s64;
+    Object__clinit();
+    ViewSwapper__sv_NULL_VIEW_ARRAY = jr_newArray(0s64);
+    return 0s64;
+    return 0s64;
+}
+func ViewSwapper__initFields(this: s64) s64 {
+    ViewSwapper__uset_currentMainViewId(this, ((-1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ViewSwapper__uset_mainViewArray(this, ViewSwapper__sget_NULL_VIEW_ARRAY());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ViewSwapper__uset_topViewArray(this, ViewSwapper__sget_NULL_VIEW_ARRAY());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ViewSwapper__init_2(this: s64, p_activity: s64, p_rootViewId: s64) s64 {
+    var l_activity: s64 = p_activity;
+    var l_rootViewId: s64 = p_rootViewId;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ViewSwapper__initFields(this);
+    ViewSwapper__uset_activity(this, l_activity);
+    ViewSwapper__uset_rootViewId(this, l_rootViewId);
+    return 0s64;
+    return 0s64;
+}
+func ViewSwapper__new_2(p_activity: s64, p_rootViewId: s64) s64 {
+    ViewSwapper__clinit();
+    var this: s64 = jnew(jcid_ViewSwapper, jsize_ViewSwapper);
+    ViewSwapper__init_2(this, p_activity, p_rootViewId);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ViewSwapper__m_setMainViews_1__pA(this: s64, p_viewArray: s64) s64 {
+    var l_viewArray: s64 = p_viewArray;
+    ViewSwapper__uset_mainViewArray(this, l_viewArray);
+    return 0s64;
+    return 0s64;
+}
+func ViewSwapper__m_setTopViewArray_1__pA(this: s64, p_topViewArray: s64) s64 {
+    var l_topViewArray: s64 = p_topViewArray;
+    ViewSwapper__uset_topViewArray(this, l_topViewArray);
+    return 0s64;
+    return 0s64;
+}
+func ViewSwapper__m_setMainView_1__pI(this: s64, p_id: s64) s64 {
+    var l_id: s64 = p_id;
+    var l_viewGroup: s64 = jm_findViewById_1__hI(ViewSwapper__uget_activity(this), ViewSwapper__uget_rootViewId(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_id != ViewSwapper__uget_currentMainViewId(this)))) {
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N66398: bool = true;
+            for true {
+                if (not jfirst_N66398) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N66398 = false;
+                if (not jt(jb((l_index < jr_alen(ViewSwapper__uget_topViewArray(this)))))) {
+                    break;
+                }
+                jm_removeView_1__hO(l_viewGroup, jr_aget(ViewSwapper__uget_topViewArray(this), l_index));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N66529: bool = true;
+            for true {
+                if (not jfirst_N66529) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N66529 = false;
+                if (not jt(jb((l_index < jr_alen(ViewSwapper__uget_mainViewArray(this)))))) {
+                    break;
+                }
+                if jt(jb((l_id != jm_getId_0(jr_aget(ViewSwapper__uget_mainViewArray(this), l_index))))) {
+                    jm_removeView_1__hO(l_viewGroup, jr_aget(ViewSwapper__uget_mainViewArray(this), l_index));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N66715: bool = true;
+            for true {
+                if (not jfirst_N66715) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N66715 = false;
+                if (not jt(jb((l_index < jr_alen(ViewSwapper__uget_mainViewArray(this)))))) {
+                    break;
+                }
+                if jt(jb((l_id == jm_getId_0(jr_aget(ViewSwapper__uget_mainViewArray(this), l_index))))) {
+                    jm_addView_1__hO(l_viewGroup, jr_aget(ViewSwapper__uget_mainViewArray(this), l_index));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    ViewSwapper__uset_currentMainViewId(this, l_id);
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N66929: bool = true;
+            for true {
+                if (not jfirst_N66929) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N66929 = false;
+                if (not jt(jb((l_index < jr_alen(ViewSwapper__uget_topViewArray(this)))))) {
+                    break;
+                }
+                jm_addView_1__hO(l_viewGroup, jr_aget(ViewSwapper__uget_topViewArray(this), l_index));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+

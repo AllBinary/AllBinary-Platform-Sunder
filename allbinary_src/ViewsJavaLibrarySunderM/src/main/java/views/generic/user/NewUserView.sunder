@@ -1,0 +1,134 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.user
+# jclass NewUserView extends UserView implements ValidationComponentInterface
+# jfield NewUserView logUtil
+var NewUserView__sinit: s64 = 0s64;
+func NewUserView__clinit() s64 {
+    if (NewUserView__sinit != 0s64) {
+        return 0s64;
+    }
+    NewUserView__sinit = 1s64;
+    UserView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func NewUserView__initFields(this: s64) s64 {
+    NewUserView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NewUserView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    UserView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NewUserView__initFields(this);
+    NewUserView__uset_user(this, NewUserFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NewUserView__new_1(p_transformInfoInterface: s64) s64 {
+    NewUserView__clinit();
+    var this: s64 = jnew(jcid_NewUserView, jsize_NewUserView);
+    NewUserView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NewUserView__m_isValid_0(this: s64) s64 {
+    for true {
+        return 1s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NewUserView__uget_logUtil(this), jr_literal(&jls_255e8f3f7ceb, startof("Failed to validate\0"), 18s64), this, jgetf_IS_VALID(NewUserView__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NewUserView__m_validationInfo_0(this: s64) s64 {
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e4e0227ac374, startof("Please Contact Administrator\0"), 28s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(NewUserView__uget_logUtil(this), jr_literal(&jls_48e7b31bb9b7, startof("Failed to generate validation error info\0"), 40s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_b7379781ce26, startof("Error Getting Validation Info\0"), 29s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NewUserView__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func NewUserView__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func NewUserView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return UserView__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_255e8f3f7ceb: s64 = 0s64;
+var jls_e4e0227ac374: s64 = 0s64;
+var jls_48e7b31bb9b7: s64 = 0s64;
+var jls_ac2c9841e1b7: s64 = 0s64;
+var jls_b7379781ce26: s64 = 0s64;
+

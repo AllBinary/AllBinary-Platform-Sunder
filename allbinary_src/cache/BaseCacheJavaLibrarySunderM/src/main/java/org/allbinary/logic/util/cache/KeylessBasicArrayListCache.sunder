@@ -1,0 +1,172 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass KeylessBasicArrayListCache extends IndexedBasicArrayListCache
+# jfield KeylessBasicArrayListCache logUtil basicArrayListUtil
+var KeylessBasicArrayListCache__sinit: s64 = 0s64;
+func KeylessBasicArrayListCache__clinit() s64 {
+    if (KeylessBasicArrayListCache__sinit != 0s64) {
+        return 0s64;
+    }
+    KeylessBasicArrayListCache__sinit = 1s64;
+    IndexedBasicArrayListCache__clinit();
+    return 0s64;
+    return 0s64;
+}
+func KeylessBasicArrayListCache__initFields(this: s64) s64 {
+    KeylessBasicArrayListCache__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    KeylessBasicArrayListCache__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeylessBasicArrayListCache__init_0(this: s64) s64 {
+    IndexedBasicArrayListCache__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    KeylessBasicArrayListCache__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func KeylessBasicArrayListCache__new_0() s64 {
+    KeylessBasicArrayListCache__clinit();
+    var this: s64 = jnew(jcid_KeylessBasicArrayListCache, jsize_KeylessBasicArrayListCache);
+    KeylessBasicArrayListCache__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func KeylessBasicArrayListCache__m_get_0(this: s64) s64 {
+    for true {
+        if jt(jb((KeylessBasicArrayListCache__uget_index(this) >= jm_size_0(KeylessBasicArrayListCache__uget_list(this))))) {
+            jm_addDefault_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_list: s64 = jm_getAt_1__hU(this, ji((KeylessBasicArrayListCache__uset_index(this, ji((KeylessBasicArrayListCache__uget_index(this) +% 1s64))) -% 1s64)));
+        if (jexc != 0s64) {
+            break;
+        }
+        return l_list;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(KeylessBasicArrayListCache__uget_logUtil(this), jgetf_EXCEPTION(KeylessBasicArrayListCache__uget_commonStrings(this)), this, jgetf_GET(KeylessBasicArrayListCache__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jm_getImmutableInstance_0(KeylessBasicArrayListCache__uget_basicArrayListUtil(this));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeylessBasicArrayListCache__m_clear_0(this: s64) s64 {
+    IndexedBasicArrayListCache__m_clear_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_basicArrayList: s64 = 0s64;
+    if true {
+        var l_index: s64 = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) -% 1s64));
+        var jfirst_N68422: bool = true;
+        for true {
+            if (not jfirst_N68422) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N68422 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_clear_0(l_basicArrayList);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func KeylessBasicArrayListCache__m_log_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_33742b679cbf, startof("S: \0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_size_0(KeylessBasicArrayListCache__uget_list(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_S_LABEL: s64 = jr_literal(&jls_b0dd61290b37, startof(" s: \0"), 4s64);
+    var l_basicArrayList: s64 = 0s64;
+    if true {
+        var l_index: s64 = ji((jm_size_0(KeylessBasicArrayListCache__uget_list(this)) -% 1s64));
+        var jfirst_N68816: bool = true;
+        for true {
+            if (not jfirst_N68816) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N68816 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_S_LABEL);
+            if (jexc != 0s64) {
+                break;
+            }
+            l_basicArrayList = (jr_aget(jgetf_objectArray(KeylessBasicArrayListCache__uget_list(this)), l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_basicArrayList));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_33742b679cbf: s64 = 0s64;
+var jls_b0dd61290b37: s64 = 0s64;
+

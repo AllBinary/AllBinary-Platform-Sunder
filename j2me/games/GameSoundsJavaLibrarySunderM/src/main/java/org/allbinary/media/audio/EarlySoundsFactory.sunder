@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass EarlySoundsFactory extends BaseSoundsFactory
+var EarlySoundsFactory__sinit: s64 = 0s64;
+var EarlySoundsFactory__sv_instance: s64 = 0s64;
+func EarlySoundsFactory__sget_instance() s64 {
+    EarlySoundsFactory__clinit();
+    return EarlySoundsFactory__sv_instance;
+    return 0s64;
+}
+func EarlySoundsFactory__sset_instance(v: s64) s64 {
+    EarlySoundsFactory__clinit();
+    EarlySoundsFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func EarlySoundsFactory__clinit() s64 {
+    if (EarlySoundsFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    EarlySoundsFactory__sinit = 1s64;
+    BaseSoundsFactory__clinit();
+    EarlySoundsFactory__sv_instance = EarlySoundsFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func EarlySoundsFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func EarlySoundsFactory__init_0(this: s64) s64 {
+    BaseSoundsFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return EarlySoundsFactory__initFields(this);
+    return 0s64;
+}
+func EarlySoundsFactory__new_0() s64 {
+    EarlySoundsFactory__clinit();
+    var this: s64 = jnew(jcid_EarlySoundsFactory, jsize_EarlySoundsFactory);
+    EarlySoundsFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EarlySoundsFactory__m_getSoundInterfaceArray_0(this: s64) s64 {
+    var l_soundInterfaceArray: s64 = jr_newArray(2s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_index: s64 = 0s64;
+    jr_aset(l_soundInterfaceArray, jr_postinc(&l_index), SelectSound__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_soundInterfaceArray, jr_postinc(&l_index), ErrorSound__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_soundInterfaceArray;
+    return 0s64;
+    return 0s64;
+}
+func EarlySoundsFactory__s_getInstance_0() s64 {
+    EarlySoundsFactory__clinit();
+    return EarlySoundsFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+

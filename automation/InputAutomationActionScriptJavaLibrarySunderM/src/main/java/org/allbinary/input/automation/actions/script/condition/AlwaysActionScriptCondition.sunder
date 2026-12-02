@@ -1,0 +1,229 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition
+# jclass AlwaysActionScriptCondition extends BasicProfileActionScriptCondition implements AlwaysActionScriptConditionInterface
+# jfield AlwaysActionScriptCondition logUtil alwaysActionScriptConditionJPanel isOn
+var AlwaysActionScriptCondition__sinit: s64 = 0s64;
+var AlwaysActionScriptCondition__sv_NAME: s64 = 0s64;
+func AlwaysActionScriptCondition__sget_NAME() s64 {
+    AlwaysActionScriptCondition__clinit();
+    return AlwaysActionScriptCondition__sv_NAME;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__sset_NAME(v: s64) s64 {
+    AlwaysActionScriptCondition__clinit();
+    AlwaysActionScriptCondition__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__clinit() s64 {
+    if (AlwaysActionScriptCondition__sinit != 0s64) {
+        return 0s64;
+    }
+    AlwaysActionScriptCondition__sinit = 1s64;
+    BasicProfileActionScriptCondition__clinit();
+    AlwaysActionScriptCondition__sv_NAME = jr_literal(&jls_771886e79fb4, startof("Always On/Off\0"), 13s64);
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__initFields(this: s64) s64 {
+    AlwaysActionScriptCondition__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__init_1(this: s64, p_node: s64) s64 {
+    var l_node: s64 = p_node;
+    BasicProfileActionScriptCondition__init_2(this, AlwaysActionScriptCondition__sget_NAME(), l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AlwaysActionScriptCondition__initFields(this);
+    var l_actionNode: s64 = DomSearchHelper__s_getNode_2__hSU(AlwaysActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_actionNode != 0s64))) {
+        var l_nodeList: s64 = jm_getChildNodes_0(l_actionNode);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N70228: bool = true;
+            for true {
+                if (not jfirst_N70228) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N70228 = false;
+                if (not jt(jb((l_index < jm_getLength_0(l_nodeList))))) {
+                    break;
+                }
+                var l_childNode: s64 = jm_item_1__hI(l_nodeList, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), AlwaysActionScriptConditionData__sget_IS_ON()) == 0s64))) {
+                    var l_booleanString: s64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_setIsOn_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } else {
+                    jthrow(Exception__new_1(jr_literal(&jls_2a5c8fa1f204, startof("Action Script Condition Unknown Node\0"), 36s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_b62651c8bea7, startof("Action Script Condition Node Null\0"), 33s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__new_1(p_node: s64) s64 {
+    AlwaysActionScriptCondition__clinit();
+    var this: s64 = jnew(jcid_AlwaysActionScriptCondition, jsize_AlwaysActionScriptCondition);
+    AlwaysActionScriptCondition__init_1(this, p_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__init_0(this: s64) s64 {
+    BasicProfileActionScriptCondition__init_1(this, AlwaysActionScriptCondition__sget_NAME());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AlwaysActionScriptCondition__initFields(this);
+    jm_init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__new_0() s64 {
+    AlwaysActionScriptCondition__clinit();
+    var this: s64 = jnew(jcid_AlwaysActionScriptCondition, jsize_AlwaysActionScriptCondition);
+    AlwaysActionScriptCondition__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__m_init_0(this: s64) s64 {
+    AlwaysActionScriptCondition__uset_alwaysActionScriptConditionJPanel(this, AlwaysActionScriptConditionJPanel__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__m_isIsOn_0(this: s64) s64 {
+    return AlwaysActionScriptCondition__uget_isOn(this);
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__m_setIsOn_1__pZ(this: s64, p_isOn: s64) s64 {
+    var l_isOn: s64 = p_isOn;
+    AlwaysActionScriptCondition__uset_isOn(this, l_isOn);
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__m_showDialog_0(this: s64) s64 {
+    jm_setVisible_1__hZ(jm_getAlwaysActionJDialog_0(AlwaysActionScriptCondition__uget_alwaysActionScriptConditionJPanel(this)), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__m_toHashMap_0(this: s64) s64 {
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, AlwaysActionScriptConditionData__sget_IS_ON(), jr_strOfBool(jm_isIsOn_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_literal(&jls_67f6436140eb, startof("HashMap: \0"), 9s64), jm_toString_0(l_hashMap)), this, jr_literal(&jls_03d18fd2f28b, startof("toHashMap()\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = BasicProfileActionScriptCondition__m_toXmlNode_1__hO(this, l_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hU(l_node, ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, AlwaysActionScriptConditionData__sget_NAME(), jm_toHashMap_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__m_shouldProcess_1__pO(this: s64, p_frame: s64) s64 {
+    var l_frame: s64 = p_frame;
+    if jt(jm_isIsOn_0(this)) {
+        return BasicProfileActionScriptCondition__m_shouldProcess_1__hO(this, l_frame);
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptCondition__m_log_0(this: s64) s64 {
+    jm_putF_3__hSOS(AlwaysActionScriptCondition__uget_logUtil(this), jr_concat(jr_literal(&jls_7243f5260281, startof("Is On: \0"), 7s64), jr_strOfBool(jm_isIsOn_0(this))), this, jr_literal(&jls_4b0eb1e9999d, startof("log\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_771886e79fb4: s64 = 0s64;
+var jls_2a5c8fa1f204: s64 = 0s64;
+var jls_b62651c8bea7: s64 = 0s64;
+var jls_67f6436140eb: s64 = 0s64;
+var jls_03d18fd2f28b: s64 = 0s64;
+var jls_7243f5260281: s64 = 0s64;
+var jls_4b0eb1e9999d: s64 = 0s64;
+

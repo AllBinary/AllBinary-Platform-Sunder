@@ -1,0 +1,125 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.rts.technology
+# jclass HealthTechnology extends Object implements RTSInterface
+# jfield HealthTechnology level maxLevel
+var HealthTechnology__sinit: s64 = 0s64;
+func HealthTechnology__clinit() s64 {
+    if (HealthTechnology__sinit != 0s64) {
+        return 0s64;
+    }
+    HealthTechnology__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__init_1(this: s64, p_maxLevel: s64) s64 {
+    var l_maxLevel: s64 = p_maxLevel;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HealthTechnology__initFields(this);
+    HealthTechnology__uset_maxLevel(this, l_maxLevel);
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__new_1(p_maxLevel: s64) s64 {
+    HealthTechnology__clinit();
+    var this: s64 = jnew(jcid_HealthTechnology, jsize_HealthTechnology);
+    HealthTechnology__init_1(this, p_maxLevel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HealthTechnology__m_isCompleted_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_getPercentComplete_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_getLevel_0(this: s64) s64 {
+    return HealthTechnology__uget_level(this);
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_getMaxLevel_0(this: s64) s64 {
+    return HealthTechnology__uget_maxLevel(this);
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_getCost_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_downgrade_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_getDowngradeCost_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_isDowngradeable_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_getUpgradeCost_0(this: s64) s64 {
+    return ji(((ji((jm_getLevel_0(this) *% jm_getLevel_0(this)))) *% 1000s64));
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_isUpgradeable_0(this: s64) s64 {
+    if jt(jb((jm_getLevel_0(this) < jm_getMaxLevel_0(this)))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_upgrade_0(this: s64) s64 {
+    HealthTechnology__uset_level(this, ji((HealthTechnology__uget_level(this) +% 1s64)));
+    var l_unitTechnologySingletonFactory: s64 = UnitTechnologySingletonFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHealth_1__hI(l_unitTechnologySingletonFactory, ji((jm_getHealth_0(l_unitTechnologySingletonFactory) +% (ji((jm_getLevel_0(this) *% 100s64))))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HealthTechnology__m_isSelfUpgradeable_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,271 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.template.customizer.hedges.heading
+# jclass HeadingValidation extends Validation implements DomNodeInterface
+# jfield HeadingValidation logUtil title logo
+var HeadingValidation__sinit: s64 = 0s64;
+func HeadingValidation__clinit() s64 {
+    if (HeadingValidation__sinit != 0s64) {
+        return 0s64;
+    }
+    HeadingValidation__sinit = 1s64;
+    Validation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__initFields(this: s64) s64 {
+    HeadingValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__init_0(this: s64) s64 {
+    Validation__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HeadingValidation__initFields(this);
+    HeadingValidation__uset_title(this, TitleValidation__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HeadingValidation__uset_logo(this, LogoValidation__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__new_0() s64 {
+    HeadingValidation__clinit();
+    var this: s64 = jnew(jcid_HeadingValidation, jsize_HeadingValidation);
+    HeadingValidation__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HeadingValidation__init_1(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    Validation__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HeadingValidation__initFields(this);
+    var l_headingNodeList: s64 = jm_getElementsByTagName_1__hS(l_document, HeadingData__sget_NAME());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_titleNode: s64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(TitleData__s_getInstance_0()), jm_getChildNodes_0(jm_item_1__hI(l_headingNodeList, 0s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_logoNode: s64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(LogoData__s_getInstance_0()), jm_getChildNodes_0(jm_item_1__hI(l_headingNodeList, 0s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HeadingValidation__uset_title(this, TitleValidation__new_1(l_titleNode));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HeadingValidation__uset_logo(this, LogoValidation__new_1(l_logoNode));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__new_1(p_document: s64) s64 {
+    HeadingValidation__clinit();
+    var this: s64 = jnew(jcid_HeadingValidation, jsize_HeadingValidation);
+    HeadingValidation__init_1(this, p_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HeadingValidation__init_b_1(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    Validation__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HeadingValidation__initFields(this);
+    jm_getFormData_1__hO(this, l_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__new_b_1(p_hashMap: s64) s64 {
+    HeadingValidation__clinit();
+    var this: s64 = jnew(jcid_HeadingValidation, jsize_HeadingValidation);
+    HeadingValidation__init_b_1(this, p_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HeadingValidation__m_getFormData_1__pO(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    HeadingValidation__uset_title(this, TitleValidation__new_1(l_hashMap));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HeadingValidation__uset_logo(this, LogoValidation__new_1(l_hashMap));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__m_isValid_0(this: s64) s64 {
+    for true {
+        var l_valid: s64 = 1s64;
+        var l_titleValid: s64 = 1s64;
+        var l_logoValid: s64 = 1s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(HeadingValidation__uget_logUtil(this), jgetf_START(HeadingValidation__uget_commonStrings(this)), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_title(this))))) {
+            l_titleValid = 0s64;
+        }
+        if jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_logo(this))))) {
+            l_logoValid = 0s64;
+        } else {
+            jm_processLogoFile_0(HeadingValidation__uget_logo(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jb((jt(jnot(jm_booleanValue_0(l_titleValid))) and jt(jnot(jm_booleanValue_0(l_logoValid)))))) {
+            l_valid = 0s64;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(HeadingValidation__uget_logUtil(this), jr_concat(jr_literal(&jls_a1eb8d33f0dd, startof("HeadingValidation: \0"), 19s64), jr_strOf(l_valid)), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_valid;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(HeadingValidation__uget_logUtil(this), jr_literal(&jls_4d5c25e430f6, startof("Failed to validate form\0"), 23s64), this, jgetf_IS_VALID(HeadingValidation__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__m_validationInfo_0(this: s64) s64 {
+    for true {
+        var l_valid: s64 = 1s64;
+        var l_titleValid: s64 = 1s64;
+        var l_logoValid: s64 = 1s64;
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_title(this))))) {
+            l_titleValid = 0s64;
+        }
+        if jt(jnot(jm_booleanValue_0(jm_isValid_0(HeadingValidation__uget_logo(this))))) {
+            l_logoValid = 0s64;
+        }
+        if jt(jb((jt(jnot(jm_booleanValue_0(l_titleValid))) and jt(jnot(jm_booleanValue_0(l_logoValid)))))) {
+            l_valid = 0s64;
+        }
+        if jt(jnot(jm_booleanValue_0(l_valid))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_788cfecec3ca, startof("Include a title and/or logo for the header.\0"), 43s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(HeadingValidation__uget_logUtil(this), jr_literal(&jls_48e7b31bb9b7, startof("Failed to generate validation error info\0"), 40s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_10fedac55009, startof("Error Validating Form\0"), 21s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func HeadingValidation__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = jm_createElement_1__hS(l_document, HeadingData__sget_NAME());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(HeadingValidation__uget_logo(this), l_document));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(HeadingValidation__uget_title(this), l_document));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+var jls_a1eb8d33f0dd: s64 = 0s64;
+var jls_4d5c25e430f6: s64 = 0s64;
+var jls_788cfecec3ca: s64 = 0s64;
+var jls_48e7b31bb9b7: s64 = 0s64;
+var jls_ac2c9841e1b7: s64 = 0s64;
+var jls_10fedac55009: s64 = 0s64;
+

@@ -1,0 +1,238 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.motion
+# jclass AllMotionRectangles extends MotionRectangles
+var AllMotionRectangles__sinit: s64 = 0s64;
+var AllMotionRectangles__sv_NAME: s64 = 0s64;
+func AllMotionRectangles__sget_NAME() s64 {
+    AllMotionRectangles__clinit();
+    return AllMotionRectangles__sv_NAME;
+    return 0s64;
+}
+func AllMotionRectangles__sset_NAME(v: s64) s64 {
+    AllMotionRectangles__clinit();
+    AllMotionRectangles__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func AllMotionRectangles__clinit() s64 {
+    if (AllMotionRectangles__sinit != 0s64) {
+        return 0s64;
+    }
+    AllMotionRectangles__sinit = 1s64;
+    MotionRectangles__clinit();
+    AllMotionRectangles__sv_NAME = jr_literal(&jls_d58bcaae810c, startof("allMotionRectangles_\0"), 20s64);
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectangles__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectangles__init_1(this: s64, p_imageComparisonResult: s64) s64 {
+    var l_imageComparisonResult: s64 = p_imageComparisonResult;
+    MotionRectangles__init_2(this, AllMotionRectangles__uget_NAME(this), l_imageComparisonResult);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AllMotionRectangles__initFields(this);
+    jm_createMotionRectangles_1__hO(this, l_imageComparisonResult);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectangles__new_1(p_imageComparisonResult: s64) s64 {
+    AllMotionRectangles__clinit();
+    var this: s64 = jnew(jcid_AllMotionRectangles, jsize_AllMotionRectangles);
+    AllMotionRectangles__init_1(this, p_imageComparisonResult);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AllMotionRectangles__m_createMotionRectangles_1__pO(this: s64, p_imageComparisonInfo: s64) s64 {
+    var l_imageComparisonInfo: s64 = p_imageComparisonInfo;
+    var l_vector: s64 = jm_getNonMatchingPixelVector_0(l_imageComparisonInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_vector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67928: bool = true;
+        for true {
+            if (not jfirst_N67928) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67928 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_pixelDelta: s64 = jm_get_1__hI(l_vector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_addPixelDeltaToAMotionRectangle_1__hO(this, l_pixelDelta);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectangles__m_addPixelDeltaToExistingMotionRectangle_1__pO(this: s64, p_pixelDelta: s64) s64 {
+    var l_pixelDelta: s64 = p_pixelDelta;
+    var l_vector: s64 = jm_getVector_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_vector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N68245: bool = true;
+        for true {
+            if (not jfirst_N68245) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68245 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_motionRectangle: s64 = jm_get_1__hI(l_vector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(AllMotionRectangles__u_shouldPixelDeltaPartOfMotionRectangle_2__hOO(this, l_motionRectangle, l_pixelDelta)) {
+                var l_newWidth: s64 = ji((jm_getX_0(jm_getPoint_0(l_pixelDelta)) -% jgetf_x(jm_getRectangle_0(l_motionRectangle))));
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_newHeight: s64 = ji((jm_getY_0(jm_getPoint_0(l_pixelDelta)) -% jgetf_y(jm_getRectangle_0(l_motionRectangle))));
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((l_newWidth < jgetf_width(jm_getRectangle_0(l_motionRectangle))))) {
+                    l_newWidth = jgetf_width(jm_getRectangle_0(l_motionRectangle));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+                if jt(jb((l_newHeight < jgetf_height(jm_getRectangle_0(l_motionRectangle))))) {
+                    l_newHeight = jgetf_height(jm_getRectangle_0(l_motionRectangle));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+                jm_setSize_2__hII(jm_getRectangle_0(l_motionRectangle), l_newWidth, l_newHeight);
+                if (jexc != 0s64) {
+                    break;
+                }
+                return 1s64;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectangles__m_addPixelDeltaToAMotionRectangle_1__pO(this: s64, p_pixelDelta: s64) s64 {
+    var l_pixelDelta: s64 = p_pixelDelta;
+    if jt(jnot(AllMotionRectangles__u_addPixelDeltaToExistingMotionRectangle_1__hO(this, l_pixelDelta))) {
+        var l_newRectangle: s64 = Rectangle__new_4(jm_getX_0(jm_getPoint_0(l_pixelDelta)), jm_getY_0(jm_getPoint_0(l_pixelDelta)), 1s64, 1s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_motionRectangle: s64 = MotionRectangle__new_1(l_newRectangle);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_add_1__hO(jm_getPixelDeltaVector_0(l_motionRectangle), l_pixelDelta);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_add_1__hO(jm_getVector_0(this), l_motionRectangle);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectangles__m_shouldPixelDeltaPartOfMotionRectangle_2__pOO(this: s64, p_motionRectangle: s64, p_pixelDelta: s64) s64 {
+    var l_motionRectangle: s64 = p_motionRectangle;
+    var l_pixelDelta: s64 = p_pixelDelta;
+    var l_isPixelLeftOfTheRectangle: s64 = 0s64;
+    if jt(jb((jgetf_y(jm_getRectangle_0(l_motionRectangle)) > jm_getY_0(jm_getPoint_0(l_pixelDelta))))) {
+        jthrow(Exception__new_1(jr_literal(&jls_185833b8a4a0, startof("PixelAboveTheRectangle\0"), 22s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((jgetf_x(jm_getRectangle_0(l_motionRectangle)) > jm_getX_0(jm_getPoint_0(l_pixelDelta))))) {
+        l_isPixelLeftOfTheRectangle = 1s64;
+    }
+    if jt(jnot(l_isPixelLeftOfTheRectangle)) {
+        return jm_isPixelDeltaLikelyPartOfMotionRectangle_2__hOO(this, l_motionRectangle, l_pixelDelta);
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func AllMotionRectangles__m_isPixelDeltaLikelyPartOfMotionRectangle_2__pOO(this: s64, p_motionRectangle: s64, p_pixelDelta: s64) s64 {
+    var l_motionRectangle: s64 = p_motionRectangle;
+    var l_pixelDelta: s64 = p_pixelDelta;
+    var l_maxX: s64 = ji((jgetf_x(jm_getRectangle_0(l_motionRectangle)) +% jgetf_width(jm_getRectangle_0(l_motionRectangle))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_maxY: s64 = ji((jgetf_y(jm_getRectangle_0(l_motionRectangle)) +% jgetf_height(jm_getRectangle_0(l_motionRectangle))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_horizontalDistance: s64 = ji((jm_getX_0(jm_getPoint_0(l_pixelDelta)) -% l_maxX));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_verticalDistance: s64 = ji((jm_getY_0(jm_getPoint_0(l_pixelDelta)) -% l_maxY));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jb((l_horizontalDistance < AllMotionRectangles__uget_MAX_PIXEL_DISTANCE_THRESHOLD(this)))) and jt(jb((l_verticalDistance < AllMotionRectangles__uget_MAX_PIXEL_DISTANCE_THRESHOLD(this))))))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+var jls_d58bcaae810c: s64 = 0s64;
+var jls_185833b8a4a0: s64 = 0s64;
+

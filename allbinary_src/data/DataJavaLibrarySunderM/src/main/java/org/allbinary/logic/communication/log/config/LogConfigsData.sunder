@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config
+# jclass LogConfigsData extends Object
+# jfield LogConfigsData NAME
+var LogConfigsData__sinit: s64 = 0s64;
+var LogConfigsData__sv_instance: s64 = 0s64;
+func LogConfigsData__sget_instance() s64 {
+    LogConfigsData__clinit();
+    return LogConfigsData__sv_instance;
+    return 0s64;
+}
+func LogConfigsData__sset_instance(v: s64) s64 {
+    LogConfigsData__clinit();
+    LogConfigsData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func LogConfigsData__clinit() s64 {
+    if (LogConfigsData__sinit != 0s64) {
+        return 0s64;
+    }
+    LogConfigsData__sinit = 1s64;
+    Object__clinit();
+    LogConfigsData__sv_instance = LogConfigsData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func LogConfigsData__initFields(this: s64) s64 {
+    LogConfigsData__uset_NAME(this, jr_literal(&jls_e58644c0d450, startof("LOG_CONFIGS_NAME\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LogConfigsData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return LogConfigsData__initFields(this);
+    return 0s64;
+}
+func LogConfigsData__new_0() s64 {
+    LogConfigsData__clinit();
+    var this: s64 = jnew(jcid_LogConfigsData, jsize_LogConfigsData);
+    LogConfigsData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LogConfigsData__s_getInstance_0() s64 {
+    LogConfigsData__clinit();
+    return LogConfigsData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_e58644c0d450: s64 = 0s64;
+

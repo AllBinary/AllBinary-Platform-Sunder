@@ -1,0 +1,59 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass AuthorizationType extends Object
+# jfield AuthorizationType name
+var AuthorizationType__sinit: s64 = 0s64;
+func AuthorizationType__clinit() s64 {
+    if (AuthorizationType__sinit != 0s64) {
+        return 0s64;
+    }
+    AuthorizationType__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AuthorizationType__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AuthorizationType__init_1(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AuthorizationType__initFields(this);
+    AuthorizationType__uset_name(this, l_name);
+    return 0s64;
+    return 0s64;
+}
+func AuthorizationType__new_1(p_name: s64) s64 {
+    AuthorizationType__clinit();
+    var this: s64 = jnew(jcid_AuthorizationType, jsize_AuthorizationType);
+    AuthorizationType__init_1(this, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AuthorizationType__m_toString_0(this: s64) s64 {
+    return AuthorizationType__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+

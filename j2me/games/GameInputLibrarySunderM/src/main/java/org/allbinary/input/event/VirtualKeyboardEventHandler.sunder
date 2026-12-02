@@ -1,0 +1,143 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.event
+# jclass VirtualKeyboardEventHandler extends BasicEventHandler
+# jfield VirtualKeyboardEventHandler SHOW_EVENT HIDE_EVENT
+var VirtualKeyboardEventHandler__sinit: s64 = 0s64;
+var VirtualKeyboardEventHandler__sv_gameKeyEventHandler: s64 = 0s64;
+func VirtualKeyboardEventHandler__sget_gameKeyEventHandler() s64 {
+    VirtualKeyboardEventHandler__clinit();
+    return VirtualKeyboardEventHandler__sv_gameKeyEventHandler;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__sset_gameKeyEventHandler(v: s64) s64 {
+    VirtualKeyboardEventHandler__clinit();
+    VirtualKeyboardEventHandler__sv_gameKeyEventHandler = v;
+    return v;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__clinit() s64 {
+    if (VirtualKeyboardEventHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    VirtualKeyboardEventHandler__sinit = 1s64;
+    BasicEventHandler__clinit();
+    VirtualKeyboardEventHandler__sv_gameKeyEventHandler = VirtualKeyboardEventHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__initFields(this: s64) s64 {
+    VirtualKeyboardEventHandler__uset_SHOW_EVENT(this, VirtualKeyboardEvent__new_1(jgetf_TRUE(BooleanFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VirtualKeyboardEventHandler__uset_HIDE_EVENT(this, VirtualKeyboardEvent__new_1(jgetf_FALSE(BooleanFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__init_0(this: s64) s64 {
+    BasicEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VirtualKeyboardEventHandler__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__new_0() s64 {
+    VirtualKeyboardEventHandler__clinit();
+    var this: s64 = jnew(jcid_VirtualKeyboardEventHandler, jsize_VirtualKeyboardEventHandler);
+    VirtualKeyboardEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__s_getInstance_0() s64 {
+    VirtualKeyboardEventHandler__clinit();
+    return VirtualKeyboardEventHandler__sget_gameKeyEventHandler();
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    var l_virtualKeyboardEventListenerInterface: s64 = l_eventListenerInterface;
+    jm_onVirtualKeyboardEvent_1__hO(l_virtualKeyboardEventListenerInterface, l_eventObject);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__m_open_0(this: s64) s64 {
+    for true {
+        Thread__s_sleep_1__hI(120s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_SHOW_EVENT(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jr_literal(&jls_796cf3a11368, startof("open\0"), 4s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEventHandler__m_close_0(this: s64) s64 {
+    for true {
+        Thread__s_sleep_1__hI(120s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_fireEvent_1__hO(this, VirtualKeyboardEventHandler__uget_HIDE_EVENT(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(VirtualKeyboardEventHandler__uget_logUtil(this), jgetf_EXCEPTION(VirtualKeyboardEventHandler__uget_commonStrings(this)), this, jgetf_CLOSE(VirtualKeyboardEventHandler__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_796cf3a11368: s64 = 0s64;
+

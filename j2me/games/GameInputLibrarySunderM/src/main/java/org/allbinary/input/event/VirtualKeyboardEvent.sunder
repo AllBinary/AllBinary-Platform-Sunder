@@ -1,0 +1,52 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.event
+# jclass VirtualKeyboardEvent extends AllBinaryEventObject
+var VirtualKeyboardEvent__sinit: s64 = 0s64;
+func VirtualKeyboardEvent__clinit() s64 {
+    if (VirtualKeyboardEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    VirtualKeyboardEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEvent__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEvent__init_1(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VirtualKeyboardEvent__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func VirtualKeyboardEvent__new_1(p_anyType: s64) s64 {
+    VirtualKeyboardEvent__clinit();
+    var this: s64 = jnew(jcid_VirtualKeyboardEvent, jsize_VirtualKeyboardEvent);
+    VirtualKeyboardEvent__init_1(this, p_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

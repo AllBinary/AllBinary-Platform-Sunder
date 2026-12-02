@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.basket
+# jclass ValidationView extends BasketView implements ValidationComponentInterface
+var ValidationView__sinit: s64 = 0s64;
+func ValidationView__clinit() s64 {
+    if (ValidationView__sinit != 0s64) {
+        return 0s64;
+    }
+    ValidationView__sinit = 1s64;
+    BasketView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    BasketView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ValidationView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__new_1(p_transformInfoInterface: s64) s64 {
+    ValidationView__clinit();
+    var this: s64 = jnew(jcid_ValidationView, jsize_ValidationView);
+    ValidationView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ValidationView__m_isValid_0(this: s64) s64 {
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__m_validationInfo_0(this: s64) s64 {
+    return MESSAGES__sget_CONTACTADMIN();
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return BasketView__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+

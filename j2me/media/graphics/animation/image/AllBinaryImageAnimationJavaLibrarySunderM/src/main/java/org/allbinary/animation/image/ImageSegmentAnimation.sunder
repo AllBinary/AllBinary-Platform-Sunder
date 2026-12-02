@@ -1,0 +1,167 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass ImageSegmentAnimation extends ImageAnimation
+# jfield ImageSegmentAnimation startX startY drawWidth drawHeight circularIndexUtil sequenceArray
+var ImageSegmentAnimation__sinit: s64 = 0s64;
+func ImageSegmentAnimation__clinit() s64 {
+    if (ImageSegmentAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageSegmentAnimation__sinit = 1s64;
+    ImageAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__init_3(this: s64, p_image: s64, p_sequenceArray: s64, p_animationBehavior: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_sequenceArray: s64 = p_sequenceArray;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    ImageAnimation__init_2(this, l_image, l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageSegmentAnimation__initFields(this);
+    ImageSegmentAnimation__uset_startX(this, 0s64);
+    ImageSegmentAnimation__uset_startY(this, 0s64);
+    ImageSegmentAnimation__uset_drawWidth(this, jm_getWidth_0(jm_getImage_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageSegmentAnimation__uset_drawHeight(this, jm_getHeight_0(jm_getImage_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageSegmentAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(ImageSegmentAnimation__uget_drawHeight(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__new_3(p_image: s64, p_sequenceArray: s64, p_animationBehavior: s64) s64 {
+    ImageSegmentAnimation__clinit();
+    var this: s64 = jnew(jcid_ImageSegmentAnimation, jsize_ImageSegmentAnimation);
+    ImageSegmentAnimation__init_3(this, p_image, p_sequenceArray, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_nextFrame_0(this: s64) s64 {
+    jm_next_0(ImageSegmentAnimation__uget_circularIndexUtil(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_previousFrame_0(this: s64) s64 {
+    jm_previous_0(ImageSegmentAnimation__uget_circularIndexUtil(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_setFrame_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    jm_setIndex_1__hI(ImageSegmentAnimation__uget_circularIndexUtil(this), l_index);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_getFrame_0(this: s64) s64 {
+    return jm_getIndex_0(ImageSegmentAnimation__uget_circularIndexUtil(this));
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_getSize_0(this: s64) s64 {
+    return jm_getSize_0(ImageSegmentAnimation__uget_circularIndexUtil(this));
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_setSequence_1__pA(this: s64, p_sequenceArray: s64) s64 {
+    var l_sequenceArray: s64 = p_sequenceArray;
+    ImageSegmentAnimation__uset_sequenceArray(this, l_sequenceArray);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_getSequence_0(this: s64) s64 {
+    return ImageSegmentAnimation__uget_sequenceArray(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_getStartX_0(this: s64) s64 {
+    return ImageSegmentAnimation__uget_startX(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_setStartX_1__pI(this: s64, p_startX: s64) s64 {
+    var l_startX: s64 = p_startX;
+    ImageSegmentAnimation__uset_startX(this, l_startX);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_getStartY_0(this: s64) s64 {
+    return ImageSegmentAnimation__uget_startY(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_setStartY_1__pI(this: s64, p_startY: s64) s64 {
+    var l_startY: s64 = p_startY;
+    ImageSegmentAnimation__uset_startY(this, l_startY);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_getDrawWidth_0(this: s64) s64 {
+    return ImageSegmentAnimation__uget_drawWidth(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_setDrawWidth_1__pI(this: s64, p_drawWidth: s64) s64 {
+    var l_drawWidth: s64 = p_drawWidth;
+    ImageSegmentAnimation__uset_drawWidth(this, l_drawWidth);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_getDrawHeight_0(this: s64) s64 {
+    return ImageSegmentAnimation__uget_drawHeight(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageSegmentAnimation__m_setDrawHeight_1__pI(this: s64, p_drawHeight: s64) s64 {
+    var l_drawHeight: s64 = p_drawHeight;
+    ImageSegmentAnimation__uset_drawHeight(this, l_drawHeight);
+    return 0s64;
+    return 0s64;
+}
+

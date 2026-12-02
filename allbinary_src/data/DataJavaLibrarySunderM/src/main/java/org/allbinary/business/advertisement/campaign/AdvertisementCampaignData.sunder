@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.advertisement.campaign
+# jclass AdvertisementCampaignData extends Object
+# jfield AdvertisementCampaignData NAME DESCRIPTION CONFIG
+var AdvertisementCampaignData__sinit: s64 = 0s64;
+var AdvertisementCampaignData__sv_instance: s64 = 0s64;
+func AdvertisementCampaignData__sget_instance() s64 {
+    AdvertisementCampaignData__clinit();
+    return AdvertisementCampaignData__sv_instance;
+    return 0s64;
+}
+func AdvertisementCampaignData__sset_instance(v: s64) s64 {
+    AdvertisementCampaignData__clinit();
+    AdvertisementCampaignData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AdvertisementCampaignData__clinit() s64 {
+    if (AdvertisementCampaignData__sinit != 0s64) {
+        return 0s64;
+    }
+    AdvertisementCampaignData__sinit = 1s64;
+    Object__clinit();
+    AdvertisementCampaignData__sv_instance = AdvertisementCampaignData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementCampaignData__initFields(this: s64) s64 {
+    AdvertisementCampaignData__uset_NAME(this, jr_literal(&jls_cf772110b0a8, startof("ADVERTISEMENTCAMPAIGN_NAME\0"), 26s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementCampaignData__uset_DESCRIPTION(this, jr_literal(&jls_312b853c1bac, startof("ADVERTISEMENTCAMPAIGN_DESCRIPTION\0"), 33s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementCampaignData__uset_CONFIG(this, jr_literal(&jls_9865fa1b0899, startof("ADVERTISEMENTCAMPAIGN_CONFIG\0"), 28s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementCampaignData__s_getInstance_0() s64 {
+    AdvertisementCampaignData__clinit();
+    return AdvertisementCampaignData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementCampaignData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementCampaignData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementCampaignData__new_0() s64 {
+    AdvertisementCampaignData__clinit();
+    var this: s64 = jnew(jcid_AdvertisementCampaignData, jsize_AdvertisementCampaignData);
+    AdvertisementCampaignData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_cf772110b0a8: s64 = 0s64;
+var jls_312b853c1bac: s64 = 0s64;
+var jls_9865fa1b0899: s64 = 0s64;
+

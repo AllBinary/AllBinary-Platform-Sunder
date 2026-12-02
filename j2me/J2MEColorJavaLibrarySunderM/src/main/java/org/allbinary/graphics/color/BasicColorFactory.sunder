@@ -1,0 +1,227 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass BasicColorFactory extends Object
+# jfield BasicColorFactory NULL_COLOR TAN SKIN_PINK RED LIGHT_RED DARK_GREEN GREEN LIGHT_GREEN PURPLE BLUE LIGHT_BLUE VERY_LIGHT_BLUE PUCE AQUA YELLOW PINK BLACK GREY LIGHT_GREY DARK_GREY ORANGE BROWN WHITE TRANSPARENT_COLOR TRANSPARENT_GREY TRANSPARENT_BLACK TRANSPARENT_RED CLEAR_COLOR BORDER_COLOR
+var BasicColorFactory__sinit: s64 = 0s64;
+var BasicColorFactory__sv_instance: s64 = 0s64;
+func BasicColorFactory__sget_instance() s64 {
+    BasicColorFactory__clinit();
+    return BasicColorFactory__sv_instance;
+    return 0s64;
+}
+func BasicColorFactory__sset_instance(v: s64) s64 {
+    BasicColorFactory__clinit();
+    BasicColorFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func BasicColorFactory__clinit() s64 {
+    if (BasicColorFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__sinit = 1s64;
+    Object__clinit();
+    BasicColorFactory__sv_instance = BasicColorFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BasicColorFactory__initFields(this: s64) s64 {
+    BasicColorFactory__uset_NULL_COLOR(this, jm_createInstanceARGB_5__hIIIIS(this, 255s64, 255s64, 255s64, 255s64, jr_literal(&jls_2afc9c6c9df3, startof("null color\0"), 10s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_TAN(this, jm_createInstance_1__hI(this, 15325365s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_SKIN_PINK(this, jm_createInstance_1__hI(this, 16633550s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_RED(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 16711680s64, jr_literal(&jls_ffdf570d6650, startof("red\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_LIGHT_RED(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 16752800s64, jr_literal(&jls_786e89c5bfc8, startof("light red\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_DARK_GREEN(this, jm_createInstance_1__hI(this, 65280s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_GREEN(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 56576s64, jr_literal(&jls_f1c42405d6a7, startof("green\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_LIGHT_GREEN(this, jm_createInstance_1__hI(this, 30464s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_PURPLE(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 4194368s64, jr_literal(&jls_8ec31d5f5e5e, startof("purple\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_BLUE(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 255s64, jr_literal(&jls_718723fd5197, startof("blue\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_LIGHT_BLUE(this, jm_createInstance_1__hI(this, 43775s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_VERY_LIGHT_BLUE(this, jm_createInstance_1__hI(this, 51s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_PUCE(this, jm_createInstance_1__hI(this, 16711850s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_AQUA(this, jm_createInstance_1__hI(this, 65535s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_YELLOW(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 16776960s64, jr_literal(&jls_d16508be0b36, startof("yellow\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_PINK(this, jm_createInstance_1__hI(this, 16711935s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_BLACK(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 0s64, jr_literal(&jls_68f54da147d8, startof("black\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_GREY(this, jm_createInstanceAN_3__hIIS(this, jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), 11184810s64, jr_literal(&jls_9f54766411b2, startof("grey\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_LIGHT_GREY(this, jm_createInstance_1__hI(this, 12632256s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_DARK_GREY(this, jm_createInstance_1__hI(this, 4210752s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_ORANGE(this, jm_createInstance_1__hI(this, 14710552s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_BROWN(this, jm_createInstance_1__hI(this, 9792256s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_WHITE(this, jm_createInstance_1__hI(this, 16777215s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_TRANSPARENT_COLOR(this, jm_createInstanceAN_3__hIIS(this, 0s64, 0s64, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_TRANSPARENT_GREY(this, jm_createInstanceAN_3__hIIS(this, 1375731712s64, 15527148s64, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_TRANSPARENT_BLACK(this, jm_createInstanceAN_3__hIIS(this, 1375731712s64, 0s64, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_TRANSPARENT_RED(this, jm_createInstanceAN_3__hIIS(this, 1375731712s64, 16711680s64, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_CLEAR_COLOR(this, BasicColorFactory__uget_BLACK(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicColorFactory__uset_BORDER_COLOR(this, BasicColorFactory__uget_WHITE(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicColorFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return BasicColorFactory__initFields(this);
+    return 0s64;
+}
+func BasicColorFactory__new_0() s64 {
+    BasicColorFactory__clinit();
+    var this: s64 = jnew(jcid_BasicColorFactory, jsize_BasicColorFactory);
+    BasicColorFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicColorFactory__s_getInstance_0() s64 {
+    BasicColorFactory__clinit();
+    return BasicColorFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func BasicColorFactory__m_createInstance_1__pI(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    return BasicColor__new_3(jgetf_ALPHA(BasicColorUtil__s_getInstance_0()), l_value, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+func BasicColorFactory__m_createInstanceA_2__pII(this: s64, p_alphaValue: s64, p_value: s64) s64 {
+    var l_alphaValue: s64 = p_alphaValue;
+    var l_value: s64 = p_value;
+    return BasicColor__new_3(l_alphaValue, l_value, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+func BasicColorFactory__m_createInstanceAN_3__pIIS(this: s64, p_alphaValue: s64, p_value: s64, p_name: s64) s64 {
+    var l_alphaValue: s64 = p_alphaValue;
+    var l_value: s64 = p_value;
+    var l_name: s64 = p_name;
+    return BasicColor__new_3(l_alphaValue, l_value, l_name);
+    return 0s64;
+    return 0s64;
+}
+func BasicColorFactory__m_createInstanceARGB_5__pIIIIS(this: s64, p_alphaValue: s64, p_r: s64, p_g: s64, p_b: s64, p_name: s64) s64 {
+    var l_alphaValue: s64 = p_alphaValue;
+    var l_r: s64 = p_r;
+    var l_g: s64 = p_g;
+    var l_b: s64 = p_b;
+    var l_name: s64 = p_name;
+    var l_ALPHA_MASK: s64 = ji(4278190080s64);
+    return BasicColor__new_3(l_alphaValue, ji((ji((ji((((((jishl(l_alphaValue, 24s64)) & l_ALPHA_MASK))) +% ((((jishl(l_r, 16s64)) & 16711680s64))))) +% ((((jishl(l_g, 8s64)) & 65280s64))))) +% (((l_b & 255s64))))), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+var jls_2afc9c6c9df3: s64 = 0s64;
+var jls_ffdf570d6650: s64 = 0s64;
+var jls_786e89c5bfc8: s64 = 0s64;
+var jls_f1c42405d6a7: s64 = 0s64;
+var jls_8ec31d5f5e5e: s64 = 0s64;
+var jls_718723fd5197: s64 = 0s64;
+var jls_d16508be0b36: s64 = 0s64;
+var jls_68f54da147d8: s64 = 0s64;
+var jls_9f54766411b2: s64 = 0s64;
+

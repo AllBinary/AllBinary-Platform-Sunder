@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass TenderTypeFactory extends Object
+# jfield TenderTypeFactory CREDITCARD CHECK ACH
+var TenderTypeFactory__sinit: s64 = 0s64;
+var TenderTypeFactory__sv_instance: s64 = 0s64;
+func TenderTypeFactory__sget_instance() s64 {
+    TenderTypeFactory__clinit();
+    return TenderTypeFactory__sv_instance;
+    return 0s64;
+}
+func TenderTypeFactory__sset_instance(v: s64) s64 {
+    TenderTypeFactory__clinit();
+    TenderTypeFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TenderTypeFactory__clinit() s64 {
+    if (TenderTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TenderTypeFactory__sinit = 1s64;
+    Object__clinit();
+    TenderTypeFactory__sv_instance = TenderTypeFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TenderTypeFactory__initFields(this: s64) s64 {
+    TenderTypeFactory__uset_CREDITCARD(this, TenderType__new_1(jr_literal(&jls_eabaa2c3dac2, startof("Credit Card\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TenderTypeFactory__uset_CHECK(this, TenderType__new_1(jr_literal(&jls_9b19da2be04d, startof("Check\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TenderTypeFactory__uset_ACH(this, TenderType__new_1(jr_literal(&jls_307d60783232, startof("Ach\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TenderTypeFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TenderTypeFactory__initFields(this);
+    return 0s64;
+}
+func TenderTypeFactory__new_0() s64 {
+    TenderTypeFactory__clinit();
+    var this: s64 = jnew(jcid_TenderTypeFactory, jsize_TenderTypeFactory);
+    TenderTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TenderTypeFactory__s_getInstance_0() s64 {
+    TenderTypeFactory__clinit();
+    return TenderTypeFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_eabaa2c3dac2: s64 = 0s64;
+var jls_9b19da2be04d: s64 = 0s64;
+var jls_307d60783232: s64 = 0s64;
+

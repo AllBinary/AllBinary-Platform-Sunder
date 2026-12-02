@@ -1,0 +1,180 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.motion
+# jclass ConstrainedMotionRectangles extends MotionRectangles
+# jfield ConstrainedMotionRectangles logUtil motionRectangleConstraintsInterface
+var ConstrainedMotionRectangles__sinit: s64 = 0s64;
+var ConstrainedMotionRectangles__sv_NAME: s64 = 0s64;
+func ConstrainedMotionRectangles__sget_NAME() s64 {
+    ConstrainedMotionRectangles__clinit();
+    return ConstrainedMotionRectangles__sv_NAME;
+    return 0s64;
+}
+func ConstrainedMotionRectangles__sset_NAME(v: s64) s64 {
+    ConstrainedMotionRectangles__clinit();
+    ConstrainedMotionRectangles__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func ConstrainedMotionRectangles__clinit() s64 {
+    if (ConstrainedMotionRectangles__sinit != 0s64) {
+        return 0s64;
+    }
+    ConstrainedMotionRectangles__sinit = 1s64;
+    MotionRectangles__clinit();
+    ConstrainedMotionRectangles__sv_NAME = jr_literal(&jls_60488431d493, startof("constrainedMotionRectangles_\0"), 28s64);
+    return 0s64;
+    return 0s64;
+}
+func ConstrainedMotionRectangles__initFields(this: s64) s64 {
+    ConstrainedMotionRectangles__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ConstrainedMotionRectangles__init_2(this: s64, p_motionRectangleConstraintsInterface: s64, p_motionRectangles: s64) s64 {
+    var l_motionRectangleConstraintsInterface: s64 = p_motionRectangleConstraintsInterface;
+    var l_motionRectangles: s64 = p_motionRectangles;
+    MotionRectangles__init_2(this, ConstrainedMotionRectangles__uget_NAME(this), jm_getImageComparisonResult_0(l_motionRectangles));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ConstrainedMotionRectangles__initFields(this);
+    jm_setMotionRectangleConstraintsInterface_1__hO(this, l_motionRectangleConstraintsInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ConstrainedMotionRectangles__new_2(p_motionRectangleConstraintsInterface: s64, p_motionRectangles: s64) s64 {
+    ConstrainedMotionRectangles__clinit();
+    var this: s64 = jnew(jcid_ConstrainedMotionRectangles, jsize_ConstrainedMotionRectangles);
+    ConstrainedMotionRectangles__init_2(this, p_motionRectangleConstraintsInterface, p_motionRectangles);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ConstrainedMotionRectangles__m_applyMotionRectangleConstraints_1__pO(this: s64, p_motionRectangles: s64) s64 {
+    var l_motionRectangles: s64 = p_motionRectangles;
+    jm_putF_3__hSOS(ConstrainedMotionRectangles__uget_logUtil(this), jr_concat(jr_literal(&jls_51b51ae38367, startof("Start - Size Before: \0"), 21s64), jr_strOfLong(jm_size_0(jm_getVector_0(l_motionRectangles)))), this, jr_literal(&jls_feaf5b183a05, startof("applyMotionRectangleConstraints\0"), 31s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bufferedImageArray: s64 = jm_getBufferedImages_0(jm_getImageComparisonResult_0(l_motionRectangles));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bufferedImage: s64 = jr_aget(l_bufferedImageArray, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vector2: s64 = jm_getVector_0(l_motionRectangles);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_vector2);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N69578: bool = true;
+        for true {
+            if (not jfirst_N69578) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69578 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_motionRectangle: s64 = jm_get_1__hI(l_vector2, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_rectangle: s64 = jm_getRectangle_0(l_motionRectangle);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_isTooSmall: s64 = jm_isTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(l_isTooSmall) {
+                continue;
+            }
+            var l_isAreaTooSmall: s64 = jm_isAreaTooSmall_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(l_isAreaTooSmall) {
+                continue;
+            }
+            var l_isTooBig: s64 = jm_isTooBig_1__hO(jm_getMotionRectangleConstraintsInterface_0(this), l_rectangle);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(l_isTooBig) {
+                continue;
+            }
+            var l_isValid: s64 = jm_isValid_3__hUOU(jm_getMotionRectangleConstraintsInterface_0(this), jm_getFrameTwo_0(jm_getImageComparisonResult_0(this)), l_bufferedImage, jm_getRectangle_0(l_motionRectangle));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jnot(l_isValid)) {
+                continue;
+            }
+            if jt(jb((jt(jb((jt(jb((jt(jnot(l_isTooSmall)) and jt(jnot(l_isAreaTooSmall))))) and jt(jnot(l_isTooBig))))) and jt(l_isValid)))) {
+                jm_add_1__hO(l_vector, l_motionRectangle);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVector_1__hO(this, l_vector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ConstrainedMotionRectangles__m_getMotionRectangleConstraintsInterface_0(this: s64) s64 {
+    return ConstrainedMotionRectangles__uget_motionRectangleConstraintsInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func ConstrainedMotionRectangles__m_setMotionRectangleConstraintsInterface_1__pO(this: s64, p_motionRectangleConstraintsInterface: s64) s64 {
+    var l_motionRectangleConstraintsInterface: s64 = p_motionRectangleConstraintsInterface;
+    ConstrainedMotionRectangles__uset_motionRectangleConstraintsInterface(this, l_motionRectangleConstraintsInterface);
+    return 0s64;
+    return 0s64;
+}
+var jls_60488431d493: s64 = 0s64;
+var jls_51b51ae38367: s64 = 0s64;
+var jls_feaf5b183a05: s64 = 0s64;
+

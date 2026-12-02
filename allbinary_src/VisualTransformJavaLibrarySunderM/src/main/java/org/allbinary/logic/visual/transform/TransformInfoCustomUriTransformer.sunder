@@ -1,0 +1,61 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform
+# jclass TransformInfoCustomUriTransformer extends BasicTransformer
+var TransformInfoCustomUriTransformer__sinit: s64 = 0s64;
+func TransformInfoCustomUriTransformer__clinit() s64 {
+    if (TransformInfoCustomUriTransformer__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformInfoCustomUriTransformer__sinit = 1s64;
+    BasicTransformer__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoCustomUriTransformer__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoCustomUriTransformer__init_2(this: s64, p_abeClientInformation: s64, p_transformInfoInterface: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    BasicTransformer__init_2(this, l_abeClientInformation, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoCustomUriTransformer__initFields(this);
+    var l_transformInfoObjectConfigInterface: s64 = jm_getInstance_2__hOO(TransformInfoObjectConfigAndManipulatorFactory__s_getInstance_0(), l_abeClientInformation, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setURIResolver_1__hO(this, CustomUriResolver__new_2(jm_getImportUriPath_0(l_transformInfoObjectConfigInterface), jm_getURIResolver_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoCustomUriTransformer__new_2(p_abeClientInformation: s64, p_transformInfoInterface: s64) s64 {
+    TransformInfoCustomUriTransformer__clinit();
+    var this: s64 = jnew(jcid_TransformInfoCustomUriTransformer, jsize_TransformInfoCustomUriTransformer);
+    TransformInfoCustomUriTransformer__init_2(this, p_abeClientInformation, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

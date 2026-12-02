@@ -1,0 +1,288 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.configuration
+# jclass InputAutomationModuleConfigurations extends Object
+# jfield InputAutomationModuleConfigurations logUtil hashMap
+var InputAutomationModuleConfigurations__sinit: s64 = 0s64;
+func InputAutomationModuleConfigurations__clinit() s64 {
+    if (InputAutomationModuleConfigurations__sinit != 0s64) {
+        return 0s64;
+    }
+    InputAutomationModuleConfigurations__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__initFields(this: s64) s64 {
+    InputAutomationModuleConfigurations__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__init_2(this: s64, p_abeClientInformation: s64, p_file: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_file: s64 = p_file;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationModuleConfigurations__initFields(this);
+    jm_setHashMap_1__hO(this, HashMap__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bytes: s64 = jr_newArray(100000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_idFile: s64 = FileInputStream__new_1(l_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_length: s64 = jm_read_1__hA(l_idFile, l_bytes);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_data: s64 = jr_newString1(l_bytes);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_endIndex: s64 = String__m_lastIndexOfChar_1(l_data, 62s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_document: s64 = DomDocumentHelper__s_create_1__hS(jm_substring_2__hII(l_data, 0s64, ji((l_endIndex +% 1s64))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nodeList: s64 = jm_getElementsByTagName_1__hS(l_document, NewInputAutomationModulesData__sget_NAME());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_getLength_0(l_nodeList) > 0s64))) {
+        var l_nameNodeList: s64 = jm_getElementsByTagName_1__hS(l_document, InputAutomationModuleData__sget_NAME());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_literal(&jls_c70b33a11f82, startof("Number Of Module(s) Specified: \0"), 31s64), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_literal(&jls_96db7132a77c, startof("Contructor\0"), 10s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N78286: bool = true;
+            for true {
+                if (not jfirst_N78286) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N78286 = false;
+                if (not jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) {
+                    break;
+                }
+                var l_node: s64 = jm_item_1__hI(l_nameNodeList, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_add_1__hO(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__new_2(p_abeClientInformation: s64, p_file: s64) s64 {
+    InputAutomationModuleConfigurations__clinit();
+    var this: s64 = jnew(jcid_InputAutomationModuleConfigurations, jsize_InputAutomationModuleConfigurations);
+    InputAutomationModuleConfigurations__init_2(this, p_abeClientInformation, p_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__init_b_2(this: s64, p_abeClientInformation: s64, p_document: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_document: s64 = p_document;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationModuleConfigurations__initFields(this);
+    jm_setHashMap_1__hO(this, HashMap__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nameNodeList: s64 = jm_getElementsByTagName_1__hS(l_document, InputAutomationModuleData__sget_NAME());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(InputAutomationModuleConfigurations__uget_logUtil(this), jr_concat(jr_literal(&jls_c70b33a11f82, startof("Number Of Module(s) Specified: \0"), 31s64), jr_strOf(jm_getLength_0(l_nameNodeList))), this, jr_literal(&jls_96db7132a77c, startof("Contructor\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N78722: bool = true;
+        for true {
+            if (not jfirst_N78722) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N78722 = false;
+            if (not jt(jb((l_index < jm_getLength_0(l_nameNodeList))))) {
+                break;
+            }
+            var l_node: s64 = jm_item_1__hI(l_nameNodeList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_add_1__hO(this, InputAutomationModuleConfiguration__new_2(l_abeClientInformation, l_node));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__new_b_2(p_abeClientInformation: s64, p_document: s64) s64 {
+    InputAutomationModuleConfigurations__clinit();
+    var this: s64 = jnew(jcid_InputAutomationModuleConfigurations, jsize_InputAutomationModuleConfigurations);
+    InputAutomationModuleConfigurations__init_b_2(this, p_abeClientInformation, p_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__init_1(this: s64, p_inputAutomationModuleConfigurationList: s64) s64 {
+    var l_inputAutomationModuleConfigurationList: s64 = p_inputAutomationModuleConfigurationList;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationModuleConfigurations__initFields(this);
+    jm_setHashMap_1__hO(this, HashMap__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_inputAutomationModuleConfigurationList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_inputAutomationModuleConfiguration: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N79094: bool = true;
+        for true {
+            if (not jfirst_N79094) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N79094 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_inputAutomationModuleConfiguration = jm_get_1__hI(l_inputAutomationModuleConfigurationList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_add_1__hO(this, l_inputAutomationModuleConfiguration);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__new_1(p_inputAutomationModuleConfigurationList: s64) s64 {
+    InputAutomationModuleConfigurations__clinit();
+    var this: s64 = jnew(jcid_InputAutomationModuleConfigurations, jsize_InputAutomationModuleConfigurations);
+    InputAutomationModuleConfigurations__init_1(this, p_inputAutomationModuleConfigurationList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationModuleConfigurations__initFields(this);
+    jm_setHashMap_1__hO(this, HashMap__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__new_0() s64 {
+    InputAutomationModuleConfigurations__clinit();
+    var this: s64 = jnew(jcid_InputAutomationModuleConfigurations, jsize_InputAutomationModuleConfigurations);
+    InputAutomationModuleConfigurations__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__m_add_1__pO(this: s64, p_inputAutomationModuleConfiguration: s64) s64 {
+    var l_inputAutomationModuleConfiguration: s64 = p_inputAutomationModuleConfiguration;
+    jm_put_2__hSO(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration), l_inputAutomationModuleConfiguration);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__m_remove_1__pO(this: s64, p_inputAutomationModuleConfiguration: s64) s64 {
+    var l_inputAutomationModuleConfiguration: s64 = p_inputAutomationModuleConfiguration;
+    jm_remove_1__hS(jm_getHashMap_0(this), jm_getClassName_0(l_inputAutomationModuleConfiguration));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__m_getHashMap_0(this: s64) s64 {
+    return InputAutomationModuleConfigurations__uget_hashMap(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationModuleConfigurations__m_setHashMap_1__pO(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    InputAutomationModuleConfigurations__uset_hashMap(this, l_hashMap);
+    return 0s64;
+    return 0s64;
+}
+var jls_c70b33a11f82: s64 = 0s64;
+var jls_96db7132a77c: s64 = 0s64;
+

@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2022 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable.screen
+# jclass AboutPaintableFactory extends Object
+# jfield AboutPaintableFactory paintableArray
+var AboutPaintableFactory__sinit: s64 = 0s64;
+var AboutPaintableFactory__sv_instance: s64 = 0s64;
+func AboutPaintableFactory__sget_instance() s64 {
+    AboutPaintableFactory__clinit();
+    return AboutPaintableFactory__sv_instance;
+    return 0s64;
+}
+func AboutPaintableFactory__sset_instance(v: s64) s64 {
+    AboutPaintableFactory__clinit();
+    AboutPaintableFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AboutPaintableFactory__clinit() s64 {
+    if (AboutPaintableFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AboutPaintableFactory__sinit = 1s64;
+    Object__clinit();
+    AboutPaintableFactory__sv_instance = AboutPaintableFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AboutPaintableFactory__initFields(this: s64) s64 {
+    AboutPaintableFactory__uset_paintableArray(this, jr_aput(jr_newArray(1s64), 0s64, NullPaintable__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AboutPaintableFactory__s_getInstance_0() s64 {
+    AboutPaintableFactory__clinit();
+    return AboutPaintableFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AboutPaintableFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AboutPaintableFactory__initFields(this);
+    var l_INFO: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, jr_literal(&jls_8a265fdd09f5, startof("Built with the\0"), 14s64)), 1s64, jr_literal(&jls_407cd5a3d6a6, startof("AllBinary Platform\0"), 18s64)), 2s64, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), 3s64, jr_literal(&jls_1921c9fd50a5, startof("Comments or Questions:\0"), 22s64)), 4s64, jr_literal(&jls_9ade37f43bc6, startof("support@allbinary.com\0"), 21s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_DEVELOPERS: s64 = jr_aput(jr_aput(jr_newArray(2s64), 0s64, jr_literal(&jls_0dca89fac5a7, startof("Developed By:\0"), 13s64)), 1s64, jr_literal(&jls_d18363cc2dbd, startof("Travis Berthelot\0"), 16s64));
+    AboutPaintableFactory__uset_paintableArray(this, jm_getPaintableArrayInstance_0(AboutPaintable__s_getInstance_2__hAA(l_INFO, l_DEVELOPERS)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AboutPaintableFactory__new_0() s64 {
+    AboutPaintableFactory__clinit();
+    var this: s64 = jnew(jcid_AboutPaintableFactory, jsize_AboutPaintableFactory);
+    AboutPaintableFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_8a265fdd09f5: s64 = 0s64;
+var jls_407cd5a3d6a6: s64 = 0s64;
+var jls_1921c9fd50a5: s64 = 0s64;
+var jls_9ade37f43bc6: s64 = 0s64;
+var jls_0dca89fac5a7: s64 = 0s64;
+var jls_d18363cc2dbd: s64 = 0s64;
+

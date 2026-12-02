@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass GameKey extends Input
+var GameKey__sinit: s64 = 0s64;
+var GameKey__sv_NULL_GAME_KEY: s64 = 0s64;
+func GameKey__sget_NULL_GAME_KEY() s64 {
+    GameKey__clinit();
+    return GameKey__sv_NULL_GAME_KEY;
+    return 0s64;
+}
+func GameKey__sset_NULL_GAME_KEY(v: s64) s64 {
+    GameKey__clinit();
+    GameKey__sv_NULL_GAME_KEY = v;
+    return v;
+    return 0s64;
+}
+func GameKey__clinit() s64 {
+    if (GameKey__sinit != 0s64) {
+        return 0s64;
+    }
+    GameKey__sinit = 1s64;
+    Input__clinit();
+    GameKey__sv_NULL_GAME_KEY = GameKey__new_2(((-1s64)), jgetf_NULL_STRING(StringUtil__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+func GameKey__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameKey__init_2(this: s64, p_key: s64, p_name: s64) s64 {
+    var l_key: s64 = p_key;
+    var l_name: s64 = p_name;
+    Input__init_2(this, l_key, l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKey__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameKey__new_2(p_key: s64, p_name: s64) s64 {
+    GameKey__clinit();
+    var this: s64 = jnew(jcid_GameKey, jsize_GameKey);
+    GameKey__init_2(this, p_key, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameKey__m_toString_0(this: s64) s64 {
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_53e26b171b48, startof("GameKey \0"), 8s64)), Input__m_toString_0(this)));
+    return 0s64;
+    return 0s64;
+}
+var jls_53e26b171b48: s64 = 0s64;
+

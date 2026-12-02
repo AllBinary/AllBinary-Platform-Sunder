@@ -1,0 +1,160 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.unit
+# jclass UnitWaypointStrings extends Object
+# jfield UnitWaypointStrings PATHING WANDERING THINKING THINKING_ABOUT_TARGET TARGET KILL STOP WAYPOINT_DESTROYED_SHORT WAYPOINT_DESTROYED ALL_VISITED_SHORT ALL_VISITED ALREADY_THERE_SHORT ALREADY_THERE NEXT_PATH_NODE _ALL_VISITED_SHORT _ALREADY_THERE_SHORT VISITED_MOST_OF_THE_PATH RETURNING_AS_WAYPOINT_PATH_LIST
+var UnitWaypointStrings__sinit: s64 = 0s64;
+var UnitWaypointStrings__sv_instance: s64 = 0s64;
+func UnitWaypointStrings__sget_instance() s64 {
+    UnitWaypointStrings__clinit();
+    return UnitWaypointStrings__sv_instance;
+    return 0s64;
+}
+func UnitWaypointStrings__sset_instance(v: s64) s64 {
+    UnitWaypointStrings__clinit();
+    UnitWaypointStrings__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func UnitWaypointStrings__clinit() s64 {
+    if (UnitWaypointStrings__sinit != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__sinit = 1s64;
+    Object__clinit();
+    UnitWaypointStrings__sv_instance = UnitWaypointStrings__new_0();
+    return 0s64;
+    return 0s64;
+}
+func UnitWaypointStrings__initFields(this: s64) s64 {
+    UnitWaypointStrings__uset_PATHING(this, jr_literal(&jls_d7ece89af275, startof("Pathing\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_WANDERING(this, jr_literal(&jls_39a6e0123015, startof("Order?\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_THINKING(this, jr_literal(&jls_1a7fa4bedcab, startof("Thinking\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_THINKING_ABOUT_TARGET(this, jr_literal(&jls_7bc7a169b6bc, startof("Hmmm\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_TARGET(this, jr_literal(&jls_ace2f7afc634, startof("Target\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_KILL(this, jr_literal(&jls_89d300862875, startof("Kill!\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_STOP(this, jr_literal(&jls_38d958d1eb01, startof("Stop\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_WAYPOINT_DESTROYED_SHORT(this, jr_literal(&jls_9f00bc162c9c, startof("Uh Oh\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_WAYPOINT_DESTROYED(this, jr_literal(&jls_03d897aa26cb, startof("Waypoint Destroyed\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_ALL_VISITED_SHORT(this, jr_literal(&jls_df3f2437109b, startof("Arrived\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_ALL_VISITED(this, jr_literal(&jls_2f3ff8bf3718, startof("All Visited\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_ALREADY_THERE_SHORT(this, jr_literal(&jls_2ab2f31e5bc5, startof("Again?\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_ALREADY_THERE(this, jr_literal(&jls_ef82092a8a2f, startof("Already There\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_NEXT_PATH_NODE(this, jr_concat(jgetf_NEXT(CommonLabels__s_getInstance_0()), jr_literal(&jls_64c3052a1fcb, startof(" Path Node\0"), 10s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset__ALL_VISITED_SHORT(this, jr_literal(&jls_a929b9068741, startof(" Arrived\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset__ALREADY_THERE_SHORT(this, jr_literal(&jls_aebf7a60ad20, startof(" Again?\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_VISITED_MOST_OF_THE_PATH(this, jr_literal(&jls_6dc83b22f870, startof(" visited most of the path\0"), 25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UnitWaypointStrings__uset_RETURNING_AS_WAYPOINT_PATH_LIST(this, jr_literal(&jls_2d4e0987fcdd, startof(" returning as waypointPathsList was runningWaypointPathList\0"), 59s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UnitWaypointStrings__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return UnitWaypointStrings__initFields(this);
+    return 0s64;
+}
+func UnitWaypointStrings__new_0() s64 {
+    UnitWaypointStrings__clinit();
+    var this: s64 = jnew(jcid_UnitWaypointStrings, jsize_UnitWaypointStrings);
+    UnitWaypointStrings__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func UnitWaypointStrings__s_getInstance_0() s64 {
+    UnitWaypointStrings__clinit();
+    return UnitWaypointStrings__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_d7ece89af275: s64 = 0s64;
+var jls_39a6e0123015: s64 = 0s64;
+var jls_1a7fa4bedcab: s64 = 0s64;
+var jls_7bc7a169b6bc: s64 = 0s64;
+var jls_ace2f7afc634: s64 = 0s64;
+var jls_89d300862875: s64 = 0s64;
+var jls_38d958d1eb01: s64 = 0s64;
+var jls_9f00bc162c9c: s64 = 0s64;
+var jls_03d897aa26cb: s64 = 0s64;
+var jls_df3f2437109b: s64 = 0s64;
+var jls_2f3ff8bf3718: s64 = 0s64;
+var jls_2ab2f31e5bc5: s64 = 0s64;
+var jls_ef82092a8a2f: s64 = 0s64;
+var jls_64c3052a1fcb: s64 = 0s64;
+var jls_a929b9068741: s64 = 0s64;
+var jls_aebf7a60ad20: s64 = 0s64;
+var jls_6dc83b22f870: s64 = 0s64;
+var jls_2d4e0987fcdd: s64 = 0s64;
+

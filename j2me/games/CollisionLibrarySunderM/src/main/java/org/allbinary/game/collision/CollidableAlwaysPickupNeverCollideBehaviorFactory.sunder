@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.collision
+# jclass CollidableAlwaysPickupNeverCollideBehaviorFactory extends CollidableBaseBehaviorFactory
+# jfield CollidableAlwaysPickupNeverCollideBehaviorFactory instance
+var CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit: s64 = 0s64;
+var CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC: s64 = 0s64;
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC() s64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC;
+    return 0s64;
+}
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__sset_instanceC(v: s64) s64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = v;
+    return v;
+    return 0s64;
+}
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit() s64 {
+    if (CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sinit = 1s64;
+    CollidableBaseBehaviorFactory__clinit();
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__sv_instanceC = CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(this: s64) s64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__uset_instance(this, CollidableAlwaysPickupNeverCollideBehavior__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(this: s64) s64 {
+    CollidableBaseBehaviorFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__initFields(this);
+    return 0s64;
+}
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__new_0() s64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    var this: s64 = jnew(jcid_CollidableAlwaysPickupNeverCollideBehaviorFactory, jsize_CollidableAlwaysPickupNeverCollideBehaviorFactory);
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0() s64 {
+    CollidableAlwaysPickupNeverCollideBehaviorFactory__clinit();
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__sget_instanceC();
+    return 0s64;
+    return 0s64;
+}
+func CollidableAlwaysPickupNeverCollideBehaviorFactory__m_createBehavior_0(this: s64) s64 {
+    return CollidableAlwaysPickupNeverCollideBehaviorFactory__uget_instance(this);
+    return 0s64;
+    return 0s64;
+}
+

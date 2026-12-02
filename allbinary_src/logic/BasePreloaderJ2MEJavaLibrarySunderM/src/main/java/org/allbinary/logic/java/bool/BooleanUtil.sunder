@@ -1,0 +1,154 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.bool
+# jclass BooleanUtil extends Object
+# jfield BooleanUtil tsUtil
+var BooleanUtil__sinit: s64 = 0s64;
+var BooleanUtil__sv_instance: s64 = 0s64;
+func BooleanUtil__sget_instance() s64 {
+    BooleanUtil__clinit();
+    return BooleanUtil__sv_instance;
+    return 0s64;
+}
+func BooleanUtil__sset_instance(v: s64) s64 {
+    BooleanUtil__clinit();
+    BooleanUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func BooleanUtil__clinit() s64 {
+    if (BooleanUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    BooleanUtil__sinit = 1s64;
+    Object__clinit();
+    BooleanUtil__sv_instance = BooleanUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BooleanUtil__initFields(this: s64) s64 {
+    BooleanUtil__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BooleanUtil__s_getInstance_0() s64 {
+    BooleanUtil__clinit();
+    return BooleanUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func BooleanUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BooleanUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BooleanUtil__new_0() s64 {
+    BooleanUtil__clinit();
+    var this: s64 = jnew(jcid_BooleanUtil, jsize_BooleanUtil);
+    BooleanUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BooleanUtil__m_getFromString_1__pS(this: s64, p_booleanString: s64) s64 {
+    var l_booleanString: s64 = p_booleanString;
+    var l_stringValidationUtil: s64 = StringValidationUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_booleanFactory: s64 = BooleanFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_booleanString)) {
+        return 0s64;
+    }
+    var l_booleanStringLowerCase: s64 = jm_toLowerCase_0(l_booleanString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0s64))) {
+        return 1s64;
+    } elif jt(jb((jm_compareTo_2__hSS(BooleanUtil__uget_tsUtil(this), l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0s64))) {
+        return 0s64;
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_e4f4cb583198, startof("Invalid booleanString - Must be true or false\0"), 45s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func BooleanUtil__m_isStringBoolean_1__pS(this: s64, p_booleanString: s64) s64 {
+    var l_booleanString: s64 = p_booleanString;
+    var l_booleanFactory: s64 = BooleanFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_booleanStringLowerCase: s64 = jm_toLowerCase_0(l_booleanString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jb((jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_TRUE_STRING(l_booleanFactory)) == 0s64))) or jt(jb((jm_compareTo_1__hS(l_booleanStringLowerCase, jgetf_FALSE_STRING(l_booleanFactory)) == 0s64)))))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func BooleanUtil__m_toStringFromBooleanArray_1__pA(this: s64, p_booleanArray: s64) s64 {
+    var l_booleanArray: s64 = p_booleanArray;
+    var l_stringMaker: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_booleanArray);
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67537: bool = true;
+        for true {
+            if (not jfirst_N67537) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67537 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jm_appendboolean_1__hZ(l_stringMaker, jr_aget(l_booleanArray, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringMaker);
+    return 0s64;
+    return 0s64;
+}
+var jls_e4f4cb583198: s64 = 0s64;
+

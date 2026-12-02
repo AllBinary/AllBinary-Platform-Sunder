@@ -1,0 +1,216 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.request
+# jclass MultipartRequestParams extends RequestParams
+# jfield MultipartRequestParams logUtil special
+var MultipartRequestParams__sinit: s64 = 0s64;
+func MultipartRequestParams__clinit() s64 {
+    if (MultipartRequestParams__sinit != 0s64) {
+        return 0s64;
+    }
+    MultipartRequestParams__sinit = 1s64;
+    RequestParams__clinit();
+    return 0s64;
+    return 0s64;
+}
+func MultipartRequestParams__initFields(this: s64) s64 {
+    MultipartRequestParams__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MultipartRequestParams__uset_special(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MultipartRequestParams__init_1(this: s64, p_request: s64) s64 {
+    var l_request: s64 = p_request;
+    RequestParams__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MultipartRequestParams__initFields(this);
+    jm_processMultipartRequest_1__hO(this, l_request);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MultipartRequestParams__new_1(p_request: s64) s64 {
+    MultipartRequestParams__clinit();
+    var this: s64 = jnew(jcid_MultipartRequestParams, jsize_MultipartRequestParams);
+    MultipartRequestParams__init_1(this, p_request);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MultipartRequestParams__init_b_1(this: s64, p_pageContext: s64) s64 {
+    var l_pageContext: s64 = p_pageContext;
+    RequestParams__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MultipartRequestParams__initFields(this);
+    jm_processMultipartRequest_1__hO(this, jm_getRequest_0(l_pageContext));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MultipartRequestParams__new_b_1(p_pageContext: s64) s64 {
+    MultipartRequestParams__clinit();
+    var this: s64 = jnew(jcid_MultipartRequestParams, jsize_MultipartRequestParams);
+    MultipartRequestParams__init_b_1(this, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MultipartRequestParams__m_setSpecial_0(this: s64) s64 {
+    MultipartRequestParams__uset_special(this, 1s64);
+    return 0s64;
+    return 0s64;
+}
+func MultipartRequestParams__m_processMultipartRequest_1__pO(this: s64, p_request: s64) s64 {
+    var l_request: s64 = p_request;
+    for true {
+        var l_specialRequest: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_multipartRequestList: s64 = jm_getFileItemStreamList_1__hO(AbFileUploadFactory__s_getInstance_0(), l_request);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_multipartRequestList != 0s64))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_literal(&jls_5cfcebbf5140, startof("FileItem List Size: \0"), 20s64), jr_strOfLong(jm_size_0(l_multipartRequestList))), this, jr_literal(&jls_f659f9c310b7, startof("processMultipartRequest()\0"), 25s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            var l_fileItemArray: s64 = jm_toArray_0(l_multipartRequestList);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_size: s64 = jr_alen(l_fileItemArray);
+            if true {
+                var l_index: s64 = 0s64;
+                var jfirst_N79135: bool = true;
+                for true {
+                    if (not jfirst_N79135) {
+                        l_index = ji((l_index +% 1s64));
+                    }
+                    jfirst_N79135 = false;
+                    if (not jt(jb((l_index < l_size)))) {
+                        break;
+                    }
+                    var l_fileItem: s64 = jr_aget(l_fileItemArray, l_index);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    var l_name: s64 = jm_getName_0(l_fileItem);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_name)) {
+                        jm_put_2__hUS(l_specialRequest, jm_getFieldName_0(l_fileItem), jm_getString_0(l_fileItem));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    } else {
+                        jm_put_2__hUO(l_specialRequest, jm_getFieldName_0(l_fileItem), l_fileItem);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_concat(jr_literal(&jls_ab0a439d80f8, startof("Special Request Data: \0"), 22s64), jm_toString_0(l_specialRequest)), this, jr_literal(&jls_f659f9c310b7, startof("processMultipartRequest()\0"), 25s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            jm_setSpecial_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setMap_1__hO(this, l_specialRequest);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_InvalidContentTypeException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_literal(&jls_369263f1c81b, startof("Using Normal RequestParams\0"), 26s64), this, jr_literal(&jls_f659f9c310b7, startof("processMultipartRequest()\0"), 25s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        RequestParams__m_setMap_1__hU(this, jm_getParameterMap_0(l_request));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUESTERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(MultipartRequestParams__uget_logUtil(this), jr_literal(&jls_76476c3e5c0a, startof("Should Not Occur\0"), 16s64), this, jr_literal(&jls_f659f9c310b7, startof("processMultipartRequest()\0"), 25s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        RequestParams__m_setMap_1__hU(this, jm_getParameterMap_0(l_request));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MultipartRequestParams__m_toHashMap_0(this: s64) s64 {
+    if jt(MultipartRequestParams__uget_special(this)) {
+        return jm_getMap_0(this);
+    } else {
+        return RequestParams__m_toHashMap_0(this);
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_5cfcebbf5140: s64 = 0s64;
+var jls_f659f9c310b7: s64 = 0s64;
+var jls_ab0a439d80f8: s64 = 0s64;
+var jls_369263f1c81b: s64 = 0s64;
+var jls_76476c3e5c0a: s64 = 0s64;
+

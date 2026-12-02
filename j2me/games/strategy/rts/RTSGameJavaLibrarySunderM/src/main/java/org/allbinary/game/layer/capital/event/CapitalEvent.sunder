@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.capital.event
+# jclass CapitalEvent extends AllBinaryEventObject
+# jfield CapitalEvent value
+var CapitalEvent__sinit: s64 = 0s64;
+func CapitalEvent__clinit() s64 {
+    if (CapitalEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    CapitalEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CapitalEvent__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CapitalEvent__init_1(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CapitalEvent__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CapitalEvent__new_1(p_anyType: s64) s64 {
+    CapitalEvent__clinit();
+    var this: s64 = jnew(jcid_CapitalEvent, jsize_CapitalEvent);
+    CapitalEvent__init_1(this, p_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CapitalEvent__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8afc9b9b5f45, startof("CapitalEvent: Value: \x0a\0"), 22s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getValue_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+func CapitalEvent__m_getValue_0(this: s64) s64 {
+    return CapitalEvent__uget_value(this);
+    return 0s64;
+    return 0s64;
+}
+func CapitalEvent__m_setValue_1__pI(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    CapitalEvent__uset_value(this, l_value);
+    return 0s64;
+    return 0s64;
+}
+var jls_8afc9b9b5f45: s64 = 0s64;
+

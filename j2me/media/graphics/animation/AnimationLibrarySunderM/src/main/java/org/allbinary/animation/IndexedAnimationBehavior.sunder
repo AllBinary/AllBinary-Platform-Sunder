@@ -1,0 +1,61 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass IndexedAnimationBehavior extends AnimationBehavior
+# jfield IndexedAnimationBehavior frameDelayTime loopTotal elapsedTime loopIndex
+var IndexedAnimationBehavior__sinit: s64 = 0s64;
+func IndexedAnimationBehavior__clinit() s64 {
+    if (IndexedAnimationBehavior__sinit != 0s64) {
+        return 0s64;
+    }
+    IndexedAnimationBehavior__sinit = 1s64;
+    AnimationBehavior__clinit();
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimationBehavior__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimationBehavior__init_2(this: s64, p_loopTotal: s64, p_frameDelayTime: s64) s64 {
+    var l_loopTotal: s64 = p_loopTotal;
+    var l_frameDelayTime: s64 = p_frameDelayTime;
+    AnimationBehavior__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    IndexedAnimationBehavior__initFields(this);
+    IndexedAnimationBehavior__uset_loopTotal(this, l_loopTotal);
+    IndexedAnimationBehavior__uset_frameDelayTime(this, l_frameDelayTime);
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimationBehavior__new_2(p_loopTotal: s64, p_frameDelayTime: s64) s64 {
+    IndexedAnimationBehavior__clinit();
+    var this: s64 = jnew(jcid_IndexedAnimationBehavior, jsize_IndexedAnimationBehavior);
+    IndexedAnimationBehavior__init_2(this, p_loopTotal, p_frameDelayTime);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func IndexedAnimationBehavior__m_reset_0(this: s64) s64 {
+    IndexedAnimationBehavior__uset_loopIndex(this, 0s64);
+    return 0s64;
+    return 0s64;
+}
+

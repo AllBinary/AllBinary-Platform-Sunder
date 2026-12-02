@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.destroy.event
+# jclass DestroyedEvent extends AllBinaryEventObject
+# jfield DestroyedEvent allBinaryGameCanvas allBinaryLayerInterface
+var DestroyedEvent__sinit: s64 = 0s64;
+func DestroyedEvent__clinit() s64 {
+    if (DestroyedEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    DestroyedEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DestroyedEvent__initFields(this: s64) s64 {
+    DestroyedEvent__uset_allBinaryGameCanvas(this, NullGameCanvas__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DestroyedEvent__uset_allBinaryLayerInterface(this, AllBinaryLayer__sget_NULL_ALLBINARY_LAYER());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DestroyedEvent__init_1(this: s64, p_combatGameCanvas: s64) s64 {
+    var l_combatGameCanvas: s64 = p_combatGameCanvas;
+    AllBinaryEventObject__init_1(this, DestroyedEventHandler__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DestroyedEvent__initFields(this);
+    jm_setAllBinaryGameCanvas_1__hO(this, l_combatGameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DestroyedEvent__new_1(p_combatGameCanvas: s64) s64 {
+    DestroyedEvent__clinit();
+    var this: s64 = jnew(jcid_DestroyedEvent, jsize_DestroyedEvent);
+    DestroyedEvent__init_1(this, p_combatGameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DestroyedEvent__m_getAllBinaryGameCanvas_0(this: s64) s64 {
+    return DestroyedEvent__uget_allBinaryGameCanvas(this);
+    return 0s64;
+    return 0s64;
+}
+func DestroyedEvent__m_getLayerInterface_0(this: s64) s64 {
+    return DestroyedEvent__uget_allBinaryLayerInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func DestroyedEvent__m_setAllBinaryGameCanvas_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+    var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
+    DestroyedEvent__uset_allBinaryGameCanvas(this, l_allBinaryGameCanvas);
+    return 0s64;
+    return 0s64;
+}
+func DestroyedEvent__m_setLayerInterfaceForCircularStaticPool_1__pO(this: s64, p_allBinaryLayerInterface: s64) s64 {
+    var l_allBinaryLayerInterface: s64 = p_allBinaryLayerInterface;
+    DestroyedEvent__uset_allBinaryLayerInterface(this, l_allBinaryLayerInterface);
+    return 0s64;
+    return 0s64;
+}
+func DestroyedEvent__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_1b4aa37a9ae5, startof("DestroyedEvent: \x0a\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_46fe4aacdd93, startof("AllBinaryLayerInterface: \0"), 25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(DestroyedEvent__uget_allBinaryLayerInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_b16ec1112b79, startof("\x0aAllBinaryGameCanvas: \0"), 22s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getAllBinaryGameCanvas_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_1b4aa37a9ae5: s64 = 0s64;
+var jls_46fe4aacdd93: s64 = 0s64;
+var jls_b16ec1112b79: s64 = 0s64;
+

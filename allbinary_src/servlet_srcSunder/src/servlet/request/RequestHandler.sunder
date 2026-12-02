@@ -1,0 +1,163 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage servlet.request
+# jclass RequestHandler extends HttpServlet
+# jfield RequestHandler logUtil
+var RequestHandler__sinit: s64 = 0s64;
+func RequestHandler__clinit() s64 {
+    if (RequestHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    RequestHandler__sinit = 1s64;
+    HttpServlet__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RequestHandler__initFields(this: s64) s64 {
+    RequestHandler__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RequestHandler__init_0(this: s64) s64 {
+    HttpServlet__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return RequestHandler__initFields(this);
+    return 0s64;
+}
+func RequestHandler__new_0() s64 {
+    RequestHandler__clinit();
+    var this: s64 = jnew(jcid_RequestHandler, jsize_RequestHandler);
+    RequestHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RequestHandler__m_init_1__pO(this: s64, p_config: s64) s64 {
+    var l_config: s64 = p_config;
+    HttpServlet__m_init_1__hO(this, l_config);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RequestHandler__m_destroy_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RequestHandler__m_processRequest_2__pOO(this: s64, p_request: s64, p_response: s64) s64 {
+    var l_request: s64 = p_request;
+    var l_response: s64 = p_response;
+    for true {
+        jm_setContentType_1__hS(l_response, jr_literal(&jls_023dd2d02b60, startof("text/html\0"), 9s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_out: s64 = jm_getWriter_0(l_response);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_workflowInterface: s64 = RequestWorkFlowFactory__s_getInstance_4__hOOUU(l_request, l_response, jm_getServletConfig_0(this), jm_getServletContext_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_workflowInterface != 0s64))) {
+            jm_print_1__hU(l_out, jm_process_0(l_workflowInterface));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        jm_flush_0(l_out);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_close_0(l_out);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_LicensingException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RequestHandler__uget_logUtil(this), jr_literal(&jls_7dd63c5f6176, startof("Servlet LicensingException\0"), 26s64), this, jr_literal(&jls_f5c8aa8af2c8, startof("processRequest()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jm_sendRedirect_1__hU(l_response, jgetf_LICENSEERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SERVLETERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(RequestHandler__uget_logUtil(this), jr_literal(&jls_804920f98553, startof("Servlet Exception\0"), 17s64), this, jr_literal(&jls_f5c8aa8af2c8, startof("processRequest()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jm_sendRedirect_1__hU(l_response, jgetf_ERRORPAGE(jgetf_URLGLOBALS(jgetf_globals(RequestHandler__uget_abcs(this)))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RequestHandler__m_doGet_2__pOO(this: s64, p_request: s64, p_response: s64) s64 {
+    var l_request: s64 = p_request;
+    var l_response: s64 = p_response;
+    jm_processRequest_2__hOO(this, l_request, l_response);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RequestHandler__m_doPost_2__pOO(this: s64, p_request: s64, p_response: s64) s64 {
+    var l_request: s64 = p_request;
+    var l_response: s64 = p_response;
+    jm_processRequest_2__hOO(this, l_request, l_response);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RequestHandler__m_getServletInfo_0(this: s64) s64 {
+    return jr_literal(&jls_ee553e3ba1d1, startof("WorkFlow Request Handler\0"), 24s64);
+    return 0s64;
+    return 0s64;
+}
+var jls_023dd2d02b60: s64 = 0s64;
+var jls_7dd63c5f6176: s64 = 0s64;
+var jls_f5c8aa8af2c8: s64 = 0s64;
+var jls_804920f98553: s64 = 0s64;
+var jls_ee553e3ba1d1: s64 = 0s64;
+

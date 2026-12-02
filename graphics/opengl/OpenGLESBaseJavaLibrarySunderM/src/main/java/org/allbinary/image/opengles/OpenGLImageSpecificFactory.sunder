@@ -1,0 +1,95 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLImageSpecificFactory extends Object
+# jfield OpenGLImageSpecificFactory imageFactory updating
+var OpenGLImageSpecificFactory__sinit: s64 = 0s64;
+var OpenGLImageSpecificFactory__sv_instance: s64 = 0s64;
+func OpenGLImageSpecificFactory__sget_instance() s64 {
+    OpenGLImageSpecificFactory__clinit();
+    return OpenGLImageSpecificFactory__sv_instance;
+    return 0s64;
+}
+func OpenGLImageSpecificFactory__sset_instance(v: s64) s64 {
+    OpenGLImageSpecificFactory__clinit();
+    OpenGLImageSpecificFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OpenGLImageSpecificFactory__clinit() s64 {
+    if (OpenGLImageSpecificFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLImageSpecificFactory__sinit = 1s64;
+    Object__clinit();
+    OpenGLImageSpecificFactory__sv_instance = OpenGLImageSpecificFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLImageSpecificFactory__initFields(this: s64) s64 {
+    OpenGLImageSpecificFactory__uset_imageFactory(this, OpenGLImageFactory__sget_NULL_OPENGL_IMAGE_FACTORY());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLImageSpecificFactory__uset_updating(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLImageSpecificFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OpenGLImageSpecificFactory__initFields(this);
+    return 0s64;
+}
+func OpenGLImageSpecificFactory__new_0() s64 {
+    OpenGLImageSpecificFactory__clinit();
+    var this: s64 = jnew(jcid_OpenGLImageSpecificFactory, jsize_OpenGLImageSpecificFactory);
+    OpenGLImageSpecificFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLImageSpecificFactory__s_getInstance_0() s64 {
+    OpenGLImageSpecificFactory__clinit();
+    return OpenGLImageSpecificFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLImageSpecificFactory__m_setImageFactory_1__pO(this: s64, p_imageFactory: s64) s64 {
+    var l_imageFactory: s64 = p_imageFactory;
+    OpenGLImageSpecificFactory__uset_imageFactory(this, l_imageFactory);
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_c98ebd7af082, startof("Selected Image Factory: \0"), 24s64)), jm_toString_1__hO(StringUtil__s_getInstance_0(), OpenGLImageSpecificFactory__uget_imageFactory(this)))), this, jr_literal(&jls_a0f3a1c9d82c, startof("setImageFactory\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLImageSpecificFactory__m_getImageFactory_0(this: s64) s64 {
+    return OpenGLImageSpecificFactory__uget_imageFactory(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_c98ebd7af082: s64 = 0s64;
+var jls_a0f3a1c9d82c: s64 = 0s64;
+

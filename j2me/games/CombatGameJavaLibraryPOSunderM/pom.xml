@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMSunder</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMSunder</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibrarySunderM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibrarySunderM</module>
+
+        <module>../../../physics/MovementJavaLibrarySunderM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibrarySunderM</module>
+        <module>../../games/PickupGameJavaLibrarySunderM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibrarySunderM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibrarySunderM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibrarySunderM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibrarySunderM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibrarySunderM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibrarySunderM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibrarySunderM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibrarySunderM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibrarySunderM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibrarySunderM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibrarySunderM</module>
+        <module>../../games/GameScoresBaseHTMLLibrarySunderM</module>
+        <module>../../games/GameScoresBaseJ2MELibrarySunderM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibrarySunderM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibrarySunderM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibrarySunderM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibrarySunderM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibrarySunderM</module>
+        <module>../../games/CollisionLibrarySunderM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibrarySunderM</module>
+
+        <module>../../games/PickupLayerJavaLibrarySunderM</module>
+
+        <module>../../games/DamageGameJavaLibrarySunderM</module>
+        <module>../../games/DropJavaLibrarySunderM</module>
+        <module>../../games/WeaponLayerJavaLibrarySunderM</module>
+
+        <module>../../games/CombatGameJavaLibrarySunderM</module>
+        <module>../../games/LifeJavaLibrarySunderM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibrarySunderM</module>
+        <module>../../games/LifeOrDeathDataJavaLibrarySunderM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibrarySunderM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibrarySunderM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibrarySunderM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibrarySunderM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibrarySunderM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibrarySunderM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackSunderP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../worksunder/j2me/games/strategy/rts/RTSGameJavaLibrarySunderP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibrarySunderP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibrarySunderM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibrarySunderM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibrarySunderM</module>
+
+        <module>../../input/TrackingEventJavaLibrarySunderM</module>
+        <module>../../../game/behavior/BehaviorLibrarySunderP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibrarySunderP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibrarySunderM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibrarySunderM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibrarySunderM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibrarySunderM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

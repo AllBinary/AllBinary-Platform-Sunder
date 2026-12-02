@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.compound
+# jclass SimultaneousCompoundIndexedAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
+var SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit: s64 = 0s64;
+func SimultaneousCompoundIndexedAnimationInterfaceFactory__clinit() s64 {
+    if (SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    SimultaneousCompoundIndexedAnimationInterfaceFactory__sinit = 1s64;
+    CompoundAnimationInterfaceFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimationInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimationInterfaceFactory__init_2(this: s64, p_basicAnimationInterfaceFactoryInterfaceArray: s64, p_animationBehaviorFactory: s64) s64 {
+    var l_basicAnimationInterfaceFactoryInterfaceArray: s64 = p_basicAnimationInterfaceFactoryInterfaceArray;
+    var l_animationBehaviorFactory: s64 = p_animationBehaviorFactory;
+    CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SimultaneousCompoundIndexedAnimationInterfaceFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimationInterfaceFactory__new_2(p_basicAnimationInterfaceFactoryInterfaceArray: s64, p_animationBehaviorFactory: s64) s64 {
+    SimultaneousCompoundIndexedAnimationInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_SimultaneousCompoundIndexedAnimationInterfaceFactory, jsize_SimultaneousCompoundIndexedAnimationInterfaceFactory);
+    SimultaneousCompoundIndexedAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createArray_1__pI(this: s64, p_size: s64) s64 {
+    var l_size: s64 = p_size;
+    return jr_newArray(l_size);
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundIndexedAnimationInterfaceFactory__m_createAnimation_1__pA(this: s64, p_animationArray: s64) s64 {
+    var l_animationArray: s64 = p_animationArray;
+    return SimultaneousCompoundIndexedAnimation__new_2(l_animationArray, jm_getOrCreateInstance_0(SimultaneousCompoundIndexedAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+    return 0s64;
+    return 0s64;
+}
+

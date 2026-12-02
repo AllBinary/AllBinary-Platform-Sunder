@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ai
+# jclass ArtificialIntelligenceInterfaceFactoryInterfaceFactory extends Object
+# jfield ArtificialIntelligenceInterfaceFactoryInterfaceFactory list
+var ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit: s64 = 0s64;
+var ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON: s64 = 0s64;
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON() s64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit();
+    return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON;
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sset_SINGLETON(v: s64) s64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit();
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit() s64 {
+    if (ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sinit = 1s64;
+    Object__clinit();
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sv_SINGLETON = ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__initFields(this: s64) s64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uset_list(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__initFields(this);
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__new_0() s64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_ArtificialIntelligenceInterfaceFactoryInterfaceFactory, jsize_ArtificialIntelligenceInterfaceFactoryInterfaceFactory);
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_clear_0(this: s64) s64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__s_getInstance_0() s64 {
+    ArtificialIntelligenceInterfaceFactoryInterfaceFactory__clinit();
+    return ArtificialIntelligenceInterfaceFactoryInterfaceFactory__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_getInstanceFromCollection_1__pO(this: s64, p_hashtable: s64) s64 {
+    var l_hashtable: s64 = p_hashtable;
+    var l_typeInteger: s64 = jm_get_1__hO(l_hashtable, BasicAI__sget_ID());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_type: s64 = jm_intValue_0(l_typeInteger);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_artificialIntelligenceInterfaceFactoryInterface: s64 = jr_aget(jgetf_objectArray(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this)), ji((l_type -% 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_artificialIntelligenceInterfaceFactoryInterface;
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceInterfaceFactoryInterfaceFactory__m_add_1__pO(this: s64, p_artificialIntelligenceInterfaceFactoryInterface: s64) s64 {
+    var l_artificialIntelligenceInterfaceFactoryInterface: s64 = p_artificialIntelligenceInterfaceFactoryInterface;
+    jm_add_1__hO(ArtificialIntelligenceInterfaceFactoryInterfaceFactory__uget_list(this), l_artificialIntelligenceInterfaceFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

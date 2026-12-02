@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory
+# jclass InventoryData extends Object
+var InventoryData__sinit: s64 = 0s64;
+var InventoryData__sv_INVENTORY: s64 = 0s64;
+func InventoryData__sget_INVENTORY() s64 {
+    InventoryData__clinit();
+    return InventoryData__sv_INVENTORY;
+    return 0s64;
+}
+func InventoryData__sset_INVENTORY(v: s64) s64 {
+    InventoryData__clinit();
+    InventoryData__sv_INVENTORY = v;
+    return v;
+    return 0s64;
+}
+func InventoryData__clinit() s64 {
+    if (InventoryData__sinit != 0s64) {
+        return 0s64;
+    }
+    InventoryData__sinit = 1s64;
+    Object__clinit();
+    InventoryData__sv_INVENTORY = jr_literal(&jls_6b7c9600f41c, startof("INVENTORY\0"), 9s64);
+    return 0s64;
+    return 0s64;
+}
+func InventoryData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InventoryData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return InventoryData__initFields(this);
+    return 0s64;
+}
+func InventoryData__new_0() s64 {
+    InventoryData__clinit();
+    var this: s64 = jnew(jcid_InventoryData, jsize_InventoryData);
+    InventoryData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_6b7c9600f41c: s64 = 0s64;
+

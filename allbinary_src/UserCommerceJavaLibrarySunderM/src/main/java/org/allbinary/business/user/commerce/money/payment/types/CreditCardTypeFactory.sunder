@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass CreditCardTypeFactory extends Object
+# jfield CreditCardTypeFactory VISA MASTERCARD DISCOVER AMERICANEXPRESS
+var CreditCardTypeFactory__sinit: s64 = 0s64;
+var CreditCardTypeFactory__sv_instance: s64 = 0s64;
+func CreditCardTypeFactory__sget_instance() s64 {
+    CreditCardTypeFactory__clinit();
+    return CreditCardTypeFactory__sv_instance;
+    return 0s64;
+}
+func CreditCardTypeFactory__sset_instance(v: s64) s64 {
+    CreditCardTypeFactory__clinit();
+    CreditCardTypeFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func CreditCardTypeFactory__clinit() s64 {
+    if (CreditCardTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    CreditCardTypeFactory__sinit = 1s64;
+    Object__clinit();
+    CreditCardTypeFactory__sv_instance = CreditCardTypeFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func CreditCardTypeFactory__initFields(this: s64) s64 {
+    CreditCardTypeFactory__uset_VISA(this, CreditCardType__new_1(jr_literal(&jls_61cf67172b30, startof("Visa\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreditCardTypeFactory__uset_MASTERCARD(this, CreditCardType__new_1(jr_literal(&jls_69c0428a3cf0, startof("MasterCard\0"), 10s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreditCardTypeFactory__uset_DISCOVER(this, CreditCardType__new_1(jr_literal(&jls_f66de41a62ee, startof("Discover\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreditCardTypeFactory__uset_AMERICANEXPRESS(this, CreditCardType__new_1(jr_literal(&jls_6e6fb3cfbb23, startof("AMX\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CreditCardTypeFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return CreditCardTypeFactory__initFields(this);
+    return 0s64;
+}
+func CreditCardTypeFactory__new_0() s64 {
+    CreditCardTypeFactory__clinit();
+    var this: s64 = jnew(jcid_CreditCardTypeFactory, jsize_CreditCardTypeFactory);
+    CreditCardTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CreditCardTypeFactory__s_getInstance_0() s64 {
+    CreditCardTypeFactory__clinit();
+    return CreditCardTypeFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_61cf67172b30: s64 = 0s64;
+var jls_69c0428a3cf0: s64 = 0s64;
+var jls_f66de41a62ee: s64 = 0s64;
+var jls_6e6fb3cfbb23: s64 = 0s64;
+

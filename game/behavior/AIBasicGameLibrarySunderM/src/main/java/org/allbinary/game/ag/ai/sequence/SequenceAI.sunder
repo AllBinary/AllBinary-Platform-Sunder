@@ -1,0 +1,137 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai.sequence
+# jclass SequenceAI extends ArrayAI
+# jfield SequenceAI index
+var SequenceAI__sinit: s64 = 0s64;
+var SequenceAI__sv_SEQUENCE_AI: s64 = 0s64;
+func SequenceAI__sget_SEQUENCE_AI() s64 {
+    SequenceAI__clinit();
+    return SequenceAI__sv_SEQUENCE_AI;
+    return 0s64;
+}
+func SequenceAI__sset_SEQUENCE_AI(v: s64) s64 {
+    SequenceAI__clinit();
+    SequenceAI__sv_SEQUENCE_AI = v;
+    return v;
+    return 0s64;
+}
+func SequenceAI__clinit() s64 {
+    if (SequenceAI__sinit != 0s64) {
+        return 0s64;
+    }
+    SequenceAI__sinit = 1s64;
+    ArrayAI__clinit();
+    SequenceAI__sv_SEQUENCE_AI = jr_literal(&jls_aed342804516, startof("Sequence AI\0"), 11s64);
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__init_3(this: s64, p_artificialIntelligenceInterfaceArray: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    var l_artificialIntelligenceInterfaceArray: s64 = p_artificialIntelligenceInterfaceArray;
+    var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
+    var l_gameInput: s64 = p_gameInput;
+    ArrayAI__init_3(this, l_artificialIntelligenceInterfaceArray, l_ownerLayerInterface, l_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SequenceAI__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__new_3(p_artificialIntelligenceInterfaceArray: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    SequenceAI__clinit();
+    var this: s64 = jnew(jcid_SequenceAI, jsize_SequenceAI);
+    SequenceAI__init_3(this, p_artificialIntelligenceInterfaceArray, p_ownerLayerInterface, p_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SequenceAI__m_processAI_1__pO(this: s64, p_allBinaryLayerManager: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    jm_processAI_1__hO(jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this)), l_allBinaryLayerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__m_next_0(this: s64) s64 {
+    SequenceAI__uset_index(this, ji((SequenceAI__uget_index(this) +% 1s64)));
+    var l_artificialIntelligenceInterface: s64 = jm_getSelectedArtificialIntelligenceInterface_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_getId_0(l_artificialIntelligenceInterface) == ArtificialIntelligence__sget_AI_ID()))) {
+        var l_artificialIntelligenceTransitionInterface: s64 = l_artificialIntelligenceInterface;
+        jm_transition_0(l_artificialIntelligenceTransitionInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__m_getIndex_0(this: s64) s64 {
+    return SequenceAI__uget_index(this);
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__m_setIndex_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    SequenceAI__uset_index(this, l_index);
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__m_getSelectedArtificialIntelligenceInterface_0(this: s64) s64 {
+    return jr_aget(jm_getArtificialIntelligenceInterface_0(this), SequenceAI__uget_index(this));
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__m_getName_0(this: s64) s64 {
+    return SequenceAI__sget_SEQUENCE_AI();
+    return 0s64;
+    return 0s64;
+}
+func SequenceAI__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, ArrayAI__m_toString_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_fbb09ac4aecf, startof(" Selected AI: \0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getSelectedArtificialIntelligenceInterface_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_aed342804516: s64 = 0s64;
+var jls_fbb09ac4aecf: s64 = 0s64;
+

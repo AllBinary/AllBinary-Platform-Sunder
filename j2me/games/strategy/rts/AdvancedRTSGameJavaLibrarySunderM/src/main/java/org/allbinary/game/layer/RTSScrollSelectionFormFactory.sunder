@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass RTSScrollSelectionFormFactory extends Object
+var RTSScrollSelectionFormFactory__sinit: s64 = 0s64;
+func RTSScrollSelectionFormFactory__clinit() s64 {
+    if (RTSScrollSelectionFormFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    RTSScrollSelectionFormFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RTSScrollSelectionFormFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RTSScrollSelectionFormFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return RTSScrollSelectionFormFactory__initFields(this);
+    return 0s64;
+}
+func RTSScrollSelectionFormFactory__new_0() s64 {
+    RTSScrollSelectionFormFactory__clinit();
+    var this: s64 = jnew(jcid_RTSScrollSelectionFormFactory, jsize_RTSScrollSelectionFormFactory);
+    RTSScrollSelectionFormFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RTSScrollSelectionFormFactory__s_getInstance_2__pSA(p_formLabel: s64, p_items: s64) s64 {
+    RTSScrollSelectionFormFactory__clinit();
+    var l_formLabel: s64 = p_formLabel;
+    var l_items: s64 = p_items;
+    var l_basicColorFactory: s64 = BasicColorFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_touchButtonLocationHelper: s64 = TouchButtonLocationHelper__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_displayInfo: s64 = DisplayInfoSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_menuX: s64 = ji((jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()) +% jm_getColumnsRemainderHalf_0(l_touchButtonLocationHelper)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_width: s64 = ji((jm_getLastWidth_0(l_displayInfo) -% (ji((l_menuX *% 2s64)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_menuRectangle: s64 = Rectangle__new_3(jm_createXY_2__hII(PointFactory__s_getInstance_0(), l_menuX, 16s64), l_width, jgetf_STANDARD_BUTTON_SIZE(CommonButtons__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return MultipleScrollSelectionHorizontalForm__s_createForm_7__hSAOUIUU(l_formLabel, l_items, l_menuRectangle, jgetf_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()), 0s64, jgetf_BLACK(l_basicColorFactory), jgetf_WHITE(l_basicColorFactory));
+    return 0s64;
+    return 0s64;
+}
+

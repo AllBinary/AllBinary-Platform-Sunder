@@ -1,0 +1,79 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# * 
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# * 
+# * Created By: Travis Berthelot 
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass NullOutputStream extends OutputStream
+var NullOutputStream__sinit: s64 = 0s64;
+var NullOutputStream__sv_NULL_OUTPUT_STREAM: s64 = 0s64;
+func NullOutputStream__sget_NULL_OUTPUT_STREAM() s64 {
+    NullOutputStream__clinit();
+    return NullOutputStream__sv_NULL_OUTPUT_STREAM;
+    return 0s64;
+}
+func NullOutputStream__sset_NULL_OUTPUT_STREAM(v: s64) s64 {
+    NullOutputStream__clinit();
+    NullOutputStream__sv_NULL_OUTPUT_STREAM = v;
+    return v;
+    return 0s64;
+}
+func NullOutputStream__clinit() s64 {
+    if (NullOutputStream__sinit != 0s64) {
+        return 0s64;
+    }
+    NullOutputStream__sinit = 1s64;
+    OutputStream__clinit();
+    NullOutputStream__sv_NULL_OUTPUT_STREAM = NullOutputStream__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NullOutputStream__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NullOutputStream__init_0(this: s64) s64 {
+    OutputStream__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NullOutputStream__initFields(this);
+    return 0s64;
+}
+func NullOutputStream__new_0() s64 {
+    NullOutputStream__clinit();
+    var this: s64 = jnew(jcid_NullOutputStream, jsize_NullOutputStream);
+    NullOutputStream__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NullOutputStream__m_write_1__pI(this: s64, p_b: s64) s64 {
+    var l_b: s64 = p_b;
+    return 0s64;
+    return 0s64;
+}
+func NullOutputStream__m_write_3__pAII(this: s64, p_b: s64, p_off: s64, p_len: s64) s64 {
+    var l_b: s64 = p_b;
+    var l_off: s64 = p_off;
+    var l_len: s64 = p_len;
+    return 0s64;
+    return 0s64;
+}
+func NullOutputStream__m_close_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+

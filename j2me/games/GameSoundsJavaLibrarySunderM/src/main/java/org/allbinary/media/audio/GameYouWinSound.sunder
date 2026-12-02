@@ -1,0 +1,71 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass GameYouWinSound extends CompositeSound
+var GameYouWinSound__sinit: s64 = 0s64;
+var GameYouWinSound__sv_soundInterface: s64 = 0s64;
+func GameYouWinSound__sget_soundInterface() s64 {
+    GameYouWinSound__clinit();
+    return GameYouWinSound__sv_soundInterface;
+    return 0s64;
+}
+func GameYouWinSound__sset_soundInterface(v: s64) s64 {
+    GameYouWinSound__clinit();
+    GameYouWinSound__sv_soundInterface = v;
+    return v;
+    return 0s64;
+}
+func GameYouWinSound__clinit() s64 {
+    if (GameYouWinSound__sinit != 0s64) {
+        return 0s64;
+    }
+    GameYouWinSound__sinit = 1s64;
+    CompositeSound__clinit();
+    GameYouWinSound__sv_soundInterface = GameYouWinSound__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameYouWinSound__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameYouWinSound__init_0(this: s64) s64 {
+    CompositeSound__init_1(this, jr_literal(&jls_2887577b9668, startof("resource:/wav/youwin.wav\0"), 24s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameYouWinSound__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameYouWinSound__new_0() s64 {
+    GameYouWinSound__clinit();
+    var this: s64 = jnew(jcid_GameYouWinSound, jsize_GameYouWinSound);
+    GameYouWinSound__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameYouWinSound__s_getInstance_0() s64 {
+    GameYouWinSound__clinit();
+    return GameYouWinSound__sget_soundInterface();
+    return 0s64;
+    return 0s64;
+}
+var jls_2887577b9668: s64 = 0s64;
+

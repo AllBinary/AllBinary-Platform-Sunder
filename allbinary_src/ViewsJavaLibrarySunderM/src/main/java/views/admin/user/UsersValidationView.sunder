@@ -1,0 +1,142 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.user
+# jclass UsersValidationView extends UsersView implements ValidationComponentInterface
+# jfield UsersValidationView logUtil
+var UsersValidationView__sinit: s64 = 0s64;
+func UsersValidationView__clinit() s64 {
+    if (UsersValidationView__sinit != 0s64) {
+        return 0s64;
+    }
+    UsersValidationView__sinit = 1s64;
+    UsersView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func UsersValidationView__initFields(this: s64) s64 {
+    UsersValidationView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UsersValidationView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    UsersView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UsersValidationView__initFields(this);
+    var l_httpTransformInfoInterface: s64 = jm_getTransformInfoInterface_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_role: s64 = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_toString_0(UserRoleData__sget_NAME()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_userRole: s64 = UserRoleB__s_getRole_1__hS(l_role);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UsersValidationView__uset_userVector(this, jm_getUsersWithRole_1__hO(UserEntityFactory__s_getInstance_0(), l_userRole));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UsersValidationView__new_1(p_transformInfoInterface: s64) s64 {
+    UsersValidationView__clinit();
+    var this: s64 = jnew(jcid_UsersValidationView, jsize_UsersValidationView);
+    UsersValidationView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func UsersValidationView__m_isValid_0(this: s64) s64 {
+    for true {
+        if jt(jb((jm_size_0(UsersValidationView__uget_userVector(this)) > 0s64))) {
+            return 1s64;
+        } else {
+            return 0s64;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(UsersValidationView__uget_logUtil(this), jr_literal(&jls_255e8f3f7ceb, startof("Failed to validate\0"), 18s64), this, jgetf_IS_VALID(UsersValidationView__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UsersValidationView__m_validationInfo_0(this: s64) s64 {
+    for true {
+        return jr_literal(&jls_8b27945dc626, startof("No Users\0"), 8s64);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(UsersValidationView__uget_logUtil(this), jr_literal(&jls_48e7b31bb9b7, startof("Failed to generate validation error info\0"), 40s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_b7379781ce26, startof("Error Getting Validation Info\0"), 29s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UsersValidationView__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func UsersValidationView__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func UsersValidationView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return UsersView__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_255e8f3f7ceb: s64 = 0s64;
+var jls_8b27945dc626: s64 = 0s64;
+var jls_48e7b31bb9b7: s64 = 0s64;
+var jls_ac2c9841e1b7: s64 = 0s64;
+var jls_b7379781ce26: s64 = 0s64;
+

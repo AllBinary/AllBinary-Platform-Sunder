@@ -1,0 +1,234 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.control.workflow
+# jclass StoreTagWorkFlowFactory extends Object
+# jfield StoreTagWorkFlowFactory logUtil
+var StoreTagWorkFlowFactory__sinit: s64 = 0s64;
+var StoreTagWorkFlowFactory__sv_instance: s64 = 0s64;
+func StoreTagWorkFlowFactory__sget_instance() s64 {
+    StoreTagWorkFlowFactory__clinit();
+    return StoreTagWorkFlowFactory__sv_instance;
+    return 0s64;
+}
+func StoreTagWorkFlowFactory__sset_instance(v: s64) s64 {
+    StoreTagWorkFlowFactory__clinit();
+    StoreTagWorkFlowFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func StoreTagWorkFlowFactory__clinit() s64 {
+    if (StoreTagWorkFlowFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    StoreTagWorkFlowFactory__sinit = 1s64;
+    Object__clinit();
+    StoreTagWorkFlowFactory__sv_instance = StoreTagWorkFlowFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func StoreTagWorkFlowFactory__initFields(this: s64) s64 {
+    StoreTagWorkFlowFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreTagWorkFlowFactory__s_getInstance_0() s64 {
+    StoreTagWorkFlowFactory__clinit();
+    return StoreTagWorkFlowFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func StoreTagWorkFlowFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreTagWorkFlowFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func StoreTagWorkFlowFactory__new_0() s64 {
+    StoreTagWorkFlowFactory__clinit();
+    var this: s64 = jnew(jcid_StoreTagWorkFlowFactory, jsize_StoreTagWorkFlowFactory);
+    StoreTagWorkFlowFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreTagWorkFlowFactory__m_getInstance_3__pOOO(this: s64, p_abeClientInformation: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    for true {
+        var l_workFlowClassName: s64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORY(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_46cb4dac069f, startof("Creating WorkFlow: \0"), 19s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_workFlowClassName);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e4b937a8395e, startof("->\0"), 2s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(StoreTagWorkFlowFactory__sget_instance()));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(StoreTagWorkFlowFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_params: s64 = jr_newArray(2s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_classes: s64 = jr_newArray(2s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        jr_aset(l_classes, 0s64, jr_classNameOf(l_propertiesHashMap));
+        if (jexc != 0s64) {
+            break;
+        }
+        jr_aset(l_classes, 1s64, jm_getClass_2__hOS(AbeFactory__s_getInstance_0(), l_abeClientInformation, jr_literal(&jls_4b4ed441e975, startof("javax.servlet.jsp.PageContext\0"), 29s64)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jr_aset(l_params, 0s64, l_propertiesHashMap);
+        if (jexc != 0s64) {
+            break;
+        }
+        jr_aset(l_params, 1s64, l_pageContext);
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_getInstance_4__hOSAA(AbeFactory__s_getInstance_0(), l_abeClientInformation, l_workFlowClassName, l_classes, l_params);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_LicensingException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_workFlowClassName: s64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_863a91569794, startof("Error Creating WorkFlow: \0"), 25s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, l_workFlowClassName);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e4b937a8395e, startof("->\0"), 2s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(StoreTagWorkFlowFactory__sget_instance()));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(StoreTagWorkFlowFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_workFlowClassName: s64 = jm_get_1__hS(l_propertiesHashMap, DynamicObjectData__sget_NAME());
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_863a91569794, startof("Error Creating WorkFlow: \0"), 25s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, l_workFlowClassName);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e4b937a8395e, startof("->\0"), 2s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_classNameOf(StoreTagWorkFlowFactory__sget_instance()));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(StoreTagWorkFlowFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_46cb4dac069f: s64 = 0s64;
+var jls_e4b937a8395e: s64 = 0s64;
+var jls_4b4ed441e975: s64 = 0s64;
+var jls_863a91569794: s64 = 0s64;
+

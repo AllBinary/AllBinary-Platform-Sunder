@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass SWTBlackPaintable extends Paintable
+# jfield SWTBlackPaintable basicSetColorUtil BLACK
+var SWTBlackPaintable__sinit: s64 = 0s64;
+func SWTBlackPaintable__clinit() s64 {
+    if (SWTBlackPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    SWTBlackPaintable__sinit = 1s64;
+    Paintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SWTBlackPaintable__initFields(this: s64) s64 {
+    SWTBlackPaintable__uset_basicSetColorUtil(this, BasicColorSetUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SWTBlackPaintable__uset_BLACK(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SWTBlackPaintable__init_0(this: s64) s64 {
+    Paintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return SWTBlackPaintable__initFields(this);
+    return 0s64;
+}
+func SWTBlackPaintable__new_0() s64 {
+    SWTBlackPaintable__clinit();
+    var this: s64 = jnew(jcid_SWTBlackPaintable, jsize_SWTBlackPaintable);
+    SWTBlackPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SWTBlackPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    jm_setBasicColorP_2__hOO(SWTBlackPaintable__uget_basicSetColorUtil(this), l_graphics, SWTBlackPaintable__uget_BLACK(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

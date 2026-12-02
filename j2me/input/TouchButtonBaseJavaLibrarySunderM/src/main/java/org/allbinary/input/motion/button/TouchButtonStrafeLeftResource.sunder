@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonStrafeLeftResource extends TouchButtonResource
+var TouchButtonStrafeLeftResource__sinit: s64 = 0s64;
+var TouchButtonStrafeLeftResource__sv_instance: s64 = 0s64;
+func TouchButtonStrafeLeftResource__sget_instance() s64 {
+    TouchButtonStrafeLeftResource__clinit();
+    return TouchButtonStrafeLeftResource__sv_instance;
+    return 0s64;
+}
+func TouchButtonStrafeLeftResource__sset_instance(v: s64) s64 {
+    TouchButtonStrafeLeftResource__clinit();
+    TouchButtonStrafeLeftResource__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TouchButtonStrafeLeftResource__clinit() s64 {
+    if (TouchButtonStrafeLeftResource__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchButtonStrafeLeftResource__sinit = 1s64;
+    TouchButtonResource__clinit();
+    TouchButtonStrafeLeftResource__sv_instance = TouchButtonStrafeLeftResource__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonStrafeLeftResource__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonStrafeLeftResource__s_getInstance_0() s64 {
+    TouchButtonStrafeLeftResource__clinit();
+    return TouchButtonStrafeLeftResource__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonStrafeLeftResource__init_0(this: s64) s64 {
+    TouchButtonResource__init_2(this, jr_literal(&jls_dd1856854248, startof("/touch_button_strafe_left_arrow_64_by_64.png\0"), 44s64), jr_literal(&jls_72650cd838a2, startof("/touch_button_strafe_left_arrow_hint_64_by_64.png\0"), 49s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonStrafeLeftResource__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonStrafeLeftResource__new_0() s64 {
+    TouchButtonStrafeLeftResource__clinit();
+    var this: s64 = jnew(jcid_TouchButtonStrafeLeftResource, jsize_TouchButtonStrafeLeftResource);
+    TouchButtonStrafeLeftResource__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_dd1856854248: s64 = 0s64;
+var jls_72650cd838a2: s64 = 0s64;
+

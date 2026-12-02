@@ -1,0 +1,58 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage workflows.template.data
+# jclass BasicStoreWorkFlow extends BasicWorkFlow implements StoreWorkFlowInterface
+var BasicStoreWorkFlow__sinit: s64 = 0s64;
+func BasicStoreWorkFlow__clinit() s64 {
+    if (BasicStoreWorkFlow__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicStoreWorkFlow__sinit = 1s64;
+    BasicWorkFlow__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicStoreWorkFlow__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicStoreWorkFlow__init_2(this: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    BasicWorkFlow__init_2(this, l_propertiesHashMap, l_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicStoreWorkFlow__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicStoreWorkFlow__new_2(p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    BasicStoreWorkFlow__clinit();
+    var this: s64 = jnew(jcid_BasicStoreWorkFlow, jsize_BasicStoreWorkFlow);
+    BasicStoreWorkFlow__init_2(this, p_propertiesHashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicStoreWorkFlow__m_getStoreName_0(this: s64) s64 {
+    return jm_get_1__hS(jm_getPropertiesHashMap_0(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,123 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.address.shipping
+# jclass ValidationView extends ShippingAddressesView implements ValidationComponentInterface
+var ValidationView__sinit: s64 = 0s64;
+func ValidationView__clinit() s64 {
+    if (ValidationView__sinit != 0s64) {
+        return 0s64;
+    }
+    ValidationView__sinit = 1s64;
+    ShippingAddressesView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    ShippingAddressesView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ValidationView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__new_1(p_transformInfoInterface: s64) s64 {
+    ValidationView__clinit();
+    var this: s64 = jnew(jcid_ValidationView, jsize_ValidationView);
+    ValidationView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ValidationView__m_isValid_0(this: s64) s64 {
+    var l_billingAddressesEntity: s64 = ShippingAddressesEntity__new_1(jm_getUserName_0(jm_getWeblisketSession_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ValidationView__uset_streetAddressList(this, jm_get_0(l_billingAddressesEntity));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((ValidationView__uget_streetAddressList(this) == 0s64))) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(ValidationView__uget_streetAddressList(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N72273: bool = true;
+        for true {
+            if (not jfirst_N72273) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N72273 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_streetAddress: s64 = jm_get_1__hI(ValidationView__uget_streetAddressList(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_isValid_0(l_streetAddress) == 0s64))) {
+                jm_remove_1__hO(ValidationView__uget_streetAddressList(this), l_streetAddress);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_size_0(ValidationView__uget_streetAddressList(this)) < 1s64))) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__m_validationInfo_0(this: s64) s64 {
+    return jr_literal(&jls_50ff5335400e, startof("No Shipping Addresses to display.<br />\0"), 39s64);
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ValidationView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return ShippingAddressesView__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_50ff5335400e: s64 = 0s64;
+

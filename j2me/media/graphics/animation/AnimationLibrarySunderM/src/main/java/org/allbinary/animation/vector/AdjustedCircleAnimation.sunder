@@ -1,0 +1,128 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.vector
+# jclass AdjustedCircleAnimation extends CircleAnimation
+# jfield AdjustedCircleAnimation xAdjustment yAdjustment
+var AdjustedCircleAnimation__sinit: s64 = 0s64;
+func AdjustedCircleAnimation__clinit() s64 {
+    if (AdjustedCircleAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    AdjustedCircleAnimation__sinit = 1s64;
+    CircleAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AdjustedCircleAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AdjustedCircleAnimation__s_createAnimation_5__pIIIIO(p_width: s64, p_height: s64, p_xAdjustment: s64, p_yAdjustment: s64, p_basicColor: s64) s64 {
+    AdjustedCircleAnimation__clinit();
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    var l_xAdjustment: s64 = p_xAdjustment;
+    var l_yAdjustment: s64 = p_yAdjustment;
+    var l_basicColor: s64 = p_basicColor;
+    var l_adjustedCircleAnimation: s64 = AdjustedCircleAnimation__new_3(l_width, l_height, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_initXY_2__hII(l_adjustedCircleAnimation, l_xAdjustment, l_yAdjustment);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_adjustedCircleAnimation;
+    return 0s64;
+    return 0s64;
+}
+func AdjustedCircleAnimation__s_createW_4__pIIIO(p_width: s64, p_height: s64, p_innerWidth: s64, p_basicColor: s64) s64 {
+    AdjustedCircleAnimation__clinit();
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    var l_innerWidth: s64 = p_innerWidth;
+    var l_basicColor: s64 = p_basicColor;
+    var l_adjustedCircleAnimation: s64 = AdjustedCircleAnimation__new_3(l_width, l_height, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_1__hI(l_adjustedCircleAnimation, l_innerWidth);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_adjustedCircleAnimation;
+    return 0s64;
+    return 0s64;
+}
+func AdjustedCircleAnimation__init_3(this: s64, p_width: s64, p_height: s64, p_basicColor: s64) s64 {
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    var l_basicColor: s64 = p_basicColor;
+    CircleAnimation__init_3(this, l_width, l_height, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdjustedCircleAnimation__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AdjustedCircleAnimation__new_3(p_width: s64, p_height: s64, p_basicColor: s64) s64 {
+    AdjustedCircleAnimation__clinit();
+    var this: s64 = jnew(jcid_AdjustedCircleAnimation, jsize_AdjustedCircleAnimation);
+    AdjustedCircleAnimation__init_3(this, p_width, p_height, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AdjustedCircleAnimation__m_initXY_2__pII(this: s64, p_xAdjustment: s64, p_yAdjustment: s64) s64 {
+    var l_xAdjustment: s64 = p_xAdjustment;
+    var l_yAdjustment: s64 = p_yAdjustment;
+    AdjustedCircleAnimation__uset_xAdjustment(this, l_xAdjustment);
+    AdjustedCircleAnimation__uset_yAdjustment(this, l_yAdjustment);
+    return 0s64;
+    return 0s64;
+}
+func AdjustedCircleAnimation__m_init_1__pI(this: s64, p_innerWidth: s64) s64 {
+    var l_innerWidth: s64 = p_innerWidth;
+    if jt(AndroidUtil__s_isAndroid_0()) {
+        var l_widthPortion: s64 = (jidiv((ji(((jidiv(l_innerWidth, 3s64)) *% 10s64))), 7s64));
+        AdjustedCircleAnimation__uset_xAdjustment(this, ji((0s64 -% (ji(((jishr(AdjustedCircleAnimation__uget_width(this), 1s64)) -% l_widthPortion))))));
+        AdjustedCircleAnimation__uset_yAdjustment(this, AdjustedCircleAnimation__uget_xAdjustment(this));
+    } else {
+        AdjustedCircleAnimation__uset_xAdjustment(this, ji((0s64 -% (ji(((jishr(AdjustedCircleAnimation__uget_width(this), 1s64)) -% l_innerWidth))))));
+        AdjustedCircleAnimation__uset_yAdjustment(this, AdjustedCircleAnimation__uget_xAdjustment(this));
+    }
+    return 0s64;
+    return 0s64;
+}
+func AdjustedCircleAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    jm_setBasicColorP3_3__hOUI(AdjustedCircleAnimation__uget_basicSetColorUtil(this), l_graphics, jm_getBasicColorP_0(this), jm_getColor_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_drawArc_6__hIIUUIU(l_graphics, ji((l_x +% AdjustedCircleAnimation__uget_xAdjustment(this))), ji((l_y +% AdjustedCircleAnimation__uget_yAdjustment(this))), AdjustedCircleAnimation__uget_width(this), AdjustedCircleAnimation__uget_height(this), 0s64, AdjustedCircleAnimation__uget_TOTAL_ANGLE(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

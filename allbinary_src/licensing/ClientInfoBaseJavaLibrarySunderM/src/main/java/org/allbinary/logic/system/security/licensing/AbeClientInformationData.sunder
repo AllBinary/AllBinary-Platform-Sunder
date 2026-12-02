@@ -1,0 +1,151 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass AbeClientInformationData extends Object
+# jfield AbeClientInformationData KEY NAME VERSION SPECIALNAME LICENSEID LICENSE_TYPE PREVIOUSLICENSEID OSNAME OSARCH OSVERSION OS HARDWARE LICENSESERVERS NEWLICENSE ISNEW SPECIAL
+var AbeClientInformationData__sinit: s64 = 0s64;
+var AbeClientInformationData__sv_instance: s64 = 0s64;
+func AbeClientInformationData__sget_instance() s64 {
+    AbeClientInformationData__clinit();
+    return AbeClientInformationData__sv_instance;
+    return 0s64;
+}
+func AbeClientInformationData__sset_instance(v: s64) s64 {
+    AbeClientInformationData__clinit();
+    AbeClientInformationData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AbeClientInformationData__clinit() s64 {
+    if (AbeClientInformationData__sinit != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__sinit = 1s64;
+    Object__clinit();
+    AbeClientInformationData__sv_instance = AbeClientInformationData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AbeClientInformationData__initFields(this: s64) s64 {
+    AbeClientInformationData__uset_KEY(this, jr_literal(&jls_5caabbb41668, startof("KEY\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_NAME(this, jr_literal(&jls_0ef88129ca58, startof("NAME\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_VERSION(this, jr_literal(&jls_09edc6da8ed7, startof("VERSION\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_SPECIALNAME(this, jr_literal(&jls_d774a5a5baea, startof("SPECIALNAME\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_LICENSEID(this, jr_literal(&jls_eed72d4a1458, startof("LICENSEID\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_LICENSE_TYPE(this, jr_literal(&jls_352fac8f5d0b, startof("LICENSETYPE\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_PREVIOUSLICENSEID(this, jr_literal(&jls_5551613fe321, startof("PREVIOUSLICENSEID\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_OSNAME(this, jr_literal(&jls_c94281754a18, startof("OSNAME\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_OSARCH(this, jr_literal(&jls_b094a6e0208d, startof("OSARCH\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_OSVERSION(this, jr_literal(&jls_ba9cdd62f4f8, startof("OSVERSION\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_OS(this, jr_literal(&jls_2584ec36c560, startof("OS\0"), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_HARDWARE(this, jr_literal(&jls_826c74cd59f5, startof("HARDWARE\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_LICENSESERVERS(this, jr_literal(&jls_c323ee3b9146, startof("LICENSESERVERS\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_NEWLICENSE(this, jr_literal(&jls_276d764f5061, startof("NEWLICENSE\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_ISNEW(this, jr_literal(&jls_0b3934296337, startof("ISNEW\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__uset_SPECIAL(this, jr_literal(&jls_3e1375b7c556, startof("SPECIAL\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbeClientInformationData__s_getInstance_0() s64 {
+    AbeClientInformationData__clinit();
+    return AbeClientInformationData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AbeClientInformationData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbeClientInformationData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AbeClientInformationData__new_0() s64 {
+    AbeClientInformationData__clinit();
+    var this: s64 = jnew(jcid_AbeClientInformationData, jsize_AbeClientInformationData);
+    AbeClientInformationData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_5caabbb41668: s64 = 0s64;
+var jls_0ef88129ca58: s64 = 0s64;
+var jls_09edc6da8ed7: s64 = 0s64;
+var jls_d774a5a5baea: s64 = 0s64;
+var jls_eed72d4a1458: s64 = 0s64;
+var jls_352fac8f5d0b: s64 = 0s64;
+var jls_5551613fe321: s64 = 0s64;
+var jls_c94281754a18: s64 = 0s64;
+var jls_b094a6e0208d: s64 = 0s64;
+var jls_ba9cdd62f4f8: s64 = 0s64;
+var jls_2584ec36c560: s64 = 0s64;
+var jls_826c74cd59f5: s64 = 0s64;
+var jls_c323ee3b9146: s64 = 0s64;
+var jls_276d764f5061: s64 = 0s64;
+var jls_0b3934296337: s64 = 0s64;
+var jls_3e1375b7c556: s64 = 0s64;
+

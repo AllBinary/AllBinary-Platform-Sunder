@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass StoreFrontsHelperFactory extends Object implements TagHelperFactoryInterface
+var StoreFrontsHelperFactory__sinit: s64 = 0s64;
+var StoreFrontsHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func StoreFrontsHelperFactory__sget_CLASSNAME() s64 {
+    StoreFrontsHelperFactory__clinit();
+    return StoreFrontsHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func StoreFrontsHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    StoreFrontsHelperFactory__clinit();
+    StoreFrontsHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var StoreFrontsHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func StoreFrontsHelperFactory__sget_FACTORYNAME() s64 {
+    StoreFrontsHelperFactory__clinit();
+    return StoreFrontsHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func StoreFrontsHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    StoreFrontsHelperFactory__clinit();
+    StoreFrontsHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func StoreFrontsHelperFactory__clinit() s64 {
+    if (StoreFrontsHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    StoreFrontsHelperFactory__sinit = 1s64;
+    Object__clinit();
+    StoreFrontsHelperFactory__sv_CLASSNAME = jr_literal(&jls_7428c64459a7, startof("admin.taghelpers.StoreFrontsHelper\0"), 34s64);
+    StoreFrontsHelperFactory__sv_FACTORYNAME = jr_literal(&jls_821b0a9f0f63, startof("StoreFrontsHelperFactory\0"), 24s64);
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreFrontsHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func StoreFrontsHelperFactory__new_0() s64 {
+    StoreFrontsHelperFactory__clinit();
+    var this: s64 = jnew(jcid_StoreFrontsHelperFactory, jsize_StoreFrontsHelperFactory);
+    StoreFrontsHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreFrontsHelperFactory__m_getInstance_2__pOO(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(StoreFrontsHelperFactory__uget_FACTORYNAME(this), StoreFrontsHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_7428c64459a7: s64 = 0s64;
+var jls_821b0a9f0f63: s64 = 0s64;
+

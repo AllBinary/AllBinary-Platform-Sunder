@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.trackball.action
+# jclass RightTrackballInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+var RightTrackballInputToGameKeyEventAction__sinit: s64 = 0s64;
+var RightTrackballInputToGameKeyEventAction__sv_instance: s64 = 0s64;
+func RightTrackballInputToGameKeyEventAction__sget_instance() s64 {
+    RightTrackballInputToGameKeyEventAction__clinit();
+    return RightTrackballInputToGameKeyEventAction__sv_instance;
+    return 0s64;
+}
+func RightTrackballInputToGameKeyEventAction__sset_instance(v: s64) s64 {
+    RightTrackballInputToGameKeyEventAction__clinit();
+    RightTrackballInputToGameKeyEventAction__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func RightTrackballInputToGameKeyEventAction__clinit() s64 {
+    if (RightTrackballInputToGameKeyEventAction__sinit != 0s64) {
+        return 0s64;
+    }
+    RightTrackballInputToGameKeyEventAction__sinit = 1s64;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    RightTrackballInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func RightTrackballInputToGameKeyEventAction__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RightTrackballInputToGameKeyEventAction__s_getInstance_0() s64 {
+    RightTrackballInputToGameKeyEventAction__clinit();
+    if jt(jb((RightTrackballInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        RightTrackballInputToGameKeyEventAction__sset_instance(RightTrackballInputToGameKeyEventAction__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return RightTrackballInputToGameKeyEventAction__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func RightTrackballInputToGameKeyEventAction__init_0(this: s64) s64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(&jls_748b07c27a9f, startof("Right Action\0"), 12s64), jgetf_RIGHT(TrackballMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RightTrackballInputToGameKeyEventAction__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func RightTrackballInputToGameKeyEventAction__new_0() s64 {
+    RightTrackballInputToGameKeyEventAction__clinit();
+    var this: s64 = jnew(jcid_RightTrackballInputToGameKeyEventAction, jsize_RightTrackballInputToGameKeyEventAction);
+    RightTrackballInputToGameKeyEventAction__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_748b07c27a9f: s64 = 0s64;
+

@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass StaticPagesDbInitInfo extends DbInitInfo
+var StaticPagesDbInitInfo__sinit: s64 = 0s64;
+var StaticPagesDbInitInfo__sv_INITFILE: s64 = 0s64;
+func StaticPagesDbInitInfo__sget_INITFILE() s64 {
+    StaticPagesDbInitInfo__clinit();
+    return StaticPagesDbInitInfo__sv_INITFILE;
+    return 0s64;
+}
+func StaticPagesDbInitInfo__sset_INITFILE(v: s64) s64 {
+    StaticPagesDbInitInfo__clinit();
+    StaticPagesDbInitInfo__sv_INITFILE = v;
+    return v;
+    return 0s64;
+}
+func StaticPagesDbInitInfo__clinit() s64 {
+    if (StaticPagesDbInitInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    StaticPagesDbInitInfo__sinit = 1s64;
+    DbInitInfo__clinit();
+    StaticPagesDbInitInfo__sv_INITFILE = jr_literal(&jls_f7055822bc50, startof("staticpagesbinitdata.dat\0"), 24s64);
+    return 0s64;
+    return 0s64;
+}
+func StaticPagesDbInitInfo__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StaticPagesDbInitInfo__init_0(this: s64) s64 {
+    DbInitInfo__init_2(this, StaticPagesDbInitInfo__uget_INITFILE(this), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StaticPagesDbInitInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func StaticPagesDbInitInfo__new_0() s64 {
+    StaticPagesDbInitInfo__clinit();
+    var this: s64 = jnew(jcid_StaticPagesDbInitInfo, jsize_StaticPagesDbInitInfo);
+    StaticPagesDbInitInfo__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StaticPagesDbInitInfo__init_1(this: s64, p_read: s64) s64 {
+    var l_read: s64 = p_read;
+    DbInitInfo__init_2(this, StaticPagesDbInitInfo__uget_INITFILE(this), l_read);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StaticPagesDbInitInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func StaticPagesDbInitInfo__new_1(p_read: s64) s64 {
+    StaticPagesDbInitInfo__clinit();
+    var this: s64 = jnew(jcid_StaticPagesDbInitInfo, jsize_StaticPagesDbInitInfo);
+    StaticPagesDbInitInfo__init_1(this, p_read);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_f7055822bc50: s64 = 0s64;
+

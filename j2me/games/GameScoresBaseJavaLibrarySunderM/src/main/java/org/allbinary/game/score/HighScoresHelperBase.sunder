@@ -1,0 +1,117 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass HighScoresHelperBase extends Object implements HighScoresHelperBaseInterface
+# jfield HighScoresHelperBase logUtil highScoresArrayP
+var HighScoresHelperBase__sinit: s64 = 0s64;
+func HighScoresHelperBase__clinit() s64 {
+    if (HighScoresHelperBase__sinit != 0s64) {
+        return 0s64;
+    }
+    HighScoresHelperBase__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HighScoresHelperBase__initFields(this: s64) s64 {
+    HighScoresHelperBase__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HighScoresHelperBase__uset_highScoresArrayP(this, jgetf_highScoresArray(LastFetchHighScoresFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HighScoresHelperBase__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return HighScoresHelperBase__initFields(this);
+    return 0s64;
+}
+func HighScoresHelperBase__new_0() s64 {
+    HighScoresHelperBase__clinit();
+    var this: s64 = jnew(jcid_HighScoresHelperBase, jsize_HighScoresHelperBase);
+    HighScoresHelperBase__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HighScoresHelperBase__m_setHighScoresArray_1__pA(this: s64, p_highScoresArrayP: s64) s64 {
+    var l_highScoresArrayP: s64 = p_highScoresArrayP;
+    if jt(jb((l_highScoresArrayP != 0s64))) {
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jgetf_START(l_commonStrings)), jr_alen(l_highScoresArrayP))), this, jr_literal(&jls_9af25f7587f8, startof("setHighScoresArray\0"), 18s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(HighScoresHelperBase__uget_logUtil(this), jgetf_START(l_commonStrings), this, jr_literal(&jls_9af25f7587f8, startof("setHighScoresArray\0"), 18s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    HighScoresHelperBase__uset_highScoresArrayP(this, l_highScoresArrayP);
+    return 0s64;
+    return 0s64;
+}
+func HighScoresHelperBase__m_getNextHighScores_0(this: s64) s64 {
+    return NullHighScoresSingletonFactory__s_getInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func HighScoresHelperBase__m_isAnyHighScores_0(this: s64) s64 {
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HighScoresHelperBase__m_setSelectedHighScores_1__pO(this: s64, p_selectedHighScores: s64) s64 {
+    var l_selectedHighScores: s64 = p_selectedHighScores;
+    return 0s64;
+    return 0s64;
+}
+func HighScoresHelperBase__m_getSelectedHighScores_0(this: s64) s64 {
+    return NullHighScoresSingletonFactory__s_getInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func HighScoresHelperBase__m_getHighScoresArray_0(this: s64) s64 {
+    return HighScoresHelperBase__uget_highScoresArrayP(this);
+    return 0s64;
+    return 0s64;
+}
+func HighScoresHelperBase__m_selectHighScores_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+var jls_9af25f7587f8: s64 = 0s64;
+

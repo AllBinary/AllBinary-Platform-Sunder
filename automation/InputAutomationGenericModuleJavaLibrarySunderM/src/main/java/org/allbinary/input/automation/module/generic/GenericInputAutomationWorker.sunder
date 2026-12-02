@@ -1,0 +1,283 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic
+# jclass GenericInputAutomationWorker extends AbstractInputAutomationWorker
+# jfield GenericInputAutomationWorker logUtil PROCESS_DATA_WORKER_RESULTS lastFrame frame genericProfile
+var GenericInputAutomationWorker__sinit: s64 = 0s64;
+func GenericInputAutomationWorker__clinit() s64 {
+    if (GenericInputAutomationWorker__sinit != 0s64) {
+        return 0s64;
+    }
+    GenericInputAutomationWorker__sinit = 1s64;
+    AbstractInputAutomationWorker__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GenericInputAutomationWorker__initFields(this: s64) s64 {
+    GenericInputAutomationWorker__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericInputAutomationWorker__uset_PROCESS_DATA_WORKER_RESULTS(this, jr_literal(&jls_30a8550ae5f1, startof("processDataWorkerResults\0"), 24s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericInputAutomationWorker__uset_lastFrame(this, Long__new_1(((-1s64))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericInputAutomationWorker__init_4(this: s64, p_inputAutomationActionInterface: s64, p_genericProfile: s64, p_motionRectangleConstraintsInterface: s64, p_imageComparatorConstraintsInterface: s64) s64 {
+    var l_inputAutomationActionInterface: s64 = p_inputAutomationActionInterface;
+    var l_genericProfile: s64 = p_genericProfile;
+    var l_motionRectangleConstraintsInterface: s64 = p_motionRectangleConstraintsInterface;
+    var l_imageComparatorConstraintsInterface: s64 = p_imageComparatorConstraintsInterface;
+    AbstractInputAutomationWorker__init_1(this, l_inputAutomationActionInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericInputAutomationWorker__initFields(this);
+    jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(GenericInputAutomationWorker__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setCaptureWorker_1__hU(this, GenericProfileCaptureWorkerFactory__s_getInstance_1__hO(l_genericProfile));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setInputAutomationActionInterface_1__hO(this, l_inputAutomationActionInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setImageComparisonWorker_1__hO(this, ImageComparisonWorker__new_1(l_imageComparatorConstraintsInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMotionRectanglesWorker_1__hO(this, MotionRectanglesWorker__new_1(l_motionRectangleConstraintsInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setGenericProfile_1__hO(this, l_genericProfile);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vector: s64 = jm_getGenericProfileDataWorkerTypeVector_0(jm_getGenericProfile_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_vector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N70828: bool = true;
+        for true {
+            if (not jfirst_N70828) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N70828 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_genericProfileDataWorkerType: s64 = jm_get_1__hI(l_vector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_literal(&jls_d52d4ea6d5f3, startof("Adding Listener: \0"), 17s64), jr_strOf(l_genericProfileDataWorkerType)), this, jgetf_CONSTRUCTOR(GenericInputAutomationWorker__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_COMPARISON()))) {
+                jm_addListenerInterface_1__hU(jm_getCaptureWorker_0(this), jm_getImageComparisonWorker_0(this));
+                if (jexc != 0s64) {
+                    break;
+                }
+            } elif jt(jb((l_genericProfileDataWorkerType == GenericProfileDataWorkerType__sget_MOTION()))) {
+                jm_addListenerInterface_1__hU(jm_getImageComparisonWorker_0(this), jm_getMotionRectanglesWorker_0(this));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericInputAutomationWorker__new_4(p_inputAutomationActionInterface: s64, p_genericProfile: s64, p_motionRectangleConstraintsInterface: s64, p_imageComparatorConstraintsInterface: s64) s64 {
+    GenericInputAutomationWorker__clinit();
+    var this: s64 = jnew(jcid_GenericInputAutomationWorker, jsize_GenericInputAutomationWorker);
+    GenericInputAutomationWorker__init_4(this, p_inputAutomationActionInterface, p_genericProfile, p_motionRectangleConstraintsInterface, p_imageComparatorConstraintsInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericInputAutomationWorker__m_processDataWorkerResults_0(this: s64) s64 {
+    jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_waitForDataWorkers_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_cacheInterface: s64 = CapturedBufferedImagesCacheSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_keyArray: s64 = jm_toArray_0(jm_keySet_0(l_cacheInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jr_alen(l_keyArray) > 0s64))) {
+        jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jr_literal(&jls_45a61a27a4ee, startof("Image Available\0"), 15s64), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setFrame_1__hO(this, jr_aget(l_keyArray, ji((jr_alen(l_keyArray) -% 1s64))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((GenericInputAutomationWorker__u_getFrame_0(this) > GenericInputAutomationWorker__uget_lastFrame(this)))) {
+            jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_literal(&jls_2e148a3214d1, startof("Processing new frame: \0"), 22s64), jr_strOf(GenericInputAutomationWorker__u_getFrame_0(this))), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            var l_hashMap: s64 = jm_getHashMap_0(jm_getGenericProfileActions_0(jm_getGenericProfile_0(this)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            var l_set: s64 = jm_keySet_0(l_hashMap);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_concat(jr_literal(&jls_19a60e2057af, startof("Processing \0"), 11s64), jr_strOfLong(jm_size_0(l_set))), jr_literal(&jls_227aabf2ddcc, startof("Actions\0"), 7s64)), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            var l_actionNameArray: s64 = jm_toArray_0(l_set);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            var l_size: s64 = jr_alen(l_actionNameArray);
+            if true {
+                var l_index: s64 = 0s64;
+                var jfirst_N72095: bool = true;
+                for true {
+                    if (not jfirst_N72095) {
+                        l_index = ji((l_index +% 1s64));
+                    }
+                    jfirst_N72095 = false;
+                    if (not jt(jb((l_index < l_size)))) {
+                        break;
+                    }
+                    var l_actionNameString: s64 = jr_aget(l_actionNameArray, l_index);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jr_concat(jr_literal(&jls_0be8208c15ad, startof("Processing Action: \0"), 19s64), l_actionNameString), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    var l_genericProfileAction: s64 = jm_get_1__hS(l_hashMap, l_actionNameString);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    var l_genericProfileActionScript: s64 = jm_getGenericProfileActionScript_0(l_genericProfileAction);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    var l_vector: s64 = jm_getProfileActionConditionInterfaceVector_0(l_genericProfileActionScript);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    CaptureWorkerUtil__s_processProfileActionConditions_2__hOO(l_vector, GenericInputAutomationWorker__u_getFrame_0(this));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            GenericInputAutomationWorker__uset_lastFrame(this, jm_getFrame_0(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    } else {
+        jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jr_literal(&jls_3c2d69223ce1, startof("Image Not Available\0"), 19s64), this, GenericInputAutomationWorker__uget_PROCESS_DATA_WORKER_RESULTS(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericInputAutomationWorker__m_process_0(this: s64) s64 {
+    jm_putF_3__hSOS(GenericInputAutomationWorker__uget_logUtil(this), jgetf_START(GenericInputAutomationWorker__uget_commonStrings(this)), this, jgetf_PROCESS(GenericInputAutomationWorker__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_startDataWorkers_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_processDataWorkerResults_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericInputAutomationWorker__m_getGenericProfile_0(this: s64) s64 {
+    return GenericInputAutomationWorker__uget_genericProfile(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericInputAutomationWorker__m_setGenericProfile_1__pO(this: s64, p_genericProfile: s64) s64 {
+    var l_genericProfile: s64 = p_genericProfile;
+    GenericInputAutomationWorker__uset_genericProfile(this, l_genericProfile);
+    return 0s64;
+    return 0s64;
+}
+func GenericInputAutomationWorker__m_getFrame_0(this: s64) s64 {
+    return GenericInputAutomationWorker__uget_frame(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericInputAutomationWorker__m_setFrame_1__pO(this: s64, p_frame: s64) s64 {
+    var l_frame: s64 = p_frame;
+    GenericInputAutomationWorker__uset_frame(this, l_frame);
+    return 0s64;
+    return 0s64;
+}
+var jls_30a8550ae5f1: s64 = 0s64;
+var jls_d52d4ea6d5f3: s64 = 0s64;
+var jls_45a61a27a4ee: s64 = 0s64;
+var jls_2e148a3214d1: s64 = 0s64;
+var jls_19a60e2057af: s64 = 0s64;
+var jls_227aabf2ddcc: s64 = 0s64;
+var jls_0be8208c15ad: s64 = 0s64;
+var jls_3c2d69223ce1: s64 = 0s64;
+

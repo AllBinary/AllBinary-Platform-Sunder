@@ -1,0 +1,194 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchScreenFactory extends Object
+# jfield TouchScreenFactory logUtil touch multiTouch multiTouchDistinct touchScreenType
+var TouchScreenFactory__sinit: s64 = 0s64;
+var TouchScreenFactory__sv_SINGLETON: s64 = 0s64;
+func TouchScreenFactory__sget_SINGLETON() s64 {
+    TouchScreenFactory__clinit();
+    return TouchScreenFactory__sv_SINGLETON;
+    return 0s64;
+}
+func TouchScreenFactory__sset_SINGLETON(v: s64) s64 {
+    TouchScreenFactory__clinit();
+    TouchScreenFactory__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func TouchScreenFactory__clinit() s64 {
+    if (TouchScreenFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchScreenFactory__sinit = 1s64;
+    Object__clinit();
+    TouchScreenFactory__sv_SINGLETON = TouchScreenFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__initFields(this: s64) s64 {
+    TouchScreenFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchScreenFactory__uset_touchScreenType(this, jgetf_NOTOUCH(TouchScreenTypesFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchScreenFactory__initFields(this);
+    for true {
+        jm_setTouch_1__hZ(this, 1s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setMultiTouch_1__hZ(this, 0s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(TouchScreenFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), TouchScreenFactory__sget_SINGLETON(), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__new_0() s64 {
+    TouchScreenFactory__clinit();
+    var this: s64 = jnew(jcid_TouchScreenFactory, jsize_TouchScreenFactory);
+    TouchScreenFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TouchScreenFactory__s_getInstance_0() s64 {
+    TouchScreenFactory__clinit();
+    return TouchScreenFactory__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_setMultiTouch_1__pZ(this: s64, p_multiTouch: s64) s64 {
+    var l_multiTouch: s64 = p_multiTouch;
+    TouchScreenFactory__uset_multiTouch(this, l_multiTouch);
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_isMultiTouch_0(this: s64) s64 {
+    return TouchScreenFactory__uget_multiTouch(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_setTouch_1__pZ(this: s64, p_touch: s64) s64 {
+    var l_touch: s64 = p_touch;
+    TouchScreenFactory__uset_touch(this, l_touch);
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_isTouch_0(this: s64) s64 {
+    return TouchScreenFactory__uget_touch(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_setMultiTouchDistinct_1__pZ(this: s64, p_multiTouchDistinct: s64) s64 {
+    var l_multiTouchDistinct: s64 = p_multiTouchDistinct;
+    TouchScreenFactory__uset_multiTouchDistinct(this, l_multiTouchDistinct);
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_isMultiTouchDistinct_0(this: s64) s64 {
+    return TouchScreenFactory__uget_multiTouchDistinct(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_setTouchScreenType_1__pO(this: s64, p_touchScreenType: s64) s64 {
+    var l_touchScreenType: s64 = p_touchScreenType;
+    TouchScreenFactory__uset_touchScreenType(this, l_touchScreenType);
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_getTouchScreenType_0(this: s64) s64 {
+    return TouchScreenFactory__uget_touchScreenType(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchScreenFactory__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_985dd905ce8c, startof("TouchScreen: \0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isTouch_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_48bac5ebb9fc, startof(" MultiTouch: \0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouch_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_471a1bf63538, startof(" Distinct MultiTouch: \0"), 22s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isMultiTouchDistinct_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8989702404b3, startof(" TouchScreenType: \0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), jm_getTouchScreenType_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_985dd905ce8c: s64 = 0s64;
+var jls_48bac5ebb9fc: s64 = 0s64;
+var jls_471a1bf63538: s64 = 0s64;
+var jls_8989702404b3: s64 = 0s64;
+

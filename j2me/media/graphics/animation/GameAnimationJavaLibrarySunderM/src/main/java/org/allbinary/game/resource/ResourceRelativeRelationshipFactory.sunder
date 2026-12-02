@@ -1,0 +1,127 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.resource
+# jclass ResourceRelativeRelationshipFactory extends Object implements ResourceRelativeRelationshipFactoryInterface
+# jfield ResourceRelativeRelationshipFactory basicArrayListUtil hashtable initialized
+var ResourceRelativeRelationshipFactory__sinit: s64 = 0s64;
+func ResourceRelativeRelationshipFactory__clinit() s64 {
+    if (ResourceRelativeRelationshipFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ResourceRelativeRelationshipFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__initFields(this: s64) s64 {
+    ResourceRelativeRelationshipFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResourceRelativeRelationshipFactory__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ResourceRelativeRelationshipFactory__initFields(this);
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__new_0() s64 {
+    ResourceRelativeRelationshipFactory__clinit();
+    var this: s64 = jnew(jcid_ResourceRelativeRelationshipFactory, jsize_ResourceRelativeRelationshipFactory);
+    ResourceRelativeRelationshipFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__m_init_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    jm_setInitialized_1__hZ(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__m_getResourceRelativeRelationshipList_1__pS(this: s64, p_resource: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_listCanBeNull: s64 = jm_get_1__hS(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_listCanBeNull == 0s64))) {
+        return jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this));
+    }
+    return l_listCanBeNull;
+    return 0s64;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__m_addResourceRelativeRelationship_2__pSO(this: s64, p_resource: s64, p_hardPoint: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_hardPoint: s64 = p_hardPoint;
+    var l_list: s64 = jm_getResourceRelativeRelationshipList_1__hS(this, l_resource);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_list == jm_getImmutableInstance_0(ResourceRelativeRelationshipFactory__uget_basicArrayListUtil(this))))) {
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_add_1__hO(l_list, l_hardPoint);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSO(ResourceRelativeRelationshipFactory__uget_hashtable(this), l_resource, l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__m_isLoadingLevel_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__m_isFeature_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__m_setInitialized_1__pZ(this: s64, p_initialized: s64) s64 {
+    var l_initialized: s64 = p_initialized;
+    ResourceRelativeRelationshipFactory__uset_initialized(this, l_initialized);
+    return 0s64;
+    return 0s64;
+}
+func ResourceRelativeRelationshipFactory__m_isInitialized_0(this: s64) s64 {
+    return ResourceRelativeRelationshipFactory__uget_initialized(this);
+    return 0s64;
+    return 0s64;
+}
+

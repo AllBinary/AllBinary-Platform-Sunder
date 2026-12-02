@@ -1,0 +1,181 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.resource
+# jclass ResourceUtil extends Object
+# jfield ResourceUtil logUtil
+var ResourceUtil__sinit: s64 = 0s64;
+var ResourceUtil__sv_classLoader: s64 = 0s64;
+func ResourceUtil__sget_classLoader() s64 {
+    ResourceUtil__clinit();
+    return ResourceUtil__sv_classLoader;
+    return 0s64;
+}
+func ResourceUtil__sset_classLoader(v: s64) s64 {
+    ResourceUtil__clinit();
+    ResourceUtil__sv_classLoader = v;
+    return v;
+    return 0s64;
+}
+var ResourceUtil__sv_instance: s64 = 0s64;
+func ResourceUtil__sget_instance() s64 {
+    ResourceUtil__clinit();
+    return ResourceUtil__sv_instance;
+    return 0s64;
+}
+func ResourceUtil__sset_instance(v: s64) s64 {
+    ResourceUtil__clinit();
+    ResourceUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ResourceUtil__clinit() s64 {
+    if (ResourceUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__sinit = 1s64;
+    Object__clinit();
+    ResourceUtil__sv_classLoader = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    ResourceUtil__sv_instance = ResourceUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__initFields(this: s64) s64 {
+    ResourceUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__s_getInstance_0() s64 {
+    ResourceUtil__clinit();
+    return ResourceUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__new_0() s64 {
+    ResourceUtil__clinit();
+    var this: s64 = jnew(jcid_ResourceUtil, jsize_ResourceUtil);
+    ResourceUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ResourceUtil__m_setLoadingPaths_2__pSS(this: s64, p_path: s64, p_ext: s64) s64 {
+    var l_path: s64 = p_path;
+    var l_ext: s64 = p_ext;
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this, jr_literal(&jls_13d712c62d32, startof("setLoadingPaths\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_setClassLoader_1__pO(this: s64, p_classLoader: s64) s64 {
+    var l_classLoader: s64 = p_classLoader;
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_8b2ee9daff9c, startof("Resource Loader: \0"), 17s64)), jr_classNameOf(l_classLoader))), this, jr_literal(&jls_fc2fa99e49f4, startof("setClassLoader\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ResourceUtil__sset_classLoader(l_classLoader);
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_getResourceAsStream_1__pS(this: s64, p_resource: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_inputStream: s64 = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 2s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_inputStream == 0s64))) {
+        l_inputStream = jm_getResourceAsStreamAtStart_2__hSI(this, l_resource, 1s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((l_inputStream == 0s64))) {
+            jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_f04226580c96, startof("Unable to obtain: \0"), 18s64)), l_resource))));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    return l_inputStream;
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: s64, p_resource: s64, p_startIndex: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_startIndex: s64 = p_startIndex;
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_index: s64 = jm_indexOf_1__hS(l_resource, jgetf_COLON(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_resourcePath: s64 = jm_substring_1__hI(l_resource, ji((l_index +% l_startIndex)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_inputStream: s64 = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_inputStream != 0s64))) {
+        return l_inputStream;
+    }
+    var l_classLoader: s64 = ResourceUtil__sget_classLoader();
+    l_inputStream = jm_getResourceAsStream_1__hS(l_classLoader, l_resourcePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_inputStream != 0s64))) {
+        return l_inputStream;
+    }
+    l_inputStream = jm_getResourceAsStream_1__hS(jm_getContextClassLoader_0(Thread__s_currentThread_0()), l_resourcePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_inputStream != 0s64))) {
+        return l_inputStream;
+    }
+    return l_inputStream;
+    return 0s64;
+    return 0s64;
+}
+func ResourceUtil__m_addResource_2__pSO(this: s64, p_resource: s64, p_value: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_value: s64 = p_value;
+    return 0s64;
+    return 0s64;
+}
+var jls_13d712c62d32: s64 = 0s64;
+var jls_8b2ee9daff9c: s64 = 0s64;
+var jls_fc2fa99e49f4: s64 = 0s64;
+var jls_f04226580c96: s64 = 0s64;
+

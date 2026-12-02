@@ -1,0 +1,100 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.identification
+# jclass GroupCommonFactory extends Object
+# jfield GroupCommonFactory ID GROUP_NAME_LABEL ID_LABEL ADDING_LABEL TO_LABEL
+var GroupCommonFactory__sinit: s64 = 0s64;
+var GroupCommonFactory__sv_instance: s64 = 0s64;
+func GroupCommonFactory__sget_instance() s64 {
+    GroupCommonFactory__clinit();
+    return GroupCommonFactory__sv_instance;
+    return 0s64;
+}
+func GroupCommonFactory__sset_instance(v: s64) s64 {
+    GroupCommonFactory__clinit();
+    GroupCommonFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GroupCommonFactory__clinit() s64 {
+    if (GroupCommonFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    GroupCommonFactory__sinit = 1s64;
+    Object__clinit();
+    GroupCommonFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func GroupCommonFactory__initFields(this: s64) s64 {
+    GroupCommonFactory__uset_ID(this, jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GroupCommonFactory__uset_GROUP_NAME_LABEL(this, jr_literal(&jls_907960992d18, startof("Group Name: \0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GroupCommonFactory__uset_ID_LABEL(this, jr_literal(&jls_fed4864ce2b0, startof(" Id: \0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GroupCommonFactory__uset_ADDING_LABEL(this, jr_literal(&jls_7500623687d9, startof("Adding: \0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GroupCommonFactory__uset_TO_LABEL(this, jr_literal(&jls_70b3cd86fc50, startof(" to: \0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GroupCommonFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GroupCommonFactory__initFields(this);
+    return 0s64;
+}
+func GroupCommonFactory__new_0() s64 {
+    GroupCommonFactory__clinit();
+    var this: s64 = jnew(jcid_GroupCommonFactory, jsize_GroupCommonFactory);
+    GroupCommonFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GroupCommonFactory__s_getInstance_0() s64 {
+    GroupCommonFactory__clinit();
+    if jt(jb((GroupCommonFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        GroupCommonFactory__sset_instance(GroupCommonFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return GroupCommonFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_907960992d18: s64 = 0s64;
+var jls_fed4864ce2b0: s64 = 0s64;
+var jls_7500623687d9: s64 = 0s64;
+var jls_70b3cd86fc50: s64 = 0s64;
+

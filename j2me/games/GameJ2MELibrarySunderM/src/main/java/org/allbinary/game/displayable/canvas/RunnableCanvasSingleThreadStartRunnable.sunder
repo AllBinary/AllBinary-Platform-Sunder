@@ -1,0 +1,92 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass RunnableCanvasSingleThreadStartRunnable extends GameRunnable
+# jfield RunnableCanvasSingleThreadStartRunnable logUtil runnableCanvas
+var RunnableCanvasSingleThreadStartRunnable__sinit: s64 = 0s64;
+func RunnableCanvasSingleThreadStartRunnable__clinit() s64 {
+    if (RunnableCanvasSingleThreadStartRunnable__sinit != 0s64) {
+        return 0s64;
+    }
+    RunnableCanvasSingleThreadStartRunnable__sinit = 1s64;
+    GameRunnable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RunnableCanvasSingleThreadStartRunnable__initFields(this: s64) s64 {
+    RunnableCanvasSingleThreadStartRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RunnableCanvasSingleThreadStartRunnable__init_1(this: s64, p_demoCanvas: s64) s64 {
+    var l_demoCanvas: s64 = p_demoCanvas;
+    GameRunnable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RunnableCanvasSingleThreadStartRunnable__initFields(this);
+    RunnableCanvasSingleThreadStartRunnable__uset_runnableCanvas(this, l_demoCanvas);
+    return 0s64;
+    return 0s64;
+}
+func RunnableCanvasSingleThreadStartRunnable__new_1(p_demoCanvas: s64) s64 {
+    RunnableCanvasSingleThreadStartRunnable__clinit();
+    var this: s64 = jnew(jcid_RunnableCanvasSingleThreadStartRunnable, jsize_RunnableCanvasSingleThreadStartRunnable);
+    RunnableCanvasSingleThreadStartRunnable__init_1(this, p_demoCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RunnableCanvasSingleThreadStartRunnable__m_run_0(this: s64) s64 {
+    for true {
+        jm_run_0(RunnableCanvasSingleThreadStartRunnable__uget_runnableCanvas(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(RunnableCanvasSingleThreadStartRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RunnableCanvasSingleThreadStartRunnable__m_processLoopSleep_0(this: s64) s64 {
+    jm_processLoopSleep_0(RunnableCanvasSingleThreadStartRunnable__uget_runnableCanvas(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

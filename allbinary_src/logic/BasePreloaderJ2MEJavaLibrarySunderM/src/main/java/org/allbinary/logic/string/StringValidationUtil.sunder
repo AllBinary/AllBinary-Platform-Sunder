@@ -1,0 +1,197 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass StringValidationUtil extends Object
+# jfield StringValidationUtil stringUtil tsUtil
+var StringValidationUtil__sinit: s64 = 0s64;
+var StringValidationUtil__sv_instance: s64 = 0s64;
+func StringValidationUtil__sget_instance() s64 {
+    StringValidationUtil__clinit();
+    return StringValidationUtil__sv_instance;
+    return 0s64;
+}
+func StringValidationUtil__sset_instance(v: s64) s64 {
+    StringValidationUtil__clinit();
+    StringValidationUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func StringValidationUtil__clinit() s64 {
+    if (StringValidationUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    StringValidationUtil__sinit = 1s64;
+    Object__clinit();
+    StringValidationUtil__sv_instance = StringValidationUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__initFields(this: s64) s64 {
+    StringValidationUtil__uset_stringUtil(this, StringUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StringValidationUtil__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__s_getInstance_0() s64 {
+    StringValidationUtil__clinit();
+    return StringValidationUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StringValidationUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__new_0() s64 {
+    StringValidationUtil__clinit();
+    var this: s64 = jnew(jcid_StringValidationUtil, jsize_StringValidationUtil);
+    StringValidationUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StringValidationUtil__m_containsSpaces_1__pS(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    if jt(jb((String__m_indexOfChar_1(l_value, 32s64) >= 0s64))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__m_isNumber_1__pS(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_numberOfDecimalPoints: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N66526: bool = true;
+        for true {
+            if (not jfirst_N66526) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N66526 = false;
+            if (not jt(jb((l_index < jm_length_0(l_value))))) {
+                break;
+            }
+            var l_digit: s64 = jm_charAt_1__hI(l_value, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jt(jnot(jm_isNumberFromChar_1__hC(this, l_digit))) and jt(jb((l_digit != 46s64)))))) {
+                return 0s64;
+            }
+            if jt(jb((l_digit == 46s64))) {
+                l_numberOfDecimalPoints = ji((l_numberOfDecimalPoints +% 1s64));
+                if jt(jb((l_numberOfDecimalPoints > 1s64))) {
+                    return 0s64;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__m_isNumberFromChar_1__pC(this: s64, p_digit: s64) s64 {
+    var l_digit: s64 = p_digit;
+    if jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_digit != 48s64))) and jt(jb((l_digit != 49s64)))))) and jt(jb((l_digit != 50s64)))))) and jt(jb((l_digit != 51s64)))))) and jt(jb((l_digit != 52s64)))))) and jt(jb((l_digit != 53s64)))))) and jt(jb((l_digit != 54s64)))))) and jt(jb((l_digit != 55s64)))))) and jt(jb((l_digit != 56s64)))))) and jt(jb((l_digit != 57s64)))))) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__m_isValidRequired_3__pSII(this: s64, p_value: s64, p_min: s64, p_max: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_min: s64 = p_min;
+    var l_max: s64 = p_max;
+    if jt(jb((jt(jb((jm_length_0(l_value) < l_min))) or jt(jb((jm_length_0(l_value) > l_max)))))) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__m_isValidRequiredNumber_3__pSII(this: s64, p_value: s64, p_min: s64, p_max: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_min: s64 = p_min;
+    var l_max: s64 = p_max;
+    if jt(jb((jt(jb((jt(jm_isEmpty_1__hS(this, l_value)) or jt(jb((jm_length_0(l_value) < l_min)))))) or jt(jb((jm_length_0(l_value) > l_max)))))) {
+        return 0s64;
+    }
+    if jt(jnot(jm_isNumber_1__hS(this, l_value))) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__m_isValidNotRequired_3__pSII(this: s64, p_value: s64, p_min: s64, p_max: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_min: s64 = p_min;
+    var l_max: s64 = p_max;
+    if jt(jb((jm_length_0(l_value) > 0s64))) {
+        if jt(jb((jt(jb((jm_length_0(l_value) < l_min))) or jt(jb((jm_length_0(l_value) > l_max)))))) {
+            return 0s64;
+        }
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__m_isValidNotRequiredNumber_3__pSII(this: s64, p_value: s64, p_min: s64, p_max: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_min: s64 = p_min;
+    var l_max: s64 = p_max;
+    if jt(jb((jm_length_0(l_value) > 0s64))) {
+        if jt(jb((jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_value, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) == 0s64))) or jt(jb((jm_length_0(l_value) < l_min)))))) or jt(jb((jm_length_0(l_value) > l_max)))))) {
+            return 0s64;
+        }
+        if jt(jnot(jm_isNumber_1__hS(this, l_value))) {
+            return 0s64;
+        }
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func StringValidationUtil__m_isEmpty_1__pS(this: s64, p_string: s64) s64 {
+    var l_string: s64 = p_string;
+    if jt(jb((jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_NULL_STRING(StringValidationUtil__uget_stringUtil(this))) != 0s64))) and jt(jb((jm_compareTo_2__hSS(StringValidationUtil__uget_tsUtil(this), l_string, jgetf_EMPTY_STRING(StringValidationUtil__uget_stringUtil(this))) != 0s64)))))) {
+        return 0s64;
+    } else {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

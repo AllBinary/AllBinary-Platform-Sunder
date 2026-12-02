@@ -1,0 +1,238 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module
+# jclass ImageComparatorConstraints extends Object implements ImageComparatorConstraintsInterface
+# jfield ImageComparatorConstraints logUtil avoidVector maxNonMatchingPixelDeltas doImageComparisonEveryNthFrame
+var ImageComparatorConstraints__sinit: s64 = 0s64;
+func ImageComparatorConstraints__clinit() s64 {
+    if (ImageComparatorConstraints__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageComparatorConstraints__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__initFields(this: s64) s64 {
+    ImageComparatorConstraints__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__init_1(this: s64, p_doImageComparisonEveryNthFrame: s64) s64 {
+    var l_doImageComparisonEveryNthFrame: s64 = p_doImageComparisonEveryNthFrame;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageComparatorConstraints__initFields(this);
+    ImageComparatorConstraints__uset_doImageComparisonEveryNthFrame(this, l_doImageComparisonEveryNthFrame);
+    jm_setAvoidVector_1__hO(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__new_1(p_doImageComparisonEveryNthFrame: s64) s64 {
+    ImageComparatorConstraints__clinit();
+    var this: s64 = jnew(jcid_ImageComparatorConstraints, jsize_ImageComparatorConstraints);
+    ImageComparatorConstraints__init_1(this, p_doImageComparisonEveryNthFrame);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_getAvoidVector_0(this: s64) s64 {
+    return ImageComparatorConstraints__uget_avoidVector(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_isColorAllowed_3__pIOO(this: s64, p_frame: s64, p_point: s64, p_color: s64) s64 {
+    var l_frame: s64 = p_frame;
+    var l_point: s64 = p_point;
+    var l_color: s64 = p_color;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(this: s64, p_rectangle: s64) s64 {
+    var l_rectangle: s64 = p_rectangle;
+    var l_isCollsionWithAvoidRectangles: s64 = 0s64;
+    var l_avoidVector: s64 = jm_getAvoidVector_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_avoidVector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N69179: bool = true;
+        for true {
+            if (not jfirst_N69179) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69179 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_avoidRectangle: s64 = jm_get_1__hI(l_avoidVector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle, l_rectangle)) {
+                l_isCollsionWithAvoidRectangles = 1s64;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_isCollsionWithAvoidRectangles;
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_isCollisionWithAvoidRectangles_1__pO(this: s64, p_point: s64) s64 {
+    var l_point: s64 = p_point;
+    var l_isCollsionWithAvoidRectangles: s64 = 0s64;
+    var l_avoidVector: s64 = jm_getAvoidVector_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_avoidVector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N69566: bool = true;
+        for true {
+            if (not jfirst_N69566) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69566 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_avoidRectangle: s64 = jm_get_1__hI(l_avoidVector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(RectangleCollisionUtil__s_isCollision_2__hOO(l_avoidRectangle, l_point)) {
+                l_isCollsionWithAvoidRectangles = 1s64;
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_isCollsionWithAvoidRectangles;
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_setAvoidVector_1__pO(this: s64, p_avoidVector: s64) s64 {
+    var l_avoidVector: s64 = p_avoidVector;
+    ImageComparatorConstraints__uset_avoidVector(this, l_avoidVector);
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_getMaxNonMatchingPixelDeltas_0(this: s64) s64 {
+    return ImageComparatorConstraints__uget_maxNonMatchingPixelDeltas(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_setMaxNonMatchingPixelDeltas_1__pI(this: s64, p_maxNonMatchingPixelDeltas: s64) s64 {
+    var l_maxNonMatchingPixelDeltas: s64 = p_maxNonMatchingPixelDeltas;
+    ImageComparatorConstraints__uset_maxNonMatchingPixelDeltas(this, l_maxNonMatchingPixelDeltas);
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_isFrameAllowed_1__pI(this: s64, p_frame: s64) s64 {
+    var l_frame: s64 = p_frame;
+    var l_remainder: s64 = (jirem((ji((l_frame +% 1s64))), ImageComparatorConstraints__uget_doImageComparisonEveryNthFrame(this)));
+    jm_putF_3__hSOS(ImageComparatorConstraints__uget_logUtil(this), jr_concat(jr_concat(jr_concat(jr_concat(jr_concat(jr_literal(&jls_ec9ad41c842b, startof(" Frame: \0"), 8s64), jr_strOfLong(l_frame)), jr_literal(&jls_38267a8ee369, startof(" remainder: \0"), 12s64)), jr_strOfLong(l_remainder)), jr_literal(&jls_08303ae4c65c, startof(" this.doImageComparisonEveryNthFrame: \0"), 38s64)), jr_strOfLong(ImageComparatorConstraints__uget_doImageComparisonEveryNthFrame(this))), this, jr_literal(&jls_b4e53d54f42a, startof("isCollisionWithAvoidRectangles\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_remainder == 0s64))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_isImageValid_1__pO(this: s64, p_bufferedImage: s64) s64 {
+    var l_bufferedImage: s64 = p_bufferedImage;
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageComparatorConstraints__m_log_0(this: s64) s64 {
+    var l_avoidVector: s64 = jm_getAvoidVector_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_avoidVector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N70439: bool = true;
+        for true {
+            if (not jfirst_N70439) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N70439 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_avoidRectangle: s64 = jm_get_1__hI(l_avoidVector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(ImageComparatorConstraints__uget_logUtil(this), jr_concat(jr_literal(&jls_183436560ed5, startof("Avoid Rectangle: \0"), 17s64), jr_strOf(l_avoidRectangle)), this, jr_literal(&jls_4b0eb1e9999d, startof("log\0"), 3s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_ec9ad41c842b: s64 = 0s64;
+var jls_38267a8ee369: s64 = 0s64;
+var jls_08303ae4c65c: s64 = 0s64;
+var jls_b4e53d54f42a: s64 = 0s64;
+var jls_183436560ed5: s64 = 0s64;
+var jls_4b0eb1e9999d: s64 = 0s64;
+

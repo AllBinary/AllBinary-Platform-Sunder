@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.paint
+# jclass StringLocationPaintable extends LocationPaintable
+# jfield StringLocationPaintable value
+var StringLocationPaintable__sinit: s64 = 0s64;
+func StringLocationPaintable__clinit() s64 {
+    if (StringLocationPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    StringLocationPaintable__sinit = 1s64;
+    LocationPaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func StringLocationPaintable__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StringLocationPaintable__init_1(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    LocationPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StringLocationPaintable__initFields(this);
+    StringLocationPaintable__uset_value(this, l_value);
+    return 0s64;
+    return 0s64;
+}
+func StringLocationPaintable__new_1(p_value: s64) s64 {
+    StringLocationPaintable__clinit();
+    var this: s64 = jnew(jcid_StringLocationPaintable, jsize_StringLocationPaintable);
+    StringLocationPaintable__init_1(this, p_value);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StringLocationPaintable__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    jm_drawString_4__hSIII(l_graphics, StringLocationPaintable__uget_value(this), l_x, l_y, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

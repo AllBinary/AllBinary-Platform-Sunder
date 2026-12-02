@@ -1,0 +1,92 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file
+# jclass FileUnamedUtil extends Object
+# jfield FileUnamedUtil commonSeps
+var FileUnamedUtil__sinit: s64 = 0s64;
+var FileUnamedUtil__sv_instance: s64 = 0s64;
+func FileUnamedUtil__sget_instance() s64 {
+    FileUnamedUtil__clinit();
+    return FileUnamedUtil__sv_instance;
+    return 0s64;
+}
+func FileUnamedUtil__sset_instance(v: s64) s64 {
+    FileUnamedUtil__clinit();
+    FileUnamedUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func FileUnamedUtil__clinit() s64 {
+    if (FileUnamedUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    FileUnamedUtil__sinit = 1s64;
+    Object__clinit();
+    FileUnamedUtil__sv_instance = FileUnamedUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func FileUnamedUtil__initFields(this: s64) s64 {
+    FileUnamedUtil__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FileUnamedUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return FileUnamedUtil__initFields(this);
+    return 0s64;
+}
+func FileUnamedUtil__new_0() s64 {
+    FileUnamedUtil__clinit();
+    var this: s64 = jnew(jcid_FileUnamedUtil, jsize_FileUnamedUtil);
+    FileUnamedUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FileUnamedUtil__s_getInstance_0() s64 {
+    FileUnamedUtil__clinit();
+    return FileUnamedUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func FileUnamedUtil__m_process_1__pS(this: s64, p_string: s64) s64 {
+    var l_string: s64 = p_string;
+    var l_simplifiedString: s64 = jm_toLowerCase_0(l_string);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_SPACE(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_simplifiedString = jm_replace_2__hSS(l_simplifiedString, jgetf_DASH(FileUnamedUtil__uget_commonSeps(this)), jgetf_UNDERSCORE(FileUnamedUtil__uget_commonSeps(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_simplifiedString;
+    return 0s64;
+    return 0s64;
+}
+

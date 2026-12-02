@@ -1,0 +1,163 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.request.session
+# jclass WeblisketSessionData extends Object
+var WeblisketSessionData__sinit: s64 = 0s64;
+var WeblisketSessionData__sv_INVALIDATESESSION: s64 = 0s64;
+func WeblisketSessionData__sget_INVALIDATESESSION() s64 {
+    WeblisketSessionData__clinit();
+    return WeblisketSessionData__sv_INVALIDATESESSION;
+    return 0s64;
+}
+func WeblisketSessionData__sset_INVALIDATESESSION(v: s64) s64 {
+    WeblisketSessionData__clinit();
+    WeblisketSessionData__sv_INVALIDATESESSION = v;
+    return v;
+    return 0s64;
+}
+var WeblisketSessionData__sv_ATTEMPTS: s64 = 0s64;
+func WeblisketSessionData__sget_ATTEMPTS() s64 {
+    WeblisketSessionData__clinit();
+    return WeblisketSessionData__sv_ATTEMPTS;
+    return 0s64;
+}
+func WeblisketSessionData__sset_ATTEMPTS(v: s64) s64 {
+    WeblisketSessionData__clinit();
+    WeblisketSessionData__sv_ATTEMPTS = v;
+    return v;
+    return 0s64;
+}
+var WeblisketSessionData__sv_TIMEOUT: s64 = 0s64;
+func WeblisketSessionData__sget_TIMEOUT() s64 {
+    WeblisketSessionData__clinit();
+    return WeblisketSessionData__sv_TIMEOUT;
+    return 0s64;
+}
+func WeblisketSessionData__sset_TIMEOUT(v: s64) s64 {
+    WeblisketSessionData__clinit();
+    WeblisketSessionData__sv_TIMEOUT = v;
+    return v;
+    return 0s64;
+}
+var WeblisketSessionData__sv_REMOVABLEUSERNAME: s64 = 0s64;
+func WeblisketSessionData__sget_REMOVABLEUSERNAME() s64 {
+    WeblisketSessionData__clinit();
+    return WeblisketSessionData__sv_REMOVABLEUSERNAME;
+    return 0s64;
+}
+func WeblisketSessionData__sset_REMOVABLEUSERNAME(v: s64) s64 {
+    WeblisketSessionData__clinit();
+    WeblisketSessionData__sv_REMOVABLEUSERNAME = v;
+    return v;
+    return 0s64;
+}
+var WeblisketSessionData__sv_REMOVABLEPASSWORD: s64 = 0s64;
+func WeblisketSessionData__sget_REMOVABLEPASSWORD() s64 {
+    WeblisketSessionData__clinit();
+    return WeblisketSessionData__sv_REMOVABLEPASSWORD;
+    return 0s64;
+}
+func WeblisketSessionData__sset_REMOVABLEPASSWORD(v: s64) s64 {
+    WeblisketSessionData__clinit();
+    WeblisketSessionData__sv_REMOVABLEPASSWORD = v;
+    return v;
+    return 0s64;
+}
+var WeblisketSessionData__sv_REMOVABLENEWPASSWORD: s64 = 0s64;
+func WeblisketSessionData__sget_REMOVABLENEWPASSWORD() s64 {
+    WeblisketSessionData__clinit();
+    return WeblisketSessionData__sv_REMOVABLENEWPASSWORD;
+    return 0s64;
+}
+func WeblisketSessionData__sset_REMOVABLENEWPASSWORD(v: s64) s64 {
+    WeblisketSessionData__clinit();
+    WeblisketSessionData__sv_REMOVABLENEWPASSWORD = v;
+    return v;
+    return 0s64;
+}
+var WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD: s64 = 0s64;
+func WeblisketSessionData__sget_REMOVABLEREENTERNEWPASSWORD() s64 {
+    WeblisketSessionData__clinit();
+    return WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD;
+    return 0s64;
+}
+func WeblisketSessionData__sset_REMOVABLEREENTERNEWPASSWORD(v: s64) s64 {
+    WeblisketSessionData__clinit();
+    WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD = v;
+    return v;
+    return 0s64;
+}
+var WeblisketSessionData__sv_AUTHENTICATED: s64 = 0s64;
+func WeblisketSessionData__sget_AUTHENTICATED() s64 {
+    WeblisketSessionData__clinit();
+    return WeblisketSessionData__sv_AUTHENTICATED;
+    return 0s64;
+}
+func WeblisketSessionData__sset_AUTHENTICATED(v: s64) s64 {
+    WeblisketSessionData__clinit();
+    WeblisketSessionData__sv_AUTHENTICATED = v;
+    return v;
+    return 0s64;
+}
+func WeblisketSessionData__clinit() s64 {
+    if (WeblisketSessionData__sinit != 0s64) {
+        return 0s64;
+    }
+    WeblisketSessionData__sinit = 1s64;
+    Object__clinit();
+    WeblisketSessionData__sv_INVALIDATESESSION = jr_literal(&jls_8a76d2633e3c, startof("SESSION_INVALIDATE_SESSION\0"), 26s64);
+    WeblisketSessionData__sv_ATTEMPTS = jr_literal(&jls_59b2b9b57d45, startof("SESSION_ATTEMPTS\0"), 16s64);
+    WeblisketSessionData__sv_TIMEOUT = jr_literal(&jls_2902c3bb8105, startof("SESSION_TIMEOUT\0"), 15s64);
+    WeblisketSessionData__sv_REMOVABLEUSERNAME = jr_literal(&jls_78baf5dfa822, startof("SESSION_REMOVABLE_USER_NAME\0"), 27s64);
+    WeblisketSessionData__sv_REMOVABLEPASSWORD = jr_literal(&jls_c3f0796ce441, startof("SESSION_REMOVABLE_PASSWORD\0"), 26s64);
+    WeblisketSessionData__sv_REMOVABLENEWPASSWORD = jr_literal(&jls_0898c3eec665, startof("SESSION_REMOVABLE_NEW_PASSWORD\0"), 30s64);
+    WeblisketSessionData__sv_REMOVABLEREENTERNEWPASSWORD = jr_literal(&jls_913be834ed6c, startof("SESSION_REMOVABLE_REENTER_NEW_PASSWORD\0"), 38s64);
+    WeblisketSessionData__sv_AUTHENTICATED = jr_literal(&jls_f06027abff30, startof("SESSION_AUTHENTICATED\0"), 21s64);
+    return 0s64;
+    return 0s64;
+}
+func WeblisketSessionData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func WeblisketSessionData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeblisketSessionData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func WeblisketSessionData__new_0() s64 {
+    WeblisketSessionData__clinit();
+    var this: s64 = jnew(jcid_WeblisketSessionData, jsize_WeblisketSessionData);
+    WeblisketSessionData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_8a76d2633e3c: s64 = 0s64;
+var jls_59b2b9b57d45: s64 = 0s64;
+var jls_2902c3bb8105: s64 = 0s64;
+var jls_78baf5dfa822: s64 = 0s64;
+var jls_c3f0796ce441: s64 = 0s64;
+var jls_0898c3eec665: s64 = 0s64;
+var jls_913be834ed6c: s64 = 0s64;
+var jls_f06027abff30: s64 = 0s64;
+

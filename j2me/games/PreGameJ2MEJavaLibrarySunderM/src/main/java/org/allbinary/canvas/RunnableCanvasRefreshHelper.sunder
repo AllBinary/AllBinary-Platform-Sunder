@@ -1,0 +1,62 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.canvas
+# jclass RunnableCanvasRefreshHelper extends Processor
+# jfield RunnableCanvasRefreshHelper runnableCanvas
+var RunnableCanvasRefreshHelper__sinit: s64 = 0s64;
+func RunnableCanvasRefreshHelper__clinit() s64 {
+    if (RunnableCanvasRefreshHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    RunnableCanvasRefreshHelper__sinit = 1s64;
+    Processor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RunnableCanvasRefreshHelper__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RunnableCanvasRefreshHelper__init_1(this: s64, p_runnableCanvas: s64) s64 {
+    var l_runnableCanvas: s64 = p_runnableCanvas;
+    Processor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RunnableCanvasRefreshHelper__initFields(this);
+    RunnableCanvasRefreshHelper__uset_runnableCanvas(this, l_runnableCanvas);
+    return 0s64;
+    return 0s64;
+}
+func RunnableCanvasRefreshHelper__new_1(p_runnableCanvas: s64) s64 {
+    RunnableCanvasRefreshHelper__clinit();
+    var this: s64 = jnew(jcid_RunnableCanvasRefreshHelper, jsize_RunnableCanvasRefreshHelper);
+    RunnableCanvasRefreshHelper__init_1(this, p_runnableCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RunnableCanvasRefreshHelper__m_process_0(this: s64) s64 {
+    jm_repaint_0(RunnableCanvasRefreshHelper__uget_runnableCanvas(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

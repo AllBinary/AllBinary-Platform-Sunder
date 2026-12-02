@@ -1,0 +1,92 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.paint
+# jclass ColorFillBasePaintable extends Paintable implements ColorCompositeInterface
+# jfield ColorFillBasePaintable basicColor colorP
+var ColorFillBasePaintable__sinit: s64 = 0s64;
+func ColorFillBasePaintable__clinit() s64 {
+    if (ColorFillBasePaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    ColorFillBasePaintable__sinit = 1s64;
+    Paintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ColorFillBasePaintable__initFields(this: s64) s64 {
+    ColorFillBasePaintable__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ColorFillBasePaintable__init_1(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    Paintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ColorFillBasePaintable__initFields(this);
+    jm_setBasicColorP_1__hO(this, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ColorFillBasePaintable__new_1(p_basicColor: s64) s64 {
+    ColorFillBasePaintable__clinit();
+    var this: s64 = jnew(jcid_ColorFillBasePaintable, jsize_ColorFillBasePaintable);
+    ColorFillBasePaintable__init_1(this, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ColorFillBasePaintable__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    ColorFillBasePaintable__uset_basicColor(this, l_basicColor);
+    jm_setColor_1__hI(this, jm_intValue_0(jm_getBasicColorP_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ColorFillBasePaintable__m_getBasicColorP_0(this: s64) s64 {
+    return ColorFillBasePaintable__uget_basicColor(this);
+    return 0s64;
+    return 0s64;
+}
+func ColorFillBasePaintable__m_getColor_0(this: s64) s64 {
+    return ColorFillBasePaintable__uget_colorP(this);
+    return 0s64;
+    return 0s64;
+}
+func ColorFillBasePaintable__m_setColor_1__pI(this: s64, p_color: s64) s64 {
+    var l_color: s64 = p_color;
+    ColorFillBasePaintable__uset_colorP(this, l_color);
+    return 0s64;
+    return 0s64;
+}
+func ColorFillBasePaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    return 0s64;
+    return 0s64;
+}
+

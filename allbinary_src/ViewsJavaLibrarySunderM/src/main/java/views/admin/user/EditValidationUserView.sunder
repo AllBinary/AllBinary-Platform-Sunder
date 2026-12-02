@@ -1,0 +1,194 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.user
+# jclass EditValidationUserView extends UserView implements ValidationComponentInterface
+# jfield EditValidationUserView logUtil userName
+var EditValidationUserView__sinit: s64 = 0s64;
+func EditValidationUserView__clinit() s64 {
+    if (EditValidationUserView__sinit != 0s64) {
+        return 0s64;
+    }
+    EditValidationUserView__sinit = 1s64;
+    UserView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func EditValidationUserView__initFields(this: s64) s64 {
+    EditValidationUserView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EditValidationUserView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    UserView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EditValidationUserView__initFields(this);
+    var l_httpServletRequest: s64 = jm_getRequest_0(jm_getPageContext_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_hashMap: s64 = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EditValidationUserView__uset_userName(this, jm_get_0(UserName__new_1(l_hashMap)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EditValidationUserView__new_1(p_transformInfoInterface: s64) s64 {
+    EditValidationUserView__clinit();
+    var this: s64 = jnew(jcid_EditValidationUserView, jsize_EditValidationUserView);
+    EditValidationUserView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EditValidationUserView__m_isValid_0(this: s64) s64 {
+    for true {
+        if jt(jb((jm_isValid_1__hS(UserName__s_getInstance_0(), EditValidationUserView__uget_userName(this)) == 1s64))) {
+            EditValidationUserView__uset_user(this, jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), EditValidationUserView__uget_userName(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((EditValidationUserView__uget_user(this) == 0s64))) {
+                return 0s64;
+            }
+        } else {
+            return 0s64;
+        }
+        return jm_isValid_0(EditValidationUserView__uget_user(this));
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(EditValidationUserView__uget_logUtil(this), jr_literal(&jls_4d5c25e430f6, startof("Failed to validate form\0"), 23s64), this, jgetf_IS_VALID(EditValidationUserView__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EditValidationUserView__m_validationInfo_0(this: s64) s64 {
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_isValid_1__hS(UserName__s_getInstance_0(), EditValidationUserView__uget_userName(this)) == 1s64))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(EditValidationUserView__uget_logUtil(this), jr_literal(&jls_3878c3b969ff, startof("User Name is valid\0"), 18s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            EditValidationUserView__uset_user(this, jm_getUser_1__hS(UserEntityFactory__s_getInstance_0(), EditValidationUserView__uget_userName(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((EditValidationUserView__uget_user(this) == 0s64))) {
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e1ae6a25ad71, startof("User does not exist.<br />\0"), 26s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                return jm_toString_0(l_stringBuffer);
+            }
+        } else {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e67c8337fd1b, startof("User Name is not valid.<br />\0"), 29s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            return jm_toString_0(l_stringBuffer);
+        }
+        if jt(jb((jm_isValid_0(EditValidationUserView__uget_user(this)) == 0s64))) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(EditValidationUserView__uget_logUtil(this), jr_literal(&jls_3027c28d8f5b, startof("User exists but is invalid - Probably manually modified\0"), 55s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_f0b0b73a2ff6, startof("User data is not valid - Please call administrator.<br />\0"), 57s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hU(l_stringBuffer, jm_validationInfo_0(EditValidationUserView__uget_user(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(EditValidationUserView__uget_logUtil(this), jr_literal(&jls_48e7b31bb9b7, startof("Failed to generate validation error info\0"), 40s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_10fedac55009, startof("Error Validating Form\0"), 21s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EditValidationUserView__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func EditValidationUserView__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func EditValidationUserView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return UserView__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_4d5c25e430f6: s64 = 0s64;
+var jls_3878c3b969ff: s64 = 0s64;
+var jls_ac2c9841e1b7: s64 = 0s64;
+var jls_e1ae6a25ad71: s64 = 0s64;
+var jls_e67c8337fd1b: s64 = 0s64;
+var jls_3027c28d8f5b: s64 = 0s64;
+var jls_f0b0b73a2ff6: s64 = 0s64;
+var jls_48e7b31bb9b7: s64 = 0s64;
+var jls_10fedac55009: s64 = 0s64;
+

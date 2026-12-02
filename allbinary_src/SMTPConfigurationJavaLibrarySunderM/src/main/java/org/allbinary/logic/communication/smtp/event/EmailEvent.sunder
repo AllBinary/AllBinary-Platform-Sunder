@@ -1,0 +1,110 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.event
+# jclass EmailEvent extends EventObject
+# jfield EmailEvent emailInfo userEmailEventNameData attempts
+var EmailEvent__sinit: s64 = 0s64;
+func EmailEvent__clinit() s64 {
+    if (EmailEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    EmailEvent__sinit = 1s64;
+    EventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func EmailEvent__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func EmailEvent__init_4(this: s64, p_emailEventHandler: s64, p_userEmailEventNameData: s64, p_emailInfo: s64, p_attempts: s64) s64 {
+    var l_emailEventHandler: s64 = p_emailEventHandler;
+    var l_userEmailEventNameData: s64 = p_userEmailEventNameData;
+    var l_emailInfo: s64 = p_emailInfo;
+    var l_attempts: s64 = p_attempts;
+    EventObject__init_1(this, l_emailEventHandler);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmailEvent__initFields(this);
+    EmailEvent__uset_userEmailEventNameData(this, l_userEmailEventNameData);
+    EmailEvent__uset_emailInfo(this, l_emailInfo);
+    return 0s64;
+    return 0s64;
+}
+func EmailEvent__new_4(p_emailEventHandler: s64, p_userEmailEventNameData: s64, p_emailInfo: s64, p_attempts: s64) s64 {
+    EmailEvent__clinit();
+    var this: s64 = jnew(jcid_EmailEvent, jsize_EmailEvent);
+    EmailEvent__init_4(this, p_emailEventHandler, p_userEmailEventNameData, p_emailInfo, p_attempts);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EmailEvent__m_getEmailInfo_0(this: s64) s64 {
+    return EmailEvent__uget_emailInfo(this);
+    return 0s64;
+    return 0s64;
+}
+func EmailEvent__m_getAttempts_0(this: s64) s64 {
+    return EmailEvent__uget_attempts(this);
+    return 0s64;
+    return 0s64;
+}
+func EmailEvent__m_setAttempts_1__pI(this: s64, p_attempts: s64) s64 {
+    var l_attempts: s64 = p_attempts;
+    EmailEvent__uset_attempts(this, l_attempts);
+    return 0s64;
+    return 0s64;
+}
+func EmailEvent__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_190fe69fbabb, startof("EmailEvent Log: \x0a\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8d2fa7475f8b, startof("Event Name: \0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(EmailEvent__uget_userEmailEventNameData(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getEmailInfo_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_ae1655f552b3, startof("\x0aNumber of Attempts: \0"), 21s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_getAttempts_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_190fe69fbabb: s64 = 0s64;
+var jls_8d2fa7475f8b: s64 = 0s64;
+var jls_ae1655f552b3: s64 = 0s64;
+

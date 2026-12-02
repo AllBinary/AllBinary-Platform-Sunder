@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass StringValidationJSEUtil extends Object
+var StringValidationJSEUtil__sinit: s64 = 0s64;
+func StringValidationJSEUtil__clinit() s64 {
+    if (StringValidationJSEUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    StringValidationJSEUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func StringValidationJSEUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StringValidationJSEUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StringValidationJSEUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func StringValidationJSEUtil__new_0() s64 {
+    StringValidationJSEUtil__clinit();
+    var this: s64 = jnew(jcid_StringValidationJSEUtil, jsize_StringValidationJSEUtil);
+    StringValidationJSEUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StringValidationJSEUtil__s_isBlank_1__pS(p_string: s64) s64 {
+    StringValidationJSEUtil__clinit();
+    var l_string: s64 = p_string;
+    var l_len: s64 = jm_length_0(l_string);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_i: s64 = 0s64;
+        var jfirst_N66168: bool = true;
+        for true {
+            if (not jfirst_N66168) {
+                l_i = ji((l_i +% 1s64));
+            }
+            jfirst_N66168 = false;
+            if (not jt(jb((l_i < l_len)))) {
+                break;
+            }
+            var l_c: s64 = jm_charAt_1__hI(l_string, l_i);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((Character__s_isWhitespace_1__hC(l_c) == 0s64))) {
+                return 0s64;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+

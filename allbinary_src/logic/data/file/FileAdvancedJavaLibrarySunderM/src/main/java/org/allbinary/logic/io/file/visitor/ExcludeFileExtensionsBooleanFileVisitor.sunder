@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.visitor
+# jclass ExcludeFileExtensionsBooleanFileVisitor extends BooleanFileVisitor
+var ExcludeFileExtensionsBooleanFileVisitor__sinit: s64 = 0s64;
+func ExcludeFileExtensionsBooleanFileVisitor__clinit() s64 {
+    if (ExcludeFileExtensionsBooleanFileVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    ExcludeFileExtensionsBooleanFileVisitor__sinit = 1s64;
+    BooleanFileVisitor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ExcludeFileExtensionsBooleanFileVisitor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ExcludeFileExtensionsBooleanFileVisitor__init_1(this: s64, p_filterStringBasicArrayList: s64) s64 {
+    var l_filterStringBasicArrayList: s64 = p_filterStringBasicArrayList;
+    BooleanFileVisitor__init_1(this, l_filterStringBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ExcludeFileExtensionsBooleanFileVisitor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ExcludeFileExtensionsBooleanFileVisitor__new_1(p_filterStringBasicArrayList: s64) s64 {
+    ExcludeFileExtensionsBooleanFileVisitor__clinit();
+    var this: s64 = jnew(jcid_ExcludeFileExtensionsBooleanFileVisitor, jsize_ExcludeFileExtensionsBooleanFileVisitor);
+    ExcludeFileExtensionsBooleanFileVisitor__init_1(this, p_filterStringBasicArrayList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ExcludeFileExtensionsBooleanFileVisitor__m_visit_1__pO(this: s64, p_file: s64) s64 {
+    var l_file: s64 = p_file;
+    if jt(jb((jm_size_0(jm_getFilterStringBasicArrayList_0(this)) == 0s64))) {
+        return 1s64;
+    }
+    return BooleanFileVisitor__m_visit_1__hO(this, l_file);
+    return 0s64;
+    return 0s64;
+}
+func ExcludeFileExtensionsBooleanFileVisitor__m_visit_2__pOS(this: s64, p_file: s64, p_fileNameString: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_fileNameString: s64 = p_fileNameString;
+    var l_fileNameAndExtension: s64 = jm_getPath_0(l_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_length_0(l_fileNameAndExtension) > jm_length_0(l_fileNameString)))) {
+        var l_startIndex: s64 = ji((jm_length_0(l_fileNameAndExtension) -% jm_length_0(l_fileNameString)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_fileName: s64 = jm_substring_1__hI(l_fileNameAndExtension, l_startIndex);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((jm_compareTo_1__hS(l_fileName, l_fileNameString) == 0s64))) {
+            return 0s64;
+        }
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context
+# jclass AbContext extends Object
+# jfield AbContext logUtil commonStrings propertiesHashMap pageContext
+var AbContext__sinit: s64 = 0s64;
+func AbContext__clinit() s64 {
+    if (AbContext__sinit != 0s64) {
+        return 0s64;
+    }
+    AbContext__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AbContext__initFields(this: s64) s64 {
+    AbContext__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbContext__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbContext__init_2(this: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbContext__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(AbContext__uget_logUtil(this), jr_concat(jr_literal(&jls_fa188c8c19e0, startof("Properties HashMap: \0"), 20s64), jm_toString_0(l_propertiesHashMap)), this, jgetf_CONSTRUCTOR(AbContext__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    AbContext__uset_propertiesHashMap(this, l_propertiesHashMap);
+    AbContext__uset_pageContext(this, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+func AbContext__new_2(p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    AbContext__clinit();
+    var this: s64 = jnew(jcid_AbContext, jsize_AbContext);
+    AbContext__init_2(this, p_propertiesHashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbContext__m_getWeblisketSession_0(this: s64) s64 {
+    return WeblisketSession__new_2(AbContext__uget_propertiesHashMap(this), AbContext__uget_pageContext(this));
+    return 0s64;
+    return 0s64;
+}
+func AbContext__m_getPageContext_0(this: s64) s64 {
+    return AbContext__uget_pageContext(this);
+    return 0s64;
+    return 0s64;
+}
+func AbContext__m_getPropertiesHashMap_0(this: s64) s64 {
+    return AbContext__uget_propertiesHashMap(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_fa188c8c19e0: s64 = 0s64;
+

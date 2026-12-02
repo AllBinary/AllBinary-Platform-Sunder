@@ -1,0 +1,58 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLESGL11VBOImageFactory extends OpenGLImageFactory
+var OpenGLESGL11VBOImageFactory__sinit: s64 = 0s64;
+func OpenGLESGL11VBOImageFactory__clinit() s64 {
+    if (OpenGLESGL11VBOImageFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLESGL11VBOImageFactory__sinit = 1s64;
+    OpenGLImageFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLESGL11VBOImageFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLESGL11VBOImageFactory__init_0(this: s64) s64 {
+    OpenGLImageFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OpenGLESGL11VBOImageFactory__initFields(this);
+    return 0s64;
+}
+func OpenGLESGL11VBOImageFactory__new_0() s64 {
+    OpenGLESGL11VBOImageFactory__clinit();
+    var this: s64 = jnew(jcid_OpenGLESGL11VBOImageFactory, jsize_OpenGLESGL11VBOImageFactory);
+    OpenGLESGL11VBOImageFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLESGL11VBOImageFactory__m_getInstance_3__pOOO(this: s64, p_image: s64, p_bitmapFactory: s64, p_textureFactory: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_bitmapFactory: s64 = p_bitmapFactory;
+    var l_textureFactory: s64 = p_textureFactory;
+    return OpenGLESGL10Image__new_3(l_image, l_bitmapFactory, l_textureFactory);
+    return 0s64;
+    return 0s64;
+}
+

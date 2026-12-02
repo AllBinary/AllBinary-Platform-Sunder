@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.robot
+# jclass TempInputRobotNames extends Object
+var TempInputRobotNames__sinit: s64 = 0s64;
+var TempInputRobotNames__sv_LOW_NAME: s64 = 0s64;
+func TempInputRobotNames__sget_LOW_NAME() s64 {
+    TempInputRobotNames__clinit();
+    return TempInputRobotNames__sv_LOW_NAME;
+    return 0s64;
+}
+func TempInputRobotNames__sset_LOW_NAME(v: s64) s64 {
+    TempInputRobotNames__clinit();
+    TempInputRobotNames__sv_LOW_NAME = v;
+    return v;
+    return 0s64;
+}
+var TempInputRobotNames__sv_SYS_NAME: s64 = 0s64;
+func TempInputRobotNames__sget_SYS_NAME() s64 {
+    TempInputRobotNames__clinit();
+    return TempInputRobotNames__sv_SYS_NAME;
+    return 0s64;
+}
+func TempInputRobotNames__sset_SYS_NAME(v: s64) s64 {
+    TempInputRobotNames__clinit();
+    TempInputRobotNames__sv_SYS_NAME = v;
+    return v;
+    return 0s64;
+}
+var TempInputRobotNames__sv_DX_NAME: s64 = 0s64;
+func TempInputRobotNames__sget_DX_NAME() s64 {
+    TempInputRobotNames__clinit();
+    return TempInputRobotNames__sv_DX_NAME;
+    return 0s64;
+}
+func TempInputRobotNames__sset_DX_NAME(v: s64) s64 {
+    TempInputRobotNames__clinit();
+    TempInputRobotNames__sv_DX_NAME = v;
+    return v;
+    return 0s64;
+}
+func TempInputRobotNames__clinit() s64 {
+    if (TempInputRobotNames__sinit != 0s64) {
+        return 0s64;
+    }
+    TempInputRobotNames__sinit = 1s64;
+    Object__clinit();
+    TempInputRobotNames__sv_LOW_NAME = jr_literal(&jls_14a271427ca3, startof("Low Level\0"), 9s64);
+    TempInputRobotNames__sv_SYS_NAME = jr_literal(&jls_908aa2f9d95d, startof("System Drivers\0"), 14s64);
+    TempInputRobotNames__sv_DX_NAME = jr_literal(&jls_87f1fe716d86, startof("DirectX\0"), 7s64);
+    return 0s64;
+    return 0s64;
+}
+func TempInputRobotNames__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TempInputRobotNames__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TempInputRobotNames__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TempInputRobotNames__new_0() s64 {
+    TempInputRobotNames__clinit();
+    var this: s64 = jnew(jcid_TempInputRobotNames, jsize_TempInputRobotNames);
+    TempInputRobotNames__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_14a271427ca3: s64 = 0s64;
+var jls_908aa2f9d95d: s64 = 0s64;
+var jls_87f1fe716d86: s64 = 0s64;
+

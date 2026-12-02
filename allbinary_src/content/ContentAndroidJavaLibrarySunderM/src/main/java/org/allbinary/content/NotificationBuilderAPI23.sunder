@@ -1,0 +1,64 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.content
+# jclass NotificationBuilderAPI23 extends NotificationBuilder
+var NotificationBuilderAPI23__sinit: s64 = 0s64;
+func NotificationBuilderAPI23__clinit() s64 {
+    if (NotificationBuilderAPI23__sinit != 0s64) {
+        return 0s64;
+    }
+    NotificationBuilderAPI23__sinit = 1s64;
+    NotificationBuilder__clinit();
+    return 0s64;
+    return 0s64;
+}
+func NotificationBuilderAPI23__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NotificationBuilderAPI23__init_0(this: s64) s64 {
+    NotificationBuilder__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NotificationBuilderAPI23__initFields(this);
+    return 0s64;
+}
+func NotificationBuilderAPI23__new_0() s64 {
+    NotificationBuilderAPI23__clinit();
+    var this: s64 = jnew(jcid_NotificationBuilderAPI23, jsize_NotificationBuilderAPI23);
+    NotificationBuilderAPI23__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NotificationBuilderAPI23__m_build_5__pOOSOO(this: s64, p_context: s64, p_command: s64, p_message: s64, p_integer: s64, p_pendingIntent: s64) s64 {
+    var l_context: s64 = p_context;
+    var l_command: s64 = p_command;
+    var l_message: s64 = p_message;
+    var l_integer: s64 = p_integer;
+    var l_pendingIntent: s64 = p_pendingIntent;
+    var l_notification: s64 = jm_build_0(jm_setContentIntent_1__hO(jm_setContentText_1__hS(jm_setContentTitle_1__hS(jm_setWhen_1__hL(jm_setTicker_1__hS(jm_setSmallIcon_1__hI(Builder__new_1(l_context), jm_intValue_0(l_integer)), l_message), System__s_currentTimeMillis_0()), jm_getLabel_0(l_command)), l_message), l_pendingIntent));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_notification;
+    return 0s64;
+    return 0s64;
+}
+

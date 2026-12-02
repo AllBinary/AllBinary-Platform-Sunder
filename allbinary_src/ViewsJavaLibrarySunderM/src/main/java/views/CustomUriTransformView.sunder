@@ -1,0 +1,169 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views
+# jclass CustomUriTransformView extends Object implements TransformInterface
+# jfield CustomUriTransformView logUtil commonStrings abeClientInformation transformInfoInterface transformDocumentInterface NO_TYPE
+var CustomUriTransformView__sinit: s64 = 0s64;
+func CustomUriTransformView__clinit() s64 {
+    if (CustomUriTransformView__sinit != 0s64) {
+        return 0s64;
+    }
+    CustomUriTransformView__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__initFields(this: s64) s64 {
+    CustomUriTransformView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomUriTransformView__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomUriTransformView__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomUriTransformView__uset_NO_TYPE(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomUriTransformView__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CustomUriTransformView__uget_logUtil(this), jr_concat(jr_literal(&jls_446491775ae2, startof("View Name: \0"), 11s64), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(CustomUriTransformView__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_setTransformInfoInterface_1__hO(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setTransformDocumentInterface_1__hU(this, TransformDocumentFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__new_1(p_transformInfoInterface: s64) s64 {
+    CustomUriTransformView__clinit();
+    var this: s64 = jnew(jcid_CustomUriTransformView, jsize_CustomUriTransformView);
+    CustomUriTransformView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CustomUriTransformView__m_getTypeId_0(this: s64) s64 {
+    return CustomUriTransformView__uget_NO_TYPE(this);
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return CustomUriTransformView__uget_transformInfoInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__m_setTransformInfoInterface_1__pO(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    CustomUriTransformView__uset_transformInfoInterface(this, l_transformInfoInterface);
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__m_getTransformDocumentInterface_0(this: s64) s64 {
+    return CustomUriTransformView__uget_transformDocumentInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__m_setTransformDocumentInterface_1__pO(this: s64, p_transformDocumentInterface: s64) s64 {
+    var l_transformDocumentInterface: s64 = p_transformDocumentInterface;
+    CustomUriTransformView__uset_transformDocumentInterface(this, l_transformDocumentInterface);
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__m_toXmlDoc_0(this: s64) s64 {
+    return jm_getDoc_0(CustomUriTransformView__uget_transformDocumentInterface(this));
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__m_getDoc_0(this: s64) s64 {
+    var l_document: s64 = jm_getDataDocument_0(jm_getTransformInfoInterface_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_dataNode: s64 = jm_importNode_2__hUZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), jm_getFirstChild_0(l_document), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_dataNode != 0s64))) {
+        jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return jm_getDoc_0(jm_getTransformDocumentInterface_0(this));
+    return 0s64;
+    return 0s64;
+}
+func CustomUriTransformView__m_view_0(this: s64) s64 {
+    for true {
+        var l_success: s64 = XmlDocumentHelper__s_toString_1__hO(jm_getDoc_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_result: s64 = jm_translate_1__hS(TransformInfoCustomUriTransformer__new_2(CustomUriTransformView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success);
+        if (jexc != 0s64) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CustomUriTransformView__uget_logUtil(this), jgetf_EXCEPTION(CustomUriTransformView__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_446491775ae2: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+

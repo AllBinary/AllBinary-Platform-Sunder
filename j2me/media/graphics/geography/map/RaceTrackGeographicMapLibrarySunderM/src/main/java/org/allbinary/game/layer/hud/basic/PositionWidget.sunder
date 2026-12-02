@@ -1,0 +1,126 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.hud.basic
+# jclass PositionWidget extends BasicHud
+# jfield PositionWidget position positionString
+var PositionWidget__sinit: s64 = 0s64;
+func PositionWidget__clinit() s64 {
+    if (PositionWidget__sinit != 0s64) {
+        return 0s64;
+    }
+    PositionWidget__sinit = 1s64;
+    BasicHud__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PositionWidget__initFields(this: s64) s64 {
+    PositionWidget__uset_positionString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PositionWidget__init_4(this: s64, p_position: s64, p_location: s64, p_direction: s64, p_basicColor: s64) s64 {
+    var l_position: s64 = p_position;
+    var l_location: s64 = p_location;
+    var l_direction: s64 = p_direction;
+    var l_basicColor: s64 = p_basicColor;
+    BasicHud__init_4(this, l_location, l_direction, 2s64, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PositionWidget__initFields(this);
+    PositionWidget__uset_updateMaxHeight(this, 10s64);
+    PositionWidget__uset_updateMaxWidth(this, 40s64);
+    return 0s64;
+    return 0s64;
+}
+func PositionWidget__new_4(p_position: s64, p_location: s64, p_direction: s64, p_basicColor: s64) s64 {
+    PositionWidget__clinit();
+    var this: s64 = jnew(jcid_PositionWidget, jsize_PositionWidget);
+    PositionWidget__init_4(this, p_position, p_location, p_direction, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PositionWidget__m_get_0(this: s64) s64 {
+    return PositionWidget__uget_position(this);
+    return 0s64;
+    return 0s64;
+}
+func PositionWidget__m_set_1__pI(this: s64, p_position: s64) s64 {
+    var l_position: s64 = p_position;
+    PositionWidget__uset_position(this, l_position);
+    PositionWidget__uset_positionString(this, PositionWidget__s_toString_1__hI(jm_get_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PositionWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PositionWidget__s_toString_1__pI(p_position: s64) s64 {
+    PositionWidget__clinit();
+    var l_position: s64 = p_position;
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_strOfLong(l_position));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_position == 1s64))) {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_199775a3177e, startof("st\0"), 2s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt(jb((l_position == 2s64))) {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_f743211cee91, startof("nd\0"), 2s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt(jb((l_position == 3s64))) {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_b422a3609c9c, startof("rd\0"), 2s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_11d871f6aab3, startof("th\0"), 2s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_199775a3177e: s64 = 0s64;
+var jls_f743211cee91: s64 = 0s64;
+var jls_b422a3609c9c: s64 = 0s64;
+var jls_11d871f6aab3: s64 = 0s64;
+

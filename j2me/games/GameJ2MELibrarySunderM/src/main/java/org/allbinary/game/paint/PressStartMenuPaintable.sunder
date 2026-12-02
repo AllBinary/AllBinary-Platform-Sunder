@@ -1,0 +1,154 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.paint
+# jclass PressStartMenuPaintable extends Paintable implements UpdateMyFontInterface
+# jfield PressStartMenuPaintable displayInfo PRESS_START KEY_START MENU_START myFontProcessor startString timeDelayHelper flash anchor beginWidth line
+var PressStartMenuPaintable__sinit: s64 = 0s64;
+func PressStartMenuPaintable__clinit() s64 {
+    if (PressStartMenuPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__sinit = 1s64;
+    Paintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PressStartMenuPaintable__initFields(this: s64) s64 {
+    PressStartMenuPaintable__uset_displayInfo(this, DisplayInfoSingleton__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_PRESS_START(this, jr_literal(&jls_6dbc69a90edf, startof("Press Screen To Start\0"), 21s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_KEY_START(this, jr_literal(&jls_5fa40d3e4a84, startof("Press or Click F2 To Begin\0"), 26s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_MENU_START(this, jr_literal(&jls_7ea7336d7143, startof("Press Start From The Menu To Begin\0"), 34s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_startString(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_timeDelayHelper(this, TimeDelayHelper__new_1(1100s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_anchor(this, Anchor__sget_TOP_LEFT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PressStartMenuPaintable__init_0(this: s64) s64 {
+    Paintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__initFields(this);
+    if jt(jm_isTouch_0(TouchScreenFactory__s_getInstance_0())) {
+        PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_PRESS_START(this));
+    } elif jt(AppletUtil__s_isAppletLoader_1__hO(this)) {
+        PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_KEY_START(this));
+    } else {
+        PressStartMenuPaintable__uset_startString(this, PressStartMenuPaintable__uget_MENU_START(this));
+    }
+    return 0s64;
+    return 0s64;
+}
+func PressStartMenuPaintable__new_0() s64 {
+    PressStartMenuPaintable__clinit();
+    var this: s64 = jnew(jcid_PressStartMenuPaintable, jsize_PressStartMenuPaintable);
+    PressStartMenuPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PressStartMenuPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_font: s64 = jm_getFont_0(l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_beginWidth(this, (jishr(jm_stringWidth_1__hS(jm_getFont_0(l_graphics), PressStartMenuPaintable__uget_startString(this)), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_line(this, ji(((ji((4s64 *% MyFontProcessor__s_defaultCharWidth_1__hO(l_font)))) +% (jishr(jm_getHeight_0(l_font), 1s64)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PressStartMenuPaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PressStartMenuPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    if jt(jm_isTimeTNT_0(PressStartMenuPaintable__uget_timeDelayHelper(this))) {
+        if jt(jm_isFlash_0(this)) {
+            jm_setFlash_1__hZ(this, 0s64);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        } else {
+            jm_setFlash_1__hZ(this, 1s64);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    if jt(jm_isFlash_0(this)) {
+        jm_process_1__hO(PressStartMenuPaintable__uget_myFontProcessor(this), l_graphics);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_drawString_4__hSIII(l_graphics, PressStartMenuPaintable__uget_startString(this), ji((jm_getLastHalfWidth_0(PressStartMenuPaintable__uget_displayInfo(this)) -% PressStartMenuPaintable__uget_beginWidth(this))), ji((jm_getLastHeight_0(PressStartMenuPaintable__uget_displayInfo(this)) -% PressStartMenuPaintable__uget_line(this))), PressStartMenuPaintable__uget_anchor(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func PressStartMenuPaintable__m_setFlash_1__pZ(this: s64, p_flash: s64) s64 {
+    var l_flash: s64 = p_flash;
+    PressStartMenuPaintable__uset_flash(this, l_flash);
+    return 0s64;
+    return 0s64;
+}
+func PressStartMenuPaintable__m_isFlash_0(this: s64) s64 {
+    return PressStartMenuPaintable__uget_flash(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_6dbc69a90edf: s64 = 0s64;
+var jls_5fa40d3e4a84: s64 = 0s64;
+var jls_7ea7336d7143: s64 = 0s64;
+

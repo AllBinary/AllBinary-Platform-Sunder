@@ -1,0 +1,63 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.persistance
+# jclass NullRecordStore extends RecordStore
+var NullRecordStore__sinit: s64 = 0s64;
+var NullRecordStore__sv_NULL_RECORD_STORE: s64 = 0s64;
+func NullRecordStore__sget_NULL_RECORD_STORE() s64 {
+    NullRecordStore__clinit();
+    return NullRecordStore__sv_NULL_RECORD_STORE;
+    return 0s64;
+}
+func NullRecordStore__sset_NULL_RECORD_STORE(v: s64) s64 {
+    NullRecordStore__clinit();
+    NullRecordStore__sv_NULL_RECORD_STORE = v;
+    return v;
+    return 0s64;
+}
+func NullRecordStore__clinit() s64 {
+    if (NullRecordStore__sinit != 0s64) {
+        return 0s64;
+    }
+    NullRecordStore__sinit = 1s64;
+    RecordStore__clinit();
+    NullRecordStore__sv_NULL_RECORD_STORE = NullRecordStore__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NullRecordStore__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NullRecordStore__init_0(this: s64) s64 {
+    RecordStore__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NullRecordStore__initFields(this);
+    return 0s64;
+}
+func NullRecordStore__new_0() s64 {
+    NullRecordStore__clinit();
+    var this: s64 = jnew(jcid_NullRecordStore, jsize_NullRecordStore);
+    NullRecordStore__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

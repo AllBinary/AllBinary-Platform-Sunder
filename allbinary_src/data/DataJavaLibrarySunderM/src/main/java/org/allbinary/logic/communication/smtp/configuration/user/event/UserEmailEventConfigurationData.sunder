@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+# jclass UserEmailEventConfigurationData extends Object
+var UserEmailEventConfigurationData__sinit: s64 = 0s64;
+var UserEmailEventConfigurationData__sv_NAME: s64 = 0s64;
+func UserEmailEventConfigurationData__sget_NAME() s64 {
+    UserEmailEventConfigurationData__clinit();
+    return UserEmailEventConfigurationData__sv_NAME;
+    return 0s64;
+}
+func UserEmailEventConfigurationData__sset_NAME(v: s64) s64 {
+    UserEmailEventConfigurationData__clinit();
+    UserEmailEventConfigurationData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH: s64 = 0s64;
+func UserEmailEventConfigurationData__sget_LISTENER_CLASSPATH() s64 {
+    UserEmailEventConfigurationData__clinit();
+    return UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH;
+    return 0s64;
+}
+func UserEmailEventConfigurationData__sset_LISTENER_CLASSPATH(v: s64) s64 {
+    UserEmailEventConfigurationData__clinit();
+    UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = v;
+    return v;
+    return 0s64;
+}
+func UserEmailEventConfigurationData__clinit() s64 {
+    if (UserEmailEventConfigurationData__sinit != 0s64) {
+        return 0s64;
+    }
+    UserEmailEventConfigurationData__sinit = 1s64;
+    Object__clinit();
+    UserEmailEventConfigurationData__sv_NAME = jr_literal(&jls_f072c98c7ffb, startof("EMAIL_EVENT_CONFIGURATION_NAME\0"), 30s64);
+    UserEmailEventConfigurationData__sv_LISTENER_CLASSPATH = jr_literal(&jls_2ffec000dcd0, startof("EMAIL_EVENT_CONFIGURATION_LISTENER_CLASSPATH\0"), 44s64);
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventConfigurationData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventConfigurationData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UserEmailEventConfigurationData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventConfigurationData__new_0() s64 {
+    UserEmailEventConfigurationData__clinit();
+    var this: s64 = jnew(jcid_UserEmailEventConfigurationData, jsize_UserEmailEventConfigurationData);
+    UserEmailEventConfigurationData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_f072c98c7ffb: s64 = 0s64;
+var jls_2ffec000dcd0: s64 = 0s64;
+

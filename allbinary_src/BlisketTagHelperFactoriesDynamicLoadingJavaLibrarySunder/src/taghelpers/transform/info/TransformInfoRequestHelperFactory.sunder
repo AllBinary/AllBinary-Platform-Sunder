@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers.transform.info
+# jclass TransformInfoRequestHelperFactory extends Object implements TagHelperFactoryInterface
+var TransformInfoRequestHelperFactory__sinit: s64 = 0s64;
+var TransformInfoRequestHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func TransformInfoRequestHelperFactory__sget_CLASSNAME() s64 {
+    TransformInfoRequestHelperFactory__clinit();
+    return TransformInfoRequestHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func TransformInfoRequestHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    TransformInfoRequestHelperFactory__clinit();
+    TransformInfoRequestHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var TransformInfoRequestHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func TransformInfoRequestHelperFactory__sget_FACTORYNAME() s64 {
+    TransformInfoRequestHelperFactory__clinit();
+    return TransformInfoRequestHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func TransformInfoRequestHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    TransformInfoRequestHelperFactory__clinit();
+    TransformInfoRequestHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func TransformInfoRequestHelperFactory__clinit() s64 {
+    if (TransformInfoRequestHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformInfoRequestHelperFactory__sinit = 1s64;
+    Object__clinit();
+    TransformInfoRequestHelperFactory__sv_CLASSNAME = jr_literal(&jls_b50151776eb1, startof("taghelpers.transform.info.TransformInfoRequestHelper\0"), 52s64);
+    TransformInfoRequestHelperFactory__sv_FACTORYNAME = jr_literal(&jls_a53c0f8f0b61, startof("TransformInfoRequestHelperFactory\0"), 33s64);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoRequestHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoRequestHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoRequestHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoRequestHelperFactory__new_0() s64 {
+    TransformInfoRequestHelperFactory__clinit();
+    var this: s64 = jnew(jcid_TransformInfoRequestHelperFactory, jsize_TransformInfoRequestHelperFactory);
+    TransformInfoRequestHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoRequestHelperFactory__m_getInstance_2__pOO(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(TransformInfoRequestHelperFactory__uget_FACTORYNAME(this), TransformInfoRequestHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_b50151776eb1: s64 = 0s64;
+var jls_a53c0f8f0b61: s64 = 0s64;
+

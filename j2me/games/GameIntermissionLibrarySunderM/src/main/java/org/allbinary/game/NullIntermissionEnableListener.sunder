@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass NullIntermissionEnableListener extends Object implements IntermissionEnableListenerInterface
+var NullIntermissionEnableListener__sinit: s64 = 0s64;
+var NullIntermissionEnableListener__sv_SINGLETON: s64 = 0s64;
+func NullIntermissionEnableListener__sget_SINGLETON() s64 {
+    NullIntermissionEnableListener__clinit();
+    return NullIntermissionEnableListener__sv_SINGLETON;
+    return 0s64;
+}
+func NullIntermissionEnableListener__sset_SINGLETON(v: s64) s64 {
+    NullIntermissionEnableListener__clinit();
+    NullIntermissionEnableListener__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func NullIntermissionEnableListener__clinit() s64 {
+    if (NullIntermissionEnableListener__sinit != 0s64) {
+        return 0s64;
+    }
+    NullIntermissionEnableListener__sinit = 1s64;
+    Object__clinit();
+    NullIntermissionEnableListener__sv_SINGLETON = NullIntermissionEnableListener__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NullIntermissionEnableListener__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NullIntermissionEnableListener__s_getInstance_0() s64 {
+    NullIntermissionEnableListener__clinit();
+    return NullIntermissionEnableListener__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func NullIntermissionEnableListener__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NullIntermissionEnableListener__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func NullIntermissionEnableListener__new_0() s64 {
+    NullIntermissionEnableListener__clinit();
+    var this: s64 = jnew(jcid_NullIntermissionEnableListener, jsize_NullIntermissionEnableListener);
+    NullIntermissionEnableListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NullIntermissionEnableListener__m_notifyIntermission_1__pZ(this: s64, p_enable: s64) s64 {
+    var l_enable: s64 = p_enable;
+    return 0s64;
+    return 0s64;
+}
+

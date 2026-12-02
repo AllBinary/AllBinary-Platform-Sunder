@@ -1,0 +1,152 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.emulator.device
+# jclass TrueTypeFontUtilBase extends Object
+# jfield TrueTypeFontUtilBase shortPattern patternAsBytes pattern charArray _characterWidth characterArray size lastCapIndex currentFont scale CELLS_PER_ROW fontSize baseCharWidth cellSize textureSize actualCellsPerRow
+var TrueTypeFontUtilBase__sinit: s64 = 0s64;
+func TrueTypeFontUtilBase__clinit() s64 {
+    if (TrueTypeFontUtilBase__sinit != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtilBase__initFields(this: s64) s64 {
+    TrueTypeFontUtilBase__uset_patternAsBytes(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(132s64), 0s64, 32s64), 1s64, 48s64), 2s64, 49s64), 3s64, 50s64), 4s64, 51s64), 5s64, 52s64), 6s64, 53s64), 7s64, 54s64), 8s64, 55s64), 9s64, 56s64), 10s64, 57s64), 11s64, 65s64), 12s64, 66s64), 13s64, 32s64), 14s64, 32s64), 15s64, 32s64), 16s64, 67s64), 17s64, 68s64), 18s64, 69s64), 19s64, 70s64), 20s64, 71s64), 21s64, 72s64), 22s64, 73s64), 23s64, 74s64), 24s64, 75s64), 25s64, 76s64), 26s64, 77s64), 27s64, 78s64), 28s64, 79s64), 29s64, 32s64), 30s64, 32s64), 31s64, 32s64), 32s64, 80s64), 33s64, 81s64), 34s64, 82s64), 35s64, 83s64), 36s64, 84s64), 37s64, 85s64), 38s64, 86s64), 39s64, 87s64), 40s64, 88s64), 41s64, 89s64), 42s64, 90s64), 43s64, 97s64), 44s64, 98s64), 45s64, 32s64), 46s64, 32s64), 47s64, 32s64), 48s64, 99s64), 49s64, 100s64), 50s64, 101s64), 51s64, 102s64), 52s64, 103s64), 53s64, 104s64), 54s64, 105s64), 55s64, 106s64), 56s64, 107s64), 57s64, 108s64), 58s64, 109s64), 59s64, 110s64), 60s64, 111s64), 61s64, 32s64), 62s64, 32s64), 63s64, 32s64), 64s64, 112s64), 65s64, 113s64), 66s64, 114s64), 67s64, 115s64), 68s64, 116s64), 69s64, 117s64), 70s64, 118s64), 71s64, 119s64), 72s64, 120s64), 73s64, 121s64), 74s64, 122s64), 75s64, 46s64), 76s64, 63s64), 77s64, 32s64), 78s64, 32s64), 79s64, 32s64), 80s64, 33s64), 81s64, 36s64), 82s64, 37s64), 83s64, 96s64), 84s64, jr_i8(((-62s64)))), 85s64, jr_i8(((-84s64)))), 86s64, jr_i8(((-62s64)))), 87s64, jr_i8(((-84s64)))), 88s64, 34s64), 89s64, jr_i8(((-62s64)))), 90s64, jr_i8(((-93s64)))), 91s64, jr_i8(((-62s64)))), 92s64, jr_i8(((-93s64)))), 93s64, 94s64), 94s64, 38s64), 95s64, 42s64), 96s64, 40s64), 97s64, 32s64), 98s64, 32s64), 99s64, 32s64), 100s64, 41s64), 101s64, 95s64), 102s64, 43s64), 103s64, 45s64), 104s64, 61s64), 105s64, 91s64), 106s64, 93s64), 107s64, 123s64), 108s64, 125s64), 109s64, 59s64), 110s64, 39s64), 111s64, 35s64), 112s64, 58s64), 113s64, 32s64), 114s64, 32s64), 115s64, 32s64), 116s64, 64s64), 117s64, 126s64), 118s64, 44s64), 119s64, 47s64), 120s64, 60s64), 121s64, 62s64), 122s64, 92s64), 123s64, 124s64), 124s64, jr_i8(((-62s64)))), 125s64, jr_i8(((-82s64)))), 126s64, jr_i8(((-62s64)))), 127s64, jr_i8(((-82s64)))), 128s64, jr_i8(((-62s64)))), 129s64, jr_i8(((-87s64)))), 130s64, jr_i8(((-62s64)))), 131s64, jr_i8(((-87s64)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__uset_pattern(this, jr_newString1(TrueTypeFontUtilBase__uget_patternAsBytes(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__uset_charArray(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(255s64), 0s64, 0s64), 1s64, 0s64), 2s64, 0s64), 3s64, 0s64), 4s64, 0s64), 5s64, 0s64), 6s64, 0s64), 7s64, 0s64), 8s64, 0s64), 9s64, 0s64), 10s64, 0s64), 11s64, 0s64), 12s64, 0s64), 13s64, 0s64), 14s64, 0s64), 15s64, 0s64), 16s64, 0s64), 17s64, 0s64), 18s64, 0s64), 19s64, 0s64), 20s64, 0s64), 21s64, 0s64), 22s64, 0s64), 23s64, 0s64), 24s64, 0s64), 25s64, 0s64), 26s64, 0s64), 27s64, 0s64), 28s64, 0s64), 29s64, 0s64), 30s64, 0s64), 31s64, 0s64), 32s64, 111s64), 33s64, 80s64), 34s64, 86s64), 35s64, 107s64), 36s64, 81s64), 37s64, 82s64), 38s64, 90s64), 39s64, 106s64), 40s64, 92s64), 41s64, 96s64), 42s64, 91s64), 43s64, 98s64), 44s64, 114s64), 45s64, 99s64), 46s64, 75s64), 47s64, 115s64), 48s64, 1s64), 49s64, 2s64), 50s64, 3s64), 51s64, 4s64), 52s64, 5s64), 53s64, 6s64), 54s64, 7s64), 55s64, 8s64), 56s64, 9s64), 57s64, 10s64), 58s64, 108s64), 59s64, 105s64), 60s64, 116s64), 61s64, 100s64), 62s64, 117s64), 63s64, 76s64), 64s64, 112s64), 65s64, 11s64), 66s64, 12s64), 67s64, 16s64), 68s64, 17s64), 69s64, 18s64), 70s64, 19s64), 71s64, 20s64), 72s64, 21s64), 73s64, 22s64), 74s64, 23s64), 75s64, 24s64), 76s64, 25s64), 77s64, 26s64), 78s64, 27s64), 79s64, 28s64), 80s64, 32s64), 81s64, 33s64), 82s64, 34s64), 83s64, 35s64), 84s64, 36s64), 85s64, 37s64), 86s64, 38s64), 87s64, 39s64), 88s64, 40s64), 89s64, 41s64), 90s64, 42s64), 91s64, 101s64), 92s64, 118s64), 93s64, 102s64), 94s64, 89s64), 95s64, 97s64), 96s64, 83s64), 97s64, 43s64), 98s64, 44s64), 99s64, 48s64), 100s64, 49s64), 101s64, 50s64), 102s64, 51s64), 103s64, 52s64), 104s64, 53s64), 105s64, 54s64), 106s64, 55s64), 107s64, 56s64), 108s64, 57s64), 109s64, 58s64), 110s64, 59s64), 111s64, 60s64), 112s64, 64s64), 113s64, 65s64), 114s64, 66s64), 115s64, 67s64), 116s64, 68s64), 117s64, 69s64), 118s64, 70s64), 119s64, 71s64), 120s64, 72s64), 121s64, 73s64), 122s64, 74s64), 123s64, 103s64), 124s64, 119s64), 125s64, 104s64), 126s64, 113s64), 127s64, 0s64), 128s64, 0s64), 129s64, 0s64), 130s64, 0s64), 131s64, 0s64), 132s64, 0s64), 133s64, 0s64), 134s64, 0s64), 135s64, 0s64), 136s64, 0s64), 137s64, 0s64), 138s64, 0s64), 139s64, 0s64), 140s64, 0s64), 141s64, 0s64), 142s64, 0s64), 143s64, 0s64), 144s64, 0s64), 145s64, 0s64), 146s64, 0s64), 147s64, 0s64), 148s64, 0s64), 149s64, 0s64), 150s64, 0s64), 151s64, 0s64), 152s64, 0s64), 153s64, 0s64), 154s64, 0s64), 155s64, 0s64), 156s64, 0s64), 157s64, 0s64), 158s64, 0s64), 159s64, 0s64), 160s64, 0s64), 161s64, 0s64), 162s64, 0s64), 163s64, 88s64), 164s64, 0s64), 165s64, 0s64), 166s64, 0s64), 167s64, 0s64), 168s64, 0s64), 169s64, 123s64), 170s64, 0s64), 171s64, 0s64), 172s64, 85s64), 173s64, 0s64), 174s64, 121s64), 175s64, 0s64), 176s64, 0s64), 177s64, 0s64), 178s64, 0s64), 179s64, 0s64), 180s64, 0s64), 181s64, 0s64), 182s64, 0s64), 183s64, 0s64), 184s64, 0s64), 185s64, 0s64), 186s64, 0s64), 187s64, 0s64), 188s64, 0s64), 189s64, 0s64), 190s64, 0s64), 191s64, 0s64), 192s64, 0s64), 193s64, 0s64), 194s64, 0s64), 195s64, 0s64), 196s64, 0s64), 197s64, 0s64), 198s64, 0s64), 199s64, 0s64), 200s64, 0s64), 201s64, 0s64), 202s64, 0s64), 203s64, 0s64), 204s64, 0s64), 205s64, 0s64), 206s64, 0s64), 207s64, 0s64), 208s64, 0s64), 209s64, 0s64), 210s64, 0s64), 211s64, 0s64), 212s64, 0s64), 213s64, 0s64), 214s64, 0s64), 215s64, 0s64), 216s64, 0s64), 217s64, 0s64), 218s64, 0s64), 219s64, 0s64), 220s64, 0s64), 221s64, 0s64), 222s64, 0s64), 223s64, 0s64), 224s64, 0s64), 225s64, 0s64), 226s64, 0s64), 227s64, 0s64), 228s64, 0s64), 229s64, 0s64), 230s64, 0s64), 231s64, 0s64), 232s64, 0s64), 233s64, 0s64), 234s64, 0s64), 235s64, 0s64), 236s64, 0s64), 237s64, 0s64), 238s64, 0s64), 239s64, 0s64), 240s64, 0s64), 241s64, 0s64), 242s64, 0s64), 243s64, 0s64), 244s64, 0s64), 245s64, 0s64), 246s64, 0s64), 247s64, 0s64), 248s64, 0s64), 249s64, 0s64), 250s64, 0s64), 251s64, 0s64), 252s64, 0s64), 253s64, 0s64), 254s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__uset__characterWidth(this, jr_newArray(jm_length_0(TrueTypeFontUtilBase__uget_pattern(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__uset_characterArray(this, jr_newArray(1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__uset_size(this, jm_length_0(TrueTypeFontUtilBase__uget_pattern(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__uset_lastCapIndex(this, String__m_indexOfChar_1(TrueTypeFontUtilBase__uget_pattern(this), 90s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__uset_currentFont(this, Font__s_getDefaultFont_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtilBase__init_1(this: s64, p_scale: s64) s64 {
+    var l_scale: s64 = p_scale;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__initFields(this);
+    var l_shortPattern: s64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(AvianUtil__s_isAvian_0()) {
+        var l_shortPatterAsByteArray: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(111s64), 0s64, 32s64), 1s64, 48s64), 2s64, 49s64), 3s64, 50s64), 4s64, 51s64), 5s64, 52s64), 6s64, 53s64), 7s64, 54s64), 8s64, 55s64), 9s64, 56s64), 10s64, 57s64), 11s64, 65s64), 12s64, 66s64), 13s64, 67s64), 14s64, 68s64), 15s64, 69s64), 16s64, 70s64), 17s64, 71s64), 18s64, 72s64), 19s64, 73s64), 20s64, 74s64), 21s64, 75s64), 22s64, 76s64), 23s64, 77s64), 24s64, 78s64), 25s64, 79s64), 26s64, 80s64), 27s64, 81s64), 28s64, 82s64), 29s64, 83s64), 30s64, 84s64), 31s64, 85s64), 32s64, 86s64), 33s64, 87s64), 34s64, 88s64), 35s64, 89s64), 36s64, 90s64), 37s64, 97s64), 38s64, 98s64), 39s64, 99s64), 40s64, 100s64), 41s64, 101s64), 42s64, 102s64), 43s64, 103s64), 44s64, 104s64), 45s64, 105s64), 46s64, 106s64), 47s64, 107s64), 48s64, 108s64), 49s64, 109s64), 50s64, 110s64), 51s64, 111s64), 52s64, 112s64), 53s64, 113s64), 54s64, 114s64), 55s64, 115s64), 56s64, 116s64), 57s64, 117s64), 58s64, 118s64), 59s64, 119s64), 60s64, 120s64), 61s64, 121s64), 62s64, 122s64), 63s64, 46s64), 64s64, 63s64), 65s64, 33s64), 66s64, 36s64), 67s64, 37s64), 68s64, 96s64), 69s64, jr_i8(((-62s64)))), 70s64, jr_i8(((-84s64)))), 71s64, jr_i8(((-62s64)))), 72s64, jr_i8(((-84s64)))), 73s64, 34s64), 74s64, jr_i8(((-62s64)))), 75s64, jr_i8(((-93s64)))), 76s64, jr_i8(((-62s64)))), 77s64, jr_i8(((-93s64)))), 78s64, 94s64), 79s64, 38s64), 80s64, 42s64), 81s64, 40s64), 82s64, 41s64), 83s64, 95s64), 84s64, 43s64), 85s64, 45s64), 86s64, 61s64), 87s64, 91s64), 88s64, 93s64), 89s64, 123s64), 90s64, 125s64), 91s64, 59s64), 92s64, 39s64), 93s64, 35s64), 94s64, 58s64), 95s64, 64s64), 96s64, 126s64), 97s64, 44s64), 98s64, 47s64), 99s64, 60s64), 100s64, 62s64), 101s64, 92s64), 102s64, 124s64), 103s64, jr_i8(((-62s64)))), 104s64, jr_i8(((-82s64)))), 105s64, jr_i8(((-62s64)))), 106s64, jr_i8(((-82s64)))), 107s64, jr_i8(((-62s64)))), 108s64, jr_i8(((-87s64)))), 109s64, jr_i8(((-62s64)))), 110s64, jr_i8(((-87s64))));
+        l_shortPattern = jr_newString1(l_shortPatterAsByteArray);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        var l_shortPatterAsByteArray: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(103s64), 0s64, 32s64), 1s64, 48s64), 2s64, 49s64), 3s64, 50s64), 4s64, 51s64), 5s64, 52s64), 6s64, 53s64), 7s64, 54s64), 8s64, 55s64), 9s64, 56s64), 10s64, 57s64), 11s64, 65s64), 12s64, 66s64), 13s64, 67s64), 14s64, 68s64), 15s64, 69s64), 16s64, 70s64), 17s64, 71s64), 18s64, 72s64), 19s64, 73s64), 20s64, 74s64), 21s64, 75s64), 22s64, 76s64), 23s64, 77s64), 24s64, 78s64), 25s64, 79s64), 26s64, 80s64), 27s64, 81s64), 28s64, 82s64), 29s64, 83s64), 30s64, 84s64), 31s64, 85s64), 32s64, 86s64), 33s64, 87s64), 34s64, 88s64), 35s64, 89s64), 36s64, 90s64), 37s64, 97s64), 38s64, 98s64), 39s64, 99s64), 40s64, 100s64), 41s64, 101s64), 42s64, 102s64), 43s64, 103s64), 44s64, 104s64), 45s64, 105s64), 46s64, 106s64), 47s64, 107s64), 48s64, 108s64), 49s64, 109s64), 50s64, 110s64), 51s64, 111s64), 52s64, 112s64), 53s64, 113s64), 54s64, 114s64), 55s64, 115s64), 56s64, 116s64), 57s64, 117s64), 58s64, 118s64), 59s64, 119s64), 60s64, 120s64), 61s64, 121s64), 62s64, 122s64), 63s64, 46s64), 64s64, 63s64), 65s64, 33s64), 66s64, 36s64), 67s64, 37s64), 68s64, 96s64), 69s64, jr_i8(((-62s64)))), 70s64, jr_i8(((-84s64)))), 71s64, 34s64), 72s64, jr_i8(((-62s64)))), 73s64, jr_i8(((-93s64)))), 74s64, 94s64), 75s64, 38s64), 76s64, 42s64), 77s64, 40s64), 78s64, 41s64), 79s64, 95s64), 80s64, 43s64), 81s64, 45s64), 82s64, 61s64), 83s64, 91s64), 84s64, 93s64), 85s64, 123s64), 86s64, 125s64), 87s64, 59s64), 88s64, 39s64), 89s64, 35s64), 90s64, 58s64), 91s64, 64s64), 92s64, 126s64), 93s64, 44s64), 94s64, 47s64), 95s64, 60s64), 96s64, 62s64), 97s64, 92s64), 98s64, 124s64), 99s64, jr_i8(((-62s64)))), 100s64, jr_i8(((-82s64)))), 101s64, jr_i8(((-62s64)))), 102s64, jr_i8(((-87s64))));
+        l_shortPattern = jr_newString1(l_shortPatterAsByteArray);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    TrueTypeFontUtilBase__uset_shortPattern(this, l_shortPattern);
+    TrueTypeFontUtilBase__uset_scale(this, l_scale);
+    TrueTypeFontUtilBase__uset_CELLS_PER_ROW(this, 16s64);
+    TrueTypeFontUtilBase__uset_fontSize(this, ji(((ji((20s64 +% 6s64))) *% TrueTypeFontUtilBase__uget_scale(this))));
+    TrueTypeFontUtilBase__uset_baseCharWidth(this, ji((TrueTypeFontUtilBase__uget_fontSize(this) +% (ji((6s64 *% TrueTypeFontUtilBase__uget_scale(this)))))));
+    TrueTypeFontUtilBase__uset_cellSize(this, ji((TrueTypeFontUtilBase__uget_fontSize(this) +% (ji((6s64 *% TrueTypeFontUtilBase__uget_scale(this)))))));
+    TrueTypeFontUtilBase__uset_textureSize(this, jm_getAsTextureSize_1__hI(this, ji((TrueTypeFontUtilBase__uget_CELLS_PER_ROW(this) *% TrueTypeFontUtilBase__uget_cellSize(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtilBase__uset_actualCellsPerRow(this, jidiv(TrueTypeFontUtilBase__uget_textureSize(this), TrueTypeFontUtilBase__uget_cellSize(this)));
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtilBase__new_1(p_scale: s64) s64 {
+    TrueTypeFontUtilBase__clinit();
+    var this: s64 = jnew(jcid_TrueTypeFontUtilBase, jsize_TrueTypeFontUtilBase);
+    TrueTypeFontUtilBase__init_1(this, p_scale);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TrueTypeFontUtilBase__m_getAsTextureSize_1__pI(this: s64, p_textureSize: s64) s64 {
+    var l_textureSize: s64 = p_textureSize;
+    if jt(jb((l_textureSize <= 64s64))) {
+        l_textureSize = 64s64;
+    } elif jt(jb((l_textureSize <= 128s64))) {
+        l_textureSize = 128s64;
+    } elif jt(jb((l_textureSize <= 256s64))) {
+        l_textureSize = 256s64;
+    } elif jt(jb((l_textureSize <= 512s64))) {
+        l_textureSize = 512s64;
+    } elif jt(jb((l_textureSize <= 1024s64))) {
+        l_textureSize = 1024s64;
+    }
+    return l_textureSize;
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtilBase__m_getCellSize_1__pI(this: s64, p_cellSize: s64) s64 {
+    var l_cellSize: s64 = p_cellSize;
+    if jt(jb((l_cellSize <= 16s64))) {
+        l_cellSize = 16s64;
+    } elif jt(jb((l_cellSize <= 32s64))) {
+        l_cellSize = 32s64;
+    } elif jt(jb((l_cellSize <= 64s64))) {
+        l_cellSize = 64s64;
+    } elif jt(jb((l_cellSize <= 128s64))) {
+        l_cellSize = 128s64;
+    } elif jt(jb((l_cellSize <= 256s64))) {
+        l_cellSize = 256s64;
+    }
+    return l_cellSize;
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtilBase__m_getYOffset_0(this: s64) s64 {
+    return (ji(((ji((TrueTypeFontUtilBase__uget_scale(this) -% 1s64))) *% TrueTypeFontUtilBase__uget_cellSize(this))));
+    return 0s64;
+    return 0s64;
+}
+

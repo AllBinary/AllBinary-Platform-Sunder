@@ -1,0 +1,70 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass BuildingSound extends CompositeSound
+var BuildingSound__sinit: s64 = 0s64;
+var BuildingSound__sv_soundInterface: s64 = 0s64;
+func BuildingSound__sget_soundInterface() s64 {
+    BuildingSound__clinit();
+    return BuildingSound__sv_soundInterface;
+    return 0s64;
+}
+func BuildingSound__sset_soundInterface(v: s64) s64 {
+    BuildingSound__clinit();
+    BuildingSound__sv_soundInterface = v;
+    return v;
+    return 0s64;
+}
+func BuildingSound__clinit() s64 {
+    if (BuildingSound__sinit != 0s64) {
+        return 0s64;
+    }
+    BuildingSound__sinit = 1s64;
+    CompositeSound__clinit();
+    BuildingSound__sv_soundInterface = BuildingSound__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BuildingSound__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BuildingSound__init_0(this: s64) s64 {
+    CompositeSound__init_1(this, jr_literal(&jls_14974eb2043f, startof("resource:/wav/building.wav\0"), 26s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BuildingSound__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BuildingSound__new_0() s64 {
+    BuildingSound__clinit();
+    var this: s64 = jnew(jcid_BuildingSound, jsize_BuildingSound);
+    BuildingSound__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BuildingSound__s_getInstance_0() s64 {
+    BuildingSound__clinit();
+    return BuildingSound__sget_soundInterface();
+    return 0s64;
+    return 0s64;
+}
+var jls_14974eb2043f: s64 = 0s64;
+

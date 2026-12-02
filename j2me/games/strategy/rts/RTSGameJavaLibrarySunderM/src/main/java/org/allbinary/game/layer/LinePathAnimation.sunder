@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass LinePathAnimation extends Object
+var LinePathAnimation__sinit: s64 = 0s64;
+var LinePathAnimation__sv_instance: s64 = 0s64;
+func LinePathAnimation__sget_instance() s64 {
+    LinePathAnimation__clinit();
+    return LinePathAnimation__sv_instance;
+    return 0s64;
+}
+func LinePathAnimation__sset_instance(v: s64) s64 {
+    LinePathAnimation__clinit();
+    LinePathAnimation__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func LinePathAnimation__clinit() s64 {
+    if (LinePathAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    LinePathAnimation__sinit = 1s64;
+    Object__clinit();
+    LinePathAnimation__sv_instance = LinePathAnimation__new_0();
+    return 0s64;
+    return 0s64;
+}
+func LinePathAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LinePathAnimation__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return LinePathAnimation__initFields(this);
+    return 0s64;
+}
+func LinePathAnimation__new_0() s64 {
+    LinePathAnimation__clinit();
+    var this: s64 = jnew(jcid_LinePathAnimation, jsize_LinePathAnimation);
+    LinePathAnimation__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LinePathAnimation__s_getInstance_0() s64 {
+    LinePathAnimation__clinit();
+    return LinePathAnimation__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func LinePathAnimation__m_paint_4__pOOOO(this: s64, p_graphics: s64, p_point: s64, p_nextPoint: s64, p_tiledLayer: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_point: s64 = p_point;
+    var l_nextPoint: s64 = p_nextPoint;
+    var l_tiledLayer: s64 = p_tiledLayer;
+    jm_drawLine_4__hIIII(l_graphics, jm_getX_0(l_nextPoint), jm_getY_0(l_nextPoint), jm_getX_0(l_point), jm_getY_0(l_point));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

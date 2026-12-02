@@ -1,0 +1,255 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.util
+# jclass BasicArrayListUtil extends Object
+# jfield BasicArrayListUtil NULL_ARRAY_OF_ARRAY myRandomFactory immutableInstance
+var BasicArrayListUtil__sinit: s64 = 0s64;
+var BasicArrayListUtil__sv_instance: s64 = 0s64;
+func BasicArrayListUtil__sget_instance() s64 {
+    BasicArrayListUtil__clinit();
+    return BasicArrayListUtil__sv_instance;
+    return 0s64;
+}
+func BasicArrayListUtil__sset_instance(v: s64) s64 {
+    BasicArrayListUtil__clinit();
+    BasicArrayListUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func BasicArrayListUtil__clinit() s64 {
+    if (BasicArrayListUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicArrayListUtil__sinit = 1s64;
+    Object__clinit();
+    BasicArrayListUtil__sv_instance = BasicArrayListUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListUtil__initFields(this: s64) s64 {
+    BasicArrayListUtil__uset_NULL_ARRAY_OF_ARRAY(this, jr_newArray2(0s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicArrayListUtil__uset_myRandomFactory(this, MyRandomFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicArrayListUtil__uset_immutableInstance(this, ImmutableBasicArrayList__new_2(jr_literal(&jls_385f5a212780, startof("Immutable\0"), 9s64), 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return BasicArrayListUtil__initFields(this);
+    return 0s64;
+}
+func BasicArrayListUtil__new_0() s64 {
+    BasicArrayListUtil__clinit();
+    var this: s64 = jnew(jcid_BasicArrayListUtil, jsize_BasicArrayListUtil);
+    BasicArrayListUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicArrayListUtil__s_getInstance_0() s64 {
+    BasicArrayListUtil__clinit();
+    return BasicArrayListUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListUtil__m_getRandom_1__pO(this: s64, p_list: s64) s64 {
+    var l_list: s64 = p_list;
+    var l_i_random: s64 = jm_getRandomIndex_1__hO(this, l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jr_aget(jgetf_objectArray(l_list), l_i_random);
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListUtil__m_getRandomIndex_1__pO(this: s64, p_list: s64) s64 {
+    var l_list: s64 = p_list;
+    return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list));
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListUtil__m_reverse_1__pO(this: s64, p_list: s64) s64 {
+    var l_list: s64 = p_list;
+    var l_lastMinusOneIndex: s64 = ji((jm_size_0(l_list) -% 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_temp: s64 = 0s64;
+    var l_size: s64 = jidiv(l_lastMinusOneIndex, 2s64);
+    var l_secondSwapIndex: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N68128: bool = true;
+        for true {
+            if (not jfirst_N68128) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68128 = false;
+            if (not jt(jb((l_index <= l_size)))) {
+                break;
+            }
+            l_secondSwapIndex = ji((l_lastMinusOneIndex -% l_index));
+            l_temp = jm_removeAt_1__hI(l_list, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex +% 1s64)), l_temp);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListUtil__m_log_1__pO(this: s64, p_list: s64) s64 {
+    var l_list: s64 = p_list;
+    var l_S_LABEL: s64 = jr_literal(&jls_b0dd61290b37, startof(" s: \0"), 4s64);
+    var l_size: s64 = jm_size_0(l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_TOTAL_LABEL(CommonLabels__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_size);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = ji((l_size -% 1s64));
+        var jfirst_N68654: bool = true;
+        for true {
+            if (not jfirst_N68654) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N68654 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            var l_usedList: s64 = jr_aget(jgetf_objectArray(l_list), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, l_S_LABEL);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_usedList));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListUtil__m_getImmutableInstance_0(this: s64) s64 {
+    return BasicArrayListUtil__uget_immutableInstance(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListUtil__s_main_1__pA(p_args: s64) s64 {
+    BasicArrayListUtil__clinit();
+    var l_args: s64 = p_args;
+    var l_commonPhoneStrings: s64 = CommonPhoneStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_list: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_ONE(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_TWO(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_THREE(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_FOUR(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_FIVE(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_SIX(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_SEVEN(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_EIGHT(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hS(l_list, jgetf_NINE(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_println(jm_toString_0(l_list));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_385f5a212780: s64 = 0s64;
+var jls_b0dd61290b37: s64 = 0s64;
+

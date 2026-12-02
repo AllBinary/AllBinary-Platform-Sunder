@@ -1,0 +1,333 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+# jclass ImageActionScriptOutput extends BasicProfileActionScriptOutput implements ImageActionScriptOutputInterface
+# jfield ImageActionScriptOutput logUtil saved display imageTypes actionScriptOutputJPanel
+var ImageActionScriptOutput__sinit: s64 = 0s64;
+var ImageActionScriptOutput__sv_NAME: s64 = 0s64;
+func ImageActionScriptOutput__sget_NAME() s64 {
+    ImageActionScriptOutput__clinit();
+    return ImageActionScriptOutput__sv_NAME;
+    return 0s64;
+}
+func ImageActionScriptOutput__sset_NAME(v: s64) s64 {
+    ImageActionScriptOutput__clinit();
+    ImageActionScriptOutput__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func ImageActionScriptOutput__clinit() s64 {
+    if (ImageActionScriptOutput__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutput__sinit = 1s64;
+    BasicProfileActionScriptOutput__clinit();
+    ImageActionScriptOutput__sv_NAME = jr_literal(&jls_8e146ae00703, startof("Captures\0"), 8s64);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__initFields(this: s64) s64 {
+    ImageActionScriptOutput__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutput__uset_saved(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutput__uset_display(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__init_1(this: s64, p_node: s64) s64 {
+    var l_node: s64 = p_node;
+    BasicProfileActionScriptOutput__init_2(this, ImageActionScriptOutput__uget_NAME(this), l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutput__initFields(this);
+    jm_putF_3__hSOS(ImageActionScriptOutput__uget_logUtil(this), jgetf_START(ImageActionScriptOutput__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(ImageActionScriptOutput__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_actionNode: s64 = DomSearchHelper__s_getNode_2__hSU(ImageActionScriptOutputData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_actionNode != 0s64))) {
+        var l_nodeList: s64 = jm_getChildNodes_0(l_actionNode);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N70459: bool = true;
+            for true {
+                if (not jfirst_N70459) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N70459 = false;
+                if (not jt(jb((l_index < jm_getLength_0(l_nodeList))))) {
+                    break;
+                }
+                var l_childNode: s64 = jm_item_1__hI(l_nodeList, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_SAVE()) == 0s64))) {
+                    var l_booleanString: s64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_setSaved_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_DISPLAY()) == 0s64))) {
+                    var l_booleanString: s64 = DomNodeHelper__s_getTextNodeValue_1__hO(l_childNode);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_setSaved_1__hZ(this, jm_booleanValue_0(Boolean__new_1(l_booleanString)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_childNode), ImageActionScriptOutputData__sget_TYPES()) == 0s64))) {
+                    jm_setImageTypes_1__hO(this, ImageTypes__new_1(l_childNode));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } else {
+                    jthrow(Exception__new_1(jr_literal(&jls_cf737afaa635, startof("Action Script Output Unknown Node\0"), 33s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_ffe71acb65d2, startof("Action Script Output Node Null\0"), 30s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_setAllowsChildren_1__hZ(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutput__uset_actionScriptOutputJPanel(this, ImageActionScriptOutputJPanel__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__new_1(p_node: s64) s64 {
+    ImageActionScriptOutput__clinit();
+    var this: s64 = jnew(jcid_ImageActionScriptOutput, jsize_ImageActionScriptOutput);
+    ImageActionScriptOutput__init_1(this, p_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageActionScriptOutput__init_0(this: s64) s64 {
+    BasicProfileActionScriptOutput__init_1(this, ImageActionScriptOutput__uget_NAME(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutput__initFields(this);
+    jm_setImageTypes_1__hO(this, ImageTypes__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setAllowsChildren_1__hZ(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutput__uset_actionScriptOutputJPanel(this, ImageActionScriptOutputJPanel__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__new_0() s64 {
+    ImageActionScriptOutput__clinit();
+    var this: s64 = jnew(jcid_ImageActionScriptOutput, jsize_ImageActionScriptOutput);
+    ImageActionScriptOutput__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_getActionScriptOutputJPanel_0(this: s64) s64 {
+    return ImageActionScriptOutput__uget_actionScriptOutputJPanel(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_toHashMap_0(this: s64) s64 {
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, ImageActionScriptOutputData__sget_DISPLAY(), jr_strOfBool(jm_isDisplay_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, ImageActionScriptOutputData__sget_SAVE(), jr_strOfBool(jm_isSaved_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(ImageActionScriptOutput__uget_logUtil(this), jr_concat(jr_literal(&jls_67f6436140eb, startof("HashMap: \0"), 9s64), jm_toString_0(l_hashMap)), this, jr_literal(&jls_03d18fd2f28b, startof("toHashMap()\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = BasicProfileActionScriptOutput__m_toXmlNode_1__hO(this, l_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_newNode: s64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, ImageActionScriptOutputData__sget_NAME(), jm_toHashMap_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hU(l_newNode, jm_toXmlNode_1__hO(jm_getImageTypes_0(this), l_document));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hO(l_node, l_newNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_process_1__pO(this: s64, p_frame: s64) s64 {
+    var l_frame: s64 = p_frame;
+    ImageActionScriptOutputProcessor__s_process_2__hOO(this, l_frame);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_showDialog_0(this: s64) s64 {
+    jm_setVisible_1__hZ(jm_getCapturedImageActionJDialog_0(ImageActionScriptOutput__uget_actionScriptOutputJPanel(this)), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_isSaved_0(this: s64) s64 {
+    return ImageActionScriptOutput__uget_saved(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_setSaved_1__pZ(this: s64, p_saved: s64) s64 {
+    var l_saved: s64 = p_saved;
+    ImageActionScriptOutput__uset_saved(this, l_saved);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_isDisplay_0(this: s64) s64 {
+    return ImageActionScriptOutput__uget_display(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_setDisplay_1__pZ(this: s64, p_display: s64) s64 {
+    var l_display: s64 = p_display;
+    ImageActionScriptOutput__uset_display(this, l_display);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_future_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_6cac107bca86, startof(" Is Save: \0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isSaved_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_7464ed3fd7a9, startof(" Is Display: \0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isDisplay_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_a703de684293, startof(" \0"), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getImageTypes_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_log_0(this: s64) s64 {
+    jm_putF_3__hOOS(ImageActionScriptOutput__uget_logUtil(this), jm_future_toString_0(this), this, jr_literal(&jls_4b0eb1e9999d, startof("log\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_getImageTypes_0(this: s64) s64 {
+    return ImageActionScriptOutput__uget_imageTypes(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutput__m_setImageTypes_1__pO(this: s64, p_imageTypes: s64) s64 {
+    var l_imageTypes: s64 = p_imageTypes;
+    ImageActionScriptOutput__uset_imageTypes(this, l_imageTypes);
+    return 0s64;
+    return 0s64;
+}
+var jls_8e146ae00703: s64 = 0s64;
+var jls_cf737afaa635: s64 = 0s64;
+var jls_ffe71acb65d2: s64 = 0s64;
+var jls_67f6436140eb: s64 = 0s64;
+var jls_03d18fd2f28b: s64 = 0s64;
+var jls_6cac107bca86: s64 = 0s64;
+var jls_7464ed3fd7a9: s64 = 0s64;
+var jls_a703de684293: s64 = 0s64;
+var jls_4b0eb1e9999d: s64 = 0s64;
+

@@ -1,0 +1,256 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.resource
+# jclass FeaturedResourceFactory extends Object
+# jfield FeaturedResourceFactory logUtil list commonStrings ANIMATION_FEATURES IMAGE_LABEL IMAGE_GRAPHICS_ARRAY IMAGE_GRAPHICS_ROTATION SPRITE_QUARTER SPRITE_FULL IS_LOADING_LEVEL_LABEL IS_FEATURE GAME_FEATURE_CONTROLLED
+var FeaturedResourceFactory__sinit: s64 = 0s64;
+func FeaturedResourceFactory__clinit() s64 {
+    if (FeaturedResourceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func FeaturedResourceFactory__initFields(this: s64) s64 {
+    FeaturedResourceFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_ANIMATION_FEATURES(this, jr_literal(&jls_0cebdfb86e47, startof("Animation Features: Vector: \0"), 28s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_IMAGE_LABEL(this, jr_literal(&jls_e11441edb9b4, startof(" Image: \0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_IMAGE_GRAPHICS_ARRAY(this, jr_literal(&jls_d2d0c0b4ae26, startof("Image Array: \0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_IMAGE_GRAPHICS_ROTATION(this, jr_literal(&jls_8b245c039863, startof("Image Rotate: \0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_SPRITE_QUARTER(this, jr_literal(&jls_8933e71e817f, startof(" Sprite Quarter: \0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_SPRITE_FULL(this, jr_literal(&jls_4a21c9e614d4, startof(" Sprite Full: \0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_IS_LOADING_LEVEL_LABEL(this, jr_literal(&jls_604efdebcb34, startof(" isLoadingLevel \0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_IS_FEATURE(this, jr_literal(&jls_94e162eb15ff, startof(" isFeature: \0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__uset_GAME_FEATURE_CONTROLLED(this, jr_literal(&jls_55681f93d125, startof("GameFeatureControlledInterface: \0"), 32s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FeaturedResourceFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FeaturedResourceFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FeaturedResourceFactory__new_0() s64 {
+    FeaturedResourceFactory__clinit();
+    var this: s64 = jnew(jcid_FeaturedResourceFactory, jsize_FeaturedResourceFactory);
+    FeaturedResourceFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FeaturedResourceFactory__m_init_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    var l_size: s64 = jm_size_0(FeaturedResourceFactory__uget_list(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N68986: bool = true;
+        for true {
+            if (not jfirst_N68986) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68986 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_featureInterface: s64 = jr_aget(jgetf_objectArray(FeaturedResourceFactory__uget_list(this)), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_isLoadingLevel: s64 = jm_isLoadingLevel_1__hI(l_featureInterface, l_level);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_isFeature: s64 = jm_isFeature_0(l_featureInterface);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), FeaturedResourceFactory__uget_GAME_FEATURE_CONTROLLED(this)), jm_toString_0(l_featureInterface)), FeaturedResourceFactory__uget_IS_LOADING_LEVEL_LABEL(this)), jm_getLevelString_1__hI(ResourceLoadingLevelFactory__s_getInstance_0(), l_level)), jgetf_COLON_SEP(CommonSeps__s_getInstance_0())), l_isLoadingLevel), FeaturedResourceFactory__uget_IS_FEATURE(this)), l_isFeature)), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jt(l_isLoadingLevel) and jt(l_isFeature)))) {
+                jm_init_1__hI(l_featureInterface, l_level);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_features: s64 = Features__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_graphicsFeatureFactory: s64 = GraphicsFeatureFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_ANIMATION_FEATURES(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_LABEL(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) {
+        jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ARRAY(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_IMAGE_GRAPHICS_ROTATION(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_QUARTER(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, FeaturedResourceFactory__uget_SPRITE_FULL(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_appendboolean_1__hZ(l_stringBuffer, jm_isFeature_1__hU(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(FeaturedResourceFactory__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func FeaturedResourceFactory__m_clear_0(this: s64) s64 {
+    jm_clear_0(FeaturedResourceFactory__uget_list(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FeaturedResourceFactory__m_add_1__pO(this: s64, p_featureInterface: s64) s64 {
+    var l_featureInterface: s64 = p_featureInterface;
+    jm_putF_3__hSOS(FeaturedResourceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_featureInterface))), this, jgetf_ADD(FeaturedResourceFactory__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(FeaturedResourceFactory__uget_list(this), l_featureInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FeaturedResourceFactory__m_getList_0(this: s64) s64 {
+    return FeaturedResourceFactory__uget_list(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_0cebdfb86e47: s64 = 0s64;
+var jls_e11441edb9b4: s64 = 0s64;
+var jls_d2d0c0b4ae26: s64 = 0s64;
+var jls_8b245c039863: s64 = 0s64;
+var jls_8933e71e817f: s64 = 0s64;
+var jls_4a21c9e614d4: s64 = 0s64;
+var jls_604efdebcb34: s64 = 0s64;
+var jls_94e162eb15ff: s64 = 0s64;
+var jls_55681f93d125: s64 = 0s64;
+

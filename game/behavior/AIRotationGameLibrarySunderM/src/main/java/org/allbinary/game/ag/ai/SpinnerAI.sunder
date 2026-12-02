@@ -1,0 +1,74 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass SpinnerAI extends BasicAI
+# jfield SpinnerAI isEven direction
+var SpinnerAI__sinit: s64 = 0s64;
+func SpinnerAI__clinit() s64 {
+    if (SpinnerAI__sinit != 0s64) {
+        return 0s64;
+    }
+    SpinnerAI__sinit = 1s64;
+    BasicAI__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SpinnerAI__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SpinnerAI__init_3(this: s64, p_direction: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    var l_direction: s64 = p_direction;
+    var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
+    var l_gameInput: s64 = p_gameInput;
+    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SpinnerAI__initFields(this);
+    SpinnerAI__uset_direction(this, l_direction);
+    return 0s64;
+    return 0s64;
+}
+func SpinnerAI__new_3(p_direction: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    SpinnerAI__clinit();
+    var this: s64 = jnew(jcid_SpinnerAI, jsize_SpinnerAI);
+    SpinnerAI__init_3(this, p_direction, p_ownerLayerInterface, p_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SpinnerAI__m_processAI_1__pO(this: s64, p_allBinaryLayerManager: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    if jt(SpinnerAI__uget_isEven(this)) {
+        BasicAI__m_processKeyAI_1__hI(this, jr_aget(SpinnerAI__uget_direction(this), 0s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        SpinnerAI__uset_isEven(this, 0s64);
+    } else {
+        BasicAI__m_processKeyAI_1__hI(this, Canvas__sget_KEY_NUM1());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        SpinnerAI__uset_isEven(this, 1s64);
+    }
+    return 0s64;
+    return 0s64;
+}
+

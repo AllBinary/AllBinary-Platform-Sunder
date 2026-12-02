@@ -1,0 +1,110 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.topview
+# jclass BasicTopViewGeographicMapStrings extends Object
+# jfield BasicTopViewGeographicMapStrings DEFAULT OTHER WALL OFF_MAP FLOOR DOOR STAIRS_UP STAIRS_DOWN
+var BasicTopViewGeographicMapStrings__sinit: s64 = 0s64;
+var BasicTopViewGeographicMapStrings__sv_instance: s64 = 0s64;
+func BasicTopViewGeographicMapStrings__sget_instance() s64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    return BasicTopViewGeographicMapStrings__sv_instance;
+    return 0s64;
+}
+func BasicTopViewGeographicMapStrings__sset_instance(v: s64) s64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    BasicTopViewGeographicMapStrings__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func BasicTopViewGeographicMapStrings__clinit() s64 {
+    if (BasicTopViewGeographicMapStrings__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapStrings__sinit = 1s64;
+    Object__clinit();
+    BasicTopViewGeographicMapStrings__sv_instance = BasicTopViewGeographicMapStrings__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapStrings__initFields(this: s64) s64 {
+    BasicTopViewGeographicMapStrings__uset_DEFAULT(this, jr_literal(&jls_24695d1002f8, startof("Default\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapStrings__uset_OTHER(this, jr_literal(&jls_889bff95a1c1, startof("Other\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapStrings__uset_WALL(this, jr_literal(&jls_8d3f760fc6a5, startof("Wall\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapStrings__uset_OFF_MAP(this, jr_literal(&jls_dcea099982fe, startof("OffMap\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapStrings__uset_FLOOR(this, jr_literal(&jls_ed7ac791d7c4, startof("Floor\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapStrings__uset_DOOR(this, jr_literal(&jls_d6f059e6b608, startof("Door\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapStrings__uset_STAIRS_UP(this, jr_literal(&jls_584eaa103f7a, startof("StairsUp\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTopViewGeographicMapStrings__uset_STAIRS_DOWN(this, jr_literal(&jls_50404165266c, startof("StairsDown\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicTopViewGeographicMapStrings__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return BasicTopViewGeographicMapStrings__initFields(this);
+    return 0s64;
+}
+func BasicTopViewGeographicMapStrings__new_0() s64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    var this: s64 = jnew(jcid_BasicTopViewGeographicMapStrings, jsize_BasicTopViewGeographicMapStrings);
+    BasicTopViewGeographicMapStrings__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicTopViewGeographicMapStrings__s_getInstance_0() s64 {
+    BasicTopViewGeographicMapStrings__clinit();
+    return BasicTopViewGeographicMapStrings__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_24695d1002f8: s64 = 0s64;
+var jls_889bff95a1c1: s64 = 0s64;
+var jls_8d3f760fc6a5: s64 = 0s64;
+var jls_dcea099982fe: s64 = 0s64;
+var jls_ed7ac791d7c4: s64 = 0s64;
+var jls_d6f059e6b608: s64 = 0s64;
+var jls_584eaa103f7a: s64 = 0s64;
+var jls_50404165266c: s64 = 0s64;
+

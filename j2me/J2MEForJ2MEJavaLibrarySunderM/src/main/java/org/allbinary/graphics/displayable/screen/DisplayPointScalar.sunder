@@ -1,0 +1,87 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable.screen
+# jclass DisplayPointScalar extends Object
+var DisplayPointScalar__sinit: s64 = 0s64;
+var DisplayPointScalar__sv_instance: s64 = 0s64;
+func DisplayPointScalar__sget_instance() s64 {
+    DisplayPointScalar__clinit();
+    return DisplayPointScalar__sv_instance;
+    return 0s64;
+}
+func DisplayPointScalar__sset_instance(v: s64) s64 {
+    DisplayPointScalar__clinit();
+    DisplayPointScalar__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func DisplayPointScalar__clinit() s64 {
+    if (DisplayPointScalar__sinit != 0s64) {
+        return 0s64;
+    }
+    DisplayPointScalar__sinit = 1s64;
+    Object__clinit();
+    DisplayPointScalar__sv_instance = DisplayPointScalar__new_0();
+    return 0s64;
+    return 0s64;
+}
+func DisplayPointScalar__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DisplayPointScalar__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return DisplayPointScalar__initFields(this);
+    return 0s64;
+}
+func DisplayPointScalar__new_0() s64 {
+    DisplayPointScalar__clinit();
+    var this: s64 = jnew(jcid_DisplayPointScalar, jsize_DisplayPointScalar);
+    DisplayPointScalar__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DisplayPointScalar__s_getInstance_0() s64 {
+    DisplayPointScalar__clinit();
+    return DisplayPointScalar__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func DisplayPointScalar__m_processX_1__pI(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    return l_value;
+    return 0s64;
+    return 0s64;
+}
+func DisplayPointScalar__m_processY_1__pI(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    return l_value;
+    return 0s64;
+    return 0s64;
+}
+func DisplayPointScalar__m_process_1__pO(this: s64, p_point: s64) s64 {
+    var l_point: s64 = p_point;
+    return l_point;
+    return 0s64;
+    return 0s64;
+}
+

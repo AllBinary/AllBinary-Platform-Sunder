@@ -1,0 +1,54 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.special
+# jclass SpecialGameInputInterfaceProcessor extends GameInputProcessor
+# jfield SpecialGameInputInterfaceProcessor specialGameInputInterface
+var SpecialGameInputInterfaceProcessor__sinit: s64 = 0s64;
+func SpecialGameInputInterfaceProcessor__clinit() s64 {
+    if (SpecialGameInputInterfaceProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    SpecialGameInputInterfaceProcessor__sinit = 1s64;
+    GameInputProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SpecialGameInputInterfaceProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SpecialGameInputInterfaceProcessor__init_1(this: s64, p_collidableDestroyableDamageableLayer: s64) s64 {
+    var l_collidableDestroyableDamageableLayer: s64 = p_collidableDestroyableDamageableLayer;
+    GameInputProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SpecialGameInputInterfaceProcessor__initFields(this);
+    SpecialGameInputInterfaceProcessor__uset_specialGameInputInterface(this, l_collidableDestroyableDamageableLayer);
+    return 0s64;
+    return 0s64;
+}
+func SpecialGameInputInterfaceProcessor__new_1(p_collidableDestroyableDamageableLayer: s64) s64 {
+    SpecialGameInputInterfaceProcessor__clinit();
+    var this: s64 = jnew(jcid_SpecialGameInputInterfaceProcessor, jsize_SpecialGameInputInterfaceProcessor);
+    SpecialGameInputInterfaceProcessor__init_1(this, p_collidableDestroyableDamageableLayer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

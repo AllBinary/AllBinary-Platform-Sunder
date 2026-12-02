@@ -1,0 +1,150 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass GameInputStrings extends Object
+# jfield GameInputStrings PROCESS_INPUT KEY_PRESSED KEY_RELEASED KEY_REPEATED ON_PRESS_GAME_KEY ON_DOWN_GAME_KEY ON_UP_GAME_KEY NO_KEY ADD_KEY_EVENT REMOVE_KEY_EVENT STRAFE_LEFT STRAFE_RIGHT PROCESS_MOTION_INPUT UDPATE_CURRENT_TOUCH_INPUT_FACTORY ENABLE_PLAYER_GAME_INPUTS ENABLE_PLAYER_GAME_INPUT
+var GameInputStrings__sinit: s64 = 0s64;
+var GameInputStrings__sv_instance: s64 = 0s64;
+func GameInputStrings__sget_instance() s64 {
+    GameInputStrings__clinit();
+    return GameInputStrings__sv_instance;
+    return 0s64;
+}
+func GameInputStrings__sset_instance(v: s64) s64 {
+    GameInputStrings__clinit();
+    GameInputStrings__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameInputStrings__clinit() s64 {
+    if (GameInputStrings__sinit != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__sinit = 1s64;
+    Object__clinit();
+    GameInputStrings__sv_instance = GameInputStrings__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameInputStrings__initFields(this: s64) s64 {
+    GameInputStrings__uset_PROCESS_INPUT(this, jr_literal(&jls_48dc48721e80, startof("processInput\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_KEY_PRESSED(this, jr_literal(&jls_9c5301502c15, startof("keyPressed\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_KEY_RELEASED(this, jr_literal(&jls_e03e4fd66018, startof("keyReleased\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_KEY_REPEATED(this, jr_literal(&jls_26da4907db5d, startof("keyRepeated\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_ON_PRESS_GAME_KEY(this, jr_literal(&jls_c92f1e003924, startof("onPressGameKeyEvent\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_ON_DOWN_GAME_KEY(this, jr_literal(&jls_861259873f53, startof("onDownGameKeyEvent\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_ON_UP_GAME_KEY(this, jr_literal(&jls_01d3ec164360, startof("onUpGameKeyEvent\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_NO_KEY(this, jr_literal(&jls_31dba1517828, startof("Key Code Not Mapped For Game: \0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_ADD_KEY_EVENT(this, jr_literal(&jls_927a7336859b, startof("addGameKeyEvent\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_REMOVE_KEY_EVENT(this, jr_literal(&jls_5be299fce02b, startof("removeGameKeyEvent\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_STRAFE_LEFT(this, jr_literal(&jls_23c6188a664f, startof("strafeLeft\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_STRAFE_RIGHT(this, jr_literal(&jls_8bc44856c468, startof("strafeRight\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_PROCESS_MOTION_INPUT(this, jr_literal(&jls_65bb05035c70, startof("processMotionInput\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_UDPATE_CURRENT_TOUCH_INPUT_FACTORY(this, jr_literal(&jls_36a9708f9ba2, startof("updateCurrentTouchInputFactory\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_ENABLE_PLAYER_GAME_INPUTS(this, jr_literal(&jls_5509044c711f, startof("Enabling PlayerGameInputs: \0"), 27s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameInputStrings__uset_ENABLE_PLAYER_GAME_INPUT(this, jr_literal(&jls_6b81cb505662, startof("Enabling PlayerGameInput: \0"), 26s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameInputStrings__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GameInputStrings__initFields(this);
+    return 0s64;
+}
+func GameInputStrings__new_0() s64 {
+    GameInputStrings__clinit();
+    var this: s64 = jnew(jcid_GameInputStrings, jsize_GameInputStrings);
+    GameInputStrings__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameInputStrings__s_getInstance_0() s64 {
+    GameInputStrings__clinit();
+    return GameInputStrings__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_48dc48721e80: s64 = 0s64;
+var jls_9c5301502c15: s64 = 0s64;
+var jls_e03e4fd66018: s64 = 0s64;
+var jls_26da4907db5d: s64 = 0s64;
+var jls_c92f1e003924: s64 = 0s64;
+var jls_861259873f53: s64 = 0s64;
+var jls_01d3ec164360: s64 = 0s64;
+var jls_31dba1517828: s64 = 0s64;
+var jls_927a7336859b: s64 = 0s64;
+var jls_5be299fce02b: s64 = 0s64;
+var jls_23c6188a664f: s64 = 0s64;
+var jls_8bc44856c468: s64 = 0s64;
+var jls_65bb05035c70: s64 = 0s64;
+var jls_36a9708f9ba2: s64 = 0s64;
+var jls_5509044c711f: s64 = 0s64;
+var jls_6b81cb505662: s64 = 0s64;
+

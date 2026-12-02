@@ -1,0 +1,86 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.waypoint
+# jclass VisualWaypointLayer extends WaypointLayer
+var VisualWaypointLayer__sinit: s64 = 0s64;
+func VisualWaypointLayer__clinit() s64 {
+    if (VisualWaypointLayer__sinit != 0s64) {
+        return 0s64;
+    }
+    VisualWaypointLayer__sinit = 1s64;
+    WaypointLayer__clinit();
+    return 0s64;
+    return 0s64;
+}
+func VisualWaypointLayer__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func VisualWaypointLayer__init_10(this: s64, p_remoteInfo: s64, p_parentLayer: s64, p_groupInterface: s64, p_rootName: s64, p_name: s64, p_animationInterfaceFactoryInterface: s64, p_proceduralAnimationInterfaceFactoryInterface: s64, p_rectangle: s64, p_x: s64, p_y: s64) s64 {
+    var l_remoteInfo: s64 = p_remoteInfo;
+    var l_parentLayer: s64 = p_parentLayer;
+    var l_groupInterface: s64 = p_groupInterface;
+    var l_rootName: s64 = p_rootName;
+    var l_name: s64 = p_name;
+    var l_animationInterfaceFactoryInterface: s64 = p_animationInterfaceFactoryInterface;
+    var l_proceduralAnimationInterfaceFactoryInterface: s64 = p_proceduralAnimationInterfaceFactoryInterface;
+    var l_rectangle: s64 = p_rectangle;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    WaypointLayer__init_10(this, l_remoteInfo, l_parentLayer, l_groupInterface, l_rootName, l_name, l_animationInterfaceFactoryInterface, l_proceduralAnimationInterfaceFactoryInterface, l_rectangle, l_x, l_y);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VisualWaypointLayer__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func VisualWaypointLayer__new_10(p_remoteInfo: s64, p_parentLayer: s64, p_groupInterface: s64, p_rootName: s64, p_name: s64, p_animationInterfaceFactoryInterface: s64, p_proceduralAnimationInterfaceFactoryInterface: s64, p_rectangle: s64, p_x: s64, p_y: s64) s64 {
+    VisualWaypointLayer__clinit();
+    var this: s64 = jnew(jcid_VisualWaypointLayer, jsize_VisualWaypointLayer);
+    VisualWaypointLayer__init_10(this, p_remoteInfo, p_parentLayer, p_groupInterface, p_rootName, p_name, p_animationInterfaceFactoryInterface, p_proceduralAnimationInterfaceFactoryInterface, p_rectangle, p_x, p_y);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func VisualWaypointLayer__m_createHudPaintable_0(this: s64) s64 {
+    var l_rtsLayerHudPaintable: s64 = WaypointInfoHudPaintableSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setBasicColorP_1__hU(l_rtsLayerHudPaintable, jm_getForegroundBasicColor_0(VisualWaypointLayer__uget_allBinaryGameLayerManagerP(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setRtsLayer_1__hO(l_rtsLayerHudPaintable, this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_rtsLayerHudPaintable;
+    return 0s64;
+    return 0s64;
+}
+func VisualWaypointLayer__m_getHudPaintable_0(this: s64) s64 {
+    var l_rtsLayerHudPaintable: s64 = WaypointInfoHudPaintableSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_rtsLayerHudPaintable;
+    return 0s64;
+    return 0s64;
+}
+

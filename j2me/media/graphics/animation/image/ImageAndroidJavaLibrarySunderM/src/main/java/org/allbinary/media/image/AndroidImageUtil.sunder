@@ -1,0 +1,139 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass AndroidImageUtil extends Object
+var AndroidImageUtil__sinit: s64 = 0s64;
+var AndroidImageUtil__sv_instance: s64 = 0s64;
+func AndroidImageUtil__sget_instance() s64 {
+    AndroidImageUtil__clinit();
+    return AndroidImageUtil__sv_instance;
+    return 0s64;
+}
+func AndroidImageUtil__sset_instance(v: s64) s64 {
+    AndroidImageUtil__clinit();
+    AndroidImageUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AndroidImageUtil__clinit() s64 {
+    if (AndroidImageUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    AndroidImageUtil__sinit = 1s64;
+    Object__clinit();
+    AndroidImageUtil__sv_instance = AndroidImageUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AndroidImageUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AndroidImageUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AndroidImageUtil__initFields(this);
+    return 0s64;
+}
+func AndroidImageUtil__new_0() s64 {
+    AndroidImageUtil__clinit();
+    var this: s64 = jnew(jcid_AndroidImageUtil, jsize_AndroidImageUtil);
+    AndroidImageUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AndroidImageUtil__s_getInstance_0() s64 {
+    AndroidImageUtil__clinit();
+    return AndroidImageUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AndroidImageUtil__m_paintBitmap_3__pOOO(this: s64, p_bitmap: s64, p_originalBitmap: s64, p_paint: s64) s64 {
+    var l_bitmap: s64 = p_bitmap;
+    var l_originalBitmap: s64 = p_originalBitmap;
+    var l_paint: s64 = p_paint;
+    jm_eraseColor_1__hU(l_bitmap, Color__sget_TRANSPARENT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_canvas: s64 = Canvas__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setBitmap_1__hO(l_canvas, l_bitmap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_drawBitmap_4__hODDO(l_canvas, l_originalBitmap, jd(0.0f64), jd(0.0f64), l_paint);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidImageUtil__m_paint_3__pOOO(this: s64, p_image: s64, p_originalImage: s64, p_paint: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_originalImage: s64 = p_originalImage;
+    var l_paint: s64 = p_paint;
+    var l_androidImage: s64 = l_image;
+    jm_eraseColor_1__hU(jm_getBitmap_0(l_androidImage), Color__sget_TRANSPARENT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_canvas: s64 = jm_getCanvas_0(l_androidImage);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_originalAndroidImage: s64 = l_originalImage;
+    jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0f64), jd(0.0f64), l_paint);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidImageUtil__m_rotate_4__pOOOO(this: s64, p_image: s64, p_originalImage: s64, p_matrix: s64, p_paint: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_originalImage: s64 = p_originalImage;
+    var l_matrix: s64 = p_matrix;
+    var l_paint: s64 = p_paint;
+    var l_androidImage: s64 = l_image;
+    jm_eraseColor_1__hU(jm_getBitmap_0(l_androidImage), Color__sget_TRANSPARENT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_canvas: s64 = jm_getCanvas_0(l_androidImage);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_concat_1__hO(l_canvas, l_matrix);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_originalAndroidImage: s64 = l_originalImage;
+    jm_drawBitmap_4__hUDDO(l_canvas, jm_getBitmap_0(l_originalAndroidImage), jd(0.0f64), jd(0.0f64), l_paint);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass NoMenuInputProcessor extends BasicMenuInputProcessor
+var NoMenuInputProcessor__sinit: s64 = 0s64;
+var NoMenuInputProcessor__sv_SINGLETON: s64 = 0s64;
+func NoMenuInputProcessor__sget_SINGLETON() s64 {
+    NoMenuInputProcessor__clinit();
+    return NoMenuInputProcessor__sv_SINGLETON;
+    return 0s64;
+}
+func NoMenuInputProcessor__sset_SINGLETON(v: s64) s64 {
+    NoMenuInputProcessor__clinit();
+    NoMenuInputProcessor__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func NoMenuInputProcessor__clinit() s64 {
+    if (NoMenuInputProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    NoMenuInputProcessor__sinit = 1s64;
+    BasicMenuInputProcessor__clinit();
+    NoMenuInputProcessor__sv_SINGLETON = NoMenuInputProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NoMenuInputProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NoMenuInputProcessor__s_getInstance_0() s64 {
+    NoMenuInputProcessor__clinit();
+    return NoMenuInputProcessor__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func NoMenuInputProcessor__init_0(this: s64) s64 {
+    BasicMenuInputProcessor__init_3(this, jm_getImmutableInstance_0(BasicArrayListUtil__s_getInstance_0()), ((-1s64)), NullCanvas__sget_NULL_CANVAS());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoMenuInputProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func NoMenuInputProcessor__new_0() s64 {
+    NoMenuInputProcessor__clinit();
+    var this: s64 = jnew(jcid_NoMenuInputProcessor, jsize_NoMenuInputProcessor);
+    NoMenuInputProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NoMenuInputProcessor__m_onDownGameKeyEvent_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    return 0s64;
+    return 0s64;
+}
+func NoMenuInputProcessor__m_onUpGameKeyEvent_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    return 0s64;
+    return 0s64;
+}
+func NoMenuInputProcessor__m_onMotionGestureEvent_1__pO(this: s64, p_motionGestureEvent: s64) s64 {
+    var l_motionGestureEvent: s64 = p_motionGestureEvent;
+    return 0s64;
+    return 0s64;
+}
+

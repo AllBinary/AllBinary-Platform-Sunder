@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.item.option
+# jclass XmlOptionItemData extends Object
+var XmlOptionItemData__sinit: s64 = 0s64;
+var XmlOptionItemData__sv_XML_FILE_STATUS: s64 = 0s64;
+func XmlOptionItemData__sget_XML_FILE_STATUS() s64 {
+    XmlOptionItemData__clinit();
+    return XmlOptionItemData__sv_XML_FILE_STATUS;
+    return 0s64;
+}
+func XmlOptionItemData__sset_XML_FILE_STATUS(v: s64) s64 {
+    XmlOptionItemData__clinit();
+    XmlOptionItemData__sv_XML_FILE_STATUS = v;
+    return v;
+    return 0s64;
+}
+var XmlOptionItemData__sv_OPTION_XML_FILE: s64 = 0s64;
+func XmlOptionItemData__sget_OPTION_XML_FILE() s64 {
+    XmlOptionItemData__clinit();
+    return XmlOptionItemData__sv_OPTION_XML_FILE;
+    return 0s64;
+}
+func XmlOptionItemData__sset_OPTION_XML_FILE(v: s64) s64 {
+    XmlOptionItemData__clinit();
+    XmlOptionItemData__sv_OPTION_XML_FILE = v;
+    return v;
+    return 0s64;
+}
+func XmlOptionItemData__clinit() s64 {
+    if (XmlOptionItemData__sinit != 0s64) {
+        return 0s64;
+    }
+    XmlOptionItemData__sinit = 1s64;
+    Object__clinit();
+    XmlOptionItemData__sv_XML_FILE_STATUS = jr_literal(&jls_f2541bb7f012, startof("XMLOPTIONITEM_XML_FILE_STATUS\0"), 29s64);
+    XmlOptionItemData__sv_OPTION_XML_FILE = jr_literal(&jls_73e4880247d1, startof("XMLOPTIONITEM_OPTION_XML_FILE\0"), 29s64);
+    return 0s64;
+    return 0s64;
+}
+func XmlOptionItemData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func XmlOptionItemData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return XmlOptionItemData__initFields(this);
+    return 0s64;
+}
+func XmlOptionItemData__new_0() s64 {
+    XmlOptionItemData__clinit();
+    var this: s64 = jnew(jcid_XmlOptionItemData, jsize_XmlOptionItemData);
+    XmlOptionItemData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_f2541bb7f012: s64 = 0s64;
+var jls_73e4880247d1: s64 = 0s64;
+

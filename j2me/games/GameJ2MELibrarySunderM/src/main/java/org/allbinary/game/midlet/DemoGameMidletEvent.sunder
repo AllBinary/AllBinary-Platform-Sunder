@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.midlet
+# jclass DemoGameMidletEvent extends AllBinaryEventObject
+# jfield DemoGameMidletEvent demoGameMidletState
+var DemoGameMidletEvent__sinit: s64 = 0s64;
+func DemoGameMidletEvent__clinit() s64 {
+    if (DemoGameMidletEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    DemoGameMidletEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DemoGameMidletEvent__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DemoGameMidletEvent__init_2(this: s64, p_anyType: s64, p_demoGameMidletState: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    var l_demoGameMidletState: s64 = p_demoGameMidletState;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DemoGameMidletEvent__initFields(this);
+    DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState);
+    return 0s64;
+    return 0s64;
+}
+func DemoGameMidletEvent__new_2(p_anyType: s64, p_demoGameMidletState: s64) s64 {
+    DemoGameMidletEvent__clinit();
+    var this: s64 = jnew(jcid_DemoGameMidletEvent, jsize_DemoGameMidletEvent);
+    DemoGameMidletEvent__init_2(this, p_anyType, p_demoGameMidletState);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DemoGameMidletEvent__m_init_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    jm_setSource_1__hO(this, l_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DemoGameMidletEvent__m_setDemoGameMidletState_1__pO(this: s64, p_demoGameMidletState: s64) s64 {
+    var l_demoGameMidletState: s64 = p_demoGameMidletState;
+    DemoGameMidletEvent__uset_demoGameMidletState(this, l_demoGameMidletState);
+    return 0s64;
+    return 0s64;
+}
+func DemoGameMidletEvent__m_getDemoGameMidletState_0(this: s64) s64 {
+    return DemoGameMidletEvent__uget_demoGameMidletState(this);
+    return 0s64;
+    return 0s64;
+}
+

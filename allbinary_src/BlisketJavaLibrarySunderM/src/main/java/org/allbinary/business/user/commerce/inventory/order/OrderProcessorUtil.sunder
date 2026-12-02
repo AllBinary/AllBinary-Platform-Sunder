@@ -1,0 +1,102 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.order
+# jclass OrderProcessorUtil extends Object
+# jfield OrderProcessorUtil ORDER_PROCESSED
+var OrderProcessorUtil__sinit: s64 = 0s64;
+var OrderProcessorUtil__sv_instance: s64 = 0s64;
+func OrderProcessorUtil__sget_instance() s64 {
+    OrderProcessorUtil__clinit();
+    return OrderProcessorUtil__sv_instance;
+    return 0s64;
+}
+func OrderProcessorUtil__sset_instance(v: s64) s64 {
+    OrderProcessorUtil__clinit();
+    OrderProcessorUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OrderProcessorUtil__clinit() s64 {
+    if (OrderProcessorUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    OrderProcessorUtil__sinit = 1s64;
+    Object__clinit();
+    OrderProcessorUtil__sv_instance = OrderProcessorUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OrderProcessorUtil__initFields(this: s64) s64 {
+    OrderProcessorUtil__uset_ORDER_PROCESSED(this, jr_literal(&jls_ca2951b3f064, startof("Order Processed\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OrderProcessorUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OrderProcessorUtil__initFields(this);
+    return 0s64;
+}
+func OrderProcessorUtil__new_0() s64 {
+    OrderProcessorUtil__clinit();
+    var this: s64 = jnew(jcid_OrderProcessorUtil, jsize_OrderProcessorUtil);
+    OrderProcessorUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OrderProcessorUtil__s_getInstance_0() s64 {
+    OrderProcessorUtil__clinit();
+    return OrderProcessorUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OrderProcessorUtil__m_process_2__pSO(this: s64, p_userName: s64, p_order: s64) s64 {
+    var l_userName: s64 = p_userName;
+    var l_order: s64 = p_order;
+    var l_orderItems: s64 = OrderItemsEntity__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_orderHistory: s64 = OrderHistoryEntity__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setId_1__hS(l_order, jm_getNext_0(OrderIdGenerator__new_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_insert_2(l_orderItems, l_userName, jr_strOf(l_order));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_insert_2(l_orderHistory, l_userName, jr_strOf(l_order));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OrderProcessorUtil__uget_ORDER_PROCESSED(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_ca2951b3f064: s64 = 0s64;
+

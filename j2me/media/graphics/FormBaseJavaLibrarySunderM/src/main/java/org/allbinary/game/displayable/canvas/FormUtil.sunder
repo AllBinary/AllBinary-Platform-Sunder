@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass FormUtil extends Object
+var FormUtil__sinit: s64 = 0s64;
+var FormUtil__sv_instance: s64 = 0s64;
+func FormUtil__sget_instance() s64 {
+    FormUtil__clinit();
+    return FormUtil__sv_instance;
+    return 0s64;
+}
+func FormUtil__sset_instance(v: s64) s64 {
+    FormUtil__clinit();
+    FormUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func FormUtil__clinit() s64 {
+    if (FormUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    FormUtil__sinit = 1s64;
+    Object__clinit();
+    FormUtil__sv_instance = FormUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func FormUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func FormUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return FormUtil__initFields(this);
+    return 0s64;
+}
+func FormUtil__new_0() s64 {
+    FormUtil__clinit();
+    var this: s64 = jnew(jcid_FormUtil, jsize_FormUtil);
+    FormUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FormUtil__s_getInstance_0() s64 {
+    FormUtil__clinit();
+    return FormUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func FormUtil__m_createFormRectangle_0(this: s64) s64 {
+    var l_displayInfo: s64 = DisplayInfoSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_pointFactory: s64 = PointFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_rectangle: s64 = Rectangle__new_3(jm_createXY_2__hII(l_pointFactory, 30s64, 10s64), ji((jm_getLastWidth_0(l_displayInfo) -% 30s64)), ji((jm_getLastHeight_0(l_displayInfo) -% 35s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_rectangle;
+    return 0s64;
+    return 0s64;
+}
+

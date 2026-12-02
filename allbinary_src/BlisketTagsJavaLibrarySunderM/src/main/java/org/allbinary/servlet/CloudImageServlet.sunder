@@ -1,0 +1,159 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.servlet
+# jclass CloudImageServlet extends HttpServlet
+# jfield CloudImageServlet logUtil commonStrings
+var CloudImageServlet__sinit: s64 = 0s64;
+func CloudImageServlet__clinit() s64 {
+    if (CloudImageServlet__sinit != 0s64) {
+        return 0s64;
+    }
+    CloudImageServlet__sinit = 1s64;
+    HttpServlet__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CloudImageServlet__initFields(this: s64) s64 {
+    CloudImageServlet__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CloudImageServlet__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CloudImageServlet__init_0(this: s64) s64 {
+    HttpServlet__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return CloudImageServlet__initFields(this);
+    return 0s64;
+}
+func CloudImageServlet__new_0() s64 {
+    CloudImageServlet__clinit();
+    var this: s64 = jnew(jcid_CloudImageServlet, jsize_CloudImageServlet);
+    CloudImageServlet__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CloudImageServlet__m_processRequest_2__pOO(this: s64, p_request: s64, p_response: s64) s64 {
+    var l_request: s64 = p_request;
+    var l_response: s64 = p_response;
+    var l_inputStream: s64 = 0s64;
+    for true {
+        jm_init_1__hO(BlisketServletUtil__s_getInstance_0(), l_request);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_requestURI: s64 = jm_getRequestURI_0(l_request);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_file: s64 = AbFile__s_createAbFile_1__hS(jr_concat(URLGLOBALS__s_getWebappPath_0(), l_requestURI));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_inputStream = jm_getFile_1__hO(CloudStreamUtil__s_getInstance_0(), l_file);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_outputStream: s64 = ByteArrayOutputStream__new_1(8000s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_byteArray: s64 = jm_getByteArray_3__hOOA(StreamUtil__s_getInstance_0(), l_inputStream, l_outputStream, jr_newArray(16384s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setContentType_1__hS(l_response, jr_literal(&jls_3b1fc3180c8b, startof("image/jpeg;charset=utf-8\0"), 24s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_write_1__hA(jm_getOutputStream_0(l_response), l_byteArray);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CloudImageServlet__uget_logUtil(this), jgetf_EXCEPTION(CloudImageServlet__uget_commonStrings(this)), this, jr_literal(&jls_f5c8aa8af2c8, startof("processRequest()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    if true {
+        var jsave_N71279: s64 = jexc;
+        jexc = 0s64;
+        jm_close_1__hU(StreamUtil__s_getInstance_0(), jm_getOutputStream_0(l_response));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jnot(jm_close_1__hO(StreamUtil__s_getInstance_0(), l_inputStream))) {
+            jm_sendError_1__hU(l_response, HttpServletResponse__sget_SC_NOT_FOUND());
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        if (jexc == 0s64) {
+            jexc = jsave_N71279;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CloudImageServlet__m_doGet_2__pOO(this: s64, p_request: s64, p_response: s64) s64 {
+    var l_request: s64 = p_request;
+    var l_response: s64 = p_response;
+    jm_processRequest_2__hOO(this, l_request, l_response);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CloudImageServlet__m_doPost_2__pOO(this: s64, p_request: s64, p_response: s64) s64 {
+    var l_request: s64 = p_request;
+    var l_response: s64 = p_response;
+    jm_processRequest_2__hOO(this, l_request, l_response);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CloudImageServlet__m_getServletInfo_0(this: s64) s64 {
+    return jr_literal(&jls_6c3d726daab8, startof("Serves Up Cloud Image\0"), 21s64);
+    return 0s64;
+    return 0s64;
+}
+var jls_3b1fc3180c8b: s64 = 0s64;
+var jls_f5c8aa8af2c8: s64 = 0s64;
+var jls_6c3d726daab8: s64 = 0s64;
+

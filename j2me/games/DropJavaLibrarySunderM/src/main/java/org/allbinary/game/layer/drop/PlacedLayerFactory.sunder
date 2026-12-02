@@ -1,0 +1,92 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.drop
+# jclass PlacedLayerFactory extends Object
+# jfield PlacedLayerFactory list basicArrayListUtil
+var PlacedLayerFactory__sinit: s64 = 0s64;
+var PlacedLayerFactory__sv_instance: s64 = 0s64;
+func PlacedLayerFactory__sget_instance() s64 {
+    PlacedLayerFactory__clinit();
+    return PlacedLayerFactory__sv_instance;
+    return 0s64;
+}
+func PlacedLayerFactory__sset_instance(v: s64) s64 {
+    PlacedLayerFactory__clinit();
+    PlacedLayerFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PlacedLayerFactory__clinit() s64 {
+    if (PlacedLayerFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PlacedLayerFactory__sinit = 1s64;
+    Object__clinit();
+    PlacedLayerFactory__sv_instance = PlacedLayerFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PlacedLayerFactory__initFields(this: s64) s64 {
+    PlacedLayerFactory__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PlacedLayerFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlacedLayerFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PlacedLayerFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PlacedLayerFactory__new_0() s64 {
+    PlacedLayerFactory__clinit();
+    var this: s64 = jnew(jcid_PlacedLayerFactory, jsize_PlacedLayerFactory);
+    PlacedLayerFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PlacedLayerFactory__m_clear_0(this: s64) s64 {
+    jm_clear_0(PlacedLayerFactory__uget_list(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlacedLayerFactory__s_getInstance_0() s64 {
+    PlacedLayerFactory__clinit();
+    return PlacedLayerFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func PlacedLayerFactory__m_getSize_0(this: s64) s64 {
+    return jm_size_0(PlacedLayerFactory__uget_list(this));
+    return 0s64;
+    return 0s64;
+}
+func PlacedLayerFactory__m_getRandomInstance_0(this: s64) s64 {
+    return jm_getRandom_1__hO(PlacedLayerFactory__uget_basicArrayListUtil(this), PlacedLayerFactory__uget_list(this));
+    return 0s64;
+    return 0s64;
+}
+func PlacedLayerFactory__m_add_1__pO(this: s64, p_layerInterfaceFactoryInterface: s64) s64 {
+    var l_layerInterfaceFactoryInterface: s64 = p_layerInterfaceFactoryInterface;
+    jm_add_1__hO(PlacedLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

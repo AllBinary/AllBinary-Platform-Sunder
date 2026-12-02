@@ -1,0 +1,128 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.score
+# jclass BasicHighScoresFactory extends HighScoresBase
+# jfield BasicHighScoresFactory logUtil abeClientInformation highScoresArray TOP SCORES PERSONAL_HIGH_SCORES FETCH
+var BasicHighScoresFactory__sinit: s64 = 0s64;
+func BasicHighScoresFactory__clinit() s64 {
+    if (BasicHighScoresFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicHighScoresFactory__sinit = 1s64;
+    HighScoresBase__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicHighScoresFactory__initFields(this: s64) s64 {
+    BasicHighScoresFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicHighScoresFactory__uset_highScoresArray(this, jr_newArray(1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicHighScoresFactory__uset_TOP(this, jr_literal(&jls_c94ac9496be6, startof("Top\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicHighScoresFactory__uset_SCORES(this, jr_literal(&jls_bc6b01dd7cd5, startof("Scores\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicHighScoresFactory__uset_PERSONAL_HIGH_SCORES(this, jr_literal(&jls_8adb304305e3, startof("Personal Top Scores\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicHighScoresFactory__uset_FETCH(this, jr_literal(&jls_0bd5c1d05cd0, startof("fetchHighScores\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicHighScoresFactory__init_2(this: s64, p_abeClientInformation: s64, p_softwareInformation: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_softwareInformation: s64 = p_softwareInformation;
+    HighScoresBase__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicHighScoresFactory__initFields(this);
+    BasicHighScoresFactory__uset_abeClientInformation(this, l_abeClientInformation);
+    return 0s64;
+    return 0s64;
+}
+func BasicHighScoresFactory__new_2(p_abeClientInformation: s64, p_softwareInformation: s64) s64 {
+    BasicHighScoresFactory__clinit();
+    var this: s64 = jnew(jcid_BasicHighScoresFactory, jsize_BasicHighScoresFactory);
+    BasicHighScoresFactory__init_2(this, p_abeClientInformation, p_softwareInformation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicHighScoresFactory__m_fetchHighScores_2__pOO(this: s64, p_gameInfo: s64, p_highScoresResultsListener: s64) s64 {
+    var l_gameInfo: s64 = p_gameInfo;
+    var l_highScoresResultsListener: s64 = p_highScoresResultsListener;
+    jm_putF_3__hSOS(BasicHighScoresFactory__uget_logUtil(this), jr_literal(&jls_1117fc62a309, startof("Getting Local HighScores\0"), 24s64), this, BasicHighScoresFactory__uget_FETCH(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_fetchHighScoresPreload_3__hOOZ(this, l_gameInfo, l_highScoresResultsListener, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicHighScoresFactory__m_fetchHighScoresPreload_3__pOOZ(this: s64, p_gameInfo: s64, p_highScoresResultsListener: s64, p_preload: s64) s64 {
+    var l_gameInfo: s64 = p_gameInfo;
+    var l_highScoresResultsListener: s64 = p_highScoresResultsListener;
+    var l_preload: s64 = p_preload;
+    for true {
+        jr_aset(BasicHighScoresFactory__uget_highScoresArray(this), 0s64, RecordStoreHighScores__s_getInstance_6__hOOSSSO(BasicHighScoresFactory__uget_abeClientInformation(this), l_gameInfo, BasicHighScoresFactory__uget_TOP(this), BasicHighScoresFactory__uget_PERSONAL_HIGH_SCORES(this), BasicHighScoresFactory__uget_SCORES(this), ScoreComparator__new_1(1s64)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setHighScoresArray_1__hA(l_highScoresResultsListener, BasicHighScoresFactory__uget_highScoresArray(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(BasicHighScoresFactory__uget_logUtil(this), jgetf_EXCEPTION(BasicHighScoresFactory__uget_commonStrings(this)), this, BasicHighScoresFactory__uget_FETCH(this), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicHighScoresFactory__m_createHighScoresHelper_0(this: s64) s64 {
+    return HighScoresHelper2__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BasicHighScoresFactory__s_loaded_1__pI(p_index2: s64) s64 {
+    BasicHighScoresFactory__clinit();
+    var l_index2: s64 = p_index2;
+    if jt(jb((l_index2 >= 0s64))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+var jls_c94ac9496be6: s64 = 0s64;
+var jls_bc6b01dd7cd5: s64 = 0s64;
+var jls_8adb304305e3: s64 = 0s64;
+var jls_0bd5c1d05cd0: s64 = 0s64;
+var jls_1117fc62a309: s64 = 0s64;
+

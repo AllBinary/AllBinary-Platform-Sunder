@@ -1,0 +1,64 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2007 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass PoolInterfaceFactory extends Object
+var PoolInterfaceFactory__sinit: s64 = 0s64;
+func PoolInterfaceFactory__clinit() s64 {
+    if (PoolInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PoolInterfaceFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PoolInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PoolInterfaceFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PoolInterfaceFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PoolInterfaceFactory__new_0() s64 {
+    PoolInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_PoolInterfaceFactory, jsize_PoolInterfaceFactory);
+    PoolInterfaceFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PoolInterfaceFactory__s_getInstance_3__pOOO(p_cacheableInterfaceFactoryInterface: s64, p_poolType: s64, p_cachePolicy: s64) s64 {
+    PoolInterfaceFactory__clinit();
+    var l_cacheableInterfaceFactoryInterface: s64 = p_cacheableInterfaceFactoryInterface;
+    var l_poolType: s64 = p_poolType;
+    var l_cachePolicy: s64 = p_cachePolicy;
+    jthrow(Exception__new_1(jr_concat(jr_literal(&jls_b15297b5dfbd, startof("No Such PoolType: \0"), 18s64), jm_toString_0(l_poolType))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_b15297b5dfbd: s64 = 0s64;
+

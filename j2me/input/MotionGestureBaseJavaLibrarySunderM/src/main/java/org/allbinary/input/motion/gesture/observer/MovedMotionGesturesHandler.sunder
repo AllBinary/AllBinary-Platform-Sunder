@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.gesture.observer
+# jclass MovedMotionGesturesHandler extends BasicEventHandler
+var MovedMotionGesturesHandler__sinit: s64 = 0s64;
+var MovedMotionGesturesHandler__sv_SINGLETON: s64 = 0s64;
+func MovedMotionGesturesHandler__sget_SINGLETON() s64 {
+    MovedMotionGesturesHandler__clinit();
+    return MovedMotionGesturesHandler__sv_SINGLETON;
+    return 0s64;
+}
+func MovedMotionGesturesHandler__sset_SINGLETON(v: s64) s64 {
+    MovedMotionGesturesHandler__clinit();
+    MovedMotionGesturesHandler__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func MovedMotionGesturesHandler__clinit() s64 {
+    if (MovedMotionGesturesHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    MovedMotionGesturesHandler__sinit = 1s64;
+    BasicEventHandler__clinit();
+    MovedMotionGesturesHandler__sv_SINGLETON = MovedMotionGesturesHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func MovedMotionGesturesHandler__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func MovedMotionGesturesHandler__s_getInstance_0() s64 {
+    MovedMotionGesturesHandler__clinit();
+    return MovedMotionGesturesHandler__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func MovedMotionGesturesHandler__init_0(this: s64) s64 {
+    BasicEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MovedMotionGesturesHandler__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func MovedMotionGesturesHandler__new_0() s64 {
+    MovedMotionGesturesHandler__clinit();
+    var this: s64 = jnew(jcid_MovedMotionGesturesHandler, jsize_MovedMotionGesturesHandler);
+    MovedMotionGesturesHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MovedMotionGesturesHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    var l_baseMotionGestureEventListener: s64 = l_eventListenerInterface;
+    jm_onMotionGestureEvent_1__hO(l_baseMotionGestureEventListener, l_eventObject);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

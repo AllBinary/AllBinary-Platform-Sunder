@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+# jclass KeyCharDefaultComboBoxModelFactory extends Object
+var KeyCharDefaultComboBoxModelFactory__sinit: s64 = 0s64;
+func KeyCharDefaultComboBoxModelFactory__clinit() s64 {
+    if (KeyCharDefaultComboBoxModelFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    KeyCharDefaultComboBoxModelFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func KeyCharDefaultComboBoxModelFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func KeyCharDefaultComboBoxModelFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    KeyCharDefaultComboBoxModelFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func KeyCharDefaultComboBoxModelFactory__new_0() s64 {
+    KeyCharDefaultComboBoxModelFactory__clinit();
+    var this: s64 = jnew(jcid_KeyCharDefaultComboBoxModelFactory, jsize_KeyCharDefaultComboBoxModelFactory);
+    KeyCharDefaultComboBoxModelFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func KeyCharDefaultComboBoxModelFactory__s_getInstance_0() s64 {
+    KeyCharDefaultComboBoxModelFactory__clinit();
+    var l_defaultComboBoxModel: s64 = DefaultComboBoxModel__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_keyArray: s64 = KeySingletonFactory__s_getArray_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N66921: bool = true;
+        for true {
+            if (not jfirst_N66921) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N66921 = false;
+            if (not jt(jb((l_index < jr_alen(l_keyArray))))) {
+                break;
+            }
+            var l_nextKey: s64 = jr_aget(l_keyArray, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_keyStroke: s64 = KeyStroke__s_getKeyStroke_2__hII(jm_intValue_0(l_nextKey), 0s64);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_keyChar: s64 = KeyStrokeMap__s_getChar_1__hO(l_keyStroke);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_addElement_1__hS(l_defaultComboBoxModel, jr_strOfChar(l_keyChar));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_defaultComboBoxModel;
+    return 0s64;
+    return 0s64;
+}
+

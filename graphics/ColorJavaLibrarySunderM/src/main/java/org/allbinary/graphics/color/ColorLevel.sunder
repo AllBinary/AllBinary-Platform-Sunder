@@ -1,0 +1,116 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass ColorLevel extends Object
+var ColorLevel__sinit: s64 = 0s64;
+var ColorLevel__sv_COLOR_MASK: s64 = 0s64;
+func ColorLevel__sget_COLOR_MASK() s64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_COLOR_MASK;
+    return 0s64;
+}
+func ColorLevel__sset_COLOR_MASK(v: s64) s64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_COLOR_MASK = v;
+    return v;
+    return 0s64;
+}
+var ColorLevel__sv_MIN: s64 = 0s64;
+func ColorLevel__sget_MIN() s64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_MIN;
+    return 0s64;
+}
+func ColorLevel__sset_MIN(v: s64) s64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_MIN = v;
+    return v;
+    return 0s64;
+}
+var ColorLevel__sv_AVG: s64 = 0s64;
+func ColorLevel__sget_AVG() s64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_AVG;
+    return 0s64;
+}
+func ColorLevel__sset_AVG(v: s64) s64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_AVG = v;
+    return v;
+    return 0s64;
+}
+var ColorLevel__sv_LIGHT: s64 = 0s64;
+func ColorLevel__sget_LIGHT() s64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_LIGHT;
+    return 0s64;
+}
+func ColorLevel__sset_LIGHT(v: s64) s64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_LIGHT = v;
+    return v;
+    return 0s64;
+}
+var ColorLevel__sv_HIGH: s64 = 0s64;
+func ColorLevel__sget_HIGH() s64 {
+    ColorLevel__clinit();
+    return ColorLevel__sv_HIGH;
+    return 0s64;
+}
+func ColorLevel__sset_HIGH(v: s64) s64 {
+    ColorLevel__clinit();
+    ColorLevel__sv_HIGH = v;
+    return v;
+    return 0s64;
+}
+func ColorLevel__clinit() s64 {
+    if (ColorLevel__sinit != 0s64) {
+        return 0s64;
+    }
+    ColorLevel__sinit = 1s64;
+    Object__clinit();
+    ColorLevel__sv_COLOR_MASK = 16777215s64;
+    ColorLevel__sv_MIN = 68s64;
+    ColorLevel__sv_AVG = 119s64;
+    ColorLevel__sv_LIGHT = 170s64;
+    ColorLevel__sv_HIGH = 238s64;
+    return 0s64;
+    return 0s64;
+}
+func ColorLevel__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ColorLevel__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ColorLevel__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ColorLevel__new_0() s64 {
+    ColorLevel__clinit();
+    var this: s64 = jnew(jcid_ColorLevel, jsize_ColorLevel);
+    ColorLevel__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

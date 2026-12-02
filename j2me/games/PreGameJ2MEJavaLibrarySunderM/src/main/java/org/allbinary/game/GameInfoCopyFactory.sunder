@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass GameInfoCopyFactory extends Object
+var GameInfoCopyFactory__sinit: s64 = 0s64;
+func GameInfoCopyFactory__clinit() s64 {
+    if (GameInfoCopyFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    GameInfoCopyFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GameInfoCopyFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameInfoCopyFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GameInfoCopyFactory__initFields(this);
+    return 0s64;
+}
+func GameInfoCopyFactory__new_0() s64 {
+    GameInfoCopyFactory__clinit();
+    var this: s64 = jnew(jcid_GameInfoCopyFactory, jsize_GameInfoCopyFactory);
+    GameInfoCopyFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameInfoCopyFactory__s_getInstanceMaxLevel_2__pOI(p_gameInfo: s64, p_maxLevel: s64) s64 {
+    GameInfoCopyFactory__clinit();
+    var l_gameInfo: s64 = p_gameInfo;
+    var l_maxLevel: s64 = p_maxLevel;
+    return GameInfo__new_5(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jm_getPlayerType_0(l_gameInfo), l_maxLevel, jm_getCurrentLevel_0(l_gameInfo));
+    return 0s64;
+    return 0s64;
+}
+func GameInfoCopyFactory__s_getInstance_1__pO(p_gameInfo: s64) s64 {
+    GameInfoCopyFactory__clinit();
+    var l_gameInfo: s64 = p_gameInfo;
+    return GameInfo__new_5(jm_getGameType_0(l_gameInfo), jm_getGameMode_0(l_gameInfo), jm_getPlayerType_0(l_gameInfo), jm_getHighestLevel_0(l_gameInfo), jm_getCurrentLevel_0(l_gameInfo));
+    return 0s64;
+    return 0s64;
+}
+

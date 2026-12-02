@@ -1,0 +1,88 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http
+# jclass AcceptableResponseFactory extends Object
+# jfield AcceptableResponseFactory HTML WML VXML
+var AcceptableResponseFactory__sinit: s64 = 0s64;
+var AcceptableResponseFactory__sv_instance: s64 = 0s64;
+func AcceptableResponseFactory__sget_instance() s64 {
+    AcceptableResponseFactory__clinit();
+    return AcceptableResponseFactory__sv_instance;
+    return 0s64;
+}
+func AcceptableResponseFactory__sset_instance(v: s64) s64 {
+    AcceptableResponseFactory__clinit();
+    AcceptableResponseFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AcceptableResponseFactory__clinit() s64 {
+    if (AcceptableResponseFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AcceptableResponseFactory__sinit = 1s64;
+    Object__clinit();
+    AcceptableResponseFactory__sv_instance = AcceptableResponseFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AcceptableResponseFactory__initFields(this: s64) s64 {
+    AcceptableResponseFactory__uset_HTML(this, AcceptableResponse__new_3(jr_literal(&jls_023dd2d02b60, startof("text/html\0"), 9s64), jr_literal(&jls_0cc511637741, startof("html\0"), 4s64), 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AcceptableResponseFactory__uset_WML(this, AcceptableResponse__new_3(jr_literal(&jls_047d0d5e40ed, startof("text/wml\0"), 8s64), jr_literal(&jls_08015cd8a525, startof("wml\0"), 3s64), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AcceptableResponseFactory__uset_VXML(this, AcceptableResponse__new_3(jr_literal(&jls_d352d303b65f, startof("text/vxml\0"), 9s64), jr_literal(&jls_e0926505c83a, startof("vxml\0"), 4s64), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AcceptableResponseFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AcceptableResponseFactory__initFields(this);
+    return 0s64;
+}
+func AcceptableResponseFactory__new_0() s64 {
+    AcceptableResponseFactory__clinit();
+    var this: s64 = jnew(jcid_AcceptableResponseFactory, jsize_AcceptableResponseFactory);
+    AcceptableResponseFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AcceptableResponseFactory__s_getInstance_0() s64 {
+    AcceptableResponseFactory__clinit();
+    return AcceptableResponseFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_023dd2d02b60: s64 = 0s64;
+var jls_0cc511637741: s64 = 0s64;
+var jls_047d0d5e40ed: s64 = 0s64;
+var jls_08015cd8a525: s64 = 0s64;
+var jls_d352d303b65f: s64 = 0s64;
+var jls_e0926505c83a: s64 = 0s64;
+

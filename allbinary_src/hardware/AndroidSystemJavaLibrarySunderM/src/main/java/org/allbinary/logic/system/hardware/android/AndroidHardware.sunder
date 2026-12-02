@@ -1,0 +1,234 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.hardware.android
+# jclass AndroidHardware extends Object implements HardwareInterface
+# jfield AndroidHardware logUtil commonStrings componentInterfaceVector PROC_BUS_INPUT_DIRECTORY DEVICES MINHARDWARE
+var AndroidHardware__sinit: s64 = 0s64;
+func AndroidHardware__clinit() s64 {
+    if (AndroidHardware__sinit != 0s64) {
+        return 0s64;
+    }
+    AndroidHardware__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AndroidHardware__initFields(this: s64) s64 {
+    AndroidHardware__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidHardware__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidHardware__uset_PROC_BUS_INPUT_DIRECTORY(this, jr_literal(&jls_e8f0a13dfa49, startof("/proc/bus/input/\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidHardware__uset_DEVICES(this, jr_concat(AndroidHardware__uget_PROC_BUS_INPUT_DIRECTORY(this), jr_literal(&jls_b3b6c86dc438, startof("devices/\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidHardware__uset_MINHARDWARE(this, 3s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidHardware__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidHardware__initFields(this);
+    jm_init_1__hS(this, AndroidHardware__uget_DEVICES(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(AndroidHardware__uget_componentInterfaceVector(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_size < AndroidHardware__uget_MINHARDWARE(this)))) {
+        jthrow(Exception__new_1(jr_literal(&jls_ef488f8205dc, startof("Not Enough Data For A Valid License On Linux\0"), 44s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidHardware__new_0() s64 {
+    AndroidHardware__clinit();
+    var this: s64 = jnew(jcid_AndroidHardware, jsize_AndroidHardware);
+    AndroidHardware__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AndroidHardware__m_init_1__pS(this: s64, p_filePath: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    var l_lineNumberReader: s64 = NullCloseable__sget_NULL_CLOSEABLE();
+    for true {
+        l_lineNumberReader = jm_get_1__hS(this, l_filePath);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(AndroidHardware__uget_logUtil(this), jr_concat(jr_literal(&jls_61830dd0d634, startof("Hardware Data: \0"), 15s64), jm_toString_0(this)), this, jgetf_INIT(AndroidHardware__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if true {
+        var jsave_N69939: s64 = jexc;
+        jexc = 0s64;
+        if jt(jb((l_lineNumberReader != 0s64))) {
+            jm_close_0(l_lineNumberReader);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        if (jexc == 0s64) {
+            jexc = jsave_N69939;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidHardware__m_get_1__pS(this: s64, p_filePath: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    AndroidHardware__uset_componentInterfaceVector(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_pciFile: s64 = FileReader__new_1(l_filePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_lineNumberReader: s64 = LineNumberReader__new_1(l_pciFile);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(AndroidHardware__uget_logUtil(this), jr_literal(&jls_70755a1a9432, startof("File Found\0"), 10s64), this, jgetf_CONSTRUCTOR(AndroidHardware__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nextLine: s64 = jm_readLine_0(l_lineNumberReader);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for (jt(jb((l_nextLine != 0s64)))) {
+        l_nextLine = jm_readLine_0(l_lineNumberReader);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(AndroidHardware__uget_componentInterfaceVector(this), UnknownHardware__new_1(l_nextLine));
+        if (jexc != 0s64) {
+            break;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_lineNumberReader;
+    return 0s64;
+    return 0s64;
+}
+func AndroidHardware__m_getComponent_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    return jm_get_1__hI(AndroidHardware__uget_componentInterfaceVector(this), l_index);
+    return 0s64;
+    return 0s64;
+}
+func AndroidHardware__m_toString_0(this: s64) s64 {
+    var l_stringBuilder: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(AndroidHardware__uget_componentInterfaceVector(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N70873: bool = true;
+        for true {
+            if (not jfirst_N70873) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N70873 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_componentInterface: s64 = jm_get_1__hI(AndroidHardware__uget_componentInterfaceVector(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuilder, jm_toString_0(l_componentInterface));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuilder, jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuilder);
+    return 0s64;
+    return 0s64;
+}
+func AndroidHardware__m_compareTo_1__pO(this: s64, p_hardwareInterface: s64) s64 {
+    var l_hardwareInterface: s64 = p_hardwareInterface;
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func AndroidHardware__m_difference_1__pO(this: s64, p_hardwareInterface: s64) s64 {
+    var l_hardwareInterface: s64 = p_hardwareInterface;
+    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+var jls_e8f0a13dfa49: s64 = 0s64;
+var jls_b3b6c86dc438: s64 = 0s64;
+var jls_ef488f8205dc: s64 = 0s64;
+var jls_61830dd0d634: s64 = 0s64;
+var jls_70755a1a9432: s64 = 0s64;
+

@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.search
+# jclass ImageComparisonSearchResultsEvent extends AllBinaryEventObject
+# jfield ImageComparisonSearchResultsEvent imageComparisonSearch
+var ImageComparisonSearchResultsEvent__sinit: s64 = 0s64;
+func ImageComparisonSearchResultsEvent__clinit() s64 {
+    if (ImageComparisonSearchResultsEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageComparisonSearchResultsEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageComparisonSearchResultsEvent__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageComparisonSearchResultsEvent__init_2(this: s64, p_anyType: s64, p_imageComparisonSearch: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    var l_imageComparisonSearch: s64 = p_imageComparisonSearch;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageComparisonSearchResultsEvent__initFields(this);
+    jm_setImageComparisonSearch_1__hO(this, l_imageComparisonSearch);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageComparisonSearchResultsEvent__new_2(p_anyType: s64, p_imageComparisonSearch: s64) s64 {
+    ImageComparisonSearchResultsEvent__clinit();
+    var this: s64 = jnew(jcid_ImageComparisonSearchResultsEvent, jsize_ImageComparisonSearchResultsEvent);
+    ImageComparisonSearchResultsEvent__init_2(this, p_anyType, p_imageComparisonSearch);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageComparisonSearchResultsEvent__m_getImageComparisonSearch_0(this: s64) s64 {
+    return ImageComparisonSearchResultsEvent__uget_imageComparisonSearch(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageComparisonSearchResultsEvent__m_setImageComparisonSearch_1__pO(this: s64, p_imageComparisonSearch: s64) s64 {
+    var l_imageComparisonSearch: s64 = p_imageComparisonSearch;
+    ImageComparisonSearchResultsEvent__uset_imageComparisonSearch(this, l_imageComparisonSearch);
+    return 0s64;
+    return 0s64;
+}
+

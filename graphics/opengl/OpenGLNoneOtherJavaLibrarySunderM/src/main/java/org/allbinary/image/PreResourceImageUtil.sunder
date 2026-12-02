@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass PreResourceImageUtil extends Object
+var PreResourceImageUtil__sinit: s64 = 0s64;
+var PreResourceImageUtil__sv_instance: s64 = 0s64;
+func PreResourceImageUtil__sget_instance() s64 {
+    PreResourceImageUtil__clinit();
+    return PreResourceImageUtil__sv_instance;
+    return 0s64;
+}
+func PreResourceImageUtil__sset_instance(v: s64) s64 {
+    PreResourceImageUtil__clinit();
+    PreResourceImageUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PreResourceImageUtil__clinit() s64 {
+    if (PreResourceImageUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    PreResourceImageUtil__sinit = 1s64;
+    Object__clinit();
+    PreResourceImageUtil__sv_instance = PreResourceImageUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PreResourceImageUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PreResourceImageUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PreResourceImageUtil__initFields(this);
+    return 0s64;
+}
+func PreResourceImageUtil__new_0() s64 {
+    PreResourceImageUtil__clinit();
+    var this: s64 = jnew(jcid_PreResourceImageUtil, jsize_PreResourceImageUtil);
+    PreResourceImageUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PreResourceImageUtil__s_getInstance_0() s64 {
+    PreResourceImageUtil__clinit();
+    return PreResourceImageUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func PreResourceImageUtil__m_encapsulate_1__pO(this: s64, p_image: s64) s64 {
+    var l_image: s64 = p_image;
+    return l_image;
+    return 0s64;
+    return 0s64;
+}
+func PreResourceImageUtil__m_updateGL_2__pOO(this: s64, p_gl: s64, p_image: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_image: s64 = p_image;
+    return 0s64;
+    return 0s64;
+}
+func PreResourceImageUtil__m_update_2__pOO(this: s64, p_graphics: s64, p_image: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_image: s64 = p_image;
+    return 0s64;
+    return 0s64;
+}
+

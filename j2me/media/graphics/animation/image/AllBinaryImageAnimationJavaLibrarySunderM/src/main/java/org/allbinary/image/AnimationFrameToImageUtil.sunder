@@ -1,0 +1,119 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image
+# jclass AnimationFrameToImageUtil extends Object
+var AnimationFrameToImageUtil__sinit: s64 = 0s64;
+var AnimationFrameToImageUtil__sv_instance: s64 = 0s64;
+func AnimationFrameToImageUtil__sget_instance() s64 {
+    AnimationFrameToImageUtil__clinit();
+    return AnimationFrameToImageUtil__sv_instance;
+    return 0s64;
+}
+func AnimationFrameToImageUtil__sset_instance(v: s64) s64 {
+    AnimationFrameToImageUtil__clinit();
+    AnimationFrameToImageUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AnimationFrameToImageUtil__clinit() s64 {
+    if (AnimationFrameToImageUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    AnimationFrameToImageUtil__sinit = 1s64;
+    Object__clinit();
+    AnimationFrameToImageUtil__sv_instance = AnimationFrameToImageUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AnimationFrameToImageUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AnimationFrameToImageUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AnimationFrameToImageUtil__initFields(this);
+    return 0s64;
+}
+func AnimationFrameToImageUtil__new_0() s64 {
+    AnimationFrameToImageUtil__clinit();
+    var this: s64 = jnew(jcid_AnimationFrameToImageUtil, jsize_AnimationFrameToImageUtil);
+    AnimationFrameToImageUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AnimationFrameToImageUtil__s_getInstance_0() s64 {
+    AnimationFrameToImageUtil__clinit();
+    return AnimationFrameToImageUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AnimationFrameToImageUtil__m_getInstanceTranslate_3__pIIO(this: s64, p_width: s64, p_height: s64, p_animationInterface: s64) s64 {
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    var l_animationInterface: s64 = p_animationInterface;
+    var l_image: s64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), (jishr((ji((l_width *% 3s64))), 1s64)), (jishr((ji((l_height *% 3s64))), 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_graphics: s64 = jm_getGraphics_0(l_image);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_tranlateX: s64 = (jishr(l_width, 2s64));
+    var l_tranlateY: s64 = (jishr(l_height, 2s64));
+    jm_translate_2__hII(l_graphics, l_tranlateX, l_tranlateY);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_translate_2__hII(l_graphics, ji((0s64 -% l_tranlateX)), ji((0s64 -% l_tranlateY)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_image;
+    return 0s64;
+    return 0s64;
+}
+func AnimationFrameToImageUtil__m_getInstanceWH_3__pIIO(this: s64, p_width: s64, p_height: s64, p_animationInterface: s64) s64 {
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    var l_animationInterface: s64 = p_animationInterface;
+    var l_image: s64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(AnimationFrameToImageUtil__sget_instance()), l_width, l_height);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_graphics: s64 = jm_getGraphics_0(l_image);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paintXY_3__hOII(l_animationInterface, l_graphics, 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_image;
+    return 0s64;
+    return 0s64;
+}
+

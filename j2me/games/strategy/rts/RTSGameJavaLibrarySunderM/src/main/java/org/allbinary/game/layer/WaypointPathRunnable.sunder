@@ -1,0 +1,118 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass WaypointPathRunnable extends WaypointPathRunnableBase
+# jfield WaypointPathRunnable logUtil
+var WaypointPathRunnable__sinit: s64 = 0s64;
+func WaypointPathRunnable__clinit() s64 {
+    if (WaypointPathRunnable__sinit != 0s64) {
+        return 0s64;
+    }
+    WaypointPathRunnable__sinit = 1s64;
+    WaypointPathRunnableBase__clinit();
+    return 0s64;
+    return 0s64;
+}
+func WaypointPathRunnable__initFields(this: s64) s64 {
+    WaypointPathRunnable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WaypointPathRunnable__init_0(this: s64) s64 {
+    WaypointPathRunnableBase__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WaypointPathRunnable__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func WaypointPathRunnable__new_0() s64 {
+    WaypointPathRunnable__clinit();
+    var this: s64 = jnew(jcid_WaypointPathRunnable, jsize_WaypointPathRunnable);
+    WaypointPathRunnable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WaypointPathRunnable__m_run_0(this: s64) s64 {
+    for true {
+        jm_start_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_waypointBehavior: s64 = jm_getWaypointBehavior_0(WaypointPathRunnable__uget_pathFindingLayer(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_geographicMapCellPosition: s64 = jm_getCurrentGeographicMapCellPosition_0(WaypointPathRunnable__uget_pathFindingLayer(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_geographicMapCellPosition == 0s64))) {
+            jthrow(Exception__new_1(jr_literal(&jls_2122df955308, startof("Should never be running here\0"), 28s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        jm_setWaypointPathsList_1__hU(l_waypointBehavior, jm_getPathsListRunnable_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(WaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_end_1__hU(jm_getWaypointRunnableLogHelper_0(WaypointPathRunnable__uget_pathFindingLayer(this)), WaypointPathRunnable__uget_pathFindingLayer(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        Thread__s_sleep_1__hU(jladd(15s64, (ji((WaypointPathRunnable__uget_priorityP(this) *% 2s64)))));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(WaypointPathRunnable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_RUN(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setRunning_1__hZ(this, 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WaypointPathRunnable__m_isDone_0(this: s64) s64 {
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+var jls_2122df955308: s64 = 0s64;
+

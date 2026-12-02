@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack.threed
+# jclass AllBinaryThreedTiledLayerFactory extends Object
+var AllBinaryThreedTiledLayerFactory__sinit: s64 = 0s64;
+var AllBinaryThreedTiledLayerFactory__sv_instance: s64 = 0s64;
+func AllBinaryThreedTiledLayerFactory__sget_instance() s64 {
+    AllBinaryThreedTiledLayerFactory__clinit();
+    return AllBinaryThreedTiledLayerFactory__sv_instance;
+    return 0s64;
+}
+func AllBinaryThreedTiledLayerFactory__sset_instance(v: s64) s64 {
+    AllBinaryThreedTiledLayerFactory__clinit();
+    AllBinaryThreedTiledLayerFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AllBinaryThreedTiledLayerFactory__clinit() s64 {
+    if (AllBinaryThreedTiledLayerFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AllBinaryThreedTiledLayerFactory__sinit = 1s64;
+    Object__clinit();
+    AllBinaryThreedTiledLayerFactory__sv_instance = AllBinaryThreedTiledLayerFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AllBinaryThreedTiledLayerFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AllBinaryThreedTiledLayerFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AllBinaryThreedTiledLayerFactory__initFields(this);
+    return 0s64;
+}
+func AllBinaryThreedTiledLayerFactory__new_0() s64 {
+    AllBinaryThreedTiledLayerFactory__clinit();
+    var this: s64 = jnew(jcid_AllBinaryThreedTiledLayerFactory, jsize_AllBinaryThreedTiledLayerFactory);
+    AllBinaryThreedTiledLayerFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AllBinaryThreedTiledLayerFactory__s_getInstance_0() s64 {
+    AllBinaryThreedTiledLayerFactory__clinit();
+    return AllBinaryThreedTiledLayerFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AllBinaryThreedTiledLayerFactory__m_getInstance_2__pOO(this: s64, p_raceTrackInfo: s64, p_raceTrackData: s64) s64 {
+    var l_raceTrackInfo: s64 = p_raceTrackInfo;
+    var l_raceTrackData: s64 = p_raceTrackData;
+    jthrow(Exception__new_1(jr_literal(&jls_0e300b7dccad, startof("No Threed\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_0e300b7dccad: s64 = 0s64;
+

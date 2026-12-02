@@ -1,0 +1,151 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.physics.movement
+# jclass NoZBasicConstantVelocityMovement extends Movement implements VelocityInterfaceCompositeInterface
+# jfield NoZBasicConstantVelocityMovement velocityProperties speedBasicDecimal axisMathVectorUtil
+var NoZBasicConstantVelocityMovement__sinit: s64 = 0s64;
+func NoZBasicConstantVelocityMovement__clinit() s64 {
+    if (NoZBasicConstantVelocityMovement__sinit != 0s64) {
+        return 0s64;
+    }
+    NoZBasicConstantVelocityMovement__sinit = 1s64;
+    Movement__clinit();
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__initFields(this: s64) s64 {
+    NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, BasicDecimal__sget_ZERO_BIGDECIMAL());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoZBasicConstantVelocityMovement__uset_axisMathVectorUtil(this, AxisMathVectorUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__init_2(this: s64, p_basicDecimal: s64, p_velocityProperties: s64) s64 {
+    var l_basicDecimal: s64 = p_basicDecimal;
+    var l_velocityProperties: s64 = p_velocityProperties;
+    Movement__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoZBasicConstantVelocityMovement__initFields(this);
+    jm_setSpeedBasicDecimal_1__hO(this, l_basicDecimal);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties);
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__new_2(p_basicDecimal: s64, p_velocityProperties: s64) s64 {
+    NoZBasicConstantVelocityMovement__clinit();
+    var this: s64 = jnew(jcid_NoZBasicConstantVelocityMovement, jsize_NoZBasicConstantVelocityMovement);
+    NoZBasicConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocityProperties);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_init_3__pOII(this: s64, p_speedBasicDecimal: s64, p_angle: s64, p_otherAngle: s64) s64 {
+    var l_speedBasicDecimal: s64 = p_speedBasicDecimal;
+    var l_angle: s64 = p_angle;
+    var l_otherAngle: s64 = p_otherAngle;
+    NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal);
+    var l_angleFactory: s64 = AngleFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVelocityWithBigDecimal_3__hOUU(NoZBasicConstantVelocityMovement__uget_velocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_moveOutsideRadius_4__pOLII(this: s64, p_layer: s64, p_radius: s64, p_angle: s64, p_otherAngle: s64) s64 {
+    var l_layer: s64 = p_layer;
+    var l_radius: s64 = p_radius;
+    var l_angle: s64 = p_angle;
+    var l_otherAngle: s64 = p_otherAngle;
+    var l_scaleFactorValue: s64 = jm_getScaledFactorValue_0(NoZBasicConstantVelocityMovement__uget_speedBasicDecimal(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_xVector: s64 = ji((jldiv(jm_calculateX_2__hLI(NoZBasicConstantVelocityMovement__uget_axisMathVectorUtil(this), l_radius, l_angle), l_scaleFactorValue)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_yVector: s64 = ji((jldiv(jm_calculateY_2__hLI(NoZBasicConstantVelocityMovement__uget_axisMathVectorUtil(this), l_radius, l_angle), l_scaleFactorValue)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_moveDXYZ_3__hIII(l_layer, l_xVector, l_yVector, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_process_1__pO(this: s64, p_layer: s64) s64 {
+    var l_layer: s64 = p_layer;
+    jm_moveDXYZ_3__hIII(l_layer, jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), jm_getScaled_0(jm_getVelocityYBasicDecimalP_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this))), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_toString_0(this: s64) s64 {
+    return jm_toString_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this));
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_stop_0(this: s64) s64 {
+    jm_zero_0(NoZBasicConstantVelocityMovement__uget_velocityProperties(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_getVelocityProperties_0(this: s64) s64 {
+    return NoZBasicConstantVelocityMovement__uget_velocityProperties(this);
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_setVelocityProperties_1__pO(this: s64, p_velocityProperties: s64) s64 {
+    var l_velocityProperties: s64 = p_velocityProperties;
+    NoZBasicConstantVelocityMovement__uset_velocityProperties(this, l_velocityProperties);
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_setSpeedBasicDecimal_1__pO(this: s64, p_speedBasicDecimal: s64) s64 {
+    var l_speedBasicDecimal: s64 = p_speedBasicDecimal;
+    NoZBasicConstantVelocityMovement__uset_speedBasicDecimal(this, l_speedBasicDecimal);
+    return 0s64;
+    return 0s64;
+}
+func NoZBasicConstantVelocityMovement__m_getSpeedBasicDecimal_0(this: s64) s64 {
+    return NoZBasicConstantVelocityMovement__uget_speedBasicDecimal(this);
+    return 0s64;
+    return 0s64;
+}
+

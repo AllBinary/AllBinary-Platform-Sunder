@@ -1,0 +1,240 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.byteutil
+# jclass ByteUtil extends Object
+var ByteUtil__sinit: s64 = 0s64;
+var ByteUtil__sv_instance: s64 = 0s64;
+func ByteUtil__sget_instance() s64 {
+    ByteUtil__clinit();
+    return ByteUtil__sv_instance;
+    return 0s64;
+}
+func ByteUtil__sset_instance(v: s64) s64 {
+    ByteUtil__clinit();
+    ByteUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ByteUtil__clinit() s64 {
+    if (ByteUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    ByteUtil__sinit = 1s64;
+    Object__clinit();
+    ByteUtil__sv_instance = ByteUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ByteUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ByteUtil__s_getInstance_0() s64 {
+    ByteUtil__clinit();
+    return ByteUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ByteUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ByteUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ByteUtil__new_0() s64 {
+    ByteUtil__clinit();
+    var this: s64 = jnew(jcid_ByteUtil, jsize_ByteUtil);
+    ByteUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ByteUtil__m_xor_2__pAI(this: s64, p_array: s64, p_mask: s64) s64 {
+    var l_array: s64 = p_array;
+    var l_mask: s64 = p_mask;
+    var l_bytes: s64 = jr_newArray(jr_alen(l_array));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_array);
+    var l_index: s64 = 0s64;
+    var l_currentByte: s64 = 0s64;
+    for (jt(jb((l_index < l_size)))) {
+        l_currentByte = jr_aget(l_array, l_index);
+        if (jexc != 0s64) {
+            break;
+        }
+        jr_aset(l_bytes, l_index, jr_i8((((l_currentByte ^ l_mask)))));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_index = ji((l_index +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_bytes;
+    return 0s64;
+    return 0s64;
+}
+func ByteUtil__m_not_1__pA(this: s64, p_array: s64) s64 {
+    var l_array: s64 = p_array;
+    var l_bytes: s64 = jr_newArray(jr_alen(l_array));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_array);
+    var l_index: s64 = 0s64;
+    for (jt(jb((l_index < l_size)))) {
+        jr_aset(l_bytes, l_index, jr_i8(((~jr_aget(l_array, l_index)))));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_index = ji((l_index +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_bytes;
+    return 0s64;
+    return 0s64;
+}
+func ByteUtil__m_xorByte_2__pAI(this: s64, p_array: s64, p_index: s64) s64 {
+    var l_array: s64 = p_array;
+    var l_index: s64 = p_index;
+    var l_mask: s64 = 0s64;
+    if jt(jb((l_index == 0s64))) {
+        l_mask = 1s64;
+    }
+    if jt(jb((l_index == 1s64))) {
+        l_mask = 2s64;
+    }
+    if jt(jb((l_index == 2s64))) {
+        l_mask = 4s64;
+    }
+    if jt(jb((l_index == 3s64))) {
+        l_mask = 8s64;
+    }
+    if jt(jb((l_index == 4s64))) {
+        l_mask = 16s64;
+    }
+    if jt(jb((l_index == 5s64))) {
+        l_mask = 32s64;
+    }
+    if jt(jb((l_index == 6s64))) {
+        l_mask = 64s64;
+    }
+    if jt(jb((l_index == 7s64))) {
+        l_mask = jr_i8(((-127s64)));
+    }
+    return jm_xor_2__hAI(this, l_array, l_mask);
+    return 0s64;
+    return 0s64;
+}
+func ByteUtil__m_compare_2__pAA(this: s64, p_newByteArray: s64, p_oldByteArray: s64) s64 {
+    var l_newByteArray: s64 = p_newByteArray;
+    var l_oldByteArray: s64 = p_oldByteArray;
+    if jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray)))) {
+        return 0s64;
+    } else {
+    }
+    var l_size: s64 = jr_alen(l_newByteArray);
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67088: bool = true;
+        for true {
+            if (not jfirst_N67088) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67088 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            if jt(jb((jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index)))) {
+                return 0s64;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func ByteUtil__m_compareWithStats_4__pAIAA(this: s64, p_newByteArray: s64, p_newSize: s64, p_oldByteArray: s64, p_stats: s64) s64 {
+    var l_newByteArray: s64 = p_newByteArray;
+    var l_newSize: s64 = p_newSize;
+    var l_oldByteArray: s64 = p_oldByteArray;
+    var l_stats: s64 = p_stats;
+    if jt(jb((l_newSize != jr_alen(l_oldByteArray)))) {
+        jr_aset(l_stats, 0s64, ((-1s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(l_stats, 2s64, l_newSize);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(l_stats, 3s64, jr_alen(l_oldByteArray));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return 0s64;
+    } else {
+        jr_aset(l_stats, 0s64, l_newSize);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jr_aset(l_stats, 1s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = l_newSize;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67576: bool = true;
+        for true {
+            if (not jfirst_N67576) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67576 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            if jt(jb((jr_aget(l_newByteArray, l_index) != jr_aget(l_oldByteArray, l_index)))) {
+                return 0s64;
+            }
+            jr_aset(l_stats, 1s64, ji((jr_aget(l_stats, 1s64) +% 1s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+

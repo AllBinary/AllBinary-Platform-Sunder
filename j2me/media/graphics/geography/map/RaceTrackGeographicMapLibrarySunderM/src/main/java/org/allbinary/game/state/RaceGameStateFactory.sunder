@@ -1,0 +1,91 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.state
+# jclass RaceGameStateFactory extends Object
+# jfield RaceGameStateFactory START_GAME_STATE YELLOW_LIGHT_GAME_STATE RED_LIGHT_GAME_STATE
+var RaceGameStateFactory__sinit: s64 = 0s64;
+var RaceGameStateFactory__sv_instance: s64 = 0s64;
+func RaceGameStateFactory__sget_instance() s64 {
+    RaceGameStateFactory__clinit();
+    return RaceGameStateFactory__sv_instance;
+    return 0s64;
+}
+func RaceGameStateFactory__sset_instance(v: s64) s64 {
+    RaceGameStateFactory__clinit();
+    RaceGameStateFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func RaceGameStateFactory__clinit() s64 {
+    if (RaceGameStateFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    RaceGameStateFactory__sinit = 1s64;
+    Object__clinit();
+    RaceGameStateFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func RaceGameStateFactory__initFields(this: s64) s64 {
+    RaceGameStateFactory__uset_START_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_literal(&jls_3d488637697a, startof("START_GAME_STATE\0"), 16s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RaceGameStateFactory__uset_YELLOW_LIGHT_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_literal(&jls_e562855f26a0, startof("YELLOW_LIGHT_GAME_STATE\0"), 23s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RaceGameStateFactory__uset_RED_LIGHT_GAME_STATE(this, jm_createGameState_1__hS(GameStateFactory__s_getInstance_0(), jr_literal(&jls_3c1bace39ee0, startof("RED_LIGHT_GAME_STATE\0"), 20s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RaceGameStateFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return RaceGameStateFactory__initFields(this);
+    return 0s64;
+}
+func RaceGameStateFactory__new_0() s64 {
+    RaceGameStateFactory__clinit();
+    var this: s64 = jnew(jcid_RaceGameStateFactory, jsize_RaceGameStateFactory);
+    RaceGameStateFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RaceGameStateFactory__s_getInstance_0() s64 {
+    RaceGameStateFactory__clinit();
+    if jt(jb((RaceGameStateFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        RaceGameStateFactory__sset_instance(RaceGameStateFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return RaceGameStateFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_3d488637697a: s64 = 0s64;
+var jls_e562855f26a0: s64 = 0s64;
+var jls_3c1bace39ee0: s64 = 0s64;
+

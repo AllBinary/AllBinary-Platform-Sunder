@@ -1,0 +1,181 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass SpecialCharacterUtil extends Object
+var SpecialCharacterUtil__sinit: s64 = 0s64;
+func SpecialCharacterUtil__clinit() s64 {
+    if (SpecialCharacterUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    SpecialCharacterUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SpecialCharacterUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SpecialCharacterUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return SpecialCharacterUtil__initFields(this);
+    return 0s64;
+}
+func SpecialCharacterUtil__new_0() s64 {
+    SpecialCharacterUtil__clinit();
+    var this: s64 = jnew(jcid_SpecialCharacterUtil, jsize_SpecialCharacterUtil);
+    SpecialCharacterUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SpecialCharacterUtil__s_getHashMap_0() s64 {
+    SpecialCharacterUtil__clinit();
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonPhoneStrings: s64 = CommonPhoneStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringUtil: s64 = StringUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_0bea7832a36a, startof("!\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_8047d08e91f9, startof("@\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_POUND(l_commonPhoneStrings), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_8f1cc3d77d95, startof("$\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_8a37075e2580, startof("%\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_3775a6de46b7, startof("^\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_AMPERSAND(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_STAR(l_commonPhoneStrings), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PARENTHESIS_OPEN(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PARENTHESIS_CLOSE(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_DASH(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_UNDERSCORE(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_PLUS(MathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_EQUALS(l_commonSeps), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_520fbe6c8715, startof("\\\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_00e1790c0a8d, startof("|\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_d9f86a0fe0e2, startof(",\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_981195554ae4, startof("<\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_2c72223a6da3, startof(">\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_029ab45468f8, startof("?\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jgetf_SEPARATOR(AbPathData__s_getInstance_0()), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_b57af24ccca2, startof("~\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jr_literal(&jls_c9e62e7a52f8, startof("`\0"), 1s64), jgetf_EMPTY_STRING(l_stringUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+var jls_0bea7832a36a: s64 = 0s64;
+var jls_8047d08e91f9: s64 = 0s64;
+var jls_8f1cc3d77d95: s64 = 0s64;
+var jls_8a37075e2580: s64 = 0s64;
+var jls_3775a6de46b7: s64 = 0s64;
+var jls_520fbe6c8715: s64 = 0s64;
+var jls_00e1790c0a8d: s64 = 0s64;
+var jls_d9f86a0fe0e2: s64 = 0s64;
+var jls_981195554ae4: s64 = 0s64;
+var jls_2c72223a6da3: s64 = 0s64;
+var jls_029ab45468f8: s64 = 0s64;
+var jls_b57af24ccca2: s64 = 0s64;
+var jls_c9e62e7a52f8: s64 = 0s64;
+

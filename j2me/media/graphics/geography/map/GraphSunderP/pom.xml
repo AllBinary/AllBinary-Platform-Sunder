@@ -1,0 +1,85 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.game</groupId>
+    <artifactId>GraphPSunder</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GraphPSunder</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        
+<!--        <module>../GeographicMapLibrarySunderM</module>-->
+
+        <!--
+        ../../
+        -->
+
+<!--        <module>../../../../../../../worksunder/j2me/media/graphics/geography/GeographicPathFinderJGraphTJavaLibrarySunderM</module>
+        <module>../../../../../../../worksunder/j2me/media/graphics/geography/GeographicPathFinderJGraphTJavaLibrary_1_4_2SunderM</module>-->
+        
+        <module>../../PathFindingNodeCostJavaLibrarySunderM</module>
+        
+<!--        <module>../../../../../../../worksunder/j2me/media/graphics/geography/GeographicPathFinderHack1JavaLibrarySunderM</module>
+        <module>../../../../../../../worksunder/j2me/media/graphics/geography/GeographicPathFinderHack2JavaLibrarySunderM</module>
+        <module>../../../../../../../worksunder/j2me/media/graphics/geography/GeographicPathFinderHack3JavaLibrarySunderM</module>-->
+        <module>../../GeographicPathFinderPriorityQueueJavaLibrarySunderM</module>
+
+<!--        <module>../../GeographicPathFindingLibrarySunderM</module>-->
+
+        <!--
+        ../../
+        -->
+
+        <module>../../PathFindingNodeCostPerformantJavaLibrarySunderM</module><!--
+        <module>../../../../../../../worksunder/j2me/media/graphics/geography/PathFindingNodeCostComplexJavaLibrarySunderM</module>-->
+        
+<!--        <module>../../../../../../physics/FrictionJavaLibrarySunderM</module>-->
+<!--    
+        <module>../StaticPathFindingRaceTrackJavaLibrarySunderM</module>
+        <module>../DynamicPathFindingRaceTrackJavaLibrarySunderM</module>
+-->
+
+<!--        <module>../RaceTrackGeographicMapLibrarySunderM</module>-->
+        
+
+<!--        <module>../../../../../../../worksunder/j2me/media/graphics/geography/map/DynamicPathFindingRaceTrackJavaLibrary_1_4_2SunderM</module>-->
+        <!--
+        -->        
+        
+        <module>../BasicPlatformGeographicMapJavaLibrarySunderM</module>
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+
+    </dependencies>
+
+</project>
+

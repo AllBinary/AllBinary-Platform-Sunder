@@ -1,0 +1,181 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass GameKeyFactory extends Object
+# jfield GameKeyFactory NONE UP DOWN LEFT RIGHT KEY_POUND KEY_STAR KEY_NUM0 KEY_NUM1 KEY_NUM2 KEY_NUM3 KEY_NUM4 KEY_NUM5 KEY_NUM6 KEY_NUM7 KEY_NUM8 KEY_NUM9 GAME_A GAME_B GAME_C GAME_D FIRE LEVEL_DOWN LEVEL_UP
+var GameKeyFactory__sinit: s64 = 0s64;
+var GameKeyFactory__sv_instance: s64 = 0s64;
+func GameKeyFactory__sget_instance() s64 {
+    GameKeyFactory__clinit();
+    return GameKeyFactory__sv_instance;
+    return 0s64;
+}
+func GameKeyFactory__sset_instance(v: s64) s64 {
+    GameKeyFactory__clinit();
+    GameKeyFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameKeyFactory__clinit() s64 {
+    if (GameKeyFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__sinit = 1s64;
+    Object__clinit();
+    GameKeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func GameKeyFactory__initFields(this: s64) s64 {
+    GameKeyFactory__uset_NONE(this, GameKey__new_2(ji((jgetf_MAX(InputFactory__s_getInstance_0()) -% 1s64)), jr_literal(&jls_dc7c6664ddc4, startof("None\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_UP(this, GameKey__new_2(Canvas__sget_UP(), jgetf_UP(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_DOWN(this, GameKey__new_2(Canvas__sget_DOWN(), jgetf_DOWN(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_LEFT(this, GameKey__new_2(Canvas__sget_LEFT(), jgetf_LEFT(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_RIGHT(this, GameKey__new_2(Canvas__sget_RIGHT(), jgetf_RIGHT(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_POUND(this, GameKey__new_2(Canvas__sget_KEY_POUND(), jr_literal(&jls_24af01e8feb6, startof("POUND\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_STAR(this, GameKey__new_2(Canvas__sget_KEY_STAR(), jr_literal(&jls_66c024e3be54, startof("STAR\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM0(this, GameKey__new_2(Canvas__sget_KEY_NUM0(), jgetf_ZERO(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM1(this, GameKey__new_2(Canvas__sget_KEY_NUM1(), jgetf_ONE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM2(this, GameKey__new_2(Canvas__sget_KEY_NUM2(), jgetf_TWO(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM3(this, GameKey__new_2(Canvas__sget_KEY_NUM3(), jgetf_THREE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM4(this, GameKey__new_2(Canvas__sget_KEY_NUM4(), jgetf_FOUR(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM5(this, GameKey__new_2(Canvas__sget_KEY_NUM5(), jgetf_FIVE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM6(this, GameKey__new_2(Canvas__sget_KEY_NUM6(), jgetf_SIX(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM7(this, GameKey__new_2(Canvas__sget_KEY_NUM7(), jgetf_SEVEN(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM8(this, GameKey__new_2(Canvas__sget_KEY_NUM8(), jgetf_EIGHT(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_KEY_NUM9(this, GameKey__new_2(Canvas__sget_KEY_NUM9(), jgetf_NINE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_GAME_A(this, GameKey__new_2(Canvas__sget_GAME_A(), jr_literal(&jls_278cdf8d7db5, startof("Game A\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_GAME_B(this, GameKey__new_2(Canvas__sget_GAME_B(), jr_literal(&jls_ab8d5a238dfe, startof("Game B\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_GAME_C(this, GameKey__new_2(Canvas__sget_GAME_C(), jr_literal(&jls_b38eb7a45efe, startof("Game C\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_GAME_D(this, GameKey__new_2(Canvas__sget_GAME_D(), jr_literal(&jls_41b45e6b624a, startof("Game D\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_FIRE(this, GameKey__new_2(Canvas__sget_FIRE(), jgetf_FIRE(CommonPhoneStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_LEVEL_DOWN(this, GameKey__new_2(ji((Canvas__sget_KEY_NUM9() +% 1s64)), jr_literal(&jls_c3e1611222f2, startof("Cheat Level Up\0"), 14s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameKeyFactory__uset_LEVEL_UP(this, GameKey__new_2(ji((Canvas__sget_KEY_NUM9() +% 2s64)), jr_literal(&jls_4fe5debf5b92, startof("Cheat Level Down\0"), 16s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameKeyFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GameKeyFactory__initFields(this);
+    return 0s64;
+}
+func GameKeyFactory__new_0() s64 {
+    GameKeyFactory__clinit();
+    var this: s64 = jnew(jcid_GameKeyFactory, jsize_GameKeyFactory);
+    GameKeyFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameKeyFactory__s_getInstance_0() s64 {
+    GameKeyFactory__clinit();
+    if jt(jb((GameKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        GameKeyFactory__sset_instance(GameKeyFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return GameKeyFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_dc7c6664ddc4: s64 = 0s64;
+var jls_24af01e8feb6: s64 = 0s64;
+var jls_66c024e3be54: s64 = 0s64;
+var jls_278cdf8d7db5: s64 = 0s64;
+var jls_ab8d5a238dfe: s64 = 0s64;
+var jls_b38eb7a45efe: s64 = 0s64;
+var jls_41b45e6b624a: s64 = 0s64;
+var jls_c3e1611222f2: s64 = 0s64;
+var jls_4fe5debf5b92: s64 = 0s64;
+

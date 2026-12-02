@@ -1,0 +1,178 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass OpenGLFeatureFactory extends Object
+# jfield OpenGLFeatureFactory OPENGL_OPTIONS OPENGL OPENGL_SURFACE_VIEW OPENGL_2D OPENGL_3D OPENGL_2D_AND_3D OPENGL_AUTO_SELECT OPENGL_MINIMUM OPENGL_AS_GAME_THREAD OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS IMAGE_COLOR_DEPTH_4444 IMAGE_COLOR_DEPTH_8888 IMAGE_COLOR_DEPTH_565 OPENGL_COLOR_DEPTH_4444 OPENGL_COLOR_DEPTH_8888 OPENGL_COLOR_DEPTH_565 OPENGL_DRAW_TEXTURE OPENGL_VERTEX_BUFFER_OBJECT OPENGL_SIMPLE_OBJECT3D_PROCESSOR OPENGL_COMPLEX_OBJECT3D_PROCESSOR OPENGL_SIMPLE_TEXTURE_PROCESSOR OPENGL_COMPLEX_TEXTURE_PROCESSOR
+var OpenGLFeatureFactory__sinit: s64 = 0s64;
+var OpenGLFeatureFactory__sv_instance: s64 = 0s64;
+func OpenGLFeatureFactory__sget_instance() s64 {
+    OpenGLFeatureFactory__clinit();
+    return OpenGLFeatureFactory__sv_instance;
+    return 0s64;
+}
+func OpenGLFeatureFactory__sset_instance(v: s64) s64 {
+    OpenGLFeatureFactory__clinit();
+    OpenGLFeatureFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OpenGLFeatureFactory__clinit() s64 {
+    if (OpenGLFeatureFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__sinit = 1s64;
+    Object__clinit();
+    OpenGLFeatureFactory__sv_instance = OpenGLFeatureFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLFeatureFactory__initFields(this: s64) s64 {
+    OpenGLFeatureFactory__uset_OPENGL_OPTIONS(this, OpenGLFeature__new_1(jr_literal(&jls_d907a220b0e0, startof("OpenGL Options\0"), 14s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL(this, OpenGLFeature__new_1(jr_literal(&jls_f024d4a8604f, startof("OpenGL\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_SURFACE_VIEW(this, OpenGLFeature__new_1(jr_literal(&jls_01a36c5bab32, startof("GLSurfaceView\0"), 13s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_2D(this, OpenGLFeature__new_1(jr_literal(&jls_8aff6f2162ec, startof("OpenGL 2D\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_3D(this, OpenGLFeature__new_1(jr_literal(&jls_d24ae1b3d24f, startof("OpenGL 3D\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_2D_AND_3D(this, OpenGLFeature__new_1(jr_literal(&jls_321a3388cece, startof("OpenGL 2D/3D\0"), 12s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_AUTO_SELECT(this, OpenGLFeature__new_1(jr_literal(&jls_8e81dbca6dab, startof("Auto Select\0"), 11s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_MINIMUM(this, OpenGLFeature__new_1(jr_literal(&jls_3d1f1da196e7, startof("Minimum\0"), 7s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_AS_GAME_THREAD(this, OpenGLFeature__new_1(jr_literal(&jls_6c155aeab415, startof("As game thread\0"), 14s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_AND_GAME_HAVE_DIFFERENT_THREADS(this, OpenGLFeature__new_1(jr_literal(&jls_b34b11dd9c4a, startof("As different threads\0"), 20s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_4444(this, OpenGLFeature__new_1(jr_literal(&jls_f1d6620d7654, startof("4444\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_8888(this, OpenGLFeature__new_1(jr_literal(&jls_c02cd3762846, startof("8888\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_IMAGE_COLOR_DEPTH_565(this, OpenGLFeature__new_1(jr_literal(&jls_fcc0496241fb, startof("565\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_4444(this, OpenGLFeature__new_1(jr_literal(&jls_f1d6620d7654, startof("4444\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_8888(this, OpenGLFeature__new_1(jr_literal(&jls_c02cd3762846, startof("8888\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COLOR_DEPTH_565(this, OpenGLFeature__new_1(jr_literal(&jls_fcc0496241fb, startof("565\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_DRAW_TEXTURE(this, OpenGLFeature__new_1(jr_literal(&jls_e0cc88f1cc50, startof("GL_OES_draw_texture\0"), 19s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_VERTEX_BUFFER_OBJECT(this, OpenGLFeature__new_1(jr_literal(&jls_2df5bcf1fd63, startof("vertex_buffer_object\0"), 20s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_SIMPLE_OBJECT3D_PROCESSOR(this, OpenGLFeature__new_1(jr_literal(&jls_1044425803f6, startof("Simple Object3d Processor\0"), 25s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COMPLEX_OBJECT3D_PROCESSOR(this, OpenGLFeature__new_1(jr_literal(&jls_179828ec6436, startof("Complex Object3d Processor\0"), 26s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_SIMPLE_TEXTURE_PROCESSOR(this, OpenGLFeature__new_1(jr_literal(&jls_91ba107b5bd5, startof("Simple Texture Processor\0"), 24s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__uset_OPENGL_COMPLEX_TEXTURE_PROCESSOR(this, OpenGLFeature__new_1(jr_literal(&jls_0d83c8a52053, startof("Complex Texture Processor\0"), 25s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLFeatureFactory__s_getInstance_0() s64 {
+    OpenGLFeatureFactory__clinit();
+    return OpenGLFeatureFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLFeatureFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLFeatureFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OpenGLFeatureFactory__new_0() s64 {
+    OpenGLFeatureFactory__clinit();
+    var this: s64 = jnew(jcid_OpenGLFeatureFactory, jsize_OpenGLFeatureFactory);
+    OpenGLFeatureFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_d907a220b0e0: s64 = 0s64;
+var jls_f024d4a8604f: s64 = 0s64;
+var jls_01a36c5bab32: s64 = 0s64;
+var jls_8aff6f2162ec: s64 = 0s64;
+var jls_d24ae1b3d24f: s64 = 0s64;
+var jls_321a3388cece: s64 = 0s64;
+var jls_8e81dbca6dab: s64 = 0s64;
+var jls_3d1f1da196e7: s64 = 0s64;
+var jls_6c155aeab415: s64 = 0s64;
+var jls_b34b11dd9c4a: s64 = 0s64;
+var jls_f1d6620d7654: s64 = 0s64;
+var jls_c02cd3762846: s64 = 0s64;
+var jls_fcc0496241fb: s64 = 0s64;
+var jls_e0cc88f1cc50: s64 = 0s64;
+var jls_2df5bcf1fd63: s64 = 0s64;
+var jls_1044425803f6: s64 = 0s64;
+var jls_179828ec6436: s64 = 0s64;
+var jls_91ba107b5bd5: s64 = 0s64;
+var jls_0d83c8a52053: s64 = 0s64;
+

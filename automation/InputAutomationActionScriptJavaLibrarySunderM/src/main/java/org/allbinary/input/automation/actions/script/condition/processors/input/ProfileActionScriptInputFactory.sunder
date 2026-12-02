@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+# jclass ProfileActionScriptInputFactory extends Object
+var ProfileActionScriptInputFactory__sinit: s64 = 0s64;
+func ProfileActionScriptInputFactory__clinit() s64 {
+    if (ProfileActionScriptInputFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ProfileActionScriptInputFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ProfileActionScriptInputFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ProfileActionScriptInputFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ProfileActionScriptInputFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ProfileActionScriptInputFactory__new_0() s64 {
+    ProfileActionScriptInputFactory__clinit();
+    var this: s64 = jnew(jcid_ProfileActionScriptInputFactory, jsize_ProfileActionScriptInputFactory);
+    ProfileActionScriptInputFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ProfileActionScriptInputFactory__s_getInstance_1__pO(p_node: s64) s64 {
+    ProfileActionScriptInputFactory__clinit();
+    var l_node: s64 = p_node;
+    var l_profileActionScriptInputInterface: s64 = 0s64;
+    if jt(jb((DomSearchHelper__s_getNodeNoThrow_2__hSU(KeyboardActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node)) != 0s64))) {
+        l_profileActionScriptInputInterface = KeyboardActionScriptInput__new_1(l_node);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt(jb((DomSearchHelper__s_getNodeNoThrow_2__hSU(MouseActionScriptInputData__sget_NAME(), jm_getChildNodes_0(l_node)) != 0s64))) {
+        l_profileActionScriptInputInterface = MouseActionScriptInput__new_1(l_node);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_c9349879057a, startof("No Such ActionScript Input\0"), 26s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_profileActionScriptInputInterface;
+    return 0s64;
+    return 0s64;
+}
+var jls_c9349879057a: s64 = 0s64;
+

@@ -1,0 +1,187 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing.registration
+# jclass XmlRpcRemoteLicenseRegistrationClient extends XmlRpcAbeClient
+# jfield XmlRpcRemoteLicenseRegistrationClient logUtil PAGE
+var XmlRpcRemoteLicenseRegistrationClient__sinit: s64 = 0s64;
+func XmlRpcRemoteLicenseRegistrationClient__clinit() s64 {
+    if (XmlRpcRemoteLicenseRegistrationClient__sinit != 0s64) {
+        return 0s64;
+    }
+    XmlRpcRemoteLicenseRegistrationClient__sinit = 1s64;
+    XmlRpcAbeClient__clinit();
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcRemoteLicenseRegistrationClient__initFields(this: s64) s64 {
+    XmlRpcRemoteLicenseRegistrationClient__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcRemoteLicenseRegistrationClient__uset_PAGE(this, jr_literal(&jls_20d0b82caa7f, startof("licenseregistrationserverssl.php\0"), 32s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcRemoteLicenseRegistrationClient__init_1(this: s64, p_clientInfo: s64) s64 {
+    var l_clientInfo: s64 = p_clientInfo;
+    XmlRpcAbeClient__init_2(this, l_clientInfo, jr_literal(&jls_fc38f1694056, startof("LicenseRegistrationServer.process\0"), 33s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    XmlRpcRemoteLicenseRegistrationClient__initFields(this);
+    jm_setServer_1__hI(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func XmlRpcRemoteLicenseRegistrationClient__new_1(p_clientInfo: s64) s64 {
+    XmlRpcRemoteLicenseRegistrationClient__clinit();
+    var this: s64 = jnew(jcid_XmlRpcRemoteLicenseRegistrationClient, jsize_XmlRpcRemoteLicenseRegistrationClient);
+    XmlRpcRemoteLicenseRegistrationClient__init_1(this, p_clientInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func XmlRpcRemoteLicenseRegistrationClient__m_get_2__pOO(this: s64, p_anyType: s64, p_cryptInterface: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    var l_cryptInterface: s64 = p_cryptInterface;
+    for true {
+        var l_server: s64 = jm_getLicenseServer_1__hI(XmlRpcRemoteLicenseRegistrationClient__u_getClientInfo_0(this), jm_getServer_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hU(l_stringBuffer, XmlRpcRemoteLicenseRegistrationClient__uget_TRYING(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendint_1__hI(l_stringBuffer, jm_getServer_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hU(l_stringBuffer, XmlRpcRemoteLicenseRegistrationClient__uget_SEP(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, l_server);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(jgetf_START_LABEL(CommonLabels__s_getInstance_0()), jm_toString_0(l_stringBuffer)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_param: s64 = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_serverUrl: s64 = jm_getLicenseServer_1__hI(XmlRpcRemoteLicenseRegistrationClient__u_getClientInfo_0(this), jm_getServer_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_index: s64 = jm_lastIndexOf_1__hS(l_serverUrl, jr_literal(&jls_2c791a75f204, startof("/\0"), 1s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_serverUrl = jr_concat(jm_substring_2__hII(l_serverUrl, 0s64, ji((l_index +% 1s64))), XmlRpcRemoteLicenseRegistrationClient__uget_PAGE(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_xmlRpcClient: s64 = XmlRpcClient__new_1(l_serverUrl);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setClient_1__hO(this, l_xmlRpcClient);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setBasicAuthentication_2__hSS(l_xmlRpcClient, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_hashtable: s64 = l_anyType;
+        jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteLicenseRegistrationClient__uget_CLIENT_INFO(this)), jm_toString_0(l_hashtable)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(l_param, l_hashtable);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_result: s64 = jm_executeWithCrypt_3__hUOO(l_xmlRpcClient, jm_getRemoteMethod_0(this), l_param, l_cryptInterface);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteLicenseRegistrationClient__uget_RESULT(this)), jm_toString_0(l_result)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        XmlRpcRemoteLicenseRegistrationClient__uset_isOnline(this, 1s64);
+        return l_result;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_IOException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_putF_3__hSOS(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), jr_concat(jr_strOf(XmlRpcRemoteLicenseRegistrationClient__uget_TRYING_OTHER_SERVERS(this)), jm_getStackTrace_1__hU(ExceptionUtil__s_getInstance_0(), l_e)), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jnot(jm_startsWith_1__hU(jm_getMessage_0(l_e), XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED(this)))) {
+            return jm_tryAnother_1__hO(this, l_anyType);
+        } else {
+            jthrow(Exception__new_1(XmlRpcRemoteLicenseRegistrationClient__uget_HOST_NOT_RESOLVED_MSG(this)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    } elif ((jexc != 0s64) and (jr_catch(jcid_XmlRpcException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hUOSU(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), XmlRpcRemoteLicenseRegistrationClient__uget_SERVER_REPORTED_ERROR(this), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jm_tryAnother_1__hO(this, l_anyType);
+    } elif ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hUOSU(XmlRpcRemoteLicenseRegistrationClient__uget_logUtil(this), XmlRpcRemoteLicenseRegistrationClient__uget_UNKNOWN_ERROR(this), this, jgetf_GET(XmlRpcRemoteLicenseRegistrationClient__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jm_tryAnother_1__hO(this, l_anyType);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_20d0b82caa7f: s64 = 0s64;
+var jls_fc38f1694056: s64 = 0s64;
+var jls_2c791a75f204: s64 = 0s64;
+

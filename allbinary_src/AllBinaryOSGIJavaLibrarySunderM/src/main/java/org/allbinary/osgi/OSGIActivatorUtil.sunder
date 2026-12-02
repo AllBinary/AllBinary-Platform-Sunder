@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.osgi
+# jclass OSGIActivatorUtil extends Object
+var OSGIActivatorUtil__sinit: s64 = 0s64;
+func OSGIActivatorUtil__clinit() s64 {
+    if (OSGIActivatorUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    OSGIActivatorUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func OSGIActivatorUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OSGIActivatorUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OSGIActivatorUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OSGIActivatorUtil__new_0() s64 {
+    OSGIActivatorUtil__clinit();
+    var this: s64 = jnew(jcid_OSGIActivatorUtil, jsize_OSGIActivatorUtil);
+    OSGIActivatorUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OSGIActivatorUtil__s_registerAsService_3__pOOS(p_bundleContext: s64, p_anyType: s64, p_serviceName: s64) s64 {
+    OSGIActivatorUtil__clinit();
+    var l_bundleContext: s64 = p_bundleContext;
+    var l_anyType: s64 = p_anyType;
+    var l_serviceName: s64 = p_serviceName;
+    OSGIActivatorUtil__s_registerAsService_4__hOOSU(l_bundleContext, l_anyType, l_serviceName, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OSGIActivatorUtil__s_registerAsService_4__pOOSO(p_bundleContext: s64, p_anyType: s64, p_serviceName: s64, p_properties: s64) s64 {
+    OSGIActivatorUtil__clinit();
+    var l_bundleContext: s64 = p_bundleContext;
+    var l_anyType: s64 = p_anyType;
+    var l_serviceName: s64 = p_serviceName;
+    var l_properties: s64 = p_properties;
+    var l_serviceRegistration: s64 = jm_registerService_3__hSOO(l_bundleContext, l_serviceName, l_anyType, l_properties);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_serviceReference: s64 = jm_getReference_0(l_serviceRegistration);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_serviceReference = jm_getServiceReference_1__hS(l_bundleContext, l_serviceName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_serviceReference == jgetf_NULL_SERVICE_REFERENCE(NullServiceReferenceFactory__s_getInstance_0())))) {
+        jthrow(Exception__new_1(jr_literal(&jls_2a9390afbb88, startof("No Such Service Reference\0"), 25s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_2a9390afbb88: s64 = 0s64;
+

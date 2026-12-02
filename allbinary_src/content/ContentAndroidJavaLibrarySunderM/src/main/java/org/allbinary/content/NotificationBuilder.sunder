@@ -1,0 +1,73 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.content
+# jclass NotificationBuilder extends Object
+var NotificationBuilder__sinit: s64 = 0s64;
+var NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER: s64 = 0s64;
+func NotificationBuilder__sget_NULL_NOTIFICATION_BUILDER() s64 {
+    NotificationBuilder__clinit();
+    return NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER;
+    return 0s64;
+}
+func NotificationBuilder__sset_NULL_NOTIFICATION_BUILDER(v: s64) s64 {
+    NotificationBuilder__clinit();
+    NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = v;
+    return v;
+    return 0s64;
+}
+func NotificationBuilder__clinit() s64 {
+    if (NotificationBuilder__sinit != 0s64) {
+        return 0s64;
+    }
+    NotificationBuilder__sinit = 1s64;
+    Object__clinit();
+    NotificationBuilder__sv_NULL_NOTIFICATION_BUILDER = NotificationBuilder__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NotificationBuilder__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NotificationBuilder__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NotificationBuilder__initFields(this);
+    return 0s64;
+}
+func NotificationBuilder__new_0() s64 {
+    NotificationBuilder__clinit();
+    var this: s64 = jnew(jcid_NotificationBuilder, jsize_NotificationBuilder);
+    NotificationBuilder__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NotificationBuilder__m_build_5__pOOSOO(this: s64, p_context: s64, p_command: s64, p_message: s64, p_integer: s64, p_pendingIntent: s64) s64 {
+    var l_context: s64 = p_context;
+    var l_command: s64 = p_command;
+    var l_message: s64 = p_message;
+    var l_integer: s64 = p_integer;
+    var l_pendingIntent: s64 = p_pendingIntent;
+    return NullParcelable__sget_NULL_PARCELABLE();
+    return 0s64;
+    return 0s64;
+}
+

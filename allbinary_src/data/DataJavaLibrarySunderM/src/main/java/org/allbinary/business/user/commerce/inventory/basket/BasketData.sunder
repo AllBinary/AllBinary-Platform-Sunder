@@ -1,0 +1,205 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.inventory.basket
+# jclass BasketData extends Object
+var BasketData__sinit: s64 = 0s64;
+var BasketData__sv_BASKET: s64 = 0s64;
+func BasketData__sget_BASKET() s64 {
+    BasketData__clinit();
+    return BasketData__sv_BASKET;
+    return 0s64;
+}
+func BasketData__sset_BASKET(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_BASKET = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_NAME: s64 = 0s64;
+func BasketData__sget_NAME() s64 {
+    BasketData__clinit();
+    return BasketData__sv_NAME;
+    return 0s64;
+}
+func BasketData__sset_NAME(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_BASKETREVIEW: s64 = 0s64;
+func BasketData__sget_BASKETREVIEW() s64 {
+    BasketData__clinit();
+    return BasketData__sv_BASKETREVIEW;
+    return 0s64;
+}
+func BasketData__sset_BASKETREVIEW(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_BASKETREVIEW = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_TOTALWEIGHT: s64 = 0s64;
+func BasketData__sget_TOTALWEIGHT() s64 {
+    BasketData__clinit();
+    return BasketData__sv_TOTALWEIGHT;
+    return 0s64;
+}
+func BasketData__sset_TOTALWEIGHT(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_TOTALWEIGHT = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_ITEMTOTAL: s64 = 0s64;
+func BasketData__sget_ITEMTOTAL() s64 {
+    BasketData__clinit();
+    return BasketData__sv_ITEMTOTAL;
+    return 0s64;
+}
+func BasketData__sset_ITEMTOTAL(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_ITEMTOTAL = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_ITEMTOTALINBASKET: s64 = 0s64;
+func BasketData__sget_ITEMTOTALINBASKET() s64 {
+    BasketData__clinit();
+    return BasketData__sv_ITEMTOTALINBASKET;
+    return 0s64;
+}
+func BasketData__sset_ITEMTOTALINBASKET(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_ITEMTOTALINBASKET = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_SUBTOTAL: s64 = 0s64;
+func BasketData__sget_SUBTOTAL() s64 {
+    BasketData__clinit();
+    return BasketData__sv_SUBTOTAL;
+    return 0s64;
+}
+func BasketData__sset_SUBTOTAL(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_SUBTOTAL = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_ISEMPTY: s64 = 0s64;
+func BasketData__sget_ISEMPTY() s64 {
+    BasketData__clinit();
+    return BasketData__sv_ISEMPTY;
+    return 0s64;
+}
+func BasketData__sset_ISEMPTY(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_ISEMPTY = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_INSERT: s64 = 0s64;
+func BasketData__sget_INSERT() s64 {
+    BasketData__clinit();
+    return BasketData__sv_INSERT;
+    return 0s64;
+}
+func BasketData__sset_INSERT(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_INSERT = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_DELETE: s64 = 0s64;
+func BasketData__sget_DELETE() s64 {
+    BasketData__clinit();
+    return BasketData__sv_DELETE;
+    return 0s64;
+}
+func BasketData__sset_DELETE(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_DELETE = v;
+    return v;
+    return 0s64;
+}
+var BasketData__sv_ADJUST: s64 = 0s64;
+func BasketData__sget_ADJUST() s64 {
+    BasketData__clinit();
+    return BasketData__sv_ADJUST;
+    return 0s64;
+}
+func BasketData__sset_ADJUST(v: s64) s64 {
+    BasketData__clinit();
+    BasketData__sv_ADJUST = v;
+    return v;
+    return 0s64;
+}
+func BasketData__clinit() s64 {
+    if (BasketData__sinit != 0s64) {
+        return 0s64;
+    }
+    BasketData__sinit = 1s64;
+    Object__clinit();
+    BasketData__sv_BASKET = jr_literal(&jls_764808d8bef2, startof("BASKET\0"), 6s64);
+    BasketData__sv_NAME = jr_literal(&jls_0ef88129ca58, startof("NAME\0"), 4s64);
+    BasketData__sv_BASKETREVIEW = jr_literal(&jls_fa358b3c7415, startof("BASKET_REVIEW\0"), 13s64);
+    BasketData__sv_TOTALWEIGHT = jr_literal(&jls_a7961d8b11cf, startof("BASKET_TOTALWEIGTH\0"), 18s64);
+    BasketData__sv_ITEMTOTAL = jr_literal(&jls_8020e06d3022, startof("BASKET_ITEMTOTAL\0"), 16s64);
+    BasketData__sv_ITEMTOTALINBASKET = jr_literal(&jls_52874104ffb9, startof("BASKET_ITEMTOTALINBASKET\0"), 24s64);
+    BasketData__sv_SUBTOTAL = jr_literal(&jls_0e551fbb0eb9, startof("BASKET_SUBTOTAL\0"), 15s64);
+    BasketData__sv_ISEMPTY = jr_literal(&jls_918e74275cd8, startof("BASKET_ISEMPTY\0"), 14s64);
+    BasketData__sv_INSERT = jr_literal(&jls_28a15272b2b1, startof("BASKET_INSERT\0"), 13s64);
+    BasketData__sv_DELETE = jr_literal(&jls_248ff17e3149, startof("BASKET_DELETE\0"), 13s64);
+    BasketData__sv_ADJUST = jr_literal(&jls_16f6b848f03d, startof("BASKET_ADJUST\0"), 13s64);
+    return 0s64;
+    return 0s64;
+}
+func BasketData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasketData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasketData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasketData__new_0() s64 {
+    BasketData__clinit();
+    var this: s64 = jnew(jcid_BasketData, jsize_BasketData);
+    BasketData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_764808d8bef2: s64 = 0s64;
+var jls_0ef88129ca58: s64 = 0s64;
+var jls_fa358b3c7415: s64 = 0s64;
+var jls_a7961d8b11cf: s64 = 0s64;
+var jls_8020e06d3022: s64 = 0s64;
+var jls_52874104ffb9: s64 = 0s64;
+var jls_0e551fbb0eb9: s64 = 0s64;
+var jls_918e74275cd8: s64 = 0s64;
+var jls_28a15272b2b1: s64 = 0s64;
+var jls_248ff17e3149: s64 = 0s64;
+var jls_16f6b848f03d: s64 = 0s64;
+

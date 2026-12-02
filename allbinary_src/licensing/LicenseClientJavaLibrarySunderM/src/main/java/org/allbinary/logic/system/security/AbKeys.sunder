@@ -1,0 +1,124 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security
+# jclass AbKeys extends Object
+# jfield AbKeys logUtil
+var AbKeys__sinit: s64 = 0s64;
+var AbKeys__sv_instance: s64 = 0s64;
+func AbKeys__sget_instance() s64 {
+    AbKeys__clinit();
+    return AbKeys__sv_instance;
+    return 0s64;
+}
+func AbKeys__sset_instance(v: s64) s64 {
+    AbKeys__clinit();
+    AbKeys__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AbKeys__clinit() s64 {
+    if (AbKeys__sinit != 0s64) {
+        return 0s64;
+    }
+    AbKeys__sinit = 1s64;
+    Object__clinit();
+    AbKeys__sv_instance = AbKeys__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AbKeys__initFields(this: s64) s64 {
+    AbKeys__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbKeys__s_getInstance_0() s64 {
+    AbKeys__clinit();
+    return AbKeys__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AbKeys__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbKeys__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AbKeys__new_0() s64 {
+    AbKeys__clinit();
+    var this: s64 = jnew(jcid_AbKeys, jsize_AbKeys);
+    AbKeys__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbKeys__m_getKey_2__pOS(this: s64, p_abeClientInformation: s64, p_keyName: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_keyName: s64 = p_keyName;
+    for true {
+        jm_putF_3__hSOS(AbKeys__uget_logUtil(this), jr_concat(jr_literal(&jls_7de8e3a9db83, startof("Getting Key: \0"), 13s64), l_keyName), this, jr_literal(&jls_ca5b0f2091bc, startof("getKey\0"), 6s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jt(jb((jt(jb((jt(jb((jm_compareTo_1__hS(l_keyName, jr_literal(&jls_d17286049e17, startof("DirectX 8\0"), 9s64)) == 0s64))) or jt(jb((jm_compareTo_1__hS(l_keyName, jr_literal(&jls_87f1fe716d86, startof("DirectX\0"), 7s64)) == 0s64)))))) or jt(jb((jm_compareTo_1__hS(l_keyName, jr_literal(&jls_14a271427ca3, startof("Low Level\0"), 9s64)) == 0s64)))))) or jt(jb((jm_compareTo_1__hS(l_keyName, jr_literal(&jls_908aa2f9d95d, startof("System Drivers\0"), 14s64)) == 0s64)))))) {
+            return jr_literal(&jls_9d933ff46de3, startof("Temp For Input Library\0"), 22s64);
+        }
+        return jm_getKey_1__hS(jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation), l_keyName);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_LicensingException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(AbKeys__uget_logUtil(this), jr_literal(&jls_e467b5ba8787, startof("Licensing Failure\0"), 17s64), this, jr_literal(&jls_87ee52552cb0, startof("getKey()\0"), 8s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jthrow(LicensingException__new_1(jr_literal(&jls_e704186d191c, startof("Unknown License Failure\0"), 23s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_7de8e3a9db83: s64 = 0s64;
+var jls_ca5b0f2091bc: s64 = 0s64;
+var jls_d17286049e17: s64 = 0s64;
+var jls_87f1fe716d86: s64 = 0s64;
+var jls_14a271427ca3: s64 = 0s64;
+var jls_908aa2f9d95d: s64 = 0s64;
+var jls_9d933ff46de3: s64 = 0s64;
+var jls_e467b5ba8787: s64 = 0s64;
+var jls_87ee52552cb0: s64 = 0s64;
+var jls_e704186d191c: s64 = 0s64;
+

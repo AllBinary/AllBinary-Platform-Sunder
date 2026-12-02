@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass SensorActionFactory extends Object
+# jfield SensorActionFactory ATTACK EVADE
+var SensorActionFactory__sinit: s64 = 0s64;
+var SensorActionFactory__sv_instance: s64 = 0s64;
+func SensorActionFactory__sget_instance() s64 {
+    SensorActionFactory__clinit();
+    return SensorActionFactory__sv_instance;
+    return 0s64;
+}
+func SensorActionFactory__sset_instance(v: s64) s64 {
+    SensorActionFactory__clinit();
+    SensorActionFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func SensorActionFactory__clinit() s64 {
+    if (SensorActionFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    SensorActionFactory__sinit = 1s64;
+    Object__clinit();
+    SensorActionFactory__sv_instance = SensorActionFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func SensorActionFactory__initFields(this: s64) s64 {
+    SensorActionFactory__uset_ATTACK(this, SensorAction__new_1(jr_literal(&jls_5223cf155fe7, startof("Attack\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorActionFactory__uset_EVADE(this, SensorAction__new_1(jr_literal(&jls_fe33bc71f2fb, startof("Evade\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SensorActionFactory__s_getInstance_0() s64 {
+    SensorActionFactory__clinit();
+    return SensorActionFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func SensorActionFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorActionFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SensorActionFactory__new_0() s64 {
+    SensorActionFactory__clinit();
+    var this: s64 = jnew(jcid_SensorActionFactory, jsize_SensorActionFactory);
+    SensorActionFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_5223cf155fe7: s64 = 0s64;
+var jls_fe33bc71f2fb: s64 = 0s64;
+

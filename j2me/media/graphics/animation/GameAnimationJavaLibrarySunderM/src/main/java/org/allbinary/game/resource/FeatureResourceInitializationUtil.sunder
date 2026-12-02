@@ -1,0 +1,99 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.resource
+# jclass FeatureResourceInitializationUtil extends Object
+# jfield FeatureResourceInitializationUtil logUtil
+var FeatureResourceInitializationUtil__sinit: s64 = 0s64;
+var FeatureResourceInitializationUtil__sv_instance: s64 = 0s64;
+func FeatureResourceInitializationUtil__sget_instance() s64 {
+    FeatureResourceInitializationUtil__clinit();
+    return FeatureResourceInitializationUtil__sv_instance;
+    return 0s64;
+}
+func FeatureResourceInitializationUtil__sset_instance(v: s64) s64 {
+    FeatureResourceInitializationUtil__clinit();
+    FeatureResourceInitializationUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func FeatureResourceInitializationUtil__clinit() s64 {
+    if (FeatureResourceInitializationUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    FeatureResourceInitializationUtil__sinit = 1s64;
+    Object__clinit();
+    FeatureResourceInitializationUtil__sv_instance = FeatureResourceInitializationUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func FeatureResourceInitializationUtil__initFields(this: s64) s64 {
+    FeatureResourceInitializationUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FeatureResourceInitializationUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return FeatureResourceInitializationUtil__initFields(this);
+    return 0s64;
+}
+func FeatureResourceInitializationUtil__new_0() s64 {
+    FeatureResourceInitializationUtil__clinit();
+    var this: s64 = jnew(jcid_FeatureResourceInitializationUtil, jsize_FeatureResourceInitializationUtil);
+    FeatureResourceInitializationUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FeatureResourceInitializationUtil__s_getInstance_0() s64 {
+    FeatureResourceInitializationUtil__clinit();
+    return FeatureResourceInitializationUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func FeatureResourceInitializationUtil__m_init_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(FeatureResourceInitializationUtil__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_featuredResourceFactory: s64 = FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_1__hI(l_featuredResourceFactory, l_level);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_1__hI(FeaturedResourceRelativeRelationshipFactory__s_getInstance_0(), l_level);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

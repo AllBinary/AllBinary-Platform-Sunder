@@ -1,0 +1,78 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.directory
+# jclass DirectoryFileVisitor extends Object implements VisitorInterface FileFilter
+var DirectoryFileVisitor__sinit: s64 = 0s64;
+func DirectoryFileVisitor__clinit() s64 {
+    if (DirectoryFileVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    DirectoryFileVisitor__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DirectoryFileVisitor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DirectoryFileVisitor__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DirectoryFileVisitor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func DirectoryFileVisitor__new_0() s64 {
+    DirectoryFileVisitor__clinit();
+    var this: s64 = jnew(jcid_DirectoryFileVisitor, jsize_DirectoryFileVisitor);
+    DirectoryFileVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DirectoryFileVisitor__m_accept_1__pO(this: s64, p_arg0: s64) s64 {
+    var l_arg0: s64 = p_arg0;
+    return jm_booleanValue_0((jm_visit_1__hO(this, l_arg0)));
+    return 0s64;
+    return 0s64;
+}
+func DirectoryFileVisitor__m_visit_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    var l_file: s64 = l_anyType;
+    var l_index: s64 = 1s64;
+    var l_aFile: s64 = jm_getParentFile_0(l_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for (jt(jb(((jasg(&l_aFile, jm_getParentFile_0(l_aFile))) != 0s64)))) {
+        l_index = ji((l_index +% 1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jm_isDirectory_0(l_file)) and jt(jb((l_index < 5s64)))))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+

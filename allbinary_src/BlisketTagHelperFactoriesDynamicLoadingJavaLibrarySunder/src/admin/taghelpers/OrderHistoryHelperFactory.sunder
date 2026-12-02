@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass OrderHistoryHelperFactory extends Object implements TagHelperFactoryInterface
+var OrderHistoryHelperFactory__sinit: s64 = 0s64;
+var OrderHistoryHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func OrderHistoryHelperFactory__sget_CLASSNAME() s64 {
+    OrderHistoryHelperFactory__clinit();
+    return OrderHistoryHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func OrderHistoryHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    OrderHistoryHelperFactory__clinit();
+    OrderHistoryHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var OrderHistoryHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func OrderHistoryHelperFactory__sget_FACTORYNAME() s64 {
+    OrderHistoryHelperFactory__clinit();
+    return OrderHistoryHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func OrderHistoryHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    OrderHistoryHelperFactory__clinit();
+    OrderHistoryHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func OrderHistoryHelperFactory__clinit() s64 {
+    if (OrderHistoryHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    OrderHistoryHelperFactory__sinit = 1s64;
+    Object__clinit();
+    OrderHistoryHelperFactory__sv_CLASSNAME = jr_literal(&jls_3c0552b44e50, startof("admin.taghelpers.OrderHistoryHelper\0"), 35s64);
+    OrderHistoryHelperFactory__sv_FACTORYNAME = jr_literal(&jls_9aa4970745f4, startof("OrderHistoryHelperFactory\0"), 25s64);
+    return 0s64;
+    return 0s64;
+}
+func OrderHistoryHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OrderHistoryHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OrderHistoryHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OrderHistoryHelperFactory__new_0() s64 {
+    OrderHistoryHelperFactory__clinit();
+    var this: s64 = jnew(jcid_OrderHistoryHelperFactory, jsize_OrderHistoryHelperFactory);
+    OrderHistoryHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OrderHistoryHelperFactory__m_getInstance_2__pOO(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(OrderHistoryHelperFactory__uget_FACTORYNAME(this), OrderHistoryHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_3c0552b44e50: s64 = 0s64;
+var jls_9aa4970745f4: s64 = 0s64;
+

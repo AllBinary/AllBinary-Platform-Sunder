@@ -1,0 +1,63 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.licensing
+# jclass StoreAppClientInformation extends AbeClientInformation implements LongArrayIdentifierInterface
+# jfield StoreAppClientInformation longArrayIdentifier
+var StoreAppClientInformation__sinit: s64 = 0s64;
+func StoreAppClientInformation__clinit() s64 {
+    if (StoreAppClientInformation__sinit != 0s64) {
+        return 0s64;
+    }
+    StoreAppClientInformation__sinit = 1s64;
+    AbeClientInformation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func StoreAppClientInformation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StoreAppClientInformation__init_5(this: s64, p_name: s64, p_version: s64, p_specialName: s64, p_shortName: s64, p_longArrayIdentifier: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_version: s64 = p_version;
+    var l_specialName: s64 = p_specialName;
+    var l_shortName: s64 = p_shortName;
+    var l_longArrayIdentifier: s64 = p_longArrayIdentifier;
+    AbeClientInformation__init_4(this, l_name, l_version, l_specialName, l_shortName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreAppClientInformation__initFields(this);
+    StoreAppClientInformation__uset_longArrayIdentifier(this, l_longArrayIdentifier);
+    return 0s64;
+    return 0s64;
+}
+func StoreAppClientInformation__new_5(p_name: s64, p_version: s64, p_specialName: s64, p_shortName: s64, p_longArrayIdentifier: s64) s64 {
+    StoreAppClientInformation__clinit();
+    var this: s64 = jnew(jcid_StoreAppClientInformation, jsize_StoreAppClientInformation);
+    StoreAppClientInformation__init_5(this, p_name, p_version, p_specialName, p_shortName, p_longArrayIdentifier);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreAppClientInformation__m_getLongArrayIdentifier_0(this: s64) s64 {
+    return StoreAppClientInformation__uget_longArrayIdentifier(this);
+    return 0s64;
+    return 0s64;
+}
+

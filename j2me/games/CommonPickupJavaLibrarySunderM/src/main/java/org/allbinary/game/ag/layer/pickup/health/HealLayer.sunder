@@ -1,0 +1,74 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.pickup.health
+# jclass HealLayer extends AllBinaryLayer implements HealthVisitorInterface
+var HealLayer__sinit: s64 = 0s64;
+func HealLayer__clinit() s64 {
+    if (HealLayer__sinit != 0s64) {
+        return 0s64;
+    }
+    HealLayer__sinit = 1s64;
+    AllBinaryLayer__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HealLayer__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func HealLayer__init_0(this: s64) s64 {
+    AllBinaryLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0s64, 0s64), ViewPosition__s_getInstanceD_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HealLayer__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HealLayer__new_0() s64 {
+    HealLayer__clinit();
+    var this: s64 = jnew(jcid_HealLayer, jsize_HealLayer);
+    HealLayer__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HealLayer__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    return 0s64;
+    return 0s64;
+}
+func HealLayer__m_visit_1__pO(this: s64, p_healthInterface: s64) s64 {
+    var l_healthInterface: s64 = p_healthInterface;
+    if jt(jm_isAlive_0(l_healthInterface)) {
+        jm_healMax_0(l_healthInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jm_putF_3__hSOS(HealLayer__uget_logUtil(this), jr_literal(&jls_0022c8bb5a0b, startof("Heal attempt on dead: Does not currently occur\0"), 46s64), this, jr_literal(&jls_f8f9c7597695, startof("visit\0"), 5s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_0022c8bb5a0b: s64 = 0s64;
+var jls_f8f9c7597695: s64 = 0s64;
+

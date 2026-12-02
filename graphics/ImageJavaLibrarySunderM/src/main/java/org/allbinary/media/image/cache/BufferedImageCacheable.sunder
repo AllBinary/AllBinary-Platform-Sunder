@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.cache
+# jclass BufferedImageCacheable extends Object implements CacheableInterface
+# jfield BufferedImageCacheable key bufferedImage
+var BufferedImageCacheable__sinit: s64 = 0s64;
+func BufferedImageCacheable__clinit() s64 {
+    if (BufferedImageCacheable__sinit != 0s64) {
+        return 0s64;
+    }
+    BufferedImageCacheable__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BufferedImageCacheable__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BufferedImageCacheable__init_1(this: s64, p_key: s64) s64 {
+    var l_key: s64 = p_key;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BufferedImageCacheable__initFields(this);
+    BufferedImageCacheable__uset_key(this, l_key);
+    jm_setBufferedImage_1__hO(this, BufferedImage__new_3(jm_getWidth_0(l_key), jm_getHeight_0(l_key), jm_getType_0(l_key)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BufferedImageCacheable__new_1(p_key: s64) s64 {
+    BufferedImageCacheable__clinit();
+    var this: s64 = jnew(jcid_BufferedImageCacheable, jsize_BufferedImageCacheable);
+    BufferedImageCacheable__init_1(this, p_key);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BufferedImageCacheable__m_getKey_0(this: s64) s64 {
+    return BufferedImageCacheable__uget_key(this);
+    return 0s64;
+    return 0s64;
+}
+func BufferedImageCacheable__m_getBufferedImage_0(this: s64) s64 {
+    return BufferedImageCacheable__uget_bufferedImage(this);
+    return 0s64;
+    return 0s64;
+}
+func BufferedImageCacheable__m_setBufferedImage_1__pO(this: s64, p_bufferedImage: s64) s64 {
+    var l_bufferedImage: s64 = p_bufferedImage;
+    BufferedImageCacheable__uset_bufferedImage(this, l_bufferedImage);
+    return 0s64;
+    return 0s64;
+}
+func BufferedImageCacheable__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_classNameOf(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_a703de684293, startof(" \0"), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getKey_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_a703de684293: s64 = 0s64;
+

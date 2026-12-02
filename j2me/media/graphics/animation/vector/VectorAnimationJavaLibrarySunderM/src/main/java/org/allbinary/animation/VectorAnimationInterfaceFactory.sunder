@@ -1,0 +1,87 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass VectorAnimationInterfaceFactory extends Object implements AnimationInterfaceFactoryInterface
+# jfield VectorAnimationInterfaceFactory currentPoints basicColor animationBehaviorFactory
+var VectorAnimationInterfaceFactory__sinit: s64 = 0s64;
+func VectorAnimationInterfaceFactory__clinit() s64 {
+    if (VectorAnimationInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    VectorAnimationInterfaceFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func VectorAnimationInterfaceFactory__initFields(this: s64) s64 {
+    VectorAnimationInterfaceFactory__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func VectorAnimationInterfaceFactory__init_3(this: s64, p_currentPoints: s64, p_basicColor: s64, p_animationBehaviorFactory: s64) s64 {
+    var l_currentPoints: s64 = p_currentPoints;
+    var l_basicColor: s64 = p_basicColor;
+    var l_animationBehaviorFactory: s64 = p_animationBehaviorFactory;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VectorAnimationInterfaceFactory__initFields(this);
+    VectorAnimationInterfaceFactory__uset_currentPoints(this, l_currentPoints);
+    jm_setBasicColorP_1__hO(this, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VectorAnimationInterfaceFactory__uset_animationBehaviorFactory(this, l_animationBehaviorFactory);
+    return 0s64;
+    return 0s64;
+}
+func VectorAnimationInterfaceFactory__new_3(p_currentPoints: s64, p_basicColor: s64, p_animationBehaviorFactory: s64) s64 {
+    VectorAnimationInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_VectorAnimationInterfaceFactory, jsize_VectorAnimationInterfaceFactory);
+    VectorAnimationInterfaceFactory__init_3(this, p_currentPoints, p_basicColor, p_animationBehaviorFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func VectorAnimationInterfaceFactory__m_getInstance_1__pI(this: s64, p_instanceId: s64) s64 {
+    var l_instanceId: s64 = p_instanceId;
+    return VectorAnimation__new_3(VectorAnimationInterfaceFactory__uget_currentPoints(this), jm_getBasicColorP_0(this), jm_getOrCreateInstance_0(VectorAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+    return 0s64;
+    return 0s64;
+}
+func VectorAnimationInterfaceFactory__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    VectorAnimationInterfaceFactory__uset_basicColor(this, l_basicColor);
+    return 0s64;
+    return 0s64;
+}
+func VectorAnimationInterfaceFactory__m_getBasicColorP_0(this: s64) s64 {
+    return VectorAnimationInterfaceFactory__uget_basicColor(this);
+    return 0s64;
+    return 0s64;
+}
+func VectorAnimationInterfaceFactory__m_setInitialScale_1__pO(this: s64, p_scaleProperties: s64) s64 {
+    var l_scaleProperties: s64 = p_scaleProperties;
+    return 0s64;
+    return 0s64;
+}
+

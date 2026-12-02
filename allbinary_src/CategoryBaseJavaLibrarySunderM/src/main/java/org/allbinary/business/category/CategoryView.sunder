@@ -1,0 +1,140 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category
+# jclass CategoryView extends Object implements DomNodeInterface
+# jfield CategoryView logUtil categoryInterface
+var CategoryView__sinit: s64 = 0s64;
+func CategoryView__clinit() s64 {
+    if (CategoryView__sinit != 0s64) {
+        return 0s64;
+    }
+    CategoryView__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CategoryView__initFields(this: s64) s64 {
+    CategoryView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CategoryView__init_1(this: s64, p_categoryInterface: s64) s64 {
+    var l_categoryInterface: s64 = p_categoryInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CategoryView__initFields(this);
+    CategoryView__uset_categoryInterface(this, l_categoryInterface);
+    return 0s64;
+    return 0s64;
+}
+func CategoryView__new_1(p_categoryInterface: s64) s64 {
+    CategoryView__clinit();
+    var this: s64 = jnew(jcid_CategoryView, jsize_CategoryView);
+    CategoryView__init_1(this, p_categoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CategoryView__m_getCategoryInterface_0(this: s64) s64 {
+    return CategoryView__uget_categoryInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func CategoryView__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = jm_createElement_1__hS(l_document, jgetf_NAME(CategoryData__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_childCategoryVector: s64 = jm_getChildNodes_0(CategoryView__uget_categoryInterface(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(CategoryView__uget_logUtil(this), jr_concat(jr_literal(&jls_3794b8369ff5, startof("Number Of Children: \0"), 20s64), jr_strOfLong(jm_size_0(l_childCategoryVector))), this, jr_literal(&jls_b52ed93c601f, startof("toXmlNode\0"), 9s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_size: s64 = jm_size_0(l_childCategoryVector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_i: s64 = 0s64;
+        var jfirst_N69977: bool = true;
+        for true {
+            if (not jfirst_N69977) {
+                l_i = ji((l_i +% 1s64));
+            }
+            jfirst_N69977 = false;
+            if (not jt(jb((l_i < l_size)))) {
+                break;
+            }
+            var l_anyType: s64 = jm_get_1__hI(l_childCategoryVector, l_i);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_categoryPropertiesInterface: s64 = 0s64;
+            if jt(InterfaceUtil__s_isImplemented_2__hSO(jr_literal(&jls_f49a5d5f80c0, startof("CategoryPropertiesInterface\0"), 27s64), l_anyType)) {
+                l_categoryPropertiesInterface = l_anyType;
+            } elif jt(InterfaceUtil__s_isImplemented_2__hSO(jr_literal(&jls_c46d467f58ad, startof("CategoryInterface\0"), 17s64), l_anyType)) {
+                var l_categoryInterface: s64 = l_anyType;
+                l_categoryPropertiesInterface = jm_getProperties_0(l_categoryInterface);
+                if (jexc != 0s64) {
+                    break;
+                }
+            } else {
+                var l_isImpl: s64 = InterfaceUtil__s_viewAll_2__hUS(jr_classNameOf(l_anyType), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jthrow(Exception__new_1(jr_concat(jr_concat(jr_literal(&jls_637988ac5859, startof("CategoryView found unknown object.\x0a\0"), 35s64), jr_literal(&jls_d9f2093ade19, startof("Show Testing:\0"), 13s64)), l_isImpl)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            var l_childCategoryNode: s64 = jm_toXmlNode_1__hO(CategoryPropertiesView__new_1(l_categoryPropertiesInterface), l_document);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_appendChild_1__hO(l_node, l_childCategoryNode);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+var jls_3794b8369ff5: s64 = 0s64;
+var jls_b52ed93c601f: s64 = 0s64;
+var jls_f49a5d5f80c0: s64 = 0s64;
+var jls_c46d467f58ad: s64 = 0s64;
+var jls_637988ac5859: s64 = 0s64;
+var jls_d9f2093ade19: s64 = 0s64;
+

@@ -1,0 +1,68 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass OpenGLThreadUtil extends Object
+var OpenGLThreadUtil__sinit: s64 = 0s64;
+var OpenGLThreadUtil__sv_instance: s64 = 0s64;
+func OpenGLThreadUtil__sget_instance() s64 {
+    OpenGLThreadUtil__clinit();
+    return OpenGLThreadUtil__sv_instance;
+    return 0s64;
+}
+func OpenGLThreadUtil__sset_instance(v: s64) s64 {
+    OpenGLThreadUtil__clinit();
+    OpenGLThreadUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OpenGLThreadUtil__clinit() s64 {
+    if (OpenGLThreadUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLThreadUtil__sinit = 1s64;
+    Object__clinit();
+    OpenGLThreadUtil__sv_instance = OpenGLThreadUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLThreadUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLThreadUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OpenGLThreadUtil__initFields(this);
+    return 0s64;
+}
+func OpenGLThreadUtil__new_0() s64 {
+    OpenGLThreadUtil__clinit();
+    var this: s64 = jnew(jcid_OpenGLThreadUtil, jsize_OpenGLThreadUtil);
+    OpenGLThreadUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLThreadUtil__s_getInstance_0() s64 {
+    OpenGLThreadUtil__clinit();
+    return OpenGLThreadUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLThreadUtil__m_set_1__pO(this: s64, p_glSurfaceView: s64) s64 {
+    var l_glSurfaceView: s64 = p_glSurfaceView;
+    return 0s64;
+    return 0s64;
+}
+func OpenGLThreadUtil__m_onPause_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLThreadUtil__m_onResume_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass GameTypeFactory extends Object
+# jfield GameTypeFactory NULL_GAME_TYPE_ARRAY NONE SINGLE_PLAYER MULTI_PLAYER BOT
+var GameTypeFactory__sinit: s64 = 0s64;
+var GameTypeFactory__sv_instance: s64 = 0s64;
+func GameTypeFactory__sget_instance() s64 {
+    GameTypeFactory__clinit();
+    return GameTypeFactory__sv_instance;
+    return 0s64;
+}
+func GameTypeFactory__sset_instance(v: s64) s64 {
+    GameTypeFactory__clinit();
+    GameTypeFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameTypeFactory__clinit() s64 {
+    if (GameTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    GameTypeFactory__sinit = 1s64;
+    Object__clinit();
+    GameTypeFactory__sv_instance = GameTypeFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameTypeFactory__initFields(this: s64) s64 {
+    GameTypeFactory__uset_NULL_GAME_TYPE_ARRAY(this, jr_newArray(0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameTypeFactory__uset_NONE(this, GameType__new_1(jgetf_NULL_STRING(StringUtil__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameTypeFactory__uset_SINGLE_PLAYER(this, GameType__new_1(jr_literal(&jls_18ab6e0a67dd, startof("Single Player\0"), 13s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameTypeFactory__uset_MULTI_PLAYER(this, GameType__new_1(jr_literal(&jls_c4bc17c15c40, startof("Multi Player\0"), 12s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameTypeFactory__uset_BOT(this, GameType__new_1(jr_literal(&jls_e8a4b870c17d, startof("Artificial Player\0"), 17s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameTypeFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GameTypeFactory__initFields(this);
+    return 0s64;
+}
+func GameTypeFactory__new_0() s64 {
+    GameTypeFactory__clinit();
+    var this: s64 = jnew(jcid_GameTypeFactory, jsize_GameTypeFactory);
+    GameTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameTypeFactory__s_getInstance_0() s64 {
+    GameTypeFactory__clinit();
+    return GameTypeFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_18ab6e0a67dd: s64 = 0s64;
+var jls_c4bc17c15c40: s64 = 0s64;
+var jls_e8a4b870c17d: s64 = 0s64;
+

@@ -1,0 +1,73 @@
+#
+# * 
+# * To change this license header, choose License Headers in Project Properties. 
+# * To change this template file, choose Tools | Templates 
+# * and open the template in the editor.  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script
+# jclass JTreeInterfaceFactory extends Object
+# jfield JTreeInterfaceFactory jTreeInterface
+var JTreeInterfaceFactory__sinit: s64 = 0s64;
+var JTreeInterfaceFactory__sv_instance: s64 = 0s64;
+func JTreeInterfaceFactory__sget_instance() s64 {
+    JTreeInterfaceFactory__clinit();
+    return JTreeInterfaceFactory__sv_instance;
+    return 0s64;
+}
+func JTreeInterfaceFactory__sset_instance(v: s64) s64 {
+    JTreeInterfaceFactory__clinit();
+    JTreeInterfaceFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func JTreeInterfaceFactory__clinit() s64 {
+    if (JTreeInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    JTreeInterfaceFactory__sinit = 1s64;
+    Object__clinit();
+    JTreeInterfaceFactory__sv_instance = JTreeInterfaceFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func JTreeInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func JTreeInterfaceFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return JTreeInterfaceFactory__initFields(this);
+    return 0s64;
+}
+func JTreeInterfaceFactory__new_0() s64 {
+    JTreeInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_JTreeInterfaceFactory, jsize_JTreeInterfaceFactory);
+    JTreeInterfaceFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func JTreeInterfaceFactory__s_getInstance_0() s64 {
+    JTreeInterfaceFactory__clinit();
+    return JTreeInterfaceFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func JTreeInterfaceFactory__m_set_1__pO(this: s64, p_jTreeInterface: s64) s64 {
+    var l_jTreeInterface: s64 = p_jTreeInterface;
+    JTreeInterfaceFactory__uset_jTreeInterface(this, l_jTreeInterface);
+    return 0s64;
+    return 0s64;
+}
+func JTreeInterfaceFactory__m_getJTreeInterface_0(this: s64) s64 {
+    return JTreeInterfaceFactory__uget_jTreeInterface(this);
+    return 0s64;
+    return 0s64;
+}
+

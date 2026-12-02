@@ -1,0 +1,121 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.behavior.topview.placement
+# jclass AllAnimationsEverywhereTileMapPlacementVisitor extends TileMapPlacementVisitor
+var AllAnimationsEverywhereTileMapPlacementVisitor__sinit: s64 = 0s64;
+func AllAnimationsEverywhereTileMapPlacementVisitor__clinit() s64 {
+    if (AllAnimationsEverywhereTileMapPlacementVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    AllAnimationsEverywhereTileMapPlacementVisitor__sinit = 1s64;
+    TileMapPlacementVisitor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AllAnimationsEverywhereTileMapPlacementVisitor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AllAnimationsEverywhereTileMapPlacementVisitor__init_0(this: s64) s64 {
+    TileMapPlacementVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AllAnimationsEverywhereTileMapPlacementVisitor__initFields(this);
+    return 0s64;
+}
+func AllAnimationsEverywhereTileMapPlacementVisitor__new_0() s64 {
+    AllAnimationsEverywhereTileMapPlacementVisitor__clinit();
+    var this: s64 = jnew(jcid_AllAnimationsEverywhereTileMapPlacementVisitor, jsize_AllAnimationsEverywhereTileMapPlacementVisitor);
+    AllAnimationsEverywhereTileMapPlacementVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AllAnimationsEverywhereTileMapPlacementVisitor__m_visit_2__pOA(this: s64, p_lastMap: s64, p_mapData: s64) s64 {
+    var l_lastMap: s64 = p_lastMap;
+    var l_mapData: s64 = p_mapData;
+    var l_size: s64 = jr_alen(l_mapData);
+    var l_size2: s64 = ji((jr_alen(jr_aget(l_mapData, 0s64)) -% 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67621: bool = true;
+        for true {
+            if (not jfirst_N67621) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67621 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            if true {
+                var l_index2: s64 = 0s64;
+                var jfirst_N67629: bool = true;
+                for true {
+                    if (not jfirst_N67629) {
+                        l_index2 = ji((l_index2 +% 7s64));
+                    }
+                    jfirst_N67629 = false;
+                    if (not jt(jb((l_index2 < l_size2)))) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), l_index2, 1s64);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 +% 1s64)), 17s64);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 +% 2s64)), 33s64);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 +% 3s64)), 49s64);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 +% 4s64)), 65s64);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 +% 5s64)), 81s64);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jr_aset(jr_aget(l_mapData, l_index), ji((l_index2 +% 6s64)), 97s64);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

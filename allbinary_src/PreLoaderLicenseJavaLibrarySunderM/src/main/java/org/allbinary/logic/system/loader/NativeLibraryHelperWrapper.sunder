@@ -1,0 +1,137 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.loader
+# jclass NativeLibraryHelperWrapper extends Object
+# jfield NativeLibraryHelperWrapper libraryName loader anyType
+var NativeLibraryHelperWrapper__sinit: s64 = 0s64;
+func NativeLibraryHelperWrapper__clinit() s64 {
+    if (NativeLibraryHelperWrapper__sinit != 0s64) {
+        return 0s64;
+    }
+    NativeLibraryHelperWrapper__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func NativeLibraryHelperWrapper__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NativeLibraryHelperWrapper__init_1(this: s64, p_libraryName: s64) s64 {
+    var l_libraryName: s64 = p_libraryName;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NativeLibraryHelperWrapper__initFields(this);
+    jm_setLibraryName_1__hS(this, l_libraryName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NativeLibraryHelperWrapper__new_1(p_libraryName: s64) s64 {
+    NativeLibraryHelperWrapper__clinit();
+    var this: s64 = jnew(jcid_NativeLibraryHelperWrapper, jsize_NativeLibraryHelperWrapper);
+    NativeLibraryHelperWrapper__init_1(this, p_libraryName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NativeLibraryHelperWrapper__m_load_0(this: s64) s64 {
+    var l_params: s64 = jr_newArray(1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_params, 0s64, jm_getLibraryName_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_classes: s64 = jr_newArray(1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_classes, 0s64, jr_classNameOf(jm_getLibraryName_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NativeLibraryHelperWrapper__uset_loader(this, NativeLibraryClassLoader__new_1(jm_getClassLoader_0(jr_classNameOf(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_myClass: s64 = jm_loadClass_1__hS(NativeLibraryHelperWrapper__uget_loader(this), jr_literal(&jls_eb82a1076df7, startof("dynamic.NativeLibraryHelper\0"), 27s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_constructor: s64 = jm_getConstructor_1__hA(l_myClass, l_classes);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NativeLibraryHelperWrapper__uset_anyType(this, jm_newInstance_1__hA(l_constructor, l_params));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_method: s64 = jm_getMethod_2__hSN(jr_classNameOf(NativeLibraryHelperWrapper__uget_anyType(this)), jgetf_LOAD(l_commonStrings), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_invoke_2__hON(l_method, NativeLibraryHelperWrapper__uget_anyType(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NativeLibraryHelperWrapper__m_unload_0(this: s64) s64 {
+    NativeLibraryHelperWrapper__uset_anyType(this, 0s64);
+    NativeLibraryHelperWrapper__uset_loader(this, 0s64);
+    System__s_gc_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    System__s_gc_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NativeLibraryHelperWrapper__m_toString_0(this: s64) s64 {
+    return jr_concat(jr_literal(&jls_deaa496871b4, startof("Library: \0"), 9s64), jr_strOf(jm_getLibraryName_0(this)));
+    return 0s64;
+    return 0s64;
+}
+func NativeLibraryHelperWrapper__m_getLibraryName_0(this: s64) s64 {
+    return NativeLibraryHelperWrapper__uget_libraryName(this);
+    return 0s64;
+    return 0s64;
+}
+func NativeLibraryHelperWrapper__m_setLibraryName_1__pS(this: s64, p_libraryName: s64) s64 {
+    var l_libraryName: s64 = p_libraryName;
+    NativeLibraryHelperWrapper__uset_libraryName(this, l_libraryName);
+    return 0s64;
+    return 0s64;
+}
+var jls_eb82a1076df7: s64 = 0s64;
+var jls_deaa496871b4: s64 = 0s64;
+

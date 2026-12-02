@@ -1,0 +1,197 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.paint.help
+# jclass BasicInputMappingHelpPaintable extends HelpPaintable
+# jfield BasicInputMappingHelpPaintable gameInputMappingArray NONE
+var BasicInputMappingHelpPaintable__sinit: s64 = 0s64;
+func BasicInputMappingHelpPaintable__clinit() s64 {
+    if (BasicInputMappingHelpPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicInputMappingHelpPaintable__sinit = 1s64;
+    HelpPaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicInputMappingHelpPaintable__initFields(this: s64) s64 {
+    BasicInputMappingHelpPaintable__uset_NONE(this, jgetf_NONE(GameKeyFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicInputMappingHelpPaintable__init_2(this: s64, p_gameInputMappingArray: s64, p_basicColor: s64) s64 {
+    var l_gameInputMappingArray: s64 = p_gameInputMappingArray;
+    var l_basicColor: s64 = p_basicColor;
+    HelpPaintable__init_3(this, jr_literal(&jls_38222d40d4cc, startof("Help Screen\0"), 11s64), jgetf_BLACK(BasicColorFactory__s_getInstance_0()), l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicInputMappingHelpPaintable__initFields(this);
+    BasicInputMappingHelpPaintable__uset_gameInputMappingArray(this, l_gameInputMappingArray);
+    jm_update_2__hOO(this, BasicInputMappingHelpPaintable__uget_NONE(this), BasicInputMappingHelpPaintable__uget_NONE(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicInputMappingHelpPaintable__new_2(p_gameInputMappingArray: s64, p_basicColor: s64) s64 {
+    BasicInputMappingHelpPaintable__clinit();
+    var this: s64 = jnew(jcid_BasicInputMappingHelpPaintable, jsize_BasicInputMappingHelpPaintable);
+    BasicInputMappingHelpPaintable__init_2(this, p_gameInputMappingArray, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicInputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKey: s64, p_selectedInput: s64) s64 {
+    var l_selectedGameKey: s64 = p_selectedGameKey;
+    var l_selectedInput: s64 = p_selectedInput;
+    var l_gameKeyMapping: s64 = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_EQUAL: s64 = jr_literal(&jls_7e16c75b6ed4, startof(" = \0"), 3s64);
+    var l_stringMaker: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this));
+    var l_keyInfo: s64 = jr_newArray(l_size);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_gameInputMapping: s64 = 0s64;
+    var l_gameKey: s64 = 0s64;
+    var l_list: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N69665: bool = true;
+        for true {
+            if (not jfirst_N69665) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69665 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_gameInputMapping = jr_aget(BasicInputMappingHelpPaintable__uget_gameInputMappingArray(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            l_gameKey = jm_getGameKey_0(l_gameInputMapping);
+            if (jexc != 0s64) {
+                break;
+            }
+            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_delete_2__hII(l_stringMaker, 0s64, jm_length_0(l_stringMaker));
+            if (jexc != 0s64) {
+                break;
+            }
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO(this, l_list)))));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicInputMappingHelpPaintable__m_get_1__pO(this: s64, p_keyList: s64) s64 {
+    var l_keyList: s64 = p_keyList;
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_AND: s64 = jr_literal(&jls_943e41d2f1be, startof("and \0"), 4s64);
+    var l_key: s64 = 0s64;
+    var l_size: s64 = jm_size_0(l_keyList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N70340: bool = true;
+        for true {
+            if (not jfirst_N70340) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N70340 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_key = jr_aget(jgetf_objectArray(l_keyList), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(l_key));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((ji((l_index +% 1s64)) < jm_size_0(l_keyList)))) {
+                if jt(jb((jm_size_0(l_keyList) == 2s64))) {
+                    jm_append_1__hS(jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps)), l_AND);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } else {
+                    if jt(jb((ji((l_index +% 2s64)) == jm_size_0(l_keyList)))) {
+                        jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jm_append_1__hS(l_stringBuffer, l_AND);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    } else {
+                        jm_append_1__hS(l_stringBuffer, jgetf_COMMA_SEP(l_commonSeps));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_38222d40d4cc: s64 = 0s64;
+var jls_7e16c75b6ed4: s64 = 0s64;
+var jls_943e41d2f1be: s64 = 0s64;
+

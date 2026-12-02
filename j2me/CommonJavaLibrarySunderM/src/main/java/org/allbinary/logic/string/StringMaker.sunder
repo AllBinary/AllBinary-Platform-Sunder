@@ -1,0 +1,266 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.string
+# jclass StringMaker extends Object
+# jfield StringMaker charArray currentLength
+var StringMaker__sinit: s64 = 0s64;
+func StringMaker__clinit() s64 {
+    if (StringMaker__sinit != 0s64) {
+        return 0s64;
+    }
+    StringMaker__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StringMaker__initFields(this);
+    StringMaker__uset_charArray(this, jr_newArray(20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__new_0() s64 {
+    StringMaker__clinit();
+    var this: s64 = jnew(jcid_StringMaker, jsize_StringMaker);
+    StringMaker__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StringMaker__m_append_1__pS(this: s64, p_string: s64) s64 {
+    var l_string: s64 = p_string;
+    var l_stringLength: s64 = jm_length_0(l_string);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_ensureCapacity_1__hI(this, ji((StringMaker__uget_currentLength(this) +% l_stringLength)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_getChars_4__hIIAI(l_string, 0s64, l_stringLength, StringMaker__uget_charArray(this), StringMaker__uget_currentLength(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% l_stringLength)));
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_appendchar_1__pC(this: s64, p_c: s64) s64 {
+    var l_c: s64 = p_c;
+    jm_ensureCapacity_1__hI(this, ji((StringMaker__uget_currentLength(this) +% 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), l_c);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_appendCharArray_3__pAII(this: s64, p_charArray: s64, p_start: s64, p_end: s64) s64 {
+    var l_charArray: s64 = p_charArray;
+    var l_start: s64 = p_start;
+    var l_end: s64 = p_end;
+    jm_ensureCapacity_1__hI(this, ji((StringMaker__uget_currentLength(this) +% (ji((l_end -% l_start))))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = l_start;
+        var jfirst_N67312: bool = true;
+        for true {
+            if (not jfirst_N67312) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67312 = false;
+            if (not jt(jb((l_index < l_end)))) {
+                break;
+            }
+            jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), jr_aget(l_charArray, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_appendbyte_1__pI(this: s64, p_b: s64) s64 {
+    var l_b: s64 = p_b;
+    jm_append_1__hS(this, jr_strOfLong(l_b));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_appendshort_1__pI(this: s64, p_b: s64) s64 {
+    var l_b: s64 = p_b;
+    jm_append_1__hS(this, jr_strOfLong(l_b));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_appendint_1__pI(this: s64, p_i: s64) s64 {
+    var l_i: s64 = p_i;
+    jm_append_1__hS(this, jr_strOfLong(l_i));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_appendlong_1__pL(this: s64, p_l: s64) s64 {
+    var l_l: s64 = p_l;
+    jm_append_1__hS(this, jr_strOfLong(l_l));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_appendfloat_1__pD(this: s64, p_f: s64) s64 {
+    var l_f: s64 = p_f;
+    jm_append_1__hS(this, jr_strOfFloat(l_f));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_appendboolean_1__pZ(this: s64, p_bool: s64) s64 {
+    var l_bool: s64 = p_bool;
+    if jt(l_bool) {
+        jm_ensureCapacity_1__hI(this, ji((StringMaker__uget_currentLength(this) +% 4s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 116s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 114s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 117s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 101s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jm_ensureCapacity_1__hI(this, ji((StringMaker__uget_currentLength(this) +% 5s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 102s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 97s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 108s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 115s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_aset(StringMaker__uget_charArray(this), ji((StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) +% 1s64))) -% 1s64)), 101s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_ensureCapacity_1__pI(this: s64, p_minSize: s64) s64 {
+    var l_minSize: s64 = p_minSize;
+    var l_oldCapacity: s64 = jr_alen(StringMaker__uget_charArray(this));
+    if jt(jb((l_minSize > l_oldCapacity))) {
+        var l_newCapacity: s64 = ji((l_oldCapacity *% 3s64));
+        if jt(jb((l_newCapacity < l_minSize))) {
+            l_newCapacity = l_minSize;
+        }
+        var l_copy: s64 = jr_newArray(l_newCapacity);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_min: s64 = jm_min_2__hII(this, jr_alen(StringMaker__uget_charArray(this)), l_newCapacity);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jr_arraycopy(StringMaker__uget_charArray(this), 0s64, l_copy, 0s64, l_min);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        StringMaker__uset_charArray(this, l_copy);
+    }
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_min_2__pII(this: s64, p_value: s64, p_value2: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_value2: s64 = p_value2;
+    var jif1: s64 = 0s64;
+    if jt((jb((l_value <= l_value2)))) {
+        jif1 = l_value;
+    } else {
+        jif1 = l_value2;
+    }
+    return jif1;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_delete_2__pII(this: s64, p_start: s64, p_end: s64) s64 {
+    var l_start: s64 = p_start;
+    var l_end: s64 = p_end;
+    StringMaker__uset_currentLength(this, ji((StringMaker__uget_currentLength(this) -% (ji((l_end -% l_start))))));
+    return this;
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_length_0(this: s64) s64 {
+    return StringMaker__uget_currentLength(this);
+    return 0s64;
+    return 0s64;
+}
+func StringMaker__m_toString_0(this: s64) s64 {
+    return jr_newString3(StringMaker__uget_charArray(this), 0s64, StringMaker__uget_currentLength(this));
+    return 0s64;
+    return 0s64;
+}
+

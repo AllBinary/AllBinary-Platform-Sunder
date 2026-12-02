@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack.drop
+# jclass RaceTrackAdjacentDropLayerFactory extends Object
+# jfield RaceTrackAdjacentDropLayerFactory list basicArrayListUtil
+var RaceTrackAdjacentDropLayerFactory__sinit: s64 = 0s64;
+var RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY: s64 = 0s64;
+func RaceTrackAdjacentDropLayerFactory__sget_DROP_LAYER_FACTORY() s64 {
+    RaceTrackAdjacentDropLayerFactory__clinit();
+    return RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__sset_DROP_LAYER_FACTORY(v: s64) s64 {
+    RaceTrackAdjacentDropLayerFactory__clinit();
+    RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = v;
+    return v;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__clinit() s64 {
+    if (RaceTrackAdjacentDropLayerFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    RaceTrackAdjacentDropLayerFactory__sinit = 1s64;
+    Object__clinit();
+    RaceTrackAdjacentDropLayerFactory__sv_DROP_LAYER_FACTORY = RaceTrackAdjacentDropLayerFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__initFields(this: s64) s64 {
+    RaceTrackAdjacentDropLayerFactory__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RaceTrackAdjacentDropLayerFactory__uset_basicArrayListUtil(this, BasicArrayListUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RaceTrackAdjacentDropLayerFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__new_0() s64 {
+    RaceTrackAdjacentDropLayerFactory__clinit();
+    var this: s64 = jnew(jcid_RaceTrackAdjacentDropLayerFactory, jsize_RaceTrackAdjacentDropLayerFactory);
+    RaceTrackAdjacentDropLayerFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__m_clear_0(this: s64) s64 {
+    jm_clear_0(RaceTrackAdjacentDropLayerFactory__uget_list(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__s_getInstance_0() s64 {
+    RaceTrackAdjacentDropLayerFactory__clinit();
+    return RaceTrackAdjacentDropLayerFactory__sget_DROP_LAYER_FACTORY();
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__m_getSize_0(this: s64) s64 {
+    return jm_size_0(RaceTrackAdjacentDropLayerFactory__uget_list(this));
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__m_getRandomInstance_0(this: s64) s64 {
+    return jm_getRandom_1__hO(RaceTrackAdjacentDropLayerFactory__uget_basicArrayListUtil(this), RaceTrackAdjacentDropLayerFactory__uget_list(this));
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackAdjacentDropLayerFactory__m_add_1__pO(this: s64, p_layerInterfaceFactoryInterface: s64) s64 {
+    var l_layerInterfaceFactoryInterface: s64 = p_layerInterfaceFactoryInterface;
+    jm_add_1__hO(RaceTrackAdjacentDropLayerFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

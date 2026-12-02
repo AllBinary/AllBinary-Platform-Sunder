@@ -1,0 +1,69 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.objectConfig.generator
+# jclass BasicGenerator extends TransformInfoObjectConfigGenerator
+# jfield BasicGenerator logUtil
+var BasicGenerator__sinit: s64 = 0s64;
+func BasicGenerator__clinit() s64 {
+    if (BasicGenerator__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicGenerator__sinit = 1s64;
+    TransformInfoObjectConfigGenerator__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicGenerator__initFields(this: s64) s64 {
+    BasicGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicGenerator__init_0(this: s64) s64 {
+    TransformInfoObjectConfigGenerator__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicGenerator__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicGenerator__new_0() s64 {
+    BasicGenerator__clinit();
+    var this: s64 = jnew(jcid_BasicGenerator, jsize_BasicGenerator);
+    BasicGenerator__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicGenerator__m_process_1__pS(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(BasicGenerator__uget_logUtil(this), jr_literal(&jls_af64c700d97b, startof("Processing\0"), 10s64), this, jgetf_PROCESS(BasicGenerator__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_input;
+    return 0s64;
+    return 0s64;
+}
+var jls_af64c700d97b: s64 = 0s64;
+

@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.modules.admin.store.order.adjust
+# jclass AdjustOrderStoreAdminUser extends User
+var AdjustOrderStoreAdminUser__sinit: s64 = 0s64;
+func AdjustOrderStoreAdminUser__clinit() s64 {
+    if (AdjustOrderStoreAdminUser__sinit != 0s64) {
+        return 0s64;
+    }
+    AdjustOrderStoreAdminUser__sinit = 1s64;
+    User__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AdjustOrderStoreAdminUser__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AdjustOrderStoreAdminUser__init_0(this: s64) s64 {
+    User__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdjustOrderStoreAdminUser__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AdjustOrderStoreAdminUser__new_0() s64 {
+    AdjustOrderStoreAdminUser__clinit();
+    var this: s64 = jnew(jcid_AdjustOrderStoreAdminUser, jsize_AdjustOrderStoreAdminUser);
+    AdjustOrderStoreAdminUser__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AdjustOrderStoreAdminUser__init_1(this: s64, p_userHashMap: s64) s64 {
+    var l_userHashMap: s64 = p_userHashMap;
+    User__init_1(this, l_userHashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdjustOrderStoreAdminUser__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AdjustOrderStoreAdminUser__new_1(p_userHashMap: s64) s64 {
+    AdjustOrderStoreAdminUser__clinit();
+    var this: s64 = jnew(jcid_AdjustOrderStoreAdminUser, jsize_AdjustOrderStoreAdminUser);
+    AdjustOrderStoreAdminUser__init_1(this, p_userHashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AdjustOrderStoreAdminUser__m_validateSession_1__pO(this: s64, p_weblisketSession: s64) s64 {
+    var l_weblisketSession: s64 = p_weblisketSession;
+    User__m_validateSession_1__hO(this, l_weblisketSession);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_updateSession_1__hO(this, l_weblisketSession);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AdjustOrderStoreAdminUser__m_updateSession_1__pO(this: s64, p_weblisketSession: s64) s64 {
+    var l_weblisketSession: s64 = p_weblisketSession;
+    jm_setStoreName_1__hU(l_weblisketSession, jm_getPermissions_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

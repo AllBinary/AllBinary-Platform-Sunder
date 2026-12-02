@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack
+# jclass TiledLayerFactory extends Object
+var TiledLayerFactory__sinit: s64 = 0s64;
+func TiledLayerFactory__clinit() s64 {
+    if (TiledLayerFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TiledLayerFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TiledLayerFactory__initFields(this);
+    return 0s64;
+}
+func TiledLayerFactory__new_0() s64 {
+    TiledLayerFactory__clinit();
+    var this: s64 = jnew(jcid_TiledLayerFactory, jsize_TiledLayerFactory);
+    TiledLayerFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TiledLayerFactory__m_getInstance_1__pO(this: s64, p_raceTrackData: s64) s64 {
+    var l_raceTrackData: s64 = p_raceTrackData;
+    var l_mapArray: s64 = jm_getMapArray_0(l_raceTrackData);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TiledLayer__new_5(jr_alen(jr_aget(l_mapArray, 0s64)), jr_alen(l_mapArray), jm_getTileSetImage_0(l_raceTrackData), jm_getCellWidth_0(l_raceTrackData), jm_getCellHeight_0(l_raceTrackData));
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerFactory__m_getMiniInstance_1__pO(this: s64, p_raceTrackData: s64) s64 {
+    var l_raceTrackData: s64 = p_raceTrackData;
+    var l_mapArray: s64 = jm_getMapArray_0(l_raceTrackData);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TiledLayer__new_5(jr_alen(jr_aget(l_mapArray, 0s64)), jr_alen(l_mapArray), jm_getMiniTileSetImage_0(l_raceTrackData), jm_getMiniCellWidth_0(l_raceTrackData), jm_getMiniCellHeight_0(l_raceTrackData));
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,130 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass LayerUtil extends Object
+var LayerUtil__sinit: s64 = 0s64;
+var LayerUtil__sv_HASHTABLE: s64 = 0s64;
+func LayerUtil__sget_HASHTABLE() s64 {
+    LayerUtil__clinit();
+    return LayerUtil__sv_HASHTABLE;
+    return 0s64;
+}
+func LayerUtil__sset_HASHTABLE(v: s64) s64 {
+    LayerUtil__clinit();
+    LayerUtil__sv_HASHTABLE = v;
+    return v;
+    return 0s64;
+}
+func LayerUtil__clinit() s64 {
+    if (LayerUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    LayerUtil__sinit = 1s64;
+    Object__clinit();
+    LayerUtil__sv_HASHTABLE = jr_literal(&jls_562162f14267, startof("Hashtable: \0"), 11s64);
+    return 0s64;
+    return 0s64;
+}
+func LayerUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LayerUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return LayerUtil__initFields(this);
+    return 0s64;
+}
+func LayerUtil__new_0() s64 {
+    LayerUtil__clinit();
+    var this: s64 = jnew(jcid_LayerUtil, jsize_LayerUtil);
+    LayerUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LayerUtil__s_toString_4__pOIII(p_hashtable: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+    LayerUtil__clinit();
+    var l_hashtable: s64 = p_hashtable;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_z: s64 = p_z;
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_positionStrings: s64 = PositionStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, LayerUtil__sget_HASHTABLE());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_X_LABEL(l_positionStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_x);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Y_LABEL(l_positionStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_y);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_Z_LABEL(l_positionStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_z);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_562162f14267: s64 = 0s64;
+

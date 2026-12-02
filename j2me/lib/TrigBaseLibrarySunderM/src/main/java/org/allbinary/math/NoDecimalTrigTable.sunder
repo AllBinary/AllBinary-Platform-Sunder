@@ -1,0 +1,4715 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.math
+# jclass NoDecimalTrigTable extends Object
+# jfield NoDecimalTrigTable mathUtil noDecimalSin noDecimalCos noDecimalTan SCALE
+var NoDecimalTrigTable__sinit: s64 = 0s64;
+var NoDecimalTrigTable__sv_instance: s64 = 0s64;
+func NoDecimalTrigTable__sget_instance() s64 {
+    NoDecimalTrigTable__clinit();
+    return NoDecimalTrigTable__sv_instance;
+    return 0s64;
+}
+func NoDecimalTrigTable__sset_instance(v: s64) s64 {
+    NoDecimalTrigTable__clinit();
+    NoDecimalTrigTable__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func NoDecimalTrigTable__clinit() s64 {
+    if (NoDecimalTrigTable__sinit != 0s64) {
+        return 0s64;
+    }
+    NoDecimalTrigTable__sinit = 1s64;
+    Object__clinit();
+    NoDecimalTrigTable__sv_instance = NoDecimalTrigTable__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NoDecimalTrigTable__initFields(this: s64) s64 {
+    NoDecimalTrigTable__uset_mathUtil(this, MathUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoDecimalTrigTable__uset_SCALE(this, 10000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NoDecimalTrigTable__s_getInstance_0() s64 {
+    NoDecimalTrigTable__clinit();
+    return NoDecimalTrigTable__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func NoDecimalTrigTable__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoDecimalTrigTable__initFields(this);
+    var l_TOTAL_ANGLE: s64 = jgetf_TOTAL_ANGLE(AngleFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_MAX_VALUE: s64 = (Integer__sget_MAX_VALUE());
+    NoDecimalTrigTable__uset_noDecimalSin(this, jr_newArray(l_TOTAL_ANGLE));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoDecimalTrigTable__uset_noDecimalCos(this, jr_newArray(l_TOTAL_ANGLE));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoDecimalTrigTable__uset_noDecimalTan(this, jr_newArray(ji((l_TOTAL_ANGLE +% 1s64))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 1s64, 174s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 2s64, 348s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 3s64, 523s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 4s64, 697s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 5s64, 871s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 6s64, 1045s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 7s64, 1218s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 8s64, 1391s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 9s64, 1564s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 10s64, 1736s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 11s64, 1908s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 12s64, 2079s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 13s64, 2249s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 14s64, 2419s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 15s64, 2588s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 16s64, 2756s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 17s64, 2923s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 18s64, 3090s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 19s64, 3255s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 20s64, 3420s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 21s64, 3583s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 22s64, 3746s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 23s64, 3907s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 24s64, 4067s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 25s64, 4226s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 26s64, 4383s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 27s64, 4539s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 28s64, 4694s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 29s64, 4848s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 30s64, 4999s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 31s64, 5150s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 32s64, 5299s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 33s64, 5446s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 34s64, 5591s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 35s64, 5735s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 36s64, 5877s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 37s64, 6018s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 38s64, 6156s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 39s64, 6293s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 40s64, 6427s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 41s64, 6560s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 42s64, 6691s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 43s64, 6819s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 44s64, 6946s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 45s64, 7071s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 46s64, 7193s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 47s64, 7313s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 48s64, 7431s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 49s64, 7547s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 50s64, 7660s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 51s64, 7771s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 52s64, 7880s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 53s64, 7986s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 54s64, 8090s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 55s64, 8191s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 56s64, 8290s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 57s64, 8386s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 58s64, 8480s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 59s64, 8571s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 60s64, 8660s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 61s64, 8746s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 62s64, 8829s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 63s64, 8910s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 64s64, 8987s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 65s64, 9063s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 66s64, 9135s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 67s64, 9205s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 68s64, 9271s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 69s64, 9335s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 70s64, 9396s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 71s64, 9455s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 72s64, 9510s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 73s64, 9563s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 74s64, 9612s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 75s64, 9659s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 76s64, 9702s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 77s64, 9743s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 78s64, 9781s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 79s64, 9816s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 80s64, 9848s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 81s64, 9876s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 82s64, 9902s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 83s64, 9925s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 84s64, 9945s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 85s64, 9961s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 86s64, 9975s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 87s64, 9986s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 88s64, 9993s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 89s64, 9998s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 90s64, 10000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 91s64, 9998s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 92s64, 9993s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 93s64, 9986s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 94s64, 9975s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 95s64, 9961s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 96s64, 9945s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 97s64, 9925s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 98s64, 9902s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 99s64, 9876s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 100s64, 9848s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 101s64, 9816s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 102s64, 9781s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 103s64, 9743s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 104s64, 9702s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 105s64, 9659s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 106s64, 9612s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 107s64, 9563s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 108s64, 9510s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 109s64, 9455s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 110s64, 9396s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 111s64, 9335s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 112s64, 9271s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 113s64, 9205s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 114s64, 9135s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 115s64, 9063s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 116s64, 8987s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 117s64, 8910s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 118s64, 8829s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 119s64, 8746s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 120s64, 8660s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 121s64, 8571s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 122s64, 8480s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 123s64, 8386s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 124s64, 8290s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 125s64, 8191s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 126s64, 8090s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 127s64, 7986s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 128s64, 7880s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 129s64, 7771s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 130s64, 7660s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 131s64, 7547s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 132s64, 7431s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 133s64, 7313s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 134s64, 7193s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 135s64, 7071s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 136s64, 6946s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 137s64, 6819s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 138s64, 6691s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 139s64, 6560s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 140s64, 6427s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 141s64, 6293s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 142s64, 6156s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 143s64, 6018s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 144s64, 5877s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 145s64, 5735s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 146s64, 5591s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 147s64, 5446s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 148s64, 5299s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 149s64, 5150s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 150s64, 4999s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 151s64, 4848s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 152s64, 4694s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 153s64, 4539s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 154s64, 4383s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 155s64, 4226s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 156s64, 4067s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 157s64, 3907s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 158s64, 3746s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 159s64, 3583s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 160s64, 3420s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 161s64, 3255s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 162s64, 3090s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 163s64, 2923s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 164s64, 2756s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 165s64, 2588s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 166s64, 2419s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 167s64, 2249s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 168s64, 2079s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 169s64, 1908s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 170s64, 1736s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 171s64, 1564s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 172s64, 1391s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 173s64, 1218s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 174s64, 1045s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 175s64, 871s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 176s64, 697s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 177s64, 523s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 178s64, 348s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 179s64, 174s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 180s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 181s64, ((-174s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 182s64, ((-348s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 183s64, ((-523s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 184s64, ((-697s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 185s64, ((-871s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 186s64, ((-1045s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 187s64, ((-1218s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 188s64, ((-1391s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 189s64, ((-1564s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 190s64, ((-1736s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 191s64, ((-1908s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 192s64, ((-2079s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 193s64, ((-2249s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 194s64, ((-2419s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 195s64, ((-2588s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 196s64, ((-2756s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 197s64, ((-2923s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 198s64, ((-3090s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 199s64, ((-3255s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 200s64, ((-3420s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 201s64, ((-3583s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 202s64, ((-3746s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 203s64, ((-3907s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 204s64, ((-4067s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 205s64, ((-4226s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 206s64, ((-4383s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 207s64, ((-4539s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 208s64, ((-4694s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 209s64, ((-4848s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 210s64, ((-5000s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 211s64, ((-5150s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 212s64, ((-5299s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 213s64, ((-5446s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 214s64, ((-5591s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 215s64, ((-5735s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 216s64, ((-5877s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 217s64, ((-6018s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 218s64, ((-6156s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 219s64, ((-6293s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 220s64, ((-6427s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 221s64, ((-6560s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 222s64, ((-6691s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 223s64, ((-6819s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 224s64, ((-6946s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 225s64, ((-7071s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 226s64, ((-7193s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 227s64, ((-7313s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 228s64, ((-7431s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 229s64, ((-7547s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 230s64, ((-7660s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 231s64, ((-7771s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 232s64, ((-7880s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 233s64, ((-7986s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 234s64, ((-8090s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 235s64, ((-8191s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 236s64, ((-8290s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 237s64, ((-8386s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 238s64, ((-8480s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 239s64, ((-8571s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 240s64, ((-8660s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 241s64, ((-8746s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 242s64, ((-8829s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 243s64, ((-8910s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 244s64, ((-8987s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 245s64, ((-9063s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 246s64, ((-9135s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 247s64, ((-9205s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 248s64, ((-9271s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 249s64, ((-9335s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 250s64, ((-9396s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 251s64, ((-9455s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 252s64, ((-9510s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 253s64, ((-9563s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 254s64, ((-9612s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 255s64, ((-9659s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 256s64, ((-9702s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 257s64, ((-9743s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 258s64, ((-9781s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 259s64, ((-9816s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 260s64, ((-9848s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 261s64, ((-9876s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 262s64, ((-9902s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 263s64, ((-9925s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 264s64, ((-9945s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 265s64, ((-9961s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 266s64, ((-9975s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 267s64, ((-9986s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 268s64, ((-9993s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 269s64, ((-9998s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 270s64, ((-10000s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 271s64, ((-9998s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 272s64, ((-9993s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 273s64, ((-9986s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 274s64, ((-9975s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 275s64, ((-9961s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 276s64, ((-9945s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 277s64, ((-9925s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 278s64, ((-9902s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 279s64, ((-9876s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 280s64, ((-9848s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 281s64, ((-9816s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 282s64, ((-9781s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 283s64, ((-9743s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 284s64, ((-9702s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 285s64, ((-9659s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 286s64, ((-9612s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 287s64, ((-9563s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 288s64, ((-9510s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 289s64, ((-9455s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 290s64, ((-9396s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 291s64, ((-9335s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 292s64, ((-9271s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 293s64, ((-9205s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 294s64, ((-9135s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 295s64, ((-9063s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 296s64, ((-8987s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 297s64, ((-8910s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 298s64, ((-8829s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 299s64, ((-8746s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 300s64, ((-8660s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 301s64, ((-8571s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 302s64, ((-8480s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 303s64, ((-8386s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 304s64, ((-8290s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 305s64, ((-8191s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 306s64, ((-8090s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 307s64, ((-7986s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 308s64, ((-7880s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 309s64, ((-7771s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 310s64, ((-7660s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 311s64, ((-7547s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 312s64, ((-7431s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 313s64, ((-7313s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 314s64, ((-7193s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 315s64, ((-7071s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 316s64, ((-6946s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 317s64, ((-6819s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 318s64, ((-6691s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 319s64, ((-6560s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 320s64, ((-6427s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 321s64, ((-6293s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 322s64, ((-6156s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 323s64, ((-6018s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 324s64, ((-5877s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 325s64, ((-5735s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 326s64, ((-5591s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 327s64, ((-5446s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 328s64, ((-5299s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 329s64, ((-5150s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 330s64, ((-5000s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 331s64, ((-4848s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 332s64, ((-4694s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 333s64, ((-4539s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 334s64, ((-4383s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 335s64, ((-4226s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 336s64, ((-4067s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 337s64, ((-3907s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 338s64, ((-3746s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 339s64, ((-3583s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 340s64, ((-3420s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 341s64, ((-3255s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 342s64, ((-3090s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 343s64, ((-2923s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 344s64, ((-2756s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 345s64, ((-2588s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 346s64, ((-2419s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 347s64, ((-2249s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 348s64, ((-2079s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 349s64, ((-1908s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 350s64, ((-1736s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 351s64, ((-1564s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 352s64, ((-1391s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 353s64, ((-1218s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 354s64, ((-1045s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 355s64, ((-871s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 356s64, ((-697s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 357s64, ((-523s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 358s64, ((-348s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalSin(this), 359s64, ((-174s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 0s64, 10000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 1s64, 9998s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 2s64, 9993s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 3s64, 9986s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 4s64, 9975s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 5s64, 9961s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 6s64, 9945s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 7s64, 9925s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 8s64, 9902s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 9s64, 9876s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 10s64, 9848s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 11s64, 9816s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 12s64, 9781s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 13s64, 9743s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 14s64, 9702s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 15s64, 9659s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 16s64, 9612s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 17s64, 9563s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 18s64, 9510s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 19s64, 9455s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 20s64, 9396s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 21s64, 9335s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 22s64, 9271s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 23s64, 9205s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 24s64, 9135s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 25s64, 9063s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 26s64, 8987s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 27s64, 8910s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 28s64, 8829s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 29s64, 8746s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 30s64, 8660s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 31s64, 8571s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 32s64, 8480s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 33s64, 8386s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 34s64, 8290s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 35s64, 8191s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 36s64, 8090s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 37s64, 7986s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 38s64, 7880s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 39s64, 7771s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 40s64, 7660s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 41s64, 7547s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 42s64, 7431s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 43s64, 7313s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 44s64, 7193s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 45s64, 7071s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 46s64, 6946s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 47s64, 6819s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 48s64, 6691s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 49s64, 6560s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 50s64, 6427s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 51s64, 6293s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 52s64, 6156s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 53s64, 6018s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 54s64, 5877s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 55s64, 5735s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 56s64, 5591s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 57s64, 5446s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 58s64, 5299s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 59s64, 5150s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 60s64, 5000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 61s64, 4848s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 62s64, 4694s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 63s64, 4539s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 64s64, 4383s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 65s64, 4226s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 66s64, 4067s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 67s64, 3907s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 68s64, 3746s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 69s64, 3583s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 70s64, 3420s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 71s64, 3255s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 72s64, 3090s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 73s64, 2923s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 74s64, 2756s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 75s64, 2588s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 76s64, 2419s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 77s64, 2249s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 78s64, 2079s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 79s64, 1908s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 80s64, 1736s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 81s64, 1564s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 82s64, 1391s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 83s64, 1218s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 84s64, 1045s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 85s64, 871s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 86s64, 697s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 87s64, 523s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 88s64, 348s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 89s64, 174s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 90s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 91s64, ((-174s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 92s64, ((-348s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 93s64, ((-523s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 94s64, ((-697s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 95s64, ((-871s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 96s64, ((-1045s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 97s64, ((-1218s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 98s64, ((-1391s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 99s64, ((-1564s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 100s64, ((-1736s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 101s64, ((-1908s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 102s64, ((-2079s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 103s64, ((-2249s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 104s64, ((-2419s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 105s64, ((-2588s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 106s64, ((-2756s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 107s64, ((-2923s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 108s64, ((-3090s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 109s64, ((-3255s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 110s64, ((-3420s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 111s64, ((-3583s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 112s64, ((-3746s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 113s64, ((-3907s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 114s64, ((-4067s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 115s64, ((-4226s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 116s64, ((-4383s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 117s64, ((-4539s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 118s64, ((-4694s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 119s64, ((-4848s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 120s64, ((-4999s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 121s64, ((-5150s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 122s64, ((-5299s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 123s64, ((-5446s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 124s64, ((-5591s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 125s64, ((-5735s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 126s64, ((-5877s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 127s64, ((-6018s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 128s64, ((-6156s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 129s64, ((-6293s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 130s64, ((-6427s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 131s64, ((-6560s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 132s64, ((-6691s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 133s64, ((-6819s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 134s64, ((-6946s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 135s64, ((-7071s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 136s64, ((-7193s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 137s64, ((-7313s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 138s64, ((-7431s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 139s64, ((-7547s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 140s64, ((-7660s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 141s64, ((-7771s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 142s64, ((-7880s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 143s64, ((-7986s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 144s64, ((-8090s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 145s64, ((-8191s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 146s64, ((-8290s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 147s64, ((-8386s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 148s64, ((-8480s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 149s64, ((-8571s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 150s64, ((-8660s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 151s64, ((-8746s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 152s64, ((-8829s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 153s64, ((-8910s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 154s64, ((-8987s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 155s64, ((-9063s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 156s64, ((-9135s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 157s64, ((-9205s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 158s64, ((-9271s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 159s64, ((-9335s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 160s64, ((-9396s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 161s64, ((-9455s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 162s64, ((-9510s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 163s64, ((-9563s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 164s64, ((-9612s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 165s64, ((-9659s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 166s64, ((-9702s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 167s64, ((-9743s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 168s64, ((-9781s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 169s64, ((-9816s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 170s64, ((-9848s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 171s64, ((-9876s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 172s64, ((-9902s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 173s64, ((-9925s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 174s64, ((-9945s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 175s64, ((-9961s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 176s64, ((-9975s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 177s64, ((-9986s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 178s64, ((-9993s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 179s64, ((-9998s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 180s64, ((-10000s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 181s64, ((-9998s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 182s64, ((-9993s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 183s64, ((-9986s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 184s64, ((-9975s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 185s64, ((-9961s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 186s64, ((-9945s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 187s64, ((-9925s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 188s64, ((-9902s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 189s64, ((-9876s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 190s64, ((-9848s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 191s64, ((-9816s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 192s64, ((-9781s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 193s64, ((-9743s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 194s64, ((-9702s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 195s64, ((-9659s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 196s64, ((-9612s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 197s64, ((-9563s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 198s64, ((-9510s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 199s64, ((-9455s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 200s64, ((-9396s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 201s64, ((-9335s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 202s64, ((-9271s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 203s64, ((-9205s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 204s64, ((-9135s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 205s64, ((-9063s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 206s64, ((-8987s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 207s64, ((-8910s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 208s64, ((-8829s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 209s64, ((-8746s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 210s64, ((-8660s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 211s64, ((-8571s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 212s64, ((-8480s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 213s64, ((-8386s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 214s64, ((-8290s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 215s64, ((-8191s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 216s64, ((-8090s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 217s64, ((-7986s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 218s64, ((-7880s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 219s64, ((-7771s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 220s64, ((-7660s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 221s64, ((-7547s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 222s64, ((-7431s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 223s64, ((-7313s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 224s64, ((-7193s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 225s64, ((-7071s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 226s64, ((-6946s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 227s64, ((-6819s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 228s64, ((-6691s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 229s64, ((-6560s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 230s64, ((-6427s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 231s64, ((-6293s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 232s64, ((-6156s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 233s64, ((-6018s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 234s64, ((-5877s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 235s64, ((-5735s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 236s64, ((-5591s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 237s64, ((-5446s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 238s64, ((-5299s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 239s64, ((-5150s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 240s64, ((-5000s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 241s64, ((-4848s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 242s64, ((-4694s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 243s64, ((-4539s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 244s64, ((-4383s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 245s64, ((-4226s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 246s64, ((-4067s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 247s64, ((-3907s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 248s64, ((-3746s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 249s64, ((-3583s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 250s64, ((-3420s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 251s64, ((-3255s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 252s64, ((-3090s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 253s64, ((-2923s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 254s64, ((-2756s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 255s64, ((-2588s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 256s64, ((-2419s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 257s64, ((-2249s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 258s64, ((-2079s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 259s64, ((-1908s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 260s64, ((-1736s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 261s64, ((-1564s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 262s64, ((-1391s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 263s64, ((-1218s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 264s64, ((-1045s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 265s64, ((-871s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 266s64, ((-697s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 267s64, ((-523s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 268s64, ((-348s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 269s64, ((-174s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 270s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 271s64, 174s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 272s64, 348s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 273s64, 523s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 274s64, 697s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 275s64, 871s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 276s64, 1045s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 277s64, 1218s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 278s64, 1391s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 279s64, 1564s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 280s64, 1736s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 281s64, 1908s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 282s64, 2079s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 283s64, 2249s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 284s64, 2419s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 285s64, 2588s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 286s64, 2756s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 287s64, 2923s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 288s64, 3090s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 289s64, 3255s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 290s64, 3420s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 291s64, 3583s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 292s64, 3746s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 293s64, 3907s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 294s64, 4067s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 295s64, 4226s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 296s64, 4383s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 297s64, 4539s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 298s64, 4694s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 299s64, 4848s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 300s64, 5000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 301s64, 5150s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 302s64, 5299s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 303s64, 5446s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 304s64, 5591s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 305s64, 5735s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 306s64, 5877s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 307s64, 6018s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 308s64, 6156s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 309s64, 6293s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 310s64, 6427s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 311s64, 6560s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 312s64, 6691s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 313s64, 6819s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 314s64, 6946s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 315s64, 7071s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 316s64, 7193s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 317s64, 7313s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 318s64, 7431s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 319s64, 7547s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 320s64, 7660s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 321s64, 7771s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 322s64, 7880s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 323s64, 7986s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 324s64, 8090s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 325s64, 8191s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 326s64, 8290s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 327s64, 8386s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 328s64, 8480s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 329s64, 8571s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 330s64, 8660s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 331s64, 8746s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 332s64, 8829s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 333s64, 8910s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 334s64, 8987s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 335s64, 9063s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 336s64, 9135s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 337s64, 9205s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 338s64, 9271s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 339s64, 9335s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 340s64, 9396s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 341s64, 9455s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 342s64, 9510s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 343s64, 9563s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 344s64, 9612s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 345s64, 9659s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 346s64, 9702s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 347s64, 9743s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 348s64, 9781s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 349s64, 9816s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 350s64, 9848s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 351s64, 9876s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 352s64, 9902s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 353s64, 9925s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 354s64, 9945s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 355s64, 9961s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 356s64, 9975s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 357s64, 9986s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 358s64, 9993s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalCos(this), 359s64, 9998s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 1s64, 174s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 2s64, 349s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 3s64, 524s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 4s64, 699s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 5s64, 874s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 6s64, 1051s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 7s64, 1227s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 8s64, 1405s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 9s64, 1583s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 10s64, 1763s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 11s64, 1943s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 12s64, 2125s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 13s64, 2308s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 14s64, 2493s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 15s64, 2679s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 16s64, 2867s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 17s64, 3057s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 18s64, 3249s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 19s64, 3443s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 20s64, 3639s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 21s64, 3838s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 22s64, 4040s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 23s64, 4244s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 24s64, 4452s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 25s64, 4663s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 26s64, 4877s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 27s64, 5095s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 28s64, 5317s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 29s64, 5543s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 30s64, 5773s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 31s64, 6008s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 32s64, 6248s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 33s64, 6494s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 34s64, 6745s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 35s64, 7002s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 36s64, 7265s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 37s64, 7535s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 38s64, 7812s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 39s64, 8097s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 40s64, 8390s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 41s64, 8692s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 42s64, 9004s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 43s64, 9325s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 44s64, 9656s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 45s64, 9999s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 46s64, 10355s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 47s64, 10723s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 48s64, 11106s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 49s64, 11503s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 50s64, 11917s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 51s64, 12348s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 52s64, 12799s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 53s64, 13270s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 54s64, 13763s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 55s64, 14281s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 56s64, 14825s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 57s64, 15398s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 58s64, 16003s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 59s64, 16642s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 60s64, 17320s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 61s64, 18040s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 62s64, 18807s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 63s64, 19626s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 64s64, 20503s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 65s64, 21445s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 66s64, 22460s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 67s64, 23558s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 68s64, 24750s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 69s64, 26050s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 70s64, 27474s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 71s64, 29042s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 72s64, 30776s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 73s64, 32708s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 74s64, 34874s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 75s64, 37320s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 76s64, 40107s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 77s64, 43314s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 78s64, 47046s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 79s64, 51445s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 80s64, 56712s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 81s64, 63137s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 82s64, 71153s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 83s64, 81443s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 84s64, 95143s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 85s64, 114300s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 86s64, 143006s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 87s64, 190811s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 88s64, 286362s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 89s64, 572899s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 90s64, l_MAX_VALUE);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 91s64, ((-572899s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 92s64, ((-286362s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 93s64, ((-190811s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 94s64, ((-143006s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 95s64, ((-114300s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 96s64, ((-95143s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 97s64, ((-81443s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 98s64, ((-71153s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 99s64, ((-63137s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 100s64, ((-56712s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 101s64, ((-51445s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 102s64, ((-47046s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 103s64, ((-43314s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 104s64, ((-40107s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 105s64, ((-37320s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 106s64, ((-34874s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 107s64, ((-32708s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 108s64, ((-30776s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 109s64, ((-29042s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 110s64, ((-27474s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 111s64, ((-26050s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 112s64, ((-24750s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 113s64, ((-23558s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 114s64, ((-22460s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 115s64, ((-21445s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 116s64, ((-20503s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 117s64, ((-19626s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 118s64, ((-18807s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 119s64, ((-18040s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 120s64, ((-17320s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 121s64, ((-16642s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 122s64, ((-16003s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 123s64, ((-15398s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 124s64, ((-14825s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 125s64, ((-14281s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 126s64, ((-13763s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 127s64, ((-13270s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 128s64, ((-12799s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 129s64, ((-12348s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 130s64, ((-11917s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 131s64, ((-11503s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 132s64, ((-11106s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 133s64, ((-10723s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 134s64, ((-10355s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 135s64, ((-10000s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 136s64, ((-9656s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 137s64, ((-9325s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 138s64, ((-9004s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 139s64, ((-8692s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 140s64, ((-8390s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 141s64, ((-8097s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 142s64, ((-7812s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 143s64, ((-7535s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 144s64, ((-7265s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 145s64, ((-7002s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 146s64, ((-6745s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 147s64, ((-6494s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 148s64, ((-6248s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 149s64, ((-6008s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 150s64, ((-5773s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 151s64, ((-5543s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 152s64, ((-5317s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 153s64, ((-5095s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 154s64, ((-4877s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 155s64, ((-4663s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 156s64, ((-4452s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 157s64, ((-4244s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 158s64, ((-4040s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 159s64, ((-3838s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 160s64, ((-3639s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 161s64, ((-3443s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 162s64, ((-3249s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 163s64, ((-3057s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 164s64, ((-2867s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 165s64, ((-2679s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 166s64, ((-2493s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 167s64, ((-2308s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 168s64, ((-2125s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 169s64, ((-1943s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 170s64, ((-1763s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 171s64, ((-1583s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 172s64, ((-1405s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 173s64, ((-1227s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 174s64, ((-1051s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 175s64, ((-874s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 176s64, ((-699s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 177s64, ((-524s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 178s64, ((-349s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 179s64, ((-174s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 180s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 181s64, 174s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 182s64, 349s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 183s64, 524s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 184s64, 699s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 185s64, 874s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 186s64, 1051s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 187s64, 1227s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 188s64, 1405s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 189s64, 1583s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 190s64, 1763s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 191s64, 1943s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 192s64, 2125s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 193s64, 2308s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 194s64, 2493s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 195s64, 2679s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 196s64, 2867s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 197s64, 3057s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 198s64, 3249s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 199s64, 3443s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 200s64, 3639s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 201s64, 3838s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 202s64, 4040s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 203s64, 4244s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 204s64, 4452s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 205s64, 4663s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 206s64, 4877s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 207s64, 5095s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 208s64, 5317s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 209s64, 5543s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 210s64, 5773s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 211s64, 6008s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 212s64, 6248s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 213s64, 6494s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 214s64, 6745s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 215s64, 7002s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 216s64, 7265s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 217s64, 7535s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 218s64, 7812s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 219s64, 8097s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 220s64, 8390s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 221s64, 8692s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 222s64, 9004s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 223s64, 9325s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 224s64, 9656s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 225s64, 9999s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 226s64, 10355s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 227s64, 10723s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 228s64, 11106s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 229s64, 11503s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 230s64, 11917s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 231s64, 12348s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 232s64, 12799s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 233s64, 13270s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 234s64, 13763s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 235s64, 14281s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 236s64, 14825s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 237s64, 15398s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 238s64, 16003s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 239s64, 16642s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 240s64, 17320s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 241s64, 18040s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 242s64, 18807s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 243s64, 19626s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 244s64, 20503s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 245s64, 21445s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 246s64, 22460s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 247s64, 23558s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 248s64, 24750s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 249s64, 26050s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 250s64, 27474s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 251s64, 29042s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 252s64, 30776s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 253s64, 32708s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 254s64, 34874s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 255s64, 37320s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 256s64, 40107s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 257s64, 43314s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 258s64, 47046s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 259s64, 51445s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 260s64, 56712s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 261s64, 63137s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 262s64, 71153s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 263s64, 81443s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 264s64, 95143s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 265s64, 114300s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 266s64, 143006s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 267s64, 190811s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 268s64, 286362s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 269s64, 572899s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 270s64, l_MAX_VALUE);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 271s64, ((-572899s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 272s64, ((-286362s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 273s64, ((-190811s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 274s64, ((-143006s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 275s64, ((-114300s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 276s64, ((-95143s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 277s64, ((-81443s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 278s64, ((-71153s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 279s64, ((-63137s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 280s64, ((-56712s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 281s64, ((-51445s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 282s64, ((-47046s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 283s64, ((-43314s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 284s64, ((-40107s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 285s64, ((-37320s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 286s64, ((-34874s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 287s64, ((-32708s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 288s64, ((-30776s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 289s64, ((-29042s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 290s64, ((-27474s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 291s64, ((-26050s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 292s64, ((-24750s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 293s64, ((-23558s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 294s64, ((-22460s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 295s64, ((-21445s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 296s64, ((-20503s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 297s64, ((-19626s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 298s64, ((-18807s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 299s64, ((-18040s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 300s64, ((-17320s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 301s64, ((-16642s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 302s64, ((-16003s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 303s64, ((-15398s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 304s64, ((-14825s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 305s64, ((-14281s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 306s64, ((-13763s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 307s64, ((-13270s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 308s64, ((-12799s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 309s64, ((-12348s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 310s64, ((-11917s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 311s64, ((-11503s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 312s64, ((-11106s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 313s64, ((-10723s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 314s64, ((-10355s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 315s64, ((-10000s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 316s64, ((-9656s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 317s64, ((-9325s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 318s64, ((-9004s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 319s64, ((-8692s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 320s64, ((-8390s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 321s64, ((-8097s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 322s64, ((-7812s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 323s64, ((-7535s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 324s64, ((-7265s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 325s64, ((-7002s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 326s64, ((-6745s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 327s64, ((-6494s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 328s64, ((-6248s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 329s64, ((-6008s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 330s64, ((-5773s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 331s64, ((-5543s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 332s64, ((-5317s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 333s64, ((-5095s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 334s64, ((-4877s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 335s64, ((-4663s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 336s64, ((-4452s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 337s64, ((-4244s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 338s64, ((-4040s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 339s64, ((-3838s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 340s64, ((-3639s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 341s64, ((-3443s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 342s64, ((-3249s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 343s64, ((-3057s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 344s64, ((-2867s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 345s64, ((-2679s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 346s64, ((-2493s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 347s64, ((-2308s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 348s64, ((-2125s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 349s64, ((-1943s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 350s64, ((-1763s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 351s64, ((-1583s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 352s64, ((-1405s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 353s64, ((-1227s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 354s64, ((-1051s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 355s64, ((-874s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 356s64, ((-699s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 357s64, ((-524s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 358s64, ((-349s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 359s64, ((-174s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(NoDecimalTrigTable__uget_noDecimalTan(this), 0s64, ((-174s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NoDecimalTrigTable__new_0() s64 {
+    NoDecimalTrigTable__clinit();
+    var this: s64 = jnew(jcid_NoDecimalTrigTable, jsize_NoDecimalTrigTable);
+    NoDecimalTrigTable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NoDecimalTrigTable__m_sin_1__pI(this: s64, p_angle: s64) s64 {
+    var l_angle: s64 = p_angle;
+    return jr_aget(NoDecimalTrigTable__uget_noDecimalSin(this), l_angle);
+    return 0s64;
+    return 0s64;
+}
+func NoDecimalTrigTable__m_cos_1__pI(this: s64, p_angle: s64) s64 {
+    var l_angle: s64 = p_angle;
+    return jr_aget(NoDecimalTrigTable__uget_noDecimalCos(this), l_angle);
+    return 0s64;
+    return 0s64;
+}
+func NoDecimalTrigTable__m_tan_1__pI(this: s64, p_angle: s64) s64 {
+    var l_angle: s64 = p_angle;
+    return jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_angle);
+    return 0s64;
+    return 0s64;
+}
+func NoDecimalTrigTable__m_antiTan_2__pII(this: s64, p_dx: s64, p_dy: s64) s64 {
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    var l_MAX_VALUE: s64 = (Integer__sget_MAX_VALUE());
+    var l_MIN_VALUE: s64 = (Integer__sget_MIN_VALUE());
+    var l_ratio: s64 = (jlsub(l_MAX_VALUE, 1s64));
+    if jt(jb((l_dy != 0s64))) {
+        var l_dxl: s64 = (l_dx);
+        l_ratio = jldiv(jlmul(NoDecimalTrigTable__uget_SCALE(this), l_dxl), l_dy);
+        if jt(jb((jt(jb((l_dx <= 0s64))) and jt(jb((l_dy < 0s64)))))) {
+            l_ratio = jm_abslong_1__hL(NoDecimalTrigTable__uget_mathUtil(this), l_ratio);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    if jt((jb((jt(jb((l_dx >= 0s64))) and jt(jb((l_dy < 0s64))))))) {
+        if true {
+            var l_index: s64 = 180s64;
+            var jfirst_N106635: bool = true;
+            for true {
+                if (not jfirst_N106635) {
+                    l_index = ji((l_index -% 1s64));
+                }
+                jfirst_N106635 = false;
+                if (not jt(jb((l_index > 90s64)))) {
+                    break;
+                }
+                if jt(jb((l_ratio <= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) {
+                    if jt(jb((l_ratio > jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index -% 1s64)))))) {
+                        return (jr_i16(l_index));
+                    } elif jt(jb((jt(jb((jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index -% 1s64))) == l_MAX_VALUE))) and jt(jb((l_ratio > l_MIN_VALUE)))))) {
+                        return (jr_i16(l_index));
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt((jb((jt(jb((l_dx < 0s64))) and jt(jb((l_dy <= 0s64))))))) {
+        if true {
+            var l_index: s64 = 270s64;
+            var jfirst_N106432: bool = true;
+            for true {
+                if (not jfirst_N106432) {
+                    l_index = ji((l_index -% 1s64));
+                }
+                jfirst_N106432 = false;
+                if (not jt(jb((l_index > 180s64)))) {
+                    break;
+                }
+                if jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) and jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index -% 1s64))))))))) {
+                    return (jr_i16(l_index));
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt((jb((jt(jb((l_dx < 0s64))) and jt(jb((l_dy > 0s64))))))) {
+        if true {
+            var l_index: s64 = (ji((jr_alen(NoDecimalTrigTable__uget_noDecimalTan(this)) -% 1s64)));
+            var jfirst_N106089: bool = true;
+            for true {
+                if (not jfirst_N106089) {
+                    l_index = ji((l_index -% 1s64));
+                }
+                jfirst_N106089 = false;
+                if (not jt(jb((l_index > 270s64)))) {
+                    break;
+                }
+                if jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) {
+                    if jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index -% 1s64)))))) {
+                        return (jr_i16(l_index));
+                    } elif jt(jb((jt(jb((jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index -% 1s64))) == l_MAX_VALUE))) and jt(jb((l_ratio >= l_MIN_VALUE)))))) {
+                        return (jr_i16(l_index));
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt((jb((jt(jb((l_dx >= 0s64))) and jt(jb((l_dy >= 0s64))))))) {
+        if true {
+            var l_index: s64 = 90s64;
+            var jfirst_N105886: bool = true;
+            for true {
+                if (not jfirst_N105886) {
+                    l_index = ji((l_index -% 1s64));
+                }
+                jfirst_N105886 = false;
+                if (not jt(jb((l_index > 0s64)))) {
+                    break;
+                }
+                if jt(jb((jt(jb((l_ratio < jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), l_index)))) and jt(jb((l_ratio >= jr_aget(NoDecimalTrigTable__uget_noDecimalTan(this), ji((l_index -% 1s64))))))))) {
+                    return (jr_i16(l_index));
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5942f7ced163, startof("Invalid Ratio: \0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendlong_1__hL(l_stringBuffer, l_ratio);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_dx);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_DX_LABEL(PositionStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, l_dy);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jthrow(Exception__new_1(jm_toString_0(l_stringBuffer)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NoDecimalTrigTable__m_antiTanDebug_4__pIIII(this: s64, p_screenX: s64, p_screenY: s64, p_targetX: s64, p_targetY: s64) s64 {
+    var l_screenX: s64 = p_screenX;
+    var l_screenY: s64 = p_screenY;
+    var l_targetX: s64 = p_targetX;
+    var l_targetY: s64 = p_targetY;
+    var l_METHOD_NAME: s64 = jr_literal(&jls_f21c052589c3, startof("antiTanDebug\0"), 12s64);
+    var l_TARGET_ANGLE: s64 = jr_literal(&jls_c58e34b44ba7, startof(" Targeting angle: \0"), 18s64);
+    var l_stringMaker: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jr_literal(&jls_643ee9bedcf9, startof("screenX: \0"), 9s64)), l_screenX), jr_literal(&jls_b8ca89e9ba45, startof(" screenY: \0"), 10s64)), l_screenY), jr_literal(&jls_df482cd97d50, startof(" targetX: \0"), 10s64)), l_targetX), jr_literal(&jls_d3379164111b, startof(" targetY: \0"), 10s64)), l_targetY)), this, l_METHOD_NAME);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_targetX2: s64 = ji((0s64 -% l_targetX));
+    var l_targetY2: s64 = ji((0s64 -% l_targetY));
+    var l_screenX2: s64 = ji((0s64 -% l_screenX));
+    var l_screenY2: s64 = ji((0s64 -% l_screenY));
+    var l_dx: s64 = jr_newArray(4s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_dx, 0s64, (ji((l_screenX -% l_targetX))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_dx, 1s64, (ji((l_screenX -% l_targetX2))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_dx, 2s64, (ji((l_screenX2 -% l_targetX))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_dx, 3s64, (ji((l_screenX2 -% l_targetX2))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_dy: s64 = jr_newArray(4s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_dy, 0s64, (ji((l_screenY -% l_targetY))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_dy, 1s64, (ji((l_screenY -% l_targetY2))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_dy, 2s64, (ji((l_screenY2 -% l_targetY))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_dy, 3s64, (ji((l_screenY2 -% l_targetY2))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_angleOfTarget: s64 = 0s64;
+    var l_angleFactory: s64 = AngleFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_angle: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N108493: bool = true;
+        for true {
+            if (not jfirst_N108493) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N108493 = false;
+            if (not jt(jb((l_index < jr_alen(l_dx))))) {
+                break;
+            }
+            if true {
+                var l_index2: s64 = 0s64;
+                var jfirst_N108501: bool = true;
+                for true {
+                    if (not jfirst_N108501) {
+                        l_index2 = ji((l_index2 +% 1s64));
+                    }
+                    jfirst_N108501 = false;
+                    if (not jt(jb((l_index2 < jr_alen(l_dy))))) {
+                        break;
+                    }
+                    l_angleOfTarget = jm_antiTan_2__hII(this, jr_aget(l_dx, l_index), jr_aget(l_dy, l_index2));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    l_angle = jm_getAt_1__hI(l_angleFactory, l_angleOfTarget);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    jm_delete_2__hII(l_stringMaker, 0s64, jm_length_0(l_stringMaker));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendshort_1__hI(jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(l_stringMaker, jgetf_INDEX_LABEL(CommonLabels__s_getInstance_0())), l_index), jr_literal(&jls_1a83498d0dee, startof(" index2: \0"), 9s64)), l_index2), jgetf_DX_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dx, l_index)), jgetf_DY_LABEL(PositionStrings__s_getInstance_0())), jr_aget(l_dy, l_index2)), l_TARGET_ANGLE), l_angleOfTarget), jgetf_EQUALS(CommonSeps__s_getInstance_0())), jm_getValue_0(l_angle))), this, l_METHOD_NAME);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_angleOfTarget = jm_antiTan_2__hII(this, jr_aget(l_dx, 0s64), jr_aget(l_dy, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_angleOfTarget;
+    return 0s64;
+    return 0s64;
+}
+var jls_5942f7ced163: s64 = 0s64;
+var jls_f21c052589c3: s64 = 0s64;
+var jls_c58e34b44ba7: s64 = 0s64;
+var jls_643ee9bedcf9: s64 = 0s64;
+var jls_b8ca89e9ba45: s64 = 0s64;
+var jls_df482cd97d50: s64 = 0s64;
+var jls_d3379164111b: s64 = 0s64;
+var jls_1a83498d0dee: s64 = 0s64;
+

@@ -1,0 +1,100 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.behavior.topview
+# jclass PlayerTopViewCharacterBehavior extends TopViewCharacterBehavior
+# jfield PlayerTopViewCharacterBehavior logUtil
+var PlayerTopViewCharacterBehavior__sinit: s64 = 0s64;
+func PlayerTopViewCharacterBehavior__clinit() s64 {
+    if (PlayerTopViewCharacterBehavior__sinit != 0s64) {
+        return 0s64;
+    }
+    PlayerTopViewCharacterBehavior__sinit = 1s64;
+    TopViewCharacterBehavior__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PlayerTopViewCharacterBehavior__initFields(this: s64) s64 {
+    PlayerTopViewCharacterBehavior__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerTopViewCharacterBehavior__init_0(this: s64) s64 {
+    TopViewCharacterBehavior__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PlayerTopViewCharacterBehavior__initFields(this);
+    return 0s64;
+}
+func PlayerTopViewCharacterBehavior__new_0() s64 {
+    PlayerTopViewCharacterBehavior__clinit();
+    var this: s64 = jnew(jcid_PlayerTopViewCharacterBehavior, jsize_PlayerTopViewCharacterBehavior);
+    PlayerTopViewCharacterBehavior__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PlayerTopViewCharacterBehavior__m_terrainEvent_6__pOOIIAO(this: s64, p_layer: s64, p_direction: s64, p_x: s64, p_y: s64, p_geographicMapInterfaceArray: s64, p_geographicMapCellPosition: s64) s64 {
+    var l_layer: s64 = p_layer;
+    var l_direction: s64 = p_direction;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_geographicMapInterfaceArray: s64 = p_geographicMapInterfaceArray;
+    var l_geographicMapCellPosition: s64 = p_geographicMapCellPosition;
+    jm_fireEvent_1__hU(TrackingEventHandler__s_getInstance_0(), jm_getNextInstance_1__hO(TrackingEventCircularStaticPool__s_getInstance_0(), l_layer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerTopViewCharacterBehavior__m_terrainMove_4__pOAII(this: s64, p_layer: s64, p_geographicMapInterfaceArray: s64, p_x: s64, p_y: s64) s64 {
+    var l_layer: s64 = p_layer;
+    var l_geographicMapInterfaceArray: s64 = p_geographicMapInterfaceArray;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_basicGeographicMapUtil: s64 = BasicGeographicMapUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setPosition_3__hAII(l_basicGeographicMapUtil, l_geographicMapInterfaceArray, l_x, l_y);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerTopViewCharacterBehavior__m_moveIfOnScreen_3__pOII(this: s64, p_layer: s64, p_ax: s64, p_ay: s64) s64 {
+    var l_layer: s64 = p_layer;
+    var l_ax: s64 = p_ax;
+    var l_ay: s64 = p_ay;
+    return 0s64;
+    return 0s64;
+}
+func PlayerTopViewCharacterBehavior__m_isTiledLayerMoveable_3__pOII(this: s64, p_terrainTiledLayer: s64, p_x: s64, p_y: s64) s64 {
+    var l_terrainTiledLayer: s64 = p_terrainTiledLayer;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    return jb((jt((jb((jt(jb((ji((jm_getXP_0(l_terrainTiledLayer) +% jm_getLastWidth_0(DisplayInfoSingleton__s_getInstance_0()))) < jm_getWidth_0(l_terrainTiledLayer)))) or jt(jb((l_x < 0s64))))))) and jt((jb((jt(jb((jm_getXP_0(l_terrainTiledLayer) > 0s64))) or jt(jb((l_x > 0s64)))))))));
+    return 0s64;
+    return 0s64;
+}
+

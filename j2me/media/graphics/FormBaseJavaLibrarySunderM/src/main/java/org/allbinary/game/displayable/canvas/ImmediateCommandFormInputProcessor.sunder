@@ -1,0 +1,194 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass ImmediateCommandFormInputProcessor extends CommandFormInputProcessor
+# jfield ImmediateCommandFormInputProcessor timeHelper gameCommandCanvas
+var ImmediateCommandFormInputProcessor__sinit: s64 = 0s64;
+func ImmediateCommandFormInputProcessor__clinit() s64 {
+    if (ImmediateCommandFormInputProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    ImmediateCommandFormInputProcessor__sinit = 1s64;
+    CommandFormInputProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImmediateCommandFormInputProcessor__initFields(this: s64) s64 {
+    ImmediateCommandFormInputProcessor__uset_timeHelper(this, TimeDelayHelper__new_1(25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImmediateCommandFormInputProcessor__init_4(this: s64, p_gameKeyEventList: s64, p_playerInputId: s64, p_gameCommandCanvas: s64, p_form: s64) s64 {
+    var l_gameKeyEventList: s64 = p_gameKeyEventList;
+    var l_playerInputId: s64 = p_playerInputId;
+    var l_gameCommandCanvas: s64 = p_gameCommandCanvas;
+    var l_form: s64 = p_form;
+    CommandFormInputProcessor__init_4(this, l_gameKeyEventList, l_playerInputId, l_gameCommandCanvas, l_form);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImmediateCommandFormInputProcessor__initFields(this);
+    ImmediateCommandFormInputProcessor__uset_gameCommandCanvas(this, l_gameCommandCanvas);
+    return 0s64;
+    return 0s64;
+}
+func ImmediateCommandFormInputProcessor__new_4(p_gameKeyEventList: s64, p_playerInputId: s64, p_gameCommandCanvas: s64, p_form: s64) s64 {
+    ImmediateCommandFormInputProcessor__clinit();
+    var this: s64 = jnew(jcid_ImmediateCommandFormInputProcessor, jsize_ImmediateCommandFormInputProcessor);
+    ImmediateCommandFormInputProcessor__init_4(this, p_gameKeyEventList, p_playerInputId, p_gameCommandCanvas, p_form);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImmediateCommandFormInputProcessor__m_onPressGameKeyEvent_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    for true {
+        CommandFormInputProcessor__m_onPressGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
+            jm_processInputList_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_PRESS_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImmediateCommandFormInputProcessor__m_onDownGameKeyEvent_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    for true {
+        CommandFormInputProcessor__m_onDownGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
+            jm_processInputList_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_DOWN_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImmediateCommandFormInputProcessor__m_onUpGameKeyEvent_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    for true {
+        CommandFormInputProcessor__m_onUpGameKeyEvent_1__hO(this, l_gameKeyEvent);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
+            jm_processInputList_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jgetf_ON_UP_GAME_KEY(ImmediateCommandFormInputProcessor__uget_gameInputStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImmediateCommandFormInputProcessor__m_onMotionGestureEvent_1__pO(this: s64, p_motionGestureEvent: s64) s64 {
+    var l_motionGestureEvent: s64 = p_motionGestureEvent;
+    for true {
+        CommandFormInputProcessor__m_onMotionGestureEvent_1__hO(this, l_motionGestureEvent);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_isTimeTNT_0(ImmediateCommandFormInputProcessor__uget_timeHelper(this))) {
+            jm_processInputList_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_onChangeRepaint_1__hU(jgetf_repaintBehavior(ImmediateCommandFormInputProcessor__uget_gameCommandCanvas(this)), jm_getCanvas_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImmediateCommandFormInputProcessor__uget_logUtil(this), jgetf_EXCEPTION(ImmediateCommandFormInputProcessor__uget_commonStrings(this)), this, jr_literal(&jls_ac660e397656, startof("onMotionGestureEvent\0"), 20s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_ac660e397656: s64 = 0s64;
+

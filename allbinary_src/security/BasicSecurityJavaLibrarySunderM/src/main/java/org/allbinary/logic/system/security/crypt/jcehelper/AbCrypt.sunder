@@ -1,0 +1,174 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.crypt.jcehelper
+# jclass AbCrypt extends Object implements CryptInterface
+# jfield AbCrypt tsUtil secretComposite algorithm
+var AbCrypt__sinit: s64 = 0s64;
+func AbCrypt__clinit() s64 {
+    if (AbCrypt__sinit != 0s64) {
+        return 0s64;
+    }
+    AbCrypt__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AbCrypt__initFields(this: s64) s64 {
+    AbCrypt__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbCrypt__uset_secretComposite(this, BaseSecretComposite__sget_NULL_SECRET_COMPOSITE());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbCrypt__init_1(this: s64, p_algorithm: s64) s64 {
+    var l_algorithm: s64 = p_algorithm;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AbCrypt__initFields(this);
+    AbCrypt__uset_algorithm(this, l_algorithm);
+    return 0s64;
+    return 0s64;
+}
+func AbCrypt__new_1(p_algorithm: s64) s64 {
+    AbCrypt__clinit();
+    var this: s64 = jnew(jcid_AbCrypt, jsize_AbCrypt);
+    AbCrypt__init_1(this, p_algorithm);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbCrypt__m_init_1__pS(this: s64, p_keyAsString: s64) s64 {
+    var l_keyAsString: s64 = p_keyAsString;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        for true {
+            Security__s_addProvider_1__hO(BouncyCastleProvider__new_0());
+            if (jexc != 0s64) {
+                break;
+            }
+            break;
+        }
+        if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+            var l_e: s64 = jexc;
+            jexc = 0s64;
+            PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_key: s64 = jm_getByteArray_1__hS(AbCrypt__uget_tsUtil(this), l_keyAsString);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_keySpec: s64 = jm_getInstance_2__hSA(KeySpecFactory__s_getInstance_0(), AbCrypt__uget_algorithm(this), l_key);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_keyFactory: s64 = SecretKeyFactory__s_getInstance_1__hS(AbCrypt__uget_algorithm(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_secretKey: s64 = jm_generateSecret_1__hO(l_keyFactory, l_keySpec);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_cipher: s64 = Cipher__s_getInstance_1__hS(AbCrypt__uget_algorithm(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        AbCrypt__uset_secretComposite(this, SecretComposite__new_3(l_secretKey, l_cipher, l_key));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_c76fae9f73c8, startof("init Failed\0"), 11s64), this, jgetf_INIT(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbCrypt__m_encrypt_1__pA(this: s64, p_array: s64) s64 {
+    var l_array: s64 = p_array;
+    for true {
+        return jm_encrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_3756a43fb1fe, startof("Encrypt Failed\0"), 14s64), this, jr_literal(&jls_336618cc4da5, startof("encrypt\0"), 7s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbCrypt__m_decrypt_1__pA(this: s64, p_array: s64) s64 {
+    var l_array: s64 = p_array;
+    for true {
+        return jm_decrypt_1__hA(AbCrypt__uget_secretComposite(this), l_array);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_9770e5ceca7a, startof("decrypt Failed\0"), 14s64), this, jr_literal(&jls_913be6e0c4f4, startof("decrypt\0"), 7s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_NULL_BYTE_ARRAY(NullUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_c76fae9f73c8: s64 = 0s64;
+var jls_3756a43fb1fe: s64 = 0s64;
+var jls_336618cc4da5: s64 = 0s64;
+var jls_9770e5ceca7a: s64 = 0s64;
+var jls_913be6e0c4f4: s64 = 0s64;
+

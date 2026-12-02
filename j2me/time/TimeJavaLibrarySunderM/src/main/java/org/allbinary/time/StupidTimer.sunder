@@ -1,0 +1,125 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.time
+# jclass StupidTimer extends Object
+# jfield StupidTimer logUtil commonStrings nullUtil threadObjectUtil
+var StupidTimer__sinit: s64 = 0s64;
+func StupidTimer__clinit() s64 {
+    if (StupidTimer__sinit != 0s64) {
+        return 0s64;
+    }
+    StupidTimer__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func StupidTimer__initFields(this: s64) s64 {
+    StupidTimer__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StupidTimer__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StupidTimer__uset_nullUtil(this, NullUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StupidTimer__uset_threadObjectUtil(this, ThreadObjectUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StupidTimer__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return StupidTimer__initFields(this);
+    return 0s64;
+}
+func StupidTimer__new_0() s64 {
+    StupidTimer__clinit();
+    var this: s64 = jnew(jcid_StupidTimer, jsize_StupidTimer);
+    StupidTimer__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StupidTimer__m_visitBool_1__pO(this: s64, p_visitorInterface: s64) s64 {
+    var l_visitorInterface: s64 = p_visitorInterface;
+    var l_result: s64 = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_result2: s64 = jm_booleanValue_0(l_result);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_result2;
+    return 0s64;
+    return 0s64;
+}
+func StupidTimer__m_visit_2__pOO(this: s64, p_visitorInterface: s64, p_timeDelayHelper: s64) s64 {
+    var l_visitorInterface: s64 = p_visitorInterface;
+    var l_timeDelayHelper: s64 = p_timeDelayHelper;
+    var l_tookTooLong: s64 = 0s64;
+    var l_WAITING_FOR: s64 = jr_literal(&jls_bb07ac2fc099, startof("Waiting for: \0"), 13s64);
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_index: s64 = 0s64;
+    for (jt(jm_visitBool_1__hO(this, l_visitorInterface))) {
+        if jt(jb((jirem(l_index, 10s64) == 0s64))) {
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        l_index = ji((l_index +% 1s64));
+        if true {
+            jm_waitObjectFor_2__hOI(StupidTimer__uget_threadObjectUtil(this), this, 1800s64);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jm_isTimeTNT_0(l_timeDelayHelper)) {
+            l_tookTooLong = 1s64;
+            break;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(l_tookTooLong) {
+        jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_2b65d7783117, startof("Took Too Long: \0"), 15s64)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        PreLogUtil__s_put_3__hSOS(jm_toString_0(l_timeDelayHelper), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func StupidTimer__m_stopWaiting_0(this: s64) s64 {
+    if true {
+        jm_notifyObject_1__hO(StupidTimer__uget_threadObjectUtil(this), this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_bb07ac2fc099: s64 = 0s64;
+var jls_2b65d7783117: s64 = 0s64;
+

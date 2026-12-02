@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage taghelpers
+# jclass ViewHelperFactory extends Object implements TagHelperFactoryInterface
+var ViewHelperFactory__sinit: s64 = 0s64;
+var ViewHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func ViewHelperFactory__sget_CLASSNAME() s64 {
+    ViewHelperFactory__clinit();
+    return ViewHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func ViewHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    ViewHelperFactory__clinit();
+    ViewHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var ViewHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func ViewHelperFactory__sget_FACTORYNAME() s64 {
+    ViewHelperFactory__clinit();
+    return ViewHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func ViewHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    ViewHelperFactory__clinit();
+    ViewHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func ViewHelperFactory__clinit() s64 {
+    if (ViewHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ViewHelperFactory__sinit = 1s64;
+    Object__clinit();
+    ViewHelperFactory__sv_CLASSNAME = jr_literal(&jls_79250173addb, startof("taghelpers.ViewHelper\0"), 21s64);
+    ViewHelperFactory__sv_FACTORYNAME = jr_literal(&jls_6202d086ca69, startof("taghelpers.ViewHelperFactory\0"), 28s64);
+    return 0s64;
+    return 0s64;
+}
+func ViewHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ViewHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ViewHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ViewHelperFactory__new_0() s64 {
+    ViewHelperFactory__clinit();
+    var this: s64 = jnew(jcid_ViewHelperFactory, jsize_ViewHelperFactory);
+    ViewHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ViewHelperFactory__m_getInstance_2__pOO(this: s64, p_propertiesHashMap: s64, p_pageContext: s64) s64 {
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(ViewHelperFactory__uget_FACTORYNAME(this), ViewHelperFactory__uget_CLASSNAME(this), l_propertiesHashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_79250173addb: s64 = 0s64;
+var jls_6202d086ca69: s64 = 0s64;
+

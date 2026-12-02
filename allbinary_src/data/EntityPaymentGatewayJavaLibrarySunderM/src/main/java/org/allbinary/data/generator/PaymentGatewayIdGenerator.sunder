@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.generator
+# jclass PaymentGatewayIdGenerator extends UniqueIdGenerator
+# jfield PaymentGatewayIdGenerator IDFILE
+var PaymentGatewayIdGenerator__sinit: s64 = 0s64;
+func PaymentGatewayIdGenerator__clinit() s64 {
+    if (PaymentGatewayIdGenerator__sinit != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayIdGenerator__sinit = 1s64;
+    UniqueIdGenerator__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayIdGenerator__initFields(this: s64) s64 {
+    PaymentGatewayIdGenerator__uset_IDFILE(this, jr_literal(&jls_2f0e21b045e8, startof("paymentgatewayId\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayIdGenerator__init_0(this: s64) s64 {
+    UniqueIdGenerator__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayIdGenerator__initFields(this);
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getMainPath_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_INIT_PATH(PATH_GLOBALS__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, PaymentGatewayIdGenerator__uget_IDFILE(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, UniqueIdGenerator__sget_EXT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UniqueIdGenerator__m_setFile_2__hSS(this, jm_toString_0(l_stringBuffer), PaymentGatewayIdGenerator__uget_IDFILE(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayIdGenerator__new_0() s64 {
+    PaymentGatewayIdGenerator__clinit();
+    var this: s64 = jnew(jcid_PaymentGatewayIdGenerator, jsize_PaymentGatewayIdGenerator);
+    PaymentGatewayIdGenerator__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_2f0e21b045e8: s64 = 0s64;
+

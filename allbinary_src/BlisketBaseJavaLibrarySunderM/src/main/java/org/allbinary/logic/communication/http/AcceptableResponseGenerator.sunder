@@ -1,0 +1,160 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http
+# jclass AcceptableResponseGenerator extends Object
+# jfield AcceptableResponseGenerator logUtil
+var AcceptableResponseGenerator__sinit: s64 = 0s64;
+var AcceptableResponseGenerator__sv_instance: s64 = 0s64;
+func AcceptableResponseGenerator__sget_instance() s64 {
+    AcceptableResponseGenerator__clinit();
+    return AcceptableResponseGenerator__sv_instance;
+    return 0s64;
+}
+func AcceptableResponseGenerator__sset_instance(v: s64) s64 {
+    AcceptableResponseGenerator__clinit();
+    AcceptableResponseGenerator__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AcceptableResponseGenerator__clinit() s64 {
+    if (AcceptableResponseGenerator__sinit != 0s64) {
+        return 0s64;
+    }
+    AcceptableResponseGenerator__sinit = 1s64;
+    Object__clinit();
+    AcceptableResponseGenerator__sv_instance = AcceptableResponseGenerator__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AcceptableResponseGenerator__initFields(this: s64) s64 {
+    AcceptableResponseGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AcceptableResponseGenerator__s_getInstance_0() s64 {
+    AcceptableResponseGenerator__clinit();
+    return AcceptableResponseGenerator__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AcceptableResponseGenerator__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AcceptableResponseGenerator__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AcceptableResponseGenerator__new_0() s64 {
+    AcceptableResponseGenerator__clinit();
+    var this: s64 = jnew(jcid_AcceptableResponseGenerator, jsize_AcceptableResponseGenerator);
+    AcceptableResponseGenerator__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AcceptableResponseGenerator__m_get_1__pO(this: s64, p_httpServletRequest: s64) s64 {
+    var l_httpServletRequest: s64 = p_httpServletRequest;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        var l_acceptableResponseUtil: s64 = AcceptableResponseUtil__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_acceptable: s64 = jm_getHeader_1__hS(l_httpServletRequest, jr_literal(&jls_a8b24dba9605, startof("accept\0"), 6s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_result: s64 = jm_getTagName_1__hI(l_acceptableResponseUtil, 0s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_literal(&jls_131d5d9235ab, startof("Request Type: \0"), 14s64), l_acceptable), this, jgetf_GET(l_commonStrings));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jb((l_acceptable != 0s64))) {
+            var l_size: s64 = jm_size_0(l_acceptableResponseUtil);
+            if (jexc != 0s64) {
+                break;
+            }
+            if true {
+                var l_index: s64 = 0s64;
+                var jfirst_N68742: bool = true;
+                for true {
+                    if (not jfirst_N68742) {
+                        l_index = ji((l_index +% 1s64));
+                    }
+                    jfirst_N68742 = false;
+                    if (not jt(jb((l_index < l_size)))) {
+                        break;
+                    }
+                    if jt(jb((jm_compareTo_1__hU(l_acceptable, jm_get_1__hI(l_acceptableResponseUtil, l_index)) == 0s64))) {
+                        l_result = jm_getTagName_1__hI(l_acceptableResponseUtil, l_index);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AcceptableResponseGenerator__uget_logUtil(this), jr_concat(jr_literal(&jls_4c6648f24587, startof("Response Type: \0"), 15s64), l_result), this, jgetf_GET(l_commonStrings));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_result;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(AcceptableResponseGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_a8b24dba9605: s64 = 0s64;
+var jls_131d5d9235ab: s64 = 0s64;
+var jls_4c6648f24587: s64 = 0s64;
+

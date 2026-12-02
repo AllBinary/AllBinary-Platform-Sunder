@@ -1,0 +1,165 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass RTSLayerLogHelper extends Object
+var RTSLayerLogHelper__sinit: s64 = 0s64;
+var RTSLayerLogHelper__sv_instance: s64 = 0s64;
+func RTSLayerLogHelper__sget_instance() s64 {
+    RTSLayerLogHelper__clinit();
+    return RTSLayerLogHelper__sv_instance;
+    return 0s64;
+}
+func RTSLayerLogHelper__sset_instance(v: s64) s64 {
+    RTSLayerLogHelper__clinit();
+    RTSLayerLogHelper__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func RTSLayerLogHelper__clinit() s64 {
+    if (RTSLayerLogHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    RTSLayerLogHelper__sinit = 1s64;
+    Object__clinit();
+    RTSLayerLogHelper__sv_instance = RTSLayerLogHelper__new_0();
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return RTSLayerLogHelper__initFields(this);
+    return 0s64;
+}
+func RTSLayerLogHelper__new_0() s64 {
+    RTSLayerLogHelper__clinit();
+    var this: s64 = jnew(jcid_RTSLayerLogHelper, jsize_RTSLayerLogHelper);
+    RTSLayerLogHelper__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RTSLayerLogHelper__s_getInstance_0() s64 {
+    RTSLayerLogHelper__clinit();
+    return RTSLayerLogHelper__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_setClosestGeographicMapCellHistory_2__pOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_pathsList: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_pathsList: s64 = p_pathsList;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_trackTo_5__pOOIIS(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_nextUnvisitedPathGeographicMapCellPosition: s64, p_dx: s64, p_dy: s64, p_reason: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_nextUnvisitedPathGeographicMapCellPosition: s64 = p_nextUnvisitedPathGeographicMapCellPosition;
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    var l_reason: s64 = p_reason;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_turnTo_8__pOIIOIOZI(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_dx: s64, p_dy: s64, p_angleInfo: s64, p_angle: s64, p_movementAngle: s64, p_evading: s64, p_targetAngle: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    var l_angleInfo: s64 = p_angleInfo;
+    var l_angle: s64 = p_angle;
+    var l_movementAngle: s64 = p_movementAngle;
+    var l_evading: s64 = p_evading;
+    var l_targetAngle: s64 = p_targetAngle;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_doneMoving_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_closeEnough_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_movingLeft_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_movingRight_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_movingUp_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_movingDown_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_currentMoveEnded_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_evade_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_rotateLeft_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_rotateRight_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_handle_2__pOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_movementAngle: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_movementAngle: s64 = p_movementAngle;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_noRotation_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerLogHelper__m_notOnPath_4__pOOOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_geographicMapCellHistory: s64, p_currentGeographicMapCellPosition: s64, p_pathList: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_geographicMapCellHistory: s64 = p_geographicMapCellHistory;
+    var l_currentGeographicMapCellPosition: s64 = p_currentGeographicMapCellPosition;
+    var l_pathList: s64 = p_pathList;
+    return 0s64;
+    return 0s64;
+}
+

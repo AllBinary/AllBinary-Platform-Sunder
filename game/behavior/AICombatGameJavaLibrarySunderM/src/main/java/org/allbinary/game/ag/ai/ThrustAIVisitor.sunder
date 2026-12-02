@@ -1,0 +1,89 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass ThrustAIVisitor extends Visitor
+# jfield ThrustAIVisitor logUtil TRUE
+var ThrustAIVisitor__sinit: s64 = 0s64;
+func ThrustAIVisitor__clinit() s64 {
+    if (ThrustAIVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    ThrustAIVisitor__sinit = 1s64;
+    Visitor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ThrustAIVisitor__initFields(this: s64) s64 {
+    ThrustAIVisitor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThrustAIVisitor__uset_TRUE(this, jgetf_TRUE(BooleanFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThrustAIVisitor__init_0(this: s64) s64 {
+    Visitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ThrustAIVisitor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ThrustAIVisitor__new_0() s64 {
+    ThrustAIVisitor__clinit();
+    var this: s64 = jnew(jcid_ThrustAIVisitor, jsize_ThrustAIVisitor);
+    ThrustAIVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ThrustAIVisitor__m_visit_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    for true {
+        var l_basicAI: s64 = l_anyType;
+        jm_processKeyAI_1__hU(l_basicAI, Canvas__sget_UP());
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(ThrustAIVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ThrustAIVisitor__uget_TRUE(this);
+    return 0s64;
+    return 0s64;
+}
+

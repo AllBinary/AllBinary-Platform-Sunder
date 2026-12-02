@@ -1,0 +1,125 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.weapon.mine
+# jclass MineLayer extends SimpleWeaponLayer
+# jfield MineLayer viewPositionEventHandler
+var MineLayer__sinit: s64 = 0s64;
+var MineLayer__sv_NAME: s64 = 0s64;
+func MineLayer__sget_NAME() s64 {
+    MineLayer__clinit();
+    return MineLayer__sv_NAME;
+    return 0s64;
+}
+func MineLayer__sset_NAME(v: s64) s64 {
+    MineLayer__clinit();
+    MineLayer__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func MineLayer__clinit() s64 {
+    if (MineLayer__sinit != 0s64) {
+        return 0s64;
+    }
+    MineLayer__sinit = 1s64;
+    SimpleWeaponLayer__clinit();
+    MineLayer__sv_NAME = jr_literal(&jls_59cabdb32655, startof("MineLayer\0"), 9s64);
+    return 0s64;
+    return 0s64;
+}
+func MineLayer__initFields(this: s64) s64 {
+    MineLayer__uset_viewPositionEventHandler(this, ViewPositionEventHandler__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MineLayer__init_1(this: s64, p_viewPosition: s64) s64 {
+    var l_viewPosition: s64 = p_viewPosition;
+    SimpleWeaponLayer__init_8(this, MineLayer__sget_NAME(), RemoteInfo__sget_REMOTE_INFO(), ((-1s64)), jm_getMovmentInstance_0(NoMovementFactory__s_getInstance_0()), jm_getInstance_1__hI(jm_get_1__hS(FeaturedAnimationInterfaceFactoryInterfaceFactory__s_getInstance_0(), jgetf_RESOURCE(MineWeaponResources__s_getInstance_0())), 0s64), SimpleWeaponLayer__s_createDestroyed_0(), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 10s64, 10s64), l_viewPosition);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MineLayer__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func MineLayer__new_1(p_viewPosition: s64) s64 {
+    MineLayer__clinit();
+    var this: s64 = jnew(jcid_MineLayer, jsize_MineLayer);
+    MineLayer__init_1(this, p_viewPosition);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MineLayer__m_initXYZ_3__pIII(this: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    var l_z: s64 = p_z;
+    jm_setPosition_3__hIII(this, ji((l_x +% 5s64)), ji((l_y +% 5s64)), l_z);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hU(SecondaryPlayerQueueFactory__s_getInstance_0(), DropWeaponSound__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MineLayer__m_damage_2__pII(this: s64, p_damage: s64, p_damageType: s64) s64 {
+    var l_damage: s64 = p_damage;
+    var l_damageType: s64 = p_damageType;
+    MineLayer__uset_totalDamage(this, ji((jm_getInitDamage_0(this) +% 1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MineLayer__m_getDamage_1__pI(this: s64, p_damageType: s64) s64 {
+    var l_damageType: s64 = p_damageType;
+    SimpleWeaponLayer__m_getDamage_1__hI(this, l_damageType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_getInitDamage_0(this);
+    return 0s64;
+    return 0s64;
+}
+func MineLayer__m_setDestroyed_1__pZ(this: s64, p_destroyed: s64) s64 {
+    var l_destroyed: s64 = p_destroyed;
+    SimpleWeaponLayer__m_setDestroyed_1__hZ(this, l_destroyed);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isDestroyed_0(this)) {
+        jm_removeListener_1__hO(MineLayer__uget_viewPositionEventHandler(this), this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_59cabdb32655: s64 = 0s64;
+

@@ -1,0 +1,90 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass RTSLayerEvent extends AllBinaryEventObject
+# jfield RTSLayerEvent rtsLayer
+var RTSLayerEvent__sinit: s64 = 0s64;
+func RTSLayerEvent__clinit() s64 {
+    if (RTSLayerEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    RTSLayerEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerEvent__initFields(this: s64) s64 {
+    RTSLayerEvent__uset_rtsLayer(this, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerEvent__init_1(this: s64, p_rtsLayer: s64) s64 {
+    var l_rtsLayer: s64 = p_rtsLayer;
+    AllBinaryEventObject__init_1(this, l_rtsLayer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RTSLayerEvent__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerEvent__new_1(p_rtsLayer: s64) s64 {
+    RTSLayerEvent__clinit();
+    var this: s64 = jnew(jcid_RTSLayerEvent, jsize_RTSLayerEvent);
+    RTSLayerEvent__init_1(this, p_rtsLayer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RTSLayerEvent__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_f7bcf19fddcc, startof("RTSLayerEvent: \x0a\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_6e9050f2129b, startof("RTSLayer: \0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_toString_0(jm_getRtsLayer_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerEvent__m_getRtsLayer_0(this: s64) s64 {
+    return RTSLayerEvent__uget_rtsLayer(this);
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerEvent__m_setRtsLayer_1__pO(this: s64, p_rtsLayer: s64) s64 {
+    var l_rtsLayer: s64 = p_rtsLayer;
+    RTSLayerEvent__uset_rtsLayer(this, l_rtsLayer);
+    return 0s64;
+    return 0s64;
+}
+var jls_f7bcf19fddcc: s64 = 0s64;
+var jls_6e9050f2129b: s64 = 0s64;
+

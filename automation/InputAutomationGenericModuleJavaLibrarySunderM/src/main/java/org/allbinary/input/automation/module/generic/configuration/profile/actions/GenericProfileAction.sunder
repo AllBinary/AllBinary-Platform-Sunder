@@ -1,0 +1,158 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions
+# jclass GenericProfileAction extends Object implements DomNodeInterface
+# jfield GenericProfileAction logUtil name genericProfileActionScript genericProfileActionJPanel
+var GenericProfileAction__sinit: s64 = 0s64;
+func GenericProfileAction__clinit() s64 {
+    if (GenericProfileAction__sinit != 0s64) {
+        return 0s64;
+    }
+    GenericProfileAction__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__initFields(this: s64) s64 {
+    GenericProfileAction__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__init_2(this: s64, p_genericProfileActionJPanel: s64, p_node: s64) s64 {
+    var l_genericProfileActionJPanel: s64 = p_genericProfileActionJPanel;
+    var l_node: s64 = p_node;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileAction__initFields(this);
+    var l_actionNameNode: s64 = DomSearchHelper__s_getNode_2__hSU(GenericProfileActionData__sget_NAME(), jm_getChildNodes_0(l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_actionNameNode != 0s64))) {
+        GenericProfileAction__uset_name(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_actionNameNode));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_328136fa305d, startof("Profile Action Name Node Null\0"), 29s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_setGenericProfileActionScript_1__hO(this, GenericProfileActionScript__new_2(GenericProfileAction__uget_genericProfileActionJPanel(this), l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__new_2(p_genericProfileActionJPanel: s64, p_node: s64) s64 {
+    GenericProfileAction__clinit();
+    var this: s64 = jnew(jcid_GenericProfileAction, jsize_GenericProfileAction);
+    GenericProfileAction__init_2(this, p_genericProfileActionJPanel, p_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericProfileAction__init_1(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileAction__initFields(this);
+    GenericProfileAction__uset_name(this, l_name);
+    jm_setGenericProfileActionScript_1__hO(this, GenericProfileActionScript__new_1(GenericProfileAction__uget_genericProfileActionJPanel(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__new_1(p_name: s64) s64 {
+    GenericProfileAction__clinit();
+    var this: s64 = jnew(jcid_GenericProfileAction, jsize_GenericProfileAction);
+    GenericProfileAction__init_1(this, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericProfileAction__m_getName_0(this: s64) s64 {
+    return GenericProfileAction__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__m_setName_1__pS(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    GenericProfileAction__uset_name(this, l_name);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__m_toHashMap_0(this: s64) s64 {
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, GenericProfileActionData__sget_NAME(), GenericProfileAction__uget_name(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(GenericProfileAction__uget_logUtil(this), jr_concat(jr_literal(&jls_67f6436140eb, startof("HashMap: \0"), 9s64), jm_toString_0(l_hashMap)), this, jr_literal(&jls_03d18fd2f28b, startof("toHashMap()\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_node: s64 = ModDomHelper__s_createNodeWithValueNodes_3__hOSO(l_document, GenericProfileActionData__sget_NAME(), jm_toHashMap_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hU(l_node, jm_toXmlNode_1__hO(GenericProfileAction__u_getGenericProfileActionScript_0(this), l_document));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_node;
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__m_getGenericProfileActionScript_0(this: s64) s64 {
+    return GenericProfileAction__uget_genericProfileActionScript(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileAction__m_setGenericProfileActionScript_1__pO(this: s64, p_genericProfileActionScript: s64) s64 {
+    var l_genericProfileActionScript: s64 = p_genericProfileActionScript;
+    GenericProfileAction__uset_genericProfileActionScript(this, l_genericProfileActionScript);
+    return 0s64;
+    return 0s64;
+}
+var jls_328136fa305d: s64 = 0s64;
+var jls_67f6436140eb: s64 = 0s64;
+var jls_03d18fd2f28b: s64 = 0s64;
+

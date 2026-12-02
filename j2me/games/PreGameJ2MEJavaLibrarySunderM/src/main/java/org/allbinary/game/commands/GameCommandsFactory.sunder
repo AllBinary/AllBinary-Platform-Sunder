@@ -1,0 +1,207 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.commands
+# jclass GameCommandsFactory extends Object
+# jfield GameCommandsFactory TOGGLE_FULLSCREEN TOGGLE_KEYBOARD SET_MENU_DISPLAYABLE APPLICATION_UPDATE DISPLAY_ABOUT OPEN_WEB_URL CLOSE_OPTIONS DISPLAY_OPTIONS START_TRACE STOP_TRACE DEFAULT_OPTIONS SHOW_GAME_CANVAS CLOSE_AND_SHOW_GAME_CANVAS QUIT_COMMAND RESTART_COMMAND DISPLAY_SAVE_FORM SAVE DISPLAY_LOAD_FORM LOAD_FILE DELETE_FILE EXIT_COMMAND EXIT_WITHOUT_PROGRESS_COMMAND START_COMMAND CONTINUE_COMMAND SELECT_COMMAND FEATURE_UPDATE BUY_COMMAND
+var GameCommandsFactory__sinit: s64 = 0s64;
+var GameCommandsFactory__sv_instance: s64 = 0s64;
+func GameCommandsFactory__sget_instance() s64 {
+    GameCommandsFactory__clinit();
+    return GameCommandsFactory__sv_instance;
+    return 0s64;
+}
+func GameCommandsFactory__sset_instance(v: s64) s64 {
+    GameCommandsFactory__clinit();
+    GameCommandsFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameCommandsFactory__clinit() s64 {
+    if (GameCommandsFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__sinit = 1s64;
+    Object__clinit();
+    GameCommandsFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func GameCommandsFactory__initFields(this: s64) s64 {
+    GameCommandsFactory__uset_TOGGLE_FULLSCREEN(this, Command__new_4(jr_literal(&jls_5149ea6d00e6, startof("Toggle FullScreen\0"), 17s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_TOGGLE_KEYBOARD(this, Command__new_4(jr_literal(&jls_bf4e6da9f953, startof("Keyboard\0"), 8s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_SET_MENU_DISPLAYABLE(this, Command__new_4(jr_literal(&jls_d8aa3e40c09e, startof("Set Menu Displayable\0"), 20s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_APPLICATION_UPDATE(this, Command__new_4(jgetf_UPDATE(CommonStrings__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_DISPLAY_ABOUT(this, Command__new_4(jgetf_ABOUT(CanvasStrings__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_OPEN_WEB_URL(this, Command__new_4(jr_literal(&jls_dc1c7fa7a4a7, startof("Open Web URL\0"), 12s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_CLOSE_OPTIONS(this, Command__new_4(jr_literal(&jls_4b373b7cbcd9, startof("Back\0"), 4s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_DISPLAY_OPTIONS(this, Command__new_4(jgetf_OPTIONS(CanvasStrings__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_START_TRACE(this, Command__new_4(jr_literal(&jls_f33251514275, startof("Start Trace\0"), 11s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_STOP_TRACE(this, Command__new_4(jr_literal(&jls_6c0968598772, startof("Stop Trace\0"), 10s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_DEFAULT_OPTIONS(this, Command__new_4(jr_literal(&jls_24695d1002f8, startof("Default\0"), 7s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_SHOW_GAME_CANVAS(this, Command__new_4(jr_literal(&jls_7a5d8b051f0b, startof("Back to Game\0"), 12s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_CLOSE_AND_SHOW_GAME_CANVAS(this, Command__new_4(jr_literal(&jls_4b373b7cbcd9, startof("Back\0"), 4s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_QUIT_COMMAND(this, Command__new_4(jr_literal(&jls_ffb24640c152, startof("Quit\0"), 4s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_STOP(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_RESTART_COMMAND(this, Command__new_4(jr_literal(&jls_28137f73a603, startof("Restart\0"), 7s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_DISPLAY_SAVE_FORM(this, Command__new_4(jr_literal(&jls_ac8b7f4fb0be, startof("Save To\0"), 7s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_SAVE(this, Command__new_4(jr_literal(&jls_f333e7d0a838, startof("Save\0"), 4s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_DISPLAY_LOAD_FORM(this, Command__new_4(jr_literal(&jls_37eca01fb49d, startof("Load\0"), 4s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_LOAD_FILE(this, Command__new_4(jr_literal(&jls_fe32ca9819b8, startof("Load File\0"), 9s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_DELETE_FILE(this, Command__new_4(jr_literal(&jls_aadc884360e8, startof("Delete File\0"), 11s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_EXIT_COMMAND(this, Command__new_4(jr_literal(&jls_76b45b9ffb85, startof("Exit\0"), 4s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_EXIT(), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_EXIT_WITHOUT_PROGRESS_COMMAND(this, Command__new_4(jr_literal(&jls_36dc22fa8330, startof("Exit Without Progress\0"), 21s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_EXIT(), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_START_COMMAND(this, Command__new_4(jgetf_START(CommonStrings__s_getInstance_0()), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_CONTINUE_COMMAND(this, Command__new_4(jr_literal(&jls_268854282663, startof("Continue\0"), 8s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_SELECT_COMMAND(this, Command__new_4(jr_literal(&jls_8d6c02982c06, startof("Select\0"), 6s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_FEATURE_UPDATE(this, Command__new_4(jr_literal(&jls_8aa2df429fcc, startof("Feature Update\0"), 14s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__uset_BUY_COMMAND(this, Command__new_4(jr_literal(&jls_7effcca13edb, startof("BUY\0"), 3s64), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Command__sget_SCREEN(), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameCommandsFactory__s_getInstance_0() s64 {
+    GameCommandsFactory__clinit();
+    if jt(jb((GameCommandsFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        GameCommandsFactory__sset_instance(GameCommandsFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return GameCommandsFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func GameCommandsFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameCommandsFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameCommandsFactory__new_0() s64 {
+    GameCommandsFactory__clinit();
+    var this: s64 = jnew(jcid_GameCommandsFactory, jsize_GameCommandsFactory);
+    GameCommandsFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_5149ea6d00e6: s64 = 0s64;
+var jls_bf4e6da9f953: s64 = 0s64;
+var jls_d8aa3e40c09e: s64 = 0s64;
+var jls_dc1c7fa7a4a7: s64 = 0s64;
+var jls_4b373b7cbcd9: s64 = 0s64;
+var jls_f33251514275: s64 = 0s64;
+var jls_6c0968598772: s64 = 0s64;
+var jls_24695d1002f8: s64 = 0s64;
+var jls_7a5d8b051f0b: s64 = 0s64;
+var jls_ffb24640c152: s64 = 0s64;
+var jls_28137f73a603: s64 = 0s64;
+var jls_ac8b7f4fb0be: s64 = 0s64;
+var jls_f333e7d0a838: s64 = 0s64;
+var jls_37eca01fb49d: s64 = 0s64;
+var jls_fe32ca9819b8: s64 = 0s64;
+var jls_aadc884360e8: s64 = 0s64;
+var jls_76b45b9ffb85: s64 = 0s64;
+var jls_36dc22fa8330: s64 = 0s64;
+var jls_268854282663: s64 = 0s64;
+var jls_8d6c02982c06: s64 = 0s64;
+var jls_8aa2df429fcc: s64 = 0s64;
+var jls_7effcca13edb: s64 = 0s64;
+

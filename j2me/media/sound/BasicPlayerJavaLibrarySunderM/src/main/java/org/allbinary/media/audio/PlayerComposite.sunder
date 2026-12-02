@@ -1,0 +1,280 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass PlayerComposite extends Object implements Controllable Player
+# jfield PlayerComposite logUtil commonStrings player timeElapsedHelper gameTickTimeDelayHelper
+var PlayerComposite__sinit: s64 = 0s64;
+func PlayerComposite__clinit() s64 {
+    if (PlayerComposite__sinit != 0s64) {
+        return 0s64;
+    }
+    PlayerComposite__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__initFields(this: s64) s64 {
+    PlayerComposite__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PlayerComposite__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PlayerComposite__uset_timeElapsedHelper(this, TimeDelayHelper__new_1(0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PlayerComposite__uset_gameTickTimeDelayHelper(this, GameTickTimeDelayHelperFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__init_2(this: s64, p_player: s64, p_repeatTime: s64) s64 {
+    var l_player: s64 = p_player;
+    var l_repeatTime: s64 = p_repeatTime;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PlayerComposite__initFields(this);
+    PlayerComposite__uset_player(this, l_player);
+    jsetf_delay(PlayerComposite__uget_timeElapsedHelper(this), l_repeatTime);
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__new_2(p_player: s64, p_repeatTime: s64) s64 {
+    PlayerComposite__clinit();
+    var this: s64 = jnew(jcid_PlayerComposite, jsize_PlayerComposite);
+    PlayerComposite__init_2(this, p_player, p_repeatTime);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PlayerComposite__m_addPlayerListener_1__pO(this: s64, p_playerListener: s64) s64 {
+    var l_playerListener: s64 = p_playerListener;
+    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_removePlayerListener_1__pO(this: s64, p_playerListener: s64) s64 {
+    var l_playerListener: s64 = p_playerListener;
+    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_close_0(this: s64) s64 {
+    jm_close_0(PlayerComposite__uget_player(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_deallocate_0(this: s64) s64 {
+    jm_deallocate_0(PlayerComposite__uget_player(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_getContentType_0(this: s64) s64 {
+    return jm_getContentType_0(PlayerComposite__uget_player(this));
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_getDuration_0(this: s64) s64 {
+    return jm_getDuration_0(PlayerComposite__uget_player(this));
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_getMediaTime_0(this: s64) s64 {
+    return jm_getMediaTime_0(PlayerComposite__uget_player(this));
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_prefetch_0(this: s64) s64 {
+    for true {
+        jm_prefetch_0(PlayerComposite__uget_player(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_literal(&jls_9c4922b448e4, startof("prefetch\0"), 8s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_realize_0(this: s64) s64 {
+    for true {
+        jm_realize_0(PlayerComposite__uget_player(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_literal(&jls_748375afcc1f, startof("realize\0"), 7s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_getState_0(this: s64) s64 {
+    return jm_getState_0(PlayerComposite__uget_player(this));
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_setLoopCount_1__pI(this: s64, p_count: s64) s64 {
+    var l_count: s64 = p_count;
+    jm_setLoopCount_1__hI(PlayerComposite__uget_player(this), l_count);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_setMediaTime_1__pL(this: s64, p_now: s64) s64 {
+    var l_now: s64 = p_now;
+    for true {
+        return jm_setMediaTime_1__hL(PlayerComposite__uget_player(this), l_now);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_literal(&jls_a995dc09c016, startof("setMediaTime\0"), 12s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return ((-1s64));
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_start_0(this: s64) s64 {
+    for true {
+        if jt(jm_isTime_1__hL(PlayerComposite__uget_timeElapsedHelper(this), jgetf_startTime(PlayerComposite__uget_gameTickTimeDelayHelper(this)))) {
+            jm_start_0(PlayerComposite__uget_player(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jgetf_START_METHOD_NAME(PlayerComposite__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_stop_0(this: s64) s64 {
+    for true {
+        jm_stop_0(PlayerComposite__uget_player(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(PlayerComposite__uget_logUtil(this), jgetf_EXCEPTION(PlayerComposite__uget_commonStrings(this)), this, jr_literal(&jls_a84ae2b6b0ff, startof("stop\0"), 4s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_getControl_1__pS(this: s64, p_controlType: s64) s64 {
+    var l_controlType: s64 = p_controlType;
+    return jm_getControl_1__hS(PlayerComposite__uget_player(this), l_controlType);
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_getControls_0(this: s64) s64 {
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_setVolume_2__pII(this: s64, p_leftVolume: s64, p_rightVolume: s64) s64 {
+    var l_leftVolume: s64 = p_leftVolume;
+    var l_rightVolume: s64 = p_rightVolume;
+    var l_controllable2: s64 = (PlayerComposite__uget_player(this));
+    jm_setVolume_2__hII(l_controllable2, l_leftVolume, l_rightVolume);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerComposite__m_getPlayerP_0(this: s64) s64 {
+    return PlayerComposite__uget_player(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_9c4922b448e4: s64 = 0s64;
+var jls_748375afcc1f: s64 = 0s64;
+var jls_a995dc09c016: s64 = 0s64;
+var jls_a84ae2b6b0ff: s64 = 0s64;
+

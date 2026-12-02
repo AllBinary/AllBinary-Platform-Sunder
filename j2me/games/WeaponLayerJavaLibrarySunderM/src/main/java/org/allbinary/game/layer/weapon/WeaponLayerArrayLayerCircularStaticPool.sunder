@@ -1,0 +1,155 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.weapon
+# jclass WeaponLayerArrayLayerCircularStaticPool extends Object
+# jfield WeaponLayerArrayLayerCircularStaticPool MAX circularIndexUtil WEAPONLAYER_ARRAY TWO_WEAPONLAYER_ARRAY THREE_WEAPONLAYER_ARRAY
+var WeaponLayerArrayLayerCircularStaticPool__sinit: s64 = 0s64;
+var WeaponLayerArrayLayerCircularStaticPool__sv_instance: s64 = 0s64;
+func WeaponLayerArrayLayerCircularStaticPool__sget_instance() s64 {
+    WeaponLayerArrayLayerCircularStaticPool__clinit();
+    return WeaponLayerArrayLayerCircularStaticPool__sv_instance;
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__sset_instance(v: s64) s64 {
+    WeaponLayerArrayLayerCircularStaticPool__clinit();
+    WeaponLayerArrayLayerCircularStaticPool__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__clinit() s64 {
+    if (WeaponLayerArrayLayerCircularStaticPool__sinit != 0s64) {
+        return 0s64;
+    }
+    WeaponLayerArrayLayerCircularStaticPool__sinit = 1s64;
+    Object__clinit();
+    WeaponLayerArrayLayerCircularStaticPool__sv_instance = WeaponLayerArrayLayerCircularStaticPool__new_0();
+    return 0s64;
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__initFields(this: s64) s64 {
+    WeaponLayerArrayLayerCircularStaticPool__uset_MAX(this, 5s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeaponLayerArrayLayerCircularStaticPool__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this, jr_newArray(ji((WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this) *% 2s64))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this, jr_newArray(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this, jr_newArray(WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return WeaponLayerArrayLayerCircularStaticPool__initFields(this);
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__new_0() s64 {
+    WeaponLayerArrayLayerCircularStaticPool__clinit();
+    var this: s64 = jnew(jcid_WeaponLayerArrayLayerCircularStaticPool, jsize_WeaponLayerArrayLayerCircularStaticPool);
+    WeaponLayerArrayLayerCircularStaticPool__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__s_getInstance_0() s64 {
+    WeaponLayerArrayLayerCircularStaticPool__clinit();
+    return WeaponLayerArrayLayerCircularStaticPool__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__m_init_0(this: s64) s64 {
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N72117: bool = true;
+        for true {
+            if (not jfirst_N72117) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N72117 = false;
+            if (not jt(jb((l_index < WeaponLayerArrayLayerCircularStaticPool__uget_MAX(this))))) {
+                break;
+            }
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(1s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(2s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jr_aset(WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this), l_index, jr_newArray(3s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeaponLayerArrayLayerCircularStaticPool__uset_WEAPONLAYER_ARRAY(this, WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this));
+    WeaponLayerArrayLayerCircularStaticPool__uset_TWO_WEAPONLAYER_ARRAY(this, WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this));
+    WeaponLayerArrayLayerCircularStaticPool__uset_THREE_WEAPONLAYER_ARRAY(this, WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this));
+    return 0s64;
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__m_getWeaponLayerArrays_1__pI(this: s64, p_size: s64) s64 {
+    var l_size: s64 = p_size;
+    if jt(jb((l_size == 1s64))) {
+        return WeaponLayerArrayLayerCircularStaticPool__uget_WEAPONLAYER_ARRAY(this);
+    } elif jt(jb((l_size == 2s64))) {
+        return WeaponLayerArrayLayerCircularStaticPool__uget_TWO_WEAPONLAYER_ARRAY(this);
+    } elif jt(jb((l_size == 3s64))) {
+        return WeaponLayerArrayLayerCircularStaticPool__uget_THREE_WEAPONLAYER_ARRAY(this);
+    }
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeaponLayerArrayLayerCircularStaticPool__m_getInstanceArray_1__pI(this: s64, p_size: s64) s64 {
+    var l_size: s64 = p_size;
+    var l_weaponLayerArray: s64 = jr_aget(jm_getWeaponLayerArrays_1__hI(this, l_size), jm_getIndex_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_next_0(WeaponLayerArrayLayerCircularStaticPool__uget_circularIndexUtil(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_weaponLayerArray;
+    return 0s64;
+    return 0s64;
+}
+

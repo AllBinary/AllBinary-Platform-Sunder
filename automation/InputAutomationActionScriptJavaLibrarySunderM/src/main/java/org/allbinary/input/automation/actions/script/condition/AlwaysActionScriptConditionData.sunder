@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition
+# jclass AlwaysActionScriptConditionData extends Object
+var AlwaysActionScriptConditionData__sinit: s64 = 0s64;
+var AlwaysActionScriptConditionData__sv_NAME: s64 = 0s64;
+func AlwaysActionScriptConditionData__sget_NAME() s64 {
+    AlwaysActionScriptConditionData__clinit();
+    return AlwaysActionScriptConditionData__sv_NAME;
+    return 0s64;
+}
+func AlwaysActionScriptConditionData__sset_NAME(v: s64) s64 {
+    AlwaysActionScriptConditionData__clinit();
+    AlwaysActionScriptConditionData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var AlwaysActionScriptConditionData__sv_IS_ON: s64 = 0s64;
+func AlwaysActionScriptConditionData__sget_IS_ON() s64 {
+    AlwaysActionScriptConditionData__clinit();
+    return AlwaysActionScriptConditionData__sv_IS_ON;
+    return 0s64;
+}
+func AlwaysActionScriptConditionData__sset_IS_ON(v: s64) s64 {
+    AlwaysActionScriptConditionData__clinit();
+    AlwaysActionScriptConditionData__sv_IS_ON = v;
+    return v;
+    return 0s64;
+}
+func AlwaysActionScriptConditionData__clinit() s64 {
+    if (AlwaysActionScriptConditionData__sinit != 0s64) {
+        return 0s64;
+    }
+    AlwaysActionScriptConditionData__sinit = 1s64;
+    Object__clinit();
+    AlwaysActionScriptConditionData__sv_NAME = jr_literal(&jls_a5111256659b, startof("ALWAYS_ACTION_CONDITION_NAME\0"), 28s64);
+    AlwaysActionScriptConditionData__sv_IS_ON = jr_literal(&jls_d8b6d1ecb7df, startof("ALWAYS_ACTION_CONDITION_IS_ON\0"), 29s64);
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptConditionData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptConditionData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AlwaysActionScriptConditionData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AlwaysActionScriptConditionData__new_0() s64 {
+    AlwaysActionScriptConditionData__clinit();
+    var this: s64 = jnew(jcid_AlwaysActionScriptConditionData, jsize_AlwaysActionScriptConditionData);
+    AlwaysActionScriptConditionData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_a5111256659b: s64 = 0s64;
+var jls_d8b6d1ecb7df: s64 = 0s64;
+

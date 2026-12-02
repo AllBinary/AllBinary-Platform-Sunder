@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass NoPlayerGameInput extends PlayerGameInput
+var NoPlayerGameInput__sinit: s64 = 0s64;
+var NoPlayerGameInput__sv_SINGLETON: s64 = 0s64;
+func NoPlayerGameInput__sget_SINGLETON() s64 {
+    NoPlayerGameInput__clinit();
+    return NoPlayerGameInput__sv_SINGLETON;
+    return 0s64;
+}
+func NoPlayerGameInput__sset_SINGLETON(v: s64) s64 {
+    NoPlayerGameInput__clinit();
+    NoPlayerGameInput__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func NoPlayerGameInput__clinit() s64 {
+    if (NoPlayerGameInput__sinit != 0s64) {
+        return 0s64;
+    }
+    NoPlayerGameInput__sinit = 1s64;
+    PlayerGameInput__clinit();
+    NoPlayerGameInput__sv_SINGLETON = NoPlayerGameInput__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NoPlayerGameInput__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NoPlayerGameInput__s_getInstance_0() s64 {
+    NoPlayerGameInput__clinit();
+    return NoPlayerGameInput__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+func NoPlayerGameInput__init_0(this: s64) s64 {
+    PlayerGameInput__init_3(this, BasicArrayListD__new_0(), BasicArrayListD__new_0(), ((-1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NoPlayerGameInput__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func NoPlayerGameInput__new_0() s64 {
+    NoPlayerGameInput__clinit();
+    var this: s64 = jnew(jcid_NoPlayerGameInput, jsize_NoPlayerGameInput);
+    NoPlayerGameInput__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NoPlayerGameInput__m_onDownGameKeyEvent_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    return 0s64;
+    return 0s64;
+}
+func NoPlayerGameInput__m_onUpGameKeyEvent_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+    var l_gameKeyEvent: s64 = p_gameKeyEvent;
+    return 0s64;
+    return 0s64;
+}
+

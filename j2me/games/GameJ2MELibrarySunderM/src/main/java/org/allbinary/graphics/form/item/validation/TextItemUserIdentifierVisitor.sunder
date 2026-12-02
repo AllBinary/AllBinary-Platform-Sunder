@@ -1,0 +1,111 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form.item.validation
+# jclass TextItemUserIdentifierVisitor extends Visitor
+# jfield TextItemUserIdentifierVisitor logUtil
+var TextItemUserIdentifierVisitor__sinit: s64 = 0s64;
+func TextItemUserIdentifierVisitor__clinit() s64 {
+    if (TextItemUserIdentifierVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    TextItemUserIdentifierVisitor__sinit = 1s64;
+    Visitor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TextItemUserIdentifierVisitor__initFields(this: s64) s64 {
+    TextItemUserIdentifierVisitor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TextItemUserIdentifierVisitor__init_0(this: s64) s64 {
+    Visitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TextItemUserIdentifierVisitor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TextItemUserIdentifierVisitor__new_0() s64 {
+    TextItemUserIdentifierVisitor__clinit();
+    var this: s64 = jnew(jcid_TextItemUserIdentifierVisitor, jsize_TextItemUserIdentifierVisitor);
+    TextItemUserIdentifierVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TextItemUserIdentifierVisitor__m_visit_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    var l_value: s64 = l_anyType;
+    if jt(jb((jm_length_0(l_value) < 2s64))) {
+        var l_charValue: s64 = jm_charAt_1__hI(l_value, 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_stringValidationUtil: s64 = StringValidationUtil__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_isNumber_1__hS(l_stringValidationUtil, l_value)) {
+            return jgetf_TRUE(BooleanFactory__s_getInstance_0());
+        } elif jt(jm_isLetter_1__hC(this, l_charValue)) {
+            return jgetf_TRUE(BooleanFactory__s_getInstance_0());
+        } else {
+            for true {
+                jm_fireError_1__hS(TextNotificationUtil__s_getInstance_0(), jr_literal(&jls_255c3d105ed8, startof("Only Letters & Numbers Allowed\0"), 30s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                break;
+            }
+            if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+                var l_e: s64 = jexc;
+                jexc = 0s64;
+                var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_put_4__hSOSU(TextItemUserIdentifierVisitor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_VISIT(l_commonStrings), l_e);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            return jgetf_FALSE(BooleanFactory__s_getInstance_0());
+        }
+    } else {
+        return jgetf_FALSE(BooleanFactory__s_getInstance_0());
+    }
+    return 0s64;
+    return 0s64;
+}
+func TextItemUserIdentifierVisitor__m_isLetter_1__pC(this: s64, p_charValue: s64) s64 {
+    var l_charValue: s64 = p_charValue;
+    var l_value: s64 = l_charValue;
+    return jb((jt((jb((jt(jb((l_value > 64s64))) and jt(jb((l_value < 91s64))))))) or jt((jb((jt(jb((l_value > 96s64))) and jt(jb((l_value < 123s64)))))))));
+    return 0s64;
+    return 0s64;
+}
+var jls_255c3d105ed8: s64 = 0s64;
+

@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.collision
+# jclass CollisionTypeFactory extends Object
+# jfield CollisionTypeFactory NONE DAMAGE PICKUP COLLISION
+var CollisionTypeFactory__sinit: s64 = 0s64;
+var CollisionTypeFactory__sv_SINGLETON: s64 = 0s64;
+func CollisionTypeFactory__sget_SINGLETON() s64 {
+    CollisionTypeFactory__clinit();
+    return CollisionTypeFactory__sv_SINGLETON;
+    return 0s64;
+}
+func CollisionTypeFactory__sset_SINGLETON(v: s64) s64 {
+    CollisionTypeFactory__clinit();
+    CollisionTypeFactory__sv_SINGLETON = v;
+    return v;
+    return 0s64;
+}
+func CollisionTypeFactory__clinit() s64 {
+    if (CollisionTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    CollisionTypeFactory__sinit = 1s64;
+    Object__clinit();
+    CollisionTypeFactory__sv_SINGLETON = CollisionTypeFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func CollisionTypeFactory__initFields(this: s64) s64 {
+    CollisionTypeFactory__uset_NONE(this, CollisionType__new_1(jr_literal(&jls_dc7c6664ddc4, startof("None\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CollisionTypeFactory__uset_DAMAGE(this, CollisionType__new_1(jr_literal(&jls_10160bcd5f49, startof("Damage\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CollisionTypeFactory__uset_PICKUP(this, CollisionType__new_1(jr_literal(&jls_a19b89643056, startof("Pickup\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CollisionTypeFactory__uset_COLLISION(this, CollisionType__new_1(jr_literal(&jls_be792cfddb87, startof("Collision\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CollisionTypeFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return CollisionTypeFactory__initFields(this);
+    return 0s64;
+}
+func CollisionTypeFactory__new_0() s64 {
+    CollisionTypeFactory__clinit();
+    var this: s64 = jnew(jcid_CollisionTypeFactory, jsize_CollisionTypeFactory);
+    CollisionTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CollisionTypeFactory__s_getInstance_0() s64 {
+    CollisionTypeFactory__clinit();
+    return CollisionTypeFactory__sget_SINGLETON();
+    return 0s64;
+    return 0s64;
+}
+var jls_dc7c6664ddc4: s64 = 0s64;
+var jls_10160bcd5f49: s64 = 0s64;
+var jls_a19b89643056: s64 = 0s64;
+var jls_be792cfddb87: s64 = 0s64;
+

@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.context.configuration
+# jclass ContextConfigurationTableMapping extends Object implements TableMappingInterface
+# jfield ContextConfigurationTableMapping contextConfigurationInterface
+var ContextConfigurationTableMapping__sinit: s64 = 0s64;
+func ContextConfigurationTableMapping__clinit() s64 {
+    if (ContextConfigurationTableMapping__sinit != 0s64) {
+        return 0s64;
+    }
+    ContextConfigurationTableMapping__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationTableMapping__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationTableMapping__init_1(this: s64, p_contextConfigurationInterface: s64) s64 {
+    var l_contextConfigurationInterface: s64 = p_contextConfigurationInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ContextConfigurationTableMapping__initFields(this);
+    ContextConfigurationTableMapping__uset_contextConfigurationInterface(this, l_contextConfigurationInterface);
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationTableMapping__new_1(p_contextConfigurationInterface: s64) s64 {
+    ContextConfigurationTableMapping__clinit();
+    var this: s64 = jnew(jcid_ContextConfigurationTableMapping, jsize_ContextConfigurationTableMapping);
+    ContextConfigurationTableMapping__init_1(this, p_contextConfigurationInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ContextConfigurationTableMapping__m_toHashMap_0(this: s64) s64 {
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationTableMapping__m_getKey_0(this: s64) s64 {
+    return jgetf_NAME(ContextConfigurationData__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func ContextConfigurationTableMapping__m_toVector_0(this: s64) s64 {
+    var l_vector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_vector;
+    return 0s64;
+    return 0s64;
+}
+

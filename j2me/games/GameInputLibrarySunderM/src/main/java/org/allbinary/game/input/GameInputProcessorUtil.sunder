@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass GameInputProcessorUtil extends Object
+var GameInputProcessorUtil__sinit: s64 = 0s64;
+func GameInputProcessorUtil__clinit() s64 {
+    if (GameInputProcessorUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    GameInputProcessorUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GameInputProcessorUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameInputProcessorUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GameInputProcessorUtil__initFields(this);
+    return 0s64;
+}
+func GameInputProcessorUtil__new_0() s64 {
+    GameInputProcessorUtil__clinit();
+    var this: s64 = jnew(jcid_GameInputProcessorUtil, jsize_GameInputProcessorUtil);
+    GameInputProcessorUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameInputProcessorUtil__s_init_1__pA(p_inputProcessorArray: s64) s64 {
+    GameInputProcessorUtil__clinit();
+    var l_inputProcessorArray: s64 = p_inputProcessorArray;
+    var l_noInputProcessor: s64 = GameInputProcessor__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_total: s64 = jgetf_MAX(InputFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N66597: bool = true;
+        for true {
+            if (not jfirst_N66597) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N66597 = false;
+            if (not jt(jb((l_index < l_total)))) {
+                break;
+            }
+            var l_inputProcessorCanBeNull: s64 = jr_aget(l_inputProcessorArray, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_inputProcessorCanBeNull == 0s64))) {
+                jr_aset(l_inputProcessorArray, l_index, l_noInputProcessor);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

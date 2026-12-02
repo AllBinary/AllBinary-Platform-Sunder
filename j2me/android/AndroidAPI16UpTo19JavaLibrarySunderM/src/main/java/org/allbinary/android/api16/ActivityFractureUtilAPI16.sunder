@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.api16
+# jclass ActivityFractureUtilAPI16 extends ActivityFractureUtilAPI5
+var ActivityFractureUtilAPI16__sinit: s64 = 0s64;
+var ActivityFractureUtilAPI16__sv_instance16: s64 = 0s64;
+func ActivityFractureUtilAPI16__sget_instance16() s64 {
+    ActivityFractureUtilAPI16__clinit();
+    return ActivityFractureUtilAPI16__sv_instance16;
+    return 0s64;
+}
+func ActivityFractureUtilAPI16__sset_instance16(v: s64) s64 {
+    ActivityFractureUtilAPI16__clinit();
+    ActivityFractureUtilAPI16__sv_instance16 = v;
+    return v;
+    return 0s64;
+}
+func ActivityFractureUtilAPI16__clinit() s64 {
+    if (ActivityFractureUtilAPI16__sinit != 0s64) {
+        return 0s64;
+    }
+    ActivityFractureUtilAPI16__sinit = 1s64;
+    ActivityFractureUtilAPI5__clinit();
+    ActivityFractureUtilAPI16__sv_instance16 = ActivityFractureUtilAPI16__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ActivityFractureUtilAPI16__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ActivityFractureUtilAPI16__init_0(this: s64) s64 {
+    ActivityFractureUtilAPI5__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ActivityFractureUtilAPI16__initFields(this);
+    return 0s64;
+}
+func ActivityFractureUtilAPI16__new_0() s64 {
+    ActivityFractureUtilAPI16__clinit();
+    var this: s64 = jnew(jcid_ActivityFractureUtilAPI16, jsize_ActivityFractureUtilAPI16);
+    ActivityFractureUtilAPI16__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ActivityFractureUtilAPI16__s_getInstance_0() s64 {
+    ActivityFractureUtilAPI16__clinit();
+    return ActivityFractureUtilAPI16__sget_instance16();
+    return 0s64;
+    return 0s64;
+}
+func ActivityFractureUtilAPI16__m_setFullScreen_1__pO(this: s64, p_activity: s64) s64 {
+    var l_activity: s64 = p_activity;
+    var l_decorView: s64 = jm_getDecorView_0(jm_getWindow_0(l_activity));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_visibility: s64 = ((View__sget_SYSTEM_UI_FLAG_HIDE_NAVIGATION() | View__sget_SYSTEM_UI_FLAG_FULLSCREEN()));
+    jm_setSystemUiVisibility_1__hI(l_decorView, l_visibility);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,62 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass AndroidAPI1KeyFactory extends AndroidKeyFactory
+var AndroidAPI1KeyFactory__sinit: s64 = 0s64;
+var AndroidAPI1KeyFactory__sv_instance: s64 = 0s64;
+func AndroidAPI1KeyFactory__sget_instance() s64 {
+    AndroidAPI1KeyFactory__clinit();
+    return AndroidAPI1KeyFactory__sv_instance;
+    return 0s64;
+}
+func AndroidAPI1KeyFactory__sset_instance(v: s64) s64 {
+    AndroidAPI1KeyFactory__clinit();
+    AndroidAPI1KeyFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AndroidAPI1KeyFactory__clinit() s64 {
+    if (AndroidAPI1KeyFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI1KeyFactory__sinit = 1s64;
+    AndroidKeyFactory__clinit();
+    AndroidAPI1KeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func AndroidAPI1KeyFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AndroidAPI1KeyFactory__s_getInstance_0() s64 {
+    AndroidAPI1KeyFactory__clinit();
+    if jt(jb((AndroidAPI1KeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        AndroidAPI1KeyFactory__sset_instance(AndroidAPI1KeyFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return AndroidAPI1KeyFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AndroidAPI1KeyFactory__init_0(this: s64) s64 {
+    AndroidKeyFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI1KeyFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AndroidAPI1KeyFactory__new_0() s64 {
+    AndroidAPI1KeyFactory__clinit();
+    var this: s64 = jnew(jcid_AndroidAPI1KeyFactory, jsize_AndroidAPI1KeyFactory);
+    AndroidAPI1KeyFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

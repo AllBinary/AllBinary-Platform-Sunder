@@ -1,0 +1,130 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass AuthenticationHelperUtil extends Object
+# jfield AuthenticationHelperUtil logUtil
+var AuthenticationHelperUtil__sinit: s64 = 0s64;
+var AuthenticationHelperUtil__sv_instance: s64 = 0s64;
+func AuthenticationHelperUtil__sget_instance() s64 {
+    AuthenticationHelperUtil__clinit();
+    return AuthenticationHelperUtil__sv_instance;
+    return 0s64;
+}
+func AuthenticationHelperUtil__sset_instance(v: s64) s64 {
+    AuthenticationHelperUtil__clinit();
+    AuthenticationHelperUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AuthenticationHelperUtil__clinit() s64 {
+    if (AuthenticationHelperUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    AuthenticationHelperUtil__sinit = 1s64;
+    Object__clinit();
+    AuthenticationHelperUtil__sv_instance = AuthenticationHelperUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AuthenticationHelperUtil__initFields(this: s64) s64 {
+    AuthenticationHelperUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AuthenticationHelperUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AuthenticationHelperUtil__initFields(this);
+    return 0s64;
+}
+func AuthenticationHelperUtil__new_0() s64 {
+    AuthenticationHelperUtil__clinit();
+    var this: s64 = jnew(jcid_AuthenticationHelperUtil, jsize_AuthenticationHelperUtil);
+    AuthenticationHelperUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AuthenticationHelperUtil__s_getInstance_0() s64 {
+    AuthenticationHelperUtil__clinit();
+    return AuthenticationHelperUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AuthenticationHelperUtil__m_isAuthorized_2__pOS(this: s64, p_authenticationHelper: s64, p_filePath: s64) s64 {
+    var l_authenticationHelper: s64 = p_authenticationHelper;
+    var l_filePath: s64 = p_filePath;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_concat(jgetf_START(CommonLabels__s_getInstance_0()), l_filePath), this, jr_literal(&jls_7ee9ff0ea630, startof("isAuthorized()\0"), 14s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_endIndex: s64 = jm_getLastSeparatorIndex_1__hS(HttpRequestUtil__s_getInstance_0(), l_filePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_fullPath: s64 = AbPath__new_2(jr_concat(URLGLOBALS__s_getWebappPath_0(), jm_substring_2__hII(l_filePath, 0s64, l_endIndex)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_downloadFilePermissions: s64 = HttpFilePermissions__new_1(l_fullPath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_userRoles: s64 = jm_getUserRoles_0(l_downloadFilePermissions);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_userRole: s64 = jm_getRole_0(l_authenticationHelper);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_basicUserRole: s64 = jm_getBasicUserRole_0(l_userRole);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hO(l_userRoles, l_basicUserRole)) {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_literal(&jls_352a8242fc1d, startof("Authorized\0"), 10s64), this, jr_literal(&jls_7ee9ff0ea630, startof("isAuthorized()\0"), 14s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 1s64;
+    } else {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(AuthenticationHelperUtil__uget_logUtil(this), jr_concat(jr_literal(&jls_bbc1da926a22, startof("Not Authorized: \0"), 16s64), jm_toString_0(l_basicUserRole)), this, jr_literal(&jls_7ee9ff0ea630, startof("isAuthorized()\0"), 14s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_7ee9ff0ea630: s64 = 0s64;
+var jls_352a8242fc1d: s64 = 0s64;
+var jls_bbc1da926a22: s64 = 0s64;
+

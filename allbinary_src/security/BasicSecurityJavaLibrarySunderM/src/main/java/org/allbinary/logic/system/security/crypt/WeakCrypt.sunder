@@ -1,0 +1,187 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.security.crypt
+# jclass WeakCrypt extends Object
+# jfield WeakCrypt tsUtil abCrypt
+var WeakCrypt__sinit: s64 = 0s64;
+var WeakCrypt__sv_keys: s64 = 0s64;
+func WeakCrypt__sget_keys() s64 {
+    WeakCrypt__clinit();
+    return WeakCrypt__sv_keys;
+    return 0s64;
+}
+func WeakCrypt__sset_keys(v: s64) s64 {
+    WeakCrypt__clinit();
+    WeakCrypt__sv_keys = v;
+    return v;
+    return 0s64;
+}
+var WeakCrypt__sv_KEYMAX: s64 = 0s64;
+func WeakCrypt__sget_KEYMAX() s64 {
+    WeakCrypt__clinit();
+    return WeakCrypt__sv_KEYMAX;
+    return 0s64;
+}
+func WeakCrypt__sset_KEYMAX(v: s64) s64 {
+    WeakCrypt__clinit();
+    WeakCrypt__sv_KEYMAX = v;
+    return v;
+    return 0s64;
+}
+func WeakCrypt__clinit() s64 {
+    if (WeakCrypt__sinit != 0s64) {
+        return 0s64;
+    }
+    WeakCrypt__sinit = 1s64;
+    Object__clinit();
+    WeakCrypt__sv_keys = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(23s64), 0s64, jr_literal(&jls_c67381b36059, startof("qwres6qewrupoi1132790jfahleavi89398\0"), 35s64)), 1s64, jr_literal(&jls_af7b8e4dd8e8, startof("143uk32lngf8675gt1tv9214uvt924ut9u9\0"), 35s64)), 2s64, jr_literal(&jls_3ac44beb923b, startof("12kvjlvlkv11445v12951v512v9m51295v1\0"), 35s64)), 3s64, jr_literal(&jls_d3b065fe058a, startof("gampipoiupg4g43y5u238tu2485u20u0932\0"), 35s64)), 4s64, jr_literal(&jls_58db2aa6cddd, startof("a93u5uu02s2d2g3259u4395u409u093u9vu\0"), 35s64)), 5s64, jr_literal(&jls_9b62be91ed53, startof("nlkxzj90je3mln9l8l89qjf0j3v50j23r9j\0"), 35s64)), 6s64, jr_literal(&jls_773b9436f013, startof("2lk5fn5j23nr8f0233vq35n23jn58vhy843\0"), 35s64)), 7s64, jr_literal(&jls_894324ba0bb2, startof("9q24334m598t092tkn2iv0982456n425j9g\0"), 35s64)), 8s64, jr_literal(&jls_70fa421112cc, startof("5m9uvmt9436243m5v34g09d43i52ki35g99\0"), 35s64)), 9s64, jr_literal(&jls_42a1887ec1f4, startof("n123lr1iubiu2br32lv32rbu23b32ub2rlb\0"), 35s64)), 10s64, jr_literal(&jls_5cb5395c57b4, startof("va0u0iovji2ojpvj2oij22poiu4ov2uv28v\0"), 35s64)), 11s64, jr_literal(&jls_582f8676a1be, startof("bkk80gn2v9uc902340ut209pcup0u09utc9\0"), 35s64)), 12s64, jr_literal(&jls_275003980720, startof("mn32m32neee23c42fn32nf3mf2n3fn2m3fm\0"), 35s64)), 13s64, jr_literal(&jls_6e4b3e77b367, startof("zcxpozo3423voizupovsijevnv3n33o33n3\0"), 35s64)), 14s64, jr_literal(&jls_146d1201cd2d, startof("v0345324thv93h03893893vh893v8h3vhzz\0"), 35s64)), 15s64, jr_literal(&jls_cc3ff2858f39, startof("v8na898v8wyef9ty39yv98yaw39yeeyf8ye\0"), 35s64)), 16s64, jr_literal(&jls_abac86cf42e2, startof("45zd36d34jg09434hfshp8uj9sy8s7cyr78\0"), 35s64)), 17s64, jr_literal(&jls_e563864d5f13, startof("b098yy0908vdvh983b2lb327980a76s5e5e\0"), 35s64)), 18s64, jr_literal(&jls_dc11e7bc0086, startof("v90y9v9p8y3r98pagsdgsagyr6y3985yhfh\0"), 35s64)), 19s64, jr_literal(&jls_5d515eac3dca, startof("vblkzhhzp8yvzi8u4t9856456zy3rv8a388\0"), 35s64)), 20s64, jr_literal(&jls_9c62ec967234, startof("da7696023rgf28dssfa98asd879hg32hewe\0"), 35s64)), 21s64, jr_literal(&jls_c5cb5b7dda00, startof("afo7d6ffkjb3jr3i34gb24ytuvu3jr3uryf\0"), 35s64)), 22s64, jr_literal(&jls_6c6cea5a7a5a, startof("4gijvqo8vq984hv984hj5j3511h832hf833\0"), 35s64));
+    WeakCrypt__sv_KEYMAX = jr_alen(WeakCrypt__sget_keys());
+    return 0s64;
+    return 0s64;
+}
+func WeakCrypt__initFields(this: s64) s64 {
+    WeakCrypt__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeakCrypt__uset_abCrypt(this, AbCrypt__new_1(jgetf_DES(KeySpecFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeakCrypt__init_1(this: s64, p_key: s64) s64 {
+    var l_key: s64 = p_key;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WeakCrypt__initFields(this);
+    for true {
+        jm_init_1__hU(WeakCrypt__uget_abCrypt(this), jr_aget(WeakCrypt__sget_keys(), l_key));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_7c61acd6f3b1, startof("SuperCrypt(key)\0"), 15s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeakCrypt__new_1(p_key: s64) s64 {
+    WeakCrypt__clinit();
+    var this: s64 = jnew(jcid_WeakCrypt, jsize_WeakCrypt);
+    WeakCrypt__init_1(this, p_key);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WeakCrypt__m_encrypt_1__pS(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    for true {
+        var l_crypted: s64 = jm_encrypt_1__hU(WeakCrypt__uget_abCrypt(this), jm_getByteArray_1__hS(WeakCrypt__uget_tsUtil(this), l_value));
+        if (jexc != 0s64) {
+            break;
+        }
+        return DatabaseEncoder__s_encode_1__hA(l_crypted);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_3756a43fb1fe, startof("Encrypt Failed\0"), 14s64), this, jr_literal(&jls_336618cc4da5, startof("encrypt\0"), 7s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WeakCrypt__m_decrypt_1__pS(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    for true {
+        var l_decrypted: s64 = jm_decrypt_1__hU(WeakCrypt__uget_abCrypt(this), DatabaseEncoder__s_decode_1__hS(l_value));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jr_newString1(l_decrypted);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU(jr_literal(&jls_9770e5ceca7a, startof("decrypt Failed\0"), 14s64), this, jr_literal(&jls_913be6e0c4f4, startof("decrypt\0"), 7s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_c67381b36059: s64 = 0s64;
+var jls_af7b8e4dd8e8: s64 = 0s64;
+var jls_3ac44beb923b: s64 = 0s64;
+var jls_d3b065fe058a: s64 = 0s64;
+var jls_58db2aa6cddd: s64 = 0s64;
+var jls_9b62be91ed53: s64 = 0s64;
+var jls_773b9436f013: s64 = 0s64;
+var jls_894324ba0bb2: s64 = 0s64;
+var jls_70fa421112cc: s64 = 0s64;
+var jls_42a1887ec1f4: s64 = 0s64;
+var jls_5cb5395c57b4: s64 = 0s64;
+var jls_582f8676a1be: s64 = 0s64;
+var jls_275003980720: s64 = 0s64;
+var jls_6e4b3e77b367: s64 = 0s64;
+var jls_146d1201cd2d: s64 = 0s64;
+var jls_cc3ff2858f39: s64 = 0s64;
+var jls_abac86cf42e2: s64 = 0s64;
+var jls_e563864d5f13: s64 = 0s64;
+var jls_dc11e7bc0086: s64 = 0s64;
+var jls_5d515eac3dca: s64 = 0s64;
+var jls_9c62ec967234: s64 = 0s64;
+var jls_c5cb5b7dda00: s64 = 0s64;
+var jls_6c6cea5a7a5a: s64 = 0s64;
+var jls_7c61acd6f3b1: s64 = 0s64;
+var jls_3756a43fb1fe: s64 = 0s64;
+var jls_336618cc4da5: s64 = 0s64;
+var jls_9770e5ceca7a: s64 = 0s64;
+var jls_913be6e0c4f4: s64 = 0s64;
+

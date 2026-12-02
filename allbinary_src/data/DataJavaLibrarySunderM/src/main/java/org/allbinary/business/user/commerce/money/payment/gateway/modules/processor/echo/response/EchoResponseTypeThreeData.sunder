@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.echo.response
+# jclass EchoResponseTypeThreeData extends Object
+var EchoResponseTypeThreeData__sinit: s64 = 0s64;
+var EchoResponseTypeThreeData__sv_NAME: s64 = 0s64;
+func EchoResponseTypeThreeData__sget_NAME() s64 {
+    EchoResponseTypeThreeData__clinit();
+    return EchoResponseTypeThreeData__sv_NAME;
+    return 0s64;
+}
+func EchoResponseTypeThreeData__sset_NAME(v: s64) s64 {
+    EchoResponseTypeThreeData__clinit();
+    EchoResponseTypeThreeData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func EchoResponseTypeThreeData__clinit() s64 {
+    if (EchoResponseTypeThreeData__sinit != 0s64) {
+        return 0s64;
+    }
+    EchoResponseTypeThreeData__sinit = 1s64;
+    Object__clinit();
+    EchoResponseTypeThreeData__sv_NAME = jr_literal(&jls_adc6f90a9558, startof("ECHOTYPE3\0"), 9s64);
+    return 0s64;
+    return 0s64;
+}
+func EchoResponseTypeThreeData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func EchoResponseTypeThreeData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EchoResponseTypeThreeData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func EchoResponseTypeThreeData__new_0() s64 {
+    EchoResponseTypeThreeData__clinit();
+    var this: s64 = jnew(jcid_EchoResponseTypeThreeData, jsize_EchoResponseTypeThreeData);
+    EchoResponseTypeThreeData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_adc6f90a9558: s64 = 0s64;
+

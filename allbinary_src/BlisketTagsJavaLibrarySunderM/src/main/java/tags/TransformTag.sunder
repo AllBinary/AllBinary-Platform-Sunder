@@ -1,0 +1,197 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage tags
+# jclass TransformTag extends TransformInfoTag
+# jfield TransformTag logUtil
+var TransformTag__sinit: s64 = 0s64;
+func TransformTag__clinit() s64 {
+    if (TransformTag__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformTag__sinit = 1s64;
+    TransformInfoTag__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TransformTag__initFields(this: s64) s64 {
+    TransformTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformTag__init_0(this: s64) s64 {
+    TransformInfoTag__init_1(this, ViewHelperFactory__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformTag__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jgetf_START(TransformTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformTag__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformTag__new_0() s64 {
+    TransformTag__clinit();
+    var this: s64 = jnew(jcid_TransformTag, jsize_TransformTag);
+    TransformTag__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformTag__init_1(this: s64, p_tagHelperFactoryInterface: s64) s64 {
+    var l_tagHelperFactoryInterface: s64 = p_tagHelperFactoryInterface;
+    TransformInfoTag__init_1(this, l_tagHelperFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformTag__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jgetf_START(TransformTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(TransformTag__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformTag__new_1(p_tagHelperFactoryInterface: s64) s64 {
+    TransformTag__clinit();
+    var this: s64 = jnew(jcid_TransformTag, jsize_TransformTag);
+    TransformTag__init_1(this, p_tagHelperFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformTag__m_view_0(this: s64) s64 {
+    for true {
+        var l_result: s64 = jm_invoke_2__hUN(jm_getMethod_2__hSN(jr_classNameOf(jm_getHelper_0(this)), jr_literal(&jls_fba1c653d6af, startof("view\0"), 4s64), 0s64), jm_getHelper_0(this), 0s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(TransformTag__uget_logUtil(this), jgetf_EXCEPTION(TransformTag__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformTag__m_doStartTag_0(this: s64) s64 {
+    for true {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jr_concat(jr_literal(&jls_8ecc93d32108, startof("Creating with: \x0a\0"), 16s64), jm_toString_0(jm_getPropertiesHashMap_0(this))), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_stringBuffer: s64 = StringMaker__new_0();
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_b151886d2c7d, startof("ViewTag Start For: \0"), 19s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_getName_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_918f97180692, startof("\x0aViewFile: \0"), 11s64));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hU(l_stringBuffer, jm_getObjectFile_0(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        jm_setHelper_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_print_1(jm_getOut_0(TransformTag__uget_pageContext(this)), jr_strOf(jm_view_0(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TransformTag__uget_logUtil(this), jr_literal(&jls_d12eb87c8358, startof("Tag End\0"), 7s64), this, jgetf_DO_START_TAG(TransformTag__uget_tagStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return TransformTag__uget_SKIP_BODY(this);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_LicensingException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(TransformTag__uget_pageContext(this), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return TransformTag__uget_SKIP_BODY(this);
+    } elif ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(TransformTag__uget_pageContext(this), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return TransformTag__uget_SKIP_BODY(this);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_fba1c653d6af: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+var jls_8ecc93d32108: s64 = 0s64;
+var jls_b151886d2c7d: s64 = 0s64;
+var jls_918f97180692: s64 = 0s64;
+var jls_d12eb87c8358: s64 = 0s64;
+

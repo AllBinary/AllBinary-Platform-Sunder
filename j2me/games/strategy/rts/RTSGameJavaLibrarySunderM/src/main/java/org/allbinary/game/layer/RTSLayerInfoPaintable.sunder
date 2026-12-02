@@ -1,0 +1,89 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2003 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass RTSLayerInfoPaintable extends InitUpdatePaintable
+# jfield RTSLayerInfoPaintable initUpdatePaintable
+var RTSLayerInfoPaintable__sinit: s64 = 0s64;
+func RTSLayerInfoPaintable__clinit() s64 {
+    if (RTSLayerInfoPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    RTSLayerInfoPaintable__sinit = 1s64;
+    InitUpdatePaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerInfoPaintable__initFields(this: s64) s64 {
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(this, NullInitUpdatePaintable__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerInfoPaintable__init_0(this: s64) s64 {
+    InitUpdatePaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RTSLayerInfoPaintable__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerInfoPaintable__new_0() s64 {
+    RTSLayerInfoPaintable__clinit();
+    var this: s64 = jnew(jcid_RTSLayerInfoPaintable, jsize_RTSLayerInfoPaintable);
+    RTSLayerInfoPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RTSLayerInfoPaintable__m_update_0(this: s64) s64 {
+    jm_update_0(RTSLayerInfoPaintable__uget_initUpdatePaintable(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerInfoPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    jm_paint_1__hO(RTSLayerInfoPaintable__uget_initUpdatePaintable(this), l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerInfoPaintable__m_updateRTSLayerInfoInit_1__pO(this: s64, p_hudPaintable: s64) s64 {
+    var l_hudPaintable: s64 = p_hudPaintable;
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
+    return 0s64;
+    return 0s64;
+}
+func RTSLayerInfoPaintable__m_updateRTSLayerInfoSelection_1__pO(this: s64, p_hudPaintable: s64) s64 {
+    var l_hudPaintable: s64 = p_hudPaintable;
+    jm_updateSelectionInfo_0(l_hudPaintable);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RTSLayerInfoPaintable__uset_initUpdatePaintable(this, l_hudPaintable);
+    return 0s64;
+    return 0s64;
+}
+

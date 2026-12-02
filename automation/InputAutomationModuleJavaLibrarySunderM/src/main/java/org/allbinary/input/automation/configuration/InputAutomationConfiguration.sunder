@@ -1,0 +1,136 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.configuration
+# jclass InputAutomationConfiguration extends Object
+# jfield InputAutomationConfiguration logUtil installed inputAutomationModuleConfigurationList
+var InputAutomationConfiguration__sinit: s64 = 0s64;
+var InputAutomationConfiguration__sv_FILENAME: s64 = 0s64;
+func InputAutomationConfiguration__sget_FILENAME() s64 {
+    InputAutomationConfiguration__clinit();
+    return InputAutomationConfiguration__sv_FILENAME;
+    return 0s64;
+}
+func InputAutomationConfiguration__sset_FILENAME(v: s64) s64 {
+    InputAutomationConfiguration__clinit();
+    InputAutomationConfiguration__sv_FILENAME = v;
+    return v;
+    return 0s64;
+}
+func InputAutomationConfiguration__clinit() s64 {
+    if (InputAutomationConfiguration__sinit != 0s64) {
+        return 0s64;
+    }
+    InputAutomationConfiguration__sinit = 1s64;
+    Object__clinit();
+    InputAutomationConfiguration__sv_FILENAME = jr_literal(&jls_04f2b388edec, startof("InputAutomationConfig.xml\0"), 25s64);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationConfiguration__initFields(this: s64) s64 {
+    InputAutomationConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationConfiguration__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationConfiguration__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationConfiguration__new_0() s64 {
+    InputAutomationConfiguration__clinit();
+    var this: s64 = jnew(jcid_InputAutomationConfiguration, jsize_InputAutomationConfiguration);
+    InputAutomationConfiguration__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputAutomationConfiguration__s_getFile_0() s64 {
+    InputAutomationConfiguration__clinit();
+    return File__new_1(InputAutomationConfiguration__uget_FILENAME(0s64));
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationConfiguration__m_isInstalled_0(this: s64) s64 {
+    return InputAutomationConfiguration__uget_installed(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationConfiguration__m_setInstalled_1__pZ(this: s64, p_installed: s64) s64 {
+    var l_installed: s64 = p_installed;
+    InputAutomationConfiguration__uset_installed(this, l_installed);
+    jm_putF_3__hSOS(InputAutomationConfiguration__uget_logUtil(this), jr_concat(jr_literal(&jls_eb9b50f337b9, startof("Installed: \0"), 11s64), jr_strOfBool(l_installed)), this, jr_literal(&jls_b927c17f19e0, startof("setIntalled\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationConfiguration__m_getInputAutomationModuleConfigurationList_0(this: s64) s64 {
+    return InputAutomationConfiguration__uget_inputAutomationModuleConfigurationList(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationConfiguration__m_save_0(this: s64) s64 {
+    var l_document: s64 = DomDocumentHelper__s_create_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_file: s64 = File__new_1(InputAutomationConfiguration__uget_FILENAME(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_copy_2__hOO(FileUtil__s_getInstance_0(), AbPath__new_2(jm_getAbsolutePath_0(l_file), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())), AbPath__new_2(jr_concat(jm_getAbsolutePath_0(l_file), jr_literal(&jls_14412a8fb013, startof(".bak.xml\0"), 8s64)), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_jaxbContext: s64 = JAXBContext__s_newInstance_1__hU(jr_literal(&jls_2d5ff3a67f6d, startof("InputAutomationConfiguration\0"), 28s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_marshaller: s64 = jm_createMarshaller_0(l_jaxbContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setProperty_2__hUZ(l_marshaller, Marshaller__sget_JAXB_FORMATTED_OUTPUT(), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_marshal_2__hOO(l_marshaller, this, l_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DomDocumentFileHelper__s_save_2__hUO(FileWrapperUtil__s_wrapFile_1__hO(l_file), l_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_04f2b388edec: s64 = 0s64;
+var jls_eb9b50f337b9: s64 = 0s64;
+var jls_b927c17f19e0: s64 = 0s64;
+var jls_14412a8fb013: s64 = 0s64;
+var jls_2d5ff3a67f6d: s64 = 0s64;
+

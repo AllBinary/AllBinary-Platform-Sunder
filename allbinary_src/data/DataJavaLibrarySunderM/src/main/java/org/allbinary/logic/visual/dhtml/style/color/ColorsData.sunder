@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style.color
+# jclass ColorsData extends Object
+# jfield ColorsData NAME
+var ColorsData__sinit: s64 = 0s64;
+var ColorsData__sv_instance: s64 = 0s64;
+func ColorsData__sget_instance() s64 {
+    ColorsData__clinit();
+    return ColorsData__sv_instance;
+    return 0s64;
+}
+func ColorsData__sset_instance(v: s64) s64 {
+    ColorsData__clinit();
+    ColorsData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ColorsData__clinit() s64 {
+    if (ColorsData__sinit != 0s64) {
+        return 0s64;
+    }
+    ColorsData__sinit = 1s64;
+    Object__clinit();
+    ColorsData__sv_instance = ColorsData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ColorsData__initFields(this: s64) s64 {
+    ColorsData__uset_NAME(this, jr_literal(&jls_f4030534d048, startof("COLORS_NAME\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ColorsData__s_getInstance_0() s64 {
+    ColorsData__clinit();
+    return ColorsData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ColorsData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ColorsData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ColorsData__new_0() s64 {
+    ColorsData__clinit();
+    var this: s64 = jnew(jcid_ColorsData, jsize_ColorsData);
+    ColorsData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_f4030534d048: s64 = 0s64;
+

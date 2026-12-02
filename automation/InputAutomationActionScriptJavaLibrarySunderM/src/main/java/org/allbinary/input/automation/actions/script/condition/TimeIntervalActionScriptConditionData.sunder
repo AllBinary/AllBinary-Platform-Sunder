@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition
+# jclass TimeIntervalActionScriptConditionData extends Object
+var TimeIntervalActionScriptConditionData__sinit: s64 = 0s64;
+var TimeIntervalActionScriptConditionData__sv_NAME: s64 = 0s64;
+func TimeIntervalActionScriptConditionData__sget_NAME() s64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    return TimeIntervalActionScriptConditionData__sv_NAME;
+    return 0s64;
+}
+func TimeIntervalActionScriptConditionData__sset_NAME(v: s64) s64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    TimeIntervalActionScriptConditionData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var TimeIntervalActionScriptConditionData__sv_TIME: s64 = 0s64;
+func TimeIntervalActionScriptConditionData__sget_TIME() s64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    return TimeIntervalActionScriptConditionData__sv_TIME;
+    return 0s64;
+}
+func TimeIntervalActionScriptConditionData__sset_TIME(v: s64) s64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    TimeIntervalActionScriptConditionData__sv_TIME = v;
+    return v;
+    return 0s64;
+}
+func TimeIntervalActionScriptConditionData__clinit() s64 {
+    if (TimeIntervalActionScriptConditionData__sinit != 0s64) {
+        return 0s64;
+    }
+    TimeIntervalActionScriptConditionData__sinit = 1s64;
+    Object__clinit();
+    TimeIntervalActionScriptConditionData__sv_NAME = jr_literal(&jls_b1d6b6ce7bfa, startof("TIME_INTERVAL_ACTION_CONDITION_NAME\0"), 35s64);
+    TimeIntervalActionScriptConditionData__sv_TIME = jr_literal(&jls_5305450b5bb1, startof("TIME_INTERVAL_ACTION_CONDITION_TIME\0"), 35s64);
+    return 0s64;
+    return 0s64;
+}
+func TimeIntervalActionScriptConditionData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TimeIntervalActionScriptConditionData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TimeIntervalActionScriptConditionData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TimeIntervalActionScriptConditionData__new_0() s64 {
+    TimeIntervalActionScriptConditionData__clinit();
+    var this: s64 = jnew(jcid_TimeIntervalActionScriptConditionData, jsize_TimeIntervalActionScriptConditionData);
+    TimeIntervalActionScriptConditionData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_b1d6b6ce7bfa: s64 = 0s64;
+var jls_5305450b5bb1: s64 = 0s64;
+

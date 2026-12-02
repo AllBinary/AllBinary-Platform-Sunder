@@ -1,0 +1,108 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.payment.gateway
+# jclass PaymentGatewayComponent extends HttpStoreComponentView
+# jfield PaymentGatewayComponent logUtil paymentGatewayInterface
+var PaymentGatewayComponent__sinit: s64 = 0s64;
+func PaymentGatewayComponent__clinit() s64 {
+    if (PaymentGatewayComponent__sinit != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayComponent__sinit = 1s64;
+    HttpStoreComponentView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayComponent__initFields(this: s64) s64 {
+    PaymentGatewayComponent__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayComponent__init_2(this: s64, p_transformInfoInterface: s64, p_paymentGatewayInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_paymentGatewayInterface: s64 = p_paymentGatewayInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentGatewayComponent__initFields(this);
+    PaymentGatewayComponent__uset_paymentGatewayInterface(this, l_paymentGatewayInterface);
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayComponent__new_2(p_transformInfoInterface: s64, p_paymentGatewayInterface: s64) s64 {
+    PaymentGatewayComponent__clinit();
+    var this: s64 = jnew(jcid_PaymentGatewayComponent, jsize_PaymentGatewayComponent);
+    PaymentGatewayComponent__init_2(this, p_transformInfoInterface, p_paymentGatewayInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PaymentGatewayComponent__m_addDomNodeInterfaces_0(this: s64) s64 {
+    var l_paymentType: s64 = jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(PaymentGatewayComponent__uget_paymentGatewayInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_paymentGatewayDomNodeFactoryInterface: s64 = jm_getPaymentGatewayDomNodeFactoryInterface_0(l_paymentType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_domNodeInterface: s64 = jm_getInstance_1__hO(l_paymentGatewayDomNodeFactoryInterface, PaymentGatewayComponent__uget_paymentGatewayInterface(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addDomNodeInterface_1__hO(this, l_domNodeInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PaymentGatewayComponent__m_view_0(this: s64) s64 {
+    for true {
+        jm_addDomNodeInterfaces_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        return HttpStoreComponentView__m_view_0(this);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_error: s64 = jr_literal(&jls_f907ee58807b, startof("Failed to view payment gateway\0"), 30s64);
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PaymentGatewayComponent__uget_logUtil(this), jgetf_EXCEPTION(PaymentGatewayComponent__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return l_error;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_f907ee58807b: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+

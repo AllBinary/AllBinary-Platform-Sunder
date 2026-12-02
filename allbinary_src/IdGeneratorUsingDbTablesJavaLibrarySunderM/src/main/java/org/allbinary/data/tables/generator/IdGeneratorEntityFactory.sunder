@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.generator
+# jclass IdGeneratorEntityFactory extends Object
+var IdGeneratorEntityFactory__sinit: s64 = 0s64;
+func IdGeneratorEntityFactory__clinit() s64 {
+    if (IdGeneratorEntityFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    IdGeneratorEntityFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func IdGeneratorEntityFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func IdGeneratorEntityFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    IdGeneratorEntityFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func IdGeneratorEntityFactory__new_0() s64 {
+    IdGeneratorEntityFactory__clinit();
+    var this: s64 = jnew(jcid_IdGeneratorEntityFactory, jsize_IdGeneratorEntityFactory);
+    IdGeneratorEntityFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func IdGeneratorEntityFactory__s_getInstance_0() s64 {
+    IdGeneratorEntityFactory__clinit();
+    for true {
+        return IdGeneratorEntity__new_0();
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_logUtil: s64 = LogUtil__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_literal(&jls_51fb6314fc00, startof("ServerLicenseRequestEntityFactory\0"), 33s64), jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_51fb6314fc00: s64 = 0s64;
+

@@ -1,0 +1,100 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass TransactionTypeFactory extends Object
+# jfield TransactionTypeFactory SALE CREDIT AUTHORIZATION DELAYEDCAPTURE VOID INQUIRY
+var TransactionTypeFactory__sinit: s64 = 0s64;
+var TransactionTypeFactory__sv_instance: s64 = 0s64;
+func TransactionTypeFactory__sget_instance() s64 {
+    TransactionTypeFactory__clinit();
+    return TransactionTypeFactory__sv_instance;
+    return 0s64;
+}
+func TransactionTypeFactory__sset_instance(v: s64) s64 {
+    TransactionTypeFactory__clinit();
+    TransactionTypeFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TransactionTypeFactory__clinit() s64 {
+    if (TransactionTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TransactionTypeFactory__sinit = 1s64;
+    Object__clinit();
+    TransactionTypeFactory__sv_instance = TransactionTypeFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TransactionTypeFactory__initFields(this: s64) s64 {
+    TransactionTypeFactory__uset_SALE(this, TransactionType__new_1(jr_literal(&jls_3cbf42ee5c7a, startof("Sale\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransactionTypeFactory__uset_CREDIT(this, TransactionType__new_1(jr_literal(&jls_6306c6539d83, startof("Credit\0"), 6s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransactionTypeFactory__uset_AUTHORIZATION(this, TransactionType__new_1(jr_literal(&jls_4aa78e63ff12, startof("Authorization\0"), 13s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransactionTypeFactory__uset_DELAYEDCAPTURE(this, TransactionType__new_1(jr_literal(&jls_e174d95ec8bc, startof("Delayed Capture\0"), 15s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransactionTypeFactory__uset_VOID(this, TransactionType__new_1(jr_literal(&jls_7c2484b0479d, startof("Void\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransactionTypeFactory__uset_INQUIRY(this, TransactionType__new_1(jr_literal(&jls_0a239827172e, startof("Inquiry\0"), 7s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransactionTypeFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TransactionTypeFactory__initFields(this);
+    return 0s64;
+}
+func TransactionTypeFactory__new_0() s64 {
+    TransactionTypeFactory__clinit();
+    var this: s64 = jnew(jcid_TransactionTypeFactory, jsize_TransactionTypeFactory);
+    TransactionTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransactionTypeFactory__s_getInstance_0() s64 {
+    TransactionTypeFactory__clinit();
+    return TransactionTypeFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_3cbf42ee5c7a: s64 = 0s64;
+var jls_6306c6539d83: s64 = 0s64;
+var jls_4aa78e63ff12: s64 = 0s64;
+var jls_e174d95ec8bc: s64 = 0s64;
+var jls_7c2484b0479d: s64 = 0s64;
+var jls_0a239827172e: s64 = 0s64;
+

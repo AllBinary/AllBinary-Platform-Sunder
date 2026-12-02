@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass DbInitInfo extends DbConnectionInfo
+var DbInitInfo__sinit: s64 = 0s64;
+func DbInitInfo__clinit() s64 {
+    if (DbInitInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    DbInitInfo__sinit = 1s64;
+    DbConnectionInfo__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DbInitInfo__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DbInitInfo__init_2(this: s64, p_initFileName: s64, p_read: s64) s64 {
+    var l_initFileName: s64 = p_initFileName;
+    var l_read: s64 = p_read;
+    DbConnectionInfo__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DbInitInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func DbInitInfo__new_2(p_initFileName: s64, p_read: s64) s64 {
+    DbInitInfo__clinit();
+    var this: s64 = jnew(jcid_DbInitInfo, jsize_DbInitInfo);
+    DbInitInfo__init_2(this, p_initFileName, p_read);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DbInitInfo__m_getUrl_0(this: s64) s64 {
+    var l_url: s64 = DbConnectionInfo__m_getUrl_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreLogUtil__s_put_3__hSOS(jr_concat(jr_literal(&jls_1d6a70e131ee, startof("Url: \0"), 5s64), l_url), this, jr_literal(&jls_f9c2f9d8f180, startof("getUrl\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_url;
+    return 0s64;
+    return 0s64;
+}
+func DbInitInfo__m_write_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DbInitInfo__m_load_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DbInitInfo__m_setHasRead_1__pZ(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    return 0s64;
+    return 0s64;
+}
+var jls_1d6a70e131ee: s64 = 0s64;
+var jls_f9c2f9d8f180: s64 = 0s64;
+

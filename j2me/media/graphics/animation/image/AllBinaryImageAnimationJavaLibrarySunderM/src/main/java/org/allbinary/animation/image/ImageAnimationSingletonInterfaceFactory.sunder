@@ -1,0 +1,54 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass ImageAnimationSingletonInterfaceFactory extends SingletonAnimationInterfaceFactory
+var ImageAnimationSingletonInterfaceFactory__sinit: s64 = 0s64;
+func ImageAnimationSingletonInterfaceFactory__clinit() s64 {
+    if (ImageAnimationSingletonInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageAnimationSingletonInterfaceFactory__sinit = 1s64;
+    SingletonAnimationInterfaceFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageAnimationSingletonInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageAnimationSingletonInterfaceFactory__init_3(this: s64, p_animationInterface: s64, p_width: s64, p_height: s64) s64 {
+    var l_animationInterface: s64 = p_animationInterface;
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    SingletonAnimationInterfaceFactory__init_1(this, ImageAnimation__new_2(jm_getInstanceWH_3__hIIO(AnimationFrameToImageUtil__s_getInstance_0(), l_width, l_height, l_animationInterface), AnimationBehavior__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageAnimationSingletonInterfaceFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageAnimationSingletonInterfaceFactory__new_3(p_animationInterface: s64, p_width: s64, p_height: s64) s64 {
+    ImageAnimationSingletonInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_ImageAnimationSingletonInterfaceFactory, jsize_ImageAnimationSingletonInterfaceFactory);
+    ImageAnimationSingletonInterfaceFactory__init_3(this, p_animationInterface, p_width, p_height);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

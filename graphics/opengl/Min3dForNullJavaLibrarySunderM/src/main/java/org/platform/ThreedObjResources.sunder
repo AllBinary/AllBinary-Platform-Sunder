@@ -1,0 +1,87 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.platform
+# jclass ThreedObjResources extends Object
+# jfield ThreedObjResources hashtable
+var ThreedObjResources__sinit: s64 = 0s64;
+var ThreedObjResources__sv_instance: s64 = 0s64;
+func ThreedObjResources__sget_instance() s64 {
+    ThreedObjResources__clinit();
+    return ThreedObjResources__sv_instance;
+    return 0s64;
+}
+func ThreedObjResources__sset_instance(v: s64) s64 {
+    ThreedObjResources__clinit();
+    ThreedObjResources__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ThreedObjResources__clinit() s64 {
+    if (ThreedObjResources__sinit != 0s64) {
+        return 0s64;
+    }
+    ThreedObjResources__sinit = 1s64;
+    Object__clinit();
+    ThreedObjResources__sv_instance = ThreedObjResources__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ThreedObjResources__initFields(this: s64) s64 {
+    ThreedObjResources__uset_hashtable(this, jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ThreedObjResources__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ThreedObjResources__initFields(this);
+    return 0s64;
+}
+func ThreedObjResources__new_0() s64 {
+    ThreedObjResources__clinit();
+    var this: s64 = jnew(jcid_ThreedObjResources, jsize_ThreedObjResources);
+    ThreedObjResources__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ThreedObjResources__s_getInstance_0() s64 {
+    ThreedObjResources__clinit();
+    return ThreedObjResources__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ThreedObjResources__m_get_1__pS(this: s64, p_resourceName: s64) s64 {
+    var l_resourceName: s64 = p_resourceName;
+    var l_resourceName2: s64 = jm_get_1__hS(ThreedObjResources__uget_hashtable(this), l_resourceName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_resourceName2 != 0s64))) {
+        return l_resourceName2;
+    }
+    return l_resourceName;
+    return 0s64;
+    return 0s64;
+}
+

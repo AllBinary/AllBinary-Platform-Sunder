@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.number
+# jclass LongUtil extends Object
+var LongUtil__sinit: s64 = 0s64;
+func LongUtil__clinit() s64 {
+    if (LongUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    LongUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LongUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LongUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LongUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func LongUtil__new_0() s64 {
+    LongUtil__clinit();
+    var this: s64 = jnew(jcid_LongUtil, jsize_LongUtil);
+    LongUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LongUtil__s_fillIn_1__pS(p_end: s64) s64 {
+    LongUtil__clinit();
+    var l_end: s64 = p_end;
+    var l_frameStringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_length_0(l_frameStringBuffer) < LongData__sget_MAX_LONG_LENGTH()))) {
+        var l_commonPhoneStrings: s64 = CommonPhoneStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_size: s64 = ji((LongData__sget_MAX_LONG_LENGTH() -% jm_length_0(l_frameStringBuffer)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N66401: bool = true;
+            for true {
+                if (not jfirst_N66401) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N66401 = false;
+                if (not jt(jb((l_index < l_size)))) {
+                    break;
+                }
+                jm_append_1__hS(l_frameStringBuffer, jgetf_ZERO(l_commonPhoneStrings));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_append_1__hS(l_frameStringBuffer, l_end);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_frameStringBuffer);
+    return 0s64;
+    return 0s64;
+}
+

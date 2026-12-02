@@ -1,0 +1,61 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.view
+# jclass CenterStaticViewPositionFactory extends Object
+var CenterStaticViewPositionFactory__sinit: s64 = 0s64;
+func CenterStaticViewPositionFactory__clinit() s64 {
+    if (CenterStaticViewPositionFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    CenterStaticViewPositionFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CenterStaticViewPositionFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CenterStaticViewPositionFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CenterStaticViewPositionFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CenterStaticViewPositionFactory__new_0() s64 {
+    CenterStaticViewPositionFactory__clinit();
+    var this: s64 = jnew(jcid_CenterStaticViewPositionFactory, jsize_CenterStaticViewPositionFactory);
+    CenterStaticViewPositionFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CenterStaticViewPositionFactory__m_getInstance_1__pI(this: s64, p_z: s64) s64 {
+    var l_z: s64 = p_z;
+    var l_displayInfoSingleton: s64 = DisplayInfoSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return StaticViewPosition__new_3((jishr(jm_getLastWidth_0(l_displayInfoSingleton), 1s64)), (jishr(jm_getLastHeight_0(l_displayInfoSingleton), 1s64)), l_z);
+    return 0s64;
+    return 0s64;
+}
+

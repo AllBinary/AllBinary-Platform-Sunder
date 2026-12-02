@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.touch.action
+# jclass DownTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+var DownTouchInputToGameKeyEventAction__sinit: s64 = 0s64;
+var DownTouchInputToGameKeyEventAction__sv_instance: s64 = 0s64;
+func DownTouchInputToGameKeyEventAction__sget_instance() s64 {
+    DownTouchInputToGameKeyEventAction__clinit();
+    return DownTouchInputToGameKeyEventAction__sv_instance;
+    return 0s64;
+}
+func DownTouchInputToGameKeyEventAction__sset_instance(v: s64) s64 {
+    DownTouchInputToGameKeyEventAction__clinit();
+    DownTouchInputToGameKeyEventAction__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func DownTouchInputToGameKeyEventAction__clinit() s64 {
+    if (DownTouchInputToGameKeyEventAction__sinit != 0s64) {
+        return 0s64;
+    }
+    DownTouchInputToGameKeyEventAction__sinit = 1s64;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    DownTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func DownTouchInputToGameKeyEventAction__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DownTouchInputToGameKeyEventAction__s_getInstance_0() s64 {
+    DownTouchInputToGameKeyEventAction__clinit();
+    if jt(jb((DownTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        DownTouchInputToGameKeyEventAction__sset_instance(DownTouchInputToGameKeyEventAction__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return DownTouchInputToGameKeyEventAction__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func DownTouchInputToGameKeyEventAction__init_0(this: s64) s64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(&jls_75d9ef589e16, startof("Down Action\0"), 11s64), jgetf_DOWN(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DownTouchInputToGameKeyEventAction__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func DownTouchInputToGameKeyEventAction__new_0() s64 {
+    DownTouchInputToGameKeyEventAction__clinit();
+    var this: s64 = jnew(jcid_DownTouchInputToGameKeyEventAction, jsize_DownTouchInputToGameKeyEventAction);
+    DownTouchInputToGameKeyEventAction__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_75d9ef589e16: s64 = 0s64;
+

@@ -1,0 +1,120 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game
+# jclass GameStrings extends Object
+# jfield GameStrings PROCESS_TICK ON_GAME_INITIALIZED UPDATESURFACE ON_SET_DISPLAYABLE UNPAUSE TOGGLE_MENU SET_GAME_OVER GAME_STATE SET_GAME_STATE STOP_GAME_CANVAS_RUNNABLE_INTERFACE
+var GameStrings__sinit: s64 = 0s64;
+var GameStrings__sv_instance: s64 = 0s64;
+func GameStrings__sget_instance() s64 {
+    GameStrings__clinit();
+    return GameStrings__sv_instance;
+    return 0s64;
+}
+func GameStrings__sset_instance(v: s64) s64 {
+    GameStrings__clinit();
+    GameStrings__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameStrings__clinit() s64 {
+    if (GameStrings__sinit != 0s64) {
+        return 0s64;
+    }
+    GameStrings__sinit = 1s64;
+    Object__clinit();
+    GameStrings__sv_instance = GameStrings__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameStrings__initFields(this: s64) s64 {
+    GameStrings__uset_PROCESS_TICK(this, jr_literal(&jls_b74a77ccdc44, startof("processTick\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_ON_GAME_INITIALIZED(this, jr_literal(&jls_5c6d5415c552, startof("onGameInitialized\0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_UPDATESURFACE(this, jr_literal(&jls_ce7d1c57c918, startof("updateSurface\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_ON_SET_DISPLAYABLE(this, jr_literal(&jls_2f06e8ada030, startof("onSetDisplayable\0"), 16s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_UNPAUSE(this, jr_literal(&jls_28ce52666750, startof("unPause\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_TOGGLE_MENU(this, jr_literal(&jls_1d6173838e87, startof("toggleMenu\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_SET_GAME_OVER(this, jr_literal(&jls_a7c00382dbe2, startof("setGameOver\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_GAME_STATE(this, jr_literal(&jls_b8b900395a3a, startof("Game State: \0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_SET_GAME_STATE(this, jr_literal(&jls_805595e0796d, startof("setGameState\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameStrings__uset_STOP_GAME_CANVAS_RUNNABLE_INTERFACE(this, jr_literal(&jls_cd2c0720e775, startof("stopGameCanvasRunnableInterface\0"), 31s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameStrings__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GameStrings__initFields(this);
+    return 0s64;
+}
+func GameStrings__new_0() s64 {
+    GameStrings__clinit();
+    var this: s64 = jnew(jcid_GameStrings, jsize_GameStrings);
+    GameStrings__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameStrings__s_getInstance_0() s64 {
+    GameStrings__clinit();
+    return GameStrings__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_b74a77ccdc44: s64 = 0s64;
+var jls_5c6d5415c552: s64 = 0s64;
+var jls_ce7d1c57c918: s64 = 0s64;
+var jls_2f06e8ada030: s64 = 0s64;
+var jls_28ce52666750: s64 = 0s64;
+var jls_1d6173838e87: s64 = 0s64;
+var jls_a7c00382dbe2: s64 = 0s64;
+var jls_b8b900395a3a: s64 = 0s64;
+var jls_805595e0796d: s64 = 0s64;
+var jls_cd2c0720e775: s64 = 0s64;
+

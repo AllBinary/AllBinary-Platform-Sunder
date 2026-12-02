@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass SingleLayerLayerProcessor extends LayerProcessor
+var SingleLayerLayerProcessor__sinit: s64 = 0s64;
+func SingleLayerLayerProcessor__clinit() s64 {
+    if (SingleLayerLayerProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    SingleLayerLayerProcessor__sinit = 1s64;
+    LayerProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SingleLayerLayerProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SingleLayerLayerProcessor__init_0(this: s64) s64 {
+    LayerProcessor__init_1(this, SingleLayerLayerManager__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SingleLayerLayerProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SingleLayerLayerProcessor__new_0() s64 {
+    SingleLayerLayerProcessor__clinit();
+    var this: s64 = jnew(jcid_SingleLayerLayerProcessor, jsize_SingleLayerLayerProcessor);
+    SingleLayerLayerProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SingleLayerLayerProcessor__m_process_1__pO(this: s64, p_allBinaryLayerManager: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    var l_layerManager: s64 = jm_getLayerManager_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, 0s64), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

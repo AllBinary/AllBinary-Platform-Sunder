@@ -1,0 +1,58 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio.music
+# jclass MusicManagerFactory extends Object
+var MusicManagerFactory__sinit: s64 = 0s64;
+func MusicManagerFactory__clinit() s64 {
+    if (MusicManagerFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    MusicManagerFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func MusicManagerFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func MusicManagerFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return MusicManagerFactory__initFields(this);
+    return 0s64;
+}
+func MusicManagerFactory__new_0() s64 {
+    MusicManagerFactory__clinit();
+    var this: s64 = jnew(jcid_MusicManagerFactory, jsize_MusicManagerFactory);
+    MusicManagerFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MusicManagerFactory__s_createMusicManager_1__pO(p_soundList: s64) s64 {
+    MusicManagerFactory__clinit();
+    var l_soundList: s64 = p_soundList;
+    return MusicManager__new_2(jr_literal(&jls_ba3780caf3b6, startof("MusicService\0"), 12s64), l_soundList);
+    return 0s64;
+    return 0s64;
+}
+var jls_ba3780caf3b6: s64 = 0s64;
+

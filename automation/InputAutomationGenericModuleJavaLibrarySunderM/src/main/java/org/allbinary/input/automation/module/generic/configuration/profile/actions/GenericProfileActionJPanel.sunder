@@ -1,0 +1,399 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic.configuration.profile.actions
+# jclass GenericProfileActionJPanel extends JPanel
+# jfield GenericProfileActionJPanel logUtil genericProfileAction genericProfileActionScriptJPanel blankProfileActionScriptJPanel genericProfileActionScriptJScrollPane ifJLabel newAlwaysJButton newColorAtJButton newTimeIntervalJButton
+var GenericProfileActionJPanel__sinit: s64 = 0s64;
+func GenericProfileActionJPanel__clinit() s64 {
+    if (GenericProfileActionJPanel__sinit != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__sinit = 1s64;
+    JPanel__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__initFields(this: s64) s64 {
+    GenericProfileActionJPanel__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__init_0(this: s64) s64 {
+    JPanel__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__initFields(this);
+    jm_initComponents_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__new_0() s64 {
+    GenericProfileActionJPanel__clinit();
+    var this: s64 = jnew(jcid_GenericProfileActionJPanel, jsize_GenericProfileActionJPanel);
+    GenericProfileActionJPanel__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_updateProfileActionUI_0(this: s64) s64 {
+    jm_removeAll_0(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_genericProfileActionScriptJPanel: s64 = GenericProfileActionScriptJPanel__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_set_1__hO(JTreeInterfaceFactory__s_getInstance_0(), l_genericProfileActionScriptJPanel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setGenericProfileActionScriptJPanel_1__hO(this, l_genericProfileActionScriptJPanel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setGenericProfileActionScript_1__hU(jm_getGenericProfileActionScriptJPanel_0(this), jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_updateJTree_0(jm_getGenericProfileActionScriptJPanel_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_layout: s64 = jm_getLayout_0(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0s64, 395s64, Short__sget_MAX_VALUE()), jm_getGenericProfileActionScriptJPanel_0(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_layout, jm_addComponent_4__hOUUU(jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0s64, 256s64, Short__sget_MAX_VALUE()), jm_getGenericProfileActionScriptJPanel_0(this), GroupLayout__sget_PREFERRED_SIZE(), GroupLayout__sget_DEFAULT_SIZE(), GroupLayout__sget_PREFERRED_SIZE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this), jr_literal(&jls_da8e9b40e01b, startof("Updated UI\0"), 10s64), this, jr_literal(&jls_c58abeb2dbfc, startof("updateUI\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_getGenericProfileAction_0(this: s64) s64 {
+    return GenericProfileActionJPanel__uget_genericProfileAction(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_setGenericProfileAction_1__pO(this: s64, p_genericProfileAction: s64) s64 {
+    var l_genericProfileAction: s64 = p_genericProfileAction;
+    GenericProfileActionJPanel__uset_genericProfileAction(this, l_genericProfileAction);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_getGenericProfileActionScriptJPanel_0(this: s64) s64 {
+    return GenericProfileActionJPanel__uget_genericProfileActionScriptJPanel(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_setGenericProfileActionScriptJPanel_1__pO(this: s64, p_genericProfileActionScriptJPanel: s64) s64 {
+    var l_genericProfileActionScriptJPanel: s64 = p_genericProfileActionScriptJPanel;
+    GenericProfileActionJPanel__uset_genericProfileActionScriptJPanel(this, l_genericProfileActionScriptJPanel);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_initComponents_0(this: s64) s64 {
+    GenericProfileActionJPanel__uset_genericProfileActionScriptJScrollPane(this, JScrollPane__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__uset_blankProfileActionScriptJPanel(this, JPanel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__uset_ifJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__uset_newColorAtJButton(this, JButton__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__uset_newTimeIntervalJButton(this, JButton__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__uset_newAlwaysJButton(this, JButton__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__u_setMinimumSize_1__hO(this, Dimension__new_2(440s64, 275s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel__u_setPreferredSize_1__hO(this, Dimension__new_2(440s64, 275s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setPreferredSize_1__hO(GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this), Dimension__new_2(474s64, 270s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinimumSize_1__hO(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this), Dimension__new_2(400s64, 200s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_blankProfileActionScriptJPanelLayout: s64 = GroupLayout__new_1(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this), l_blankProfileActionScriptJPanelLayout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_blankProfileActionScriptJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_blankProfileActionScriptJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0s64, 9996s64, Short__sget_MAX_VALUE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_blankProfileActionScriptJPanelLayout, jm_addGap_3__hIII(jm_createParallelGroup_1__hU(l_blankProfileActionScriptJPanelLayout, jgetf_LEADING(GroupLayout__sget_Alignment())), 0s64, 9967s64, Short__sget_MAX_VALUE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setViewportView_1__hO(GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this), GenericProfileActionJPanel__uget_blankProfileActionScriptJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(GenericProfileActionJPanel__uget_ifJLabel(this), jr_literal(&jls_63493c205a51, startof("Conditions:\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(GenericProfileActionJPanel__uget_newColorAtJButton(this), jr_literal(&jls_8db7afae0df5, startof("Color Range At\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(GenericProfileActionJPanel__uget_newColorAtJButton(this), GenericProfileActionJPanel_1__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(GenericProfileActionJPanel__uget_newTimeIntervalJButton(this), jr_literal(&jls_39e740bf23a8, startof("Time Interval\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(GenericProfileActionJPanel__uget_newTimeIntervalJButton(this), GenericProfileActionJPanel_2__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(GenericProfileActionJPanel__uget_newAlwaysJButton(this), jr_literal(&jls_771886e79fb4, startof("Always On/Off\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(GenericProfileActionJPanel__uget_newAlwaysJButton(this), GenericProfileActionJPanel_3__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_layout: s64 = GroupLayout__new_1(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(this, l_layout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addComponent_4__hOUII(jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_addPreferredGap_1__hU(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), GenericProfileActionJPanel__uget_ifJLabel(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newColorAtJButton(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newTimeIntervalJButton(this)), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_newAlwaysJButton(this)), 61s64, Short__sget_MAX_VALUE())), GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this), GroupLayout__sget_DEFAULT_SIZE(), 440s64, Short__sget_MAX_VALUE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addComponent_4__hOUII(jm_addPreferredGap_1__hU(jm_addGroup_1__hU(jm_createSequentialGroup_0(l_layout), jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_1__hO(jm_addComponent_4__hOUIU(jm_createParallelGroup_1__hU(l_layout, jgetf_BASELINE(GroupLayout__sget_Alignment())), GenericProfileActionJPanel__uget_ifJLabel(this), GroupLayout__sget_PREFERRED_SIZE(), 14s64, GroupLayout__sget_PREFERRED_SIZE()), GenericProfileActionJPanel__uget_newColorAtJButton(this)), GenericProfileActionJPanel__uget_newTimeIntervalJButton(this)), GenericProfileActionJPanel__uget_newAlwaysJButton(this))), jgetf_RELATED(LayoutStyle__sget_ComponentPlacement())), GenericProfileActionJPanel__uget_genericProfileActionScriptJScrollPane(this), GroupLayout__sget_DEFAULT_SIZE(), 246s64, Short__sget_MAX_VALUE())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_newTimeIntervalJButtonActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this), jr_literal(&jls_4defc4d027a8, startof("New Time Interval Action Condition\0"), 34s64), this, jr_literal(&jls_4a40e7648a43, startof("newTimeIntervalJButtonActionPerformed\0"), 37s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addCondition_1__hO(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), TimeIntervalActionScriptCondition__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_updateProfileActionUI_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_newAlwaysJButtonActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this), jr_literal(&jls_b558829be0e7, startof("New EveryTime Action Condition\0"), 30s64), this, jr_literal(&jls_11fc270121f2, startof("newEveryTimeJButtonActionPerformed\0"), 34s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addCondition_1__hO(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), AlwaysActionScriptCondition__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_updateProfileActionUI_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel__m_newColorAtJButtonActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_putF_3__hSOS(GenericProfileActionJPanel__uget_logUtil(this), jr_literal(&jls_b38379dc43f5, startof("New Color At Action Condition\0"), 29s64), this, jr_literal(&jls_098e61d98a49, startof("newColorAtJButtonActionPerformed\0"), 32s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addCondition_1__hO(jm_getGenericProfileActionScript_0(jm_getGenericProfileAction_0(this)), ColorAtActionScriptCondition__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_updateProfileActionUI_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass GenericProfileActionJPanel_1 extends ActionListener
+# jfield GenericProfileActionJPanel_1 jouter
+# jouter GenericProfileActionJPanel_1 GenericProfileActionJPanel
+func GenericProfileActionJPanel_1__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel_1__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel_1__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_GenericProfileActionJPanel_1, jsize_GenericProfileActionJPanel_1);
+    GenericProfileActionJPanel_1__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel_1__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericProfileActionJPanel_1__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    GenericProfileActionJPanel_1__u_newColorAtJButtonActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass GenericProfileActionJPanel_2 extends ActionListener
+# jfield GenericProfileActionJPanel_2 jouter
+# jouter GenericProfileActionJPanel_2 GenericProfileActionJPanel
+func GenericProfileActionJPanel_2__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel_2__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel_2__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_GenericProfileActionJPanel_2, jsize_GenericProfileActionJPanel_2);
+    GenericProfileActionJPanel_2__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel_2__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericProfileActionJPanel_2__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    GenericProfileActionJPanel_2__u_newTimeIntervalJButtonActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass GenericProfileActionJPanel_3 extends ActionListener
+# jfield GenericProfileActionJPanel_3 jouter
+# jouter GenericProfileActionJPanel_3 GenericProfileActionJPanel
+func GenericProfileActionJPanel_3__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel_3__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionJPanel_3__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_GenericProfileActionJPanel_3, jsize_GenericProfileActionJPanel_3);
+    GenericProfileActionJPanel_3__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionJPanel_3__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericProfileActionJPanel_3__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    GenericProfileActionJPanel_3__u_newAlwaysJButtonActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_da8e9b40e01b: s64 = 0s64;
+var jls_c58abeb2dbfc: s64 = 0s64;
+var jls_63493c205a51: s64 = 0s64;
+var jls_8db7afae0df5: s64 = 0s64;
+var jls_39e740bf23a8: s64 = 0s64;
+var jls_771886e79fb4: s64 = 0s64;
+var jls_4defc4d027a8: s64 = 0s64;
+var jls_4a40e7648a43: s64 = 0s64;
+var jls_b558829be0e7: s64 = 0s64;
+var jls_11fc270121f2: s64 = 0s64;
+var jls_b38379dc43f5: s64 = 0s64;
+var jls_098e61d98a49: s64 = 0s64;
+

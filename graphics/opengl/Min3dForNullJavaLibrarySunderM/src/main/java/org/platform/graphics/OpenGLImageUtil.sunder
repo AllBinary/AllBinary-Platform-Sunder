@@ -1,0 +1,55 @@
+# Generated Code Do Not Modify
+# jpackage org.platform.graphics
+# jclass OpenGLImageUtil extends OpenGLImageUtilBase
+var OpenGLImageUtil__sinit: s64 = 0s64;
+var OpenGLImageUtil__sv_instance: s64 = 0s64;
+func OpenGLImageUtil__sget_instance() s64 {
+    OpenGLImageUtil__clinit();
+    return OpenGLImageUtil__sv_instance;
+    return 0s64;
+}
+func OpenGLImageUtil__sset_instance(v: s64) s64 {
+    OpenGLImageUtil__clinit();
+    OpenGLImageUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OpenGLImageUtil__clinit() s64 {
+    if (OpenGLImageUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLImageUtil__sinit = 1s64;
+    OpenGLImageUtilBase__clinit();
+    OpenGLImageUtil__sv_instance = OpenGLImageUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLImageUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLImageUtil__init_0(this: s64) s64 {
+    OpenGLImageUtilBase__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OpenGLImageUtil__initFields(this);
+    return 0s64;
+}
+func OpenGLImageUtil__new_0() s64 {
+    OpenGLImageUtil__clinit();
+    var this: s64 = jnew(jcid_OpenGLImageUtil, jsize_OpenGLImageUtil);
+    OpenGLImageUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLImageUtil__s_getInstance_0() s64 {
+    OpenGLImageUtil__clinit();
+    return OpenGLImageUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+

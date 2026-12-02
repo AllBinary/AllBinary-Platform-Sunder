@@ -1,0 +1,239 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.log.config
+# jclass LoggingInitInfo extends Object
+var LoggingInitInfo__sinit: s64 = 0s64;
+var LoggingInitInfo__sv_logConfigInfoList: s64 = 0s64;
+func LoggingInitInfo__sget_logConfigInfoList() s64 {
+    LoggingInitInfo__clinit();
+    return LoggingInitInfo__sv_logConfigInfoList;
+    return 0s64;
+}
+func LoggingInitInfo__sset_logConfigInfoList(v: s64) s64 {
+    LoggingInitInfo__clinit();
+    LoggingInitInfo__sv_logConfigInfoList = v;
+    return v;
+    return 0s64;
+}
+var LoggingInitInfo__sv_hasRead: s64 = 0s64;
+func LoggingInitInfo__sget_hasRead() s64 {
+    LoggingInitInfo__clinit();
+    return LoggingInitInfo__sv_hasRead;
+    return 0s64;
+}
+func LoggingInitInfo__sset_hasRead(v: s64) s64 {
+    LoggingInitInfo__clinit();
+    LoggingInitInfo__sv_hasRead = v;
+    return v;
+    return 0s64;
+}
+func LoggingInitInfo__clinit() s64 {
+    if (LoggingInitInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    LoggingInitInfo__sinit = 1s64;
+    Object__clinit();
+    LoggingInitInfo__sv_logConfigInfoList = 0s64;
+    LoggingInitInfo__sv_hasRead = 0s64;
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LoggingInitInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__new_0() s64 {
+    LoggingInitInfo__clinit();
+    var this: s64 = jnew(jcid_LoggingInitInfo, jsize_LoggingInitInfo);
+    LoggingInitInfo__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LoggingInitInfo__s_write_0() s64 {
+    LoggingInitInfo__clinit();
+    for true {
+        LoggingInitInfo__sset_hasRead(0s64);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__s_read_0() s64 {
+    LoggingInitInfo__clinit();
+    for true {
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__s_setHasRead_1__pZ(p_value: s64) s64 {
+    LoggingInitInfo__clinit();
+    var l_value: s64 = p_value;
+    LoggingInitInfo__sset_hasRead(l_value);
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__s_updateIfNeeded_0() s64 {
+    LoggingInitInfo__clinit();
+    if jt(jnot(LoggingInitInfo__sget_hasRead())) {
+        LoggingInitInfo__s_read_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        LoggingInitInfo__sset_hasRead(1s64);
+        if jt(jb((LoggingInitInfo__sget_logConfigInfoList() == 0s64))) {
+            jthrow(Exception__new_1(jr_literal(&jls_3f71359b1851, startof("Read Failed\0"), 11s64)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__m_isValid_0(this: s64) s64 {
+    for true {
+        return 1s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__s_set_1__pO(p_logConfigInfoList: s64) s64 {
+    LoggingInitInfo__clinit();
+    var l_logConfigInfoList: s64 = p_logConfigInfoList;
+    LoggingInitInfo__sset_logConfigInfoList(l_logConfigInfoList);
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__s_get_0() s64 {
+    LoggingInitInfo__clinit();
+    LoggingInitInfo__s_updateIfNeeded_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return LoggingInitInfo__sget_logConfigInfoList();
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__s_getTypeList_0() s64 {
+    LoggingInitInfo__clinit();
+    LoggingInitInfo__s_updateIfNeeded_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_allLogTypeVector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(LoggingInitInfo__sget_logConfigInfoList());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67701: bool = true;
+        for true {
+            if (not jfirst_N67701) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67701 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_logConfigInfo: s64 = jr_aget(jgetf_objectArray(LoggingInitInfo__sget_logConfigInfoList()), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_logTypeVector: s64 = jm_getTypeVector_0(l_logConfigInfo);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jm_isEnabled_0(l_logConfigInfo)) {
+                jm_addAllList_1__hO(l_allLogTypeVector, l_logTypeVector);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_allLogTypeVector;
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__m_getNumberOfLogConfigs_0(this: s64) s64 {
+    return jm_size_0(LoggingInitInfo__sget_logConfigInfoList());
+    return 0s64;
+    return 0s64;
+}
+func LoggingInitInfo__m_toString_0(this: s64) s64 {
+    for true {
+        return 0s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        return jr_literal(&jls_f9a75ba5537d, startof("Error\0"), 5s64);
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_3f71359b1851: s64 = 0s64;
+var jls_f9a75ba5537d: s64 = 0s64;
+

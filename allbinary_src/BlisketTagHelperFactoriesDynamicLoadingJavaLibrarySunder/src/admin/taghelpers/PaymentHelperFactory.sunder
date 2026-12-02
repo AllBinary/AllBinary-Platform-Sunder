@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass PaymentHelperFactory extends Object implements TagHelperFactoryInterface
+var PaymentHelperFactory__sinit: s64 = 0s64;
+var PaymentHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func PaymentHelperFactory__sget_CLASSNAME() s64 {
+    PaymentHelperFactory__clinit();
+    return PaymentHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func PaymentHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    PaymentHelperFactory__clinit();
+    PaymentHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var PaymentHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func PaymentHelperFactory__sget_FACTORYNAME() s64 {
+    PaymentHelperFactory__clinit();
+    return PaymentHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func PaymentHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    PaymentHelperFactory__clinit();
+    PaymentHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func PaymentHelperFactory__clinit() s64 {
+    if (PaymentHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PaymentHelperFactory__sinit = 1s64;
+    Object__clinit();
+    PaymentHelperFactory__sv_CLASSNAME = jr_literal(&jls_4d3df08734cb, startof("admin.taghelpers.PaymentHelper\0"), 30s64);
+    PaymentHelperFactory__sv_FACTORYNAME = jr_literal(&jls_31aff43f4cdf, startof("PaymentHelperFactory\0"), 20s64);
+    return 0s64;
+    return 0s64;
+}
+func PaymentHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PaymentHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PaymentHelperFactory__new_0() s64 {
+    PaymentHelperFactory__clinit();
+    var this: s64 = jnew(jcid_PaymentHelperFactory, jsize_PaymentHelperFactory);
+    PaymentHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PaymentHelperFactory__m_getInstance_2__pOO(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(PaymentHelperFactory__uget_FACTORYNAME(this), PaymentHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_4d3df08734cb: s64 = 0s64;
+var jls_31aff43f4cdf: s64 = 0s64;
+

@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.filter
+# jclass ImageFileFilter extends FileFilter
+var ImageFileFilter__sinit: s64 = 0s64;
+func ImageFileFilter__clinit() s64 {
+    if (ImageFileFilter__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageFileFilter__sinit = 1s64;
+    FileFilter__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageFileFilter__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageFileFilter__init_0(this: s64) s64 {
+    FileFilter__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ImageFileFilter__initFields(this);
+    return 0s64;
+}
+func ImageFileFilter__new_0() s64 {
+    ImageFileFilter__clinit();
+    var this: s64 = jnew(jcid_ImageFileFilter, jsize_ImageFileFilter);
+    ImageFileFilter__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageFileFilter__m_accept_1__pO(this: s64, p_f: s64) s64 {
+    var l_f: s64 = p_f;
+    if jt(jm_isDirectory_0(l_f)) {
+        return 1s64;
+    }
+    var l_s: s64 = jm_getName_0(l_f);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_i: s64 = String__m_lastIndexOfChar_1(l_s, 46s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jb((l_i > 0s64))) and jt(jb((l_i < ji((jm_length_0(l_s) -% 1s64)))))))) {
+        var l_ext: s64 = jm_toLowerCase_0(jm_substring_1__hI(l_s, ji((l_i +% 1s64))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((jt(jm_equals_1__hS(l_ext, jr_literal(&jls_c39e7c743d24, startof("jpg\0"), 3s64))) or jt(jm_equals_1__hS(l_ext, jr_literal(&jls_06c6cc1fffab, startof("jpeg\0"), 4s64)))))) {
+            return 1s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ImageFileFilter__m_getDescription_0(this: s64) s64 {
+    return jr_literal(&jls_4c10689901b5, startof("Accepts .jpg and .jpeg files\0"), 28s64);
+    return 0s64;
+    return 0s64;
+}
+var jls_c39e7c743d24: s64 = 0s64;
+var jls_06c6cc1fffab: s64 = 0s64;
+var jls_4c10689901b5: s64 = 0s64;
+

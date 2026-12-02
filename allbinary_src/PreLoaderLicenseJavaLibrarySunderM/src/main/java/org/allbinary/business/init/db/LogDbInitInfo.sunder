@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.init.db
+# jclass LogDbInitInfo extends DbInitInfo
+var LogDbInitInfo__sinit: s64 = 0s64;
+var LogDbInitInfo__sv_INITFILE: s64 = 0s64;
+func LogDbInitInfo__sget_INITFILE() s64 {
+    LogDbInitInfo__clinit();
+    return LogDbInitInfo__sv_INITFILE;
+    return 0s64;
+}
+func LogDbInitInfo__sset_INITFILE(v: s64) s64 {
+    LogDbInitInfo__clinit();
+    LogDbInitInfo__sv_INITFILE = v;
+    return v;
+    return 0s64;
+}
+func LogDbInitInfo__clinit() s64 {
+    if (LogDbInitInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    LogDbInitInfo__sinit = 1s64;
+    DbInitInfo__clinit();
+    LogDbInitInfo__sv_INITFILE = jr_literal(&jls_4430aa902349, startof("logdbinitdata.dat\0"), 17s64);
+    return 0s64;
+    return 0s64;
+}
+func LogDbInitInfo__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LogDbInitInfo__init_0(this: s64) s64 {
+    DbInitInfo__init_2(this, LogDbInitInfo__uget_INITFILE(this), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogDbInitInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func LogDbInitInfo__new_0() s64 {
+    LogDbInitInfo__clinit();
+    var this: s64 = jnew(jcid_LogDbInitInfo, jsize_LogDbInitInfo);
+    LogDbInitInfo__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LogDbInitInfo__init_1(this: s64, p_read: s64) s64 {
+    var l_read: s64 = p_read;
+    DbInitInfo__init_2(this, LogDbInitInfo__uget_INITFILE(this), l_read);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LogDbInitInfo__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func LogDbInitInfo__new_1(p_read: s64) s64 {
+    LogDbInitInfo__clinit();
+    var this: s64 = jnew(jcid_LogDbInitInfo, jsize_LogDbInitInfo);
+    LogDbInitInfo__init_1(this, p_read);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_4430aa902349: s64 = 0s64;
+

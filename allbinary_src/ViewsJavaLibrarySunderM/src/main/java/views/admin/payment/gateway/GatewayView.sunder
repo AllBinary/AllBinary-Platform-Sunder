@@ -1,0 +1,102 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.payment.gateway
+# jclass GatewayView extends PaymentGatewayViewAbstract
+# jfield GatewayView logUtil
+var GatewayView__sinit: s64 = 0s64;
+func GatewayView__clinit() s64 {
+    if (GatewayView__sinit != 0s64) {
+        return 0s64;
+    }
+    GatewayView__sinit = 1s64;
+    PaymentGatewayViewAbstract__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GatewayView__initFields(this: s64) s64 {
+    GatewayView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GatewayView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    PaymentGatewayViewAbstract__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GatewayView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GatewayView__new_1(p_transformInfoInterface: s64) s64 {
+    GatewayView__clinit();
+    var this: s64 = jnew(jcid_GatewayView, jsize_GatewayView);
+    GatewayView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GatewayView__m_getFormData_1__pO(this: s64, p_request: s64) s64 {
+    var l_request: s64 = p_request;
+    PaymentGatewayViewAbstract__m_getFormData_1__hO(this, l_request);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this)))) {
+        jm_setName_1__hS(jm_getPaymentGatewayPrimaryKey_0(this), jm_getPaymentMethod_0(jm_getWeblisketSession_0(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func GatewayView__m_view_0(this: s64) s64 {
+    for true {
+        var l_paymentGatewayInterface: s64 = jm_getPaymentGatewayInterface_2__hSU(PaymentGatewayEntityFactory__s_getInstance_0(), jm_getStoreName_0(jm_getPaymentGatewayPrimaryKey_0(this)), jm_get_1__hS(BasicPaymentTypeUtil__s_getInstance_0(), jm_getName_0(jm_getPaymentGatewayPrimaryKey_0(this))));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_view_0(PaymentGatewayComponent__new_2(jm_getTransformInfoInterface_0(this), l_paymentGatewayInterface));
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(GatewayView__uget_logUtil(this), jgetf_EXCEPTION(GatewayView__uget_commonStrings(this)), this, jr_literal(&jls_61b1f4fe8568, startof("edit()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_61b1f4fe8568: s64 = 0s64;
+

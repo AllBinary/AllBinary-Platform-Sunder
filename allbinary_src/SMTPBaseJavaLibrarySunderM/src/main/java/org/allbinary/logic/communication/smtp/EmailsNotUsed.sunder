@@ -1,0 +1,141 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp
+# jclass EmailsNotUsed extends Object implements DomNodeInterface
+# jfield EmailsNotUsed logUtil commonStrings emailInfoVector
+var EmailsNotUsed__sinit: s64 = 0s64;
+func EmailsNotUsed__clinit() s64 {
+    if (EmailsNotUsed__sinit != 0s64) {
+        return 0s64;
+    }
+    EmailsNotUsed__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func EmailsNotUsed__initFields(this: s64) s64 {
+    EmailsNotUsed__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmailsNotUsed__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EmailsNotUsed__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmailsNotUsed__initFields(this);
+    EmailsNotUsed__uset_emailInfoVector(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EmailsNotUsed__new_0() s64 {
+    EmailsNotUsed__clinit();
+    var this: s64 = jnew(jcid_EmailsNotUsed, jsize_EmailsNotUsed);
+    EmailsNotUsed__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EmailsNotUsed__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    for true {
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(EmailsNotUsed__uget_logUtil(this), jgetf_START(EmailsNotUsed__uget_commonStrings(this)), this, jr_literal(&jls_b52ed93c601f, startof("toXmlNode\0"), 9s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_node: s64 = jm_createElement_1__hS(l_document, EmailData__sget_NAME());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_size: s64 = jm_size_0(EmailsNotUsed__uget_emailInfoVector(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N70765: bool = true;
+            for true {
+                if (not jfirst_N70765) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N70765 = false;
+                if (not jt(jb((l_index < l_size)))) {
+                    break;
+                }
+                var l_email: s64 = jm_get_1__hI(EmailsNotUsed__uget_emailInfoVector(this), l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_emailNode: s64 = jm_toXmlNode_1__hO(l_email, l_document);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((l_emailNode != 0s64))) {
+                    jm_appendChild_1__hO(l_node, l_emailNode);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_PAYMENT(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(EmailsNotUsed__uget_logUtil(this), jgetf_END(EmailsNotUsed__uget_commonStrings(this)), this, jr_literal(&jls_e71bde6e0669, startof("toXmlNode()\0"), 11s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_node;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(EmailsNotUsed__uget_logUtil(this), jgetf_EXCEPTION(EmailsNotUsed__uget_commonStrings(this)), this, jr_literal(&jls_e71bde6e0669, startof("toXmlNode()\0"), 11s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        var l_error: s64 = jr_literal(&jls_1db9393e98de, startof("Error Processing Order.  Please contact us if error persists.<p/>\0"), 65s64);
+        return BasicErrorNodeUtil__s_get_2__hOS(l_document, l_error);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_b52ed93c601f: s64 = 0s64;
+var jls_e71bde6e0669: s64 = 0s64;
+var jls_1db9393e98de: s64 = 0s64;
+

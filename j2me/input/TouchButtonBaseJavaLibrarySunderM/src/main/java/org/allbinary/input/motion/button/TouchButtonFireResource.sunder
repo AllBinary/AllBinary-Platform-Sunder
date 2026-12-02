@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonFireResource extends TouchButtonResource
+var TouchButtonFireResource__sinit: s64 = 0s64;
+var TouchButtonFireResource__sv_instance: s64 = 0s64;
+func TouchButtonFireResource__sget_instance() s64 {
+    TouchButtonFireResource__clinit();
+    return TouchButtonFireResource__sv_instance;
+    return 0s64;
+}
+func TouchButtonFireResource__sset_instance(v: s64) s64 {
+    TouchButtonFireResource__clinit();
+    TouchButtonFireResource__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TouchButtonFireResource__clinit() s64 {
+    if (TouchButtonFireResource__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchButtonFireResource__sinit = 1s64;
+    TouchButtonResource__clinit();
+    TouchButtonFireResource__sv_instance = TouchButtonFireResource__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonFireResource__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonFireResource__s_getInstance_0() s64 {
+    TouchButtonFireResource__clinit();
+    return TouchButtonFireResource__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonFireResource__init_0(this: s64) s64 {
+    TouchButtonResource__init_2(this, jr_literal(&jls_77f03ed62b8c, startof("/touch_button_fire_64_by_64.png\0"), 31s64), jr_literal(&jls_3ab7d90e24c3, startof("/touch_button_fire_hint_64_by_64.png\0"), 36s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonFireResource__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonFireResource__new_0() s64 {
+    TouchButtonFireResource__clinit();
+    var this: s64 = jnew(jcid_TouchButtonFireResource, jsize_TouchButtonFireResource);
+    TouchButtonFireResource__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_77f03ed62b8c: s64 = 0s64;
+var jls_3ab7d90e24c3: s64 = 0s64;
+

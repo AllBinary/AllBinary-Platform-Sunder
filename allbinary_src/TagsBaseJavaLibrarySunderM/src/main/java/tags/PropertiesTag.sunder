@@ -1,0 +1,88 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage tags
+# jclass PropertiesTag extends CommandTag
+# jfield PropertiesTag logUtil propertiesHashMap
+var PropertiesTag__sinit: s64 = 0s64;
+func PropertiesTag__clinit() s64 {
+    if (PropertiesTag__sinit != 0s64) {
+        return 0s64;
+    }
+    PropertiesTag__sinit = 1s64;
+    CommandTag__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PropertiesTag__initFields(this: s64) s64 {
+    PropertiesTag__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PropertiesTag__init_0(this: s64) s64 {
+    CommandTag__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PropertiesTag__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(PropertiesTag__uget_logUtil(this), jgetf_START(PropertiesTag__uget_commonStrings(this)), this, jgetf_CONSTRUCTOR(PropertiesTag__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    PropertiesTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PropertiesTag__new_0() s64 {
+    PropertiesTag__clinit();
+    var this: s64 = jnew(jcid_PropertiesTag, jsize_PropertiesTag);
+    PropertiesTag__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PropertiesTag__m_getPropertiesHashMap_0(this: s64) s64 {
+    return PropertiesTag__uget_propertiesHashMap(this);
+    return 0s64;
+    return 0s64;
+}
+func PropertiesTag__m_doEndTag_0(this: s64) s64 {
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_JSPTAG(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(PropertiesTag__uget_logUtil(this), jr_literal(&jls_8c9089be75fa, startof("Tag Ended\0"), 9s64), this, jr_literal(&jls_8e0e5e40f77d, startof("doEndTag\0"), 8s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    PropertiesTag__uset_propertiesHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PropertiesTag__uget_EVAL_PAGE(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_8c9089be75fa: s64 = 0s64;
+var jls_8e0e5e40f77d: s64 = 0s64;
+

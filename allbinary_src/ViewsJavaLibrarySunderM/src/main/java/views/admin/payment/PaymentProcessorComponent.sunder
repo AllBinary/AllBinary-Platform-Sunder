@@ -1,0 +1,111 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.payment
+# jclass PaymentProcessorComponent extends HttpStoreComponentView
+# jfield PaymentProcessorComponent logUtil
+var PaymentProcessorComponent__sinit: s64 = 0s64;
+func PaymentProcessorComponent__clinit() s64 {
+    if (PaymentProcessorComponent__sinit != 0s64) {
+        return 0s64;
+    }
+    PaymentProcessorComponent__sinit = 1s64;
+    HttpStoreComponentView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PaymentProcessorComponent__initFields(this: s64) s64 {
+    PaymentProcessorComponent__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PaymentProcessorComponent__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentProcessorComponent__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PaymentProcessorComponent__new_1(p_transformInfoInterface: s64) s64 {
+    PaymentProcessorComponent__clinit();
+    var this: s64 = jnew(jcid_PaymentProcessorComponent, jsize_PaymentProcessorComponent);
+    PaymentProcessorComponent__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PaymentProcessorComponent__m_addDomNodeInterfaces_0(this: s64) s64 {
+    var l_paymentProcessorInterface: s64 = jm_getInstance_1__hU(PaymentProcessorInterfaceFactory__s_getInstance_0(), jm_getTransformInfoInterface_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_process_0(l_paymentProcessorInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_httpTransformInfoInterface: s64 = jm_getTransformInfoInterface_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_removeBasket_0(jm_getWeblisketSession_0(l_httpTransformInfoInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addDomNodeInterface_1__hO(this, l_paymentProcessorInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PaymentProcessorComponent__m_view_0(this: s64) s64 {
+    for true {
+        jm_addDomNodeInterfaces_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        return HttpStoreComponentView__m_view_0(this);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(PaymentProcessorComponent__uget_logUtil(this), jgetf_EXCEPTION(PaymentProcessorComponent__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_e6953765f488: s64 = 0s64;
+

@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass MultipleScrollSelectionFormHorizontalPaintable extends ItemIndexPaintable
+# jfield MultipleScrollSelectionFormHorizontalPaintable multipleScrollSelectionForm
+var MultipleScrollSelectionFormHorizontalPaintable__sinit: s64 = 0s64;
+func MultipleScrollSelectionFormHorizontalPaintable__clinit() s64 {
+    if (MultipleScrollSelectionFormHorizontalPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    MultipleScrollSelectionFormHorizontalPaintable__sinit = 1s64;
+    ItemIndexPaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func MultipleScrollSelectionFormHorizontalPaintable__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func MultipleScrollSelectionFormHorizontalPaintable__init_1(this: s64, p_multipleScrollSelectionForm: s64) s64 {
+    var l_multipleScrollSelectionForm: s64 = p_multipleScrollSelectionForm;
+    ItemIndexPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MultipleScrollSelectionFormHorizontalPaintable__initFields(this);
+    MultipleScrollSelectionFormHorizontalPaintable__uset_multipleScrollSelectionForm(this, l_multipleScrollSelectionForm);
+    return 0s64;
+    return 0s64;
+}
+func MultipleScrollSelectionFormHorizontalPaintable__new_1(p_multipleScrollSelectionForm: s64) s64 {
+    MultipleScrollSelectionFormHorizontalPaintable__clinit();
+    var this: s64 = jnew(jcid_MultipleScrollSelectionFormHorizontalPaintable, jsize_MultipleScrollSelectionFormHorizontalPaintable);
+    MultipleScrollSelectionFormHorizontalPaintable__init_1(this, p_multipleScrollSelectionForm);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MultipleScrollSelectionFormHorizontalPaintable__m_paint_5__pOIOII(this: s64, p_graphics: s64, p_index: s64, p_item: s64, p_dx: s64, p_dy: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_index: s64 = p_index;
+    var l_item: s64 = p_item;
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    return jm_paintHorizontal_5__hOIOII(MultipleScrollSelectionFormHorizontalPaintable__uget_multipleScrollSelectionForm(this), l_graphics, l_index, l_item, l_dx, l_dy);
+    return 0s64;
+    return 0s64;
+}
+

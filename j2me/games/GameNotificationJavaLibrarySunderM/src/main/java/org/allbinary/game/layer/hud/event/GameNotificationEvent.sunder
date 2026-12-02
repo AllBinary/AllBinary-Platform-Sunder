@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.hud.event
+# jclass GameNotificationEvent extends AllBinaryEventObject
+# jfield GameNotificationEvent string seconds basicColor removeable
+var GameNotificationEvent__sinit: s64 = 0s64;
+func GameNotificationEvent__clinit() s64 {
+    if (GameNotificationEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    GameNotificationEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEvent__initFields(this: s64) s64 {
+    GameNotificationEvent__uset_string(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameNotificationEvent__uset_basicColor(this, jgetf_BLACK(BasicColorFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEvent__init_5(this: s64, p_anyType: s64, p_string: s64, p_seconds: s64, p_basicColor: s64, p_permanent: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    var l_string: s64 = p_string;
+    var l_seconds: s64 = p_seconds;
+    var l_basicColor: s64 = p_basicColor;
+    var l_permanent: s64 = p_permanent;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameNotificationEvent__initFields(this);
+    jm_setString_1__hS(this, l_string);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameNotificationEvent__uset_seconds(this, l_seconds);
+    jm_setBasicColorP_1__hO(this, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameNotificationEvent__uset_removeable(this, l_permanent);
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEvent__new_5(p_anyType: s64, p_string: s64, p_seconds: s64, p_basicColor: s64, p_permanent: s64) s64 {
+    GameNotificationEvent__clinit();
+    var this: s64 = jnew(jcid_GameNotificationEvent, jsize_GameNotificationEvent);
+    GameNotificationEvent__init_5(this, p_anyType, p_string, p_seconds, p_basicColor, p_permanent);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameNotificationEvent__m_getString_0(this: s64) s64 {
+    return GameNotificationEvent__uget_string(this);
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEvent__m_getSeconds_0(this: s64) s64 {
+    return GameNotificationEvent__uget_seconds(this);
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEvent__m_getBasicColorP_0(this: s64) s64 {
+    return GameNotificationEvent__uget_basicColor(this);
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEvent__m_getPermanent_0(this: s64) s64 {
+    return GameNotificationEvent__uget_removeable(this);
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEvent__m_setString_1__pS(this: s64, p_string: s64) s64 {
+    var l_string: s64 = p_string;
+    GameNotificationEvent__uset_string(this, l_string);
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEvent__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    GameNotificationEvent__uset_basicColor(this, l_basicColor);
+    return 0s64;
+    return 0s64;
+}
+

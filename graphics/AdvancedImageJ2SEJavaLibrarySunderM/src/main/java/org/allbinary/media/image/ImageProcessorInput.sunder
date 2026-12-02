@@ -1,0 +1,66 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image
+# jclass ImageProcessorInput extends Object
+# jfield ImageProcessorInput bufferedImageArray files
+var ImageProcessorInput__sinit: s64 = 0s64;
+func ImageProcessorInput__clinit() s64 {
+    if (ImageProcessorInput__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageProcessorInput__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageProcessorInput__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageProcessorInput__init_2(this: s64, p_files: s64, p_bufferedImageArray: s64) s64 {
+    var l_files: s64 = p_files;
+    var l_bufferedImageArray: s64 = p_bufferedImageArray;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageProcessorInput__initFields(this);
+    ImageProcessorInput__uset_bufferedImageArray(this, l_bufferedImageArray);
+    ImageProcessorInput__uset_files(this, l_files);
+    return 0s64;
+    return 0s64;
+}
+func ImageProcessorInput__new_2(p_files: s64, p_bufferedImageArray: s64) s64 {
+    ImageProcessorInput__clinit();
+    var this: s64 = jnew(jcid_ImageProcessorInput, jsize_ImageProcessorInput);
+    ImageProcessorInput__init_2(this, p_files, p_bufferedImageArray);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageProcessorInput__m_getBufferedImageArray_0(this: s64) s64 {
+    return ImageProcessorInput__uget_bufferedImageArray(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageProcessorInput__m_getFiles_0(this: s64) s64 {
+    return ImageProcessorInput__uget_files(this);
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,163 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp
+# jclass EmailData extends Object
+var EmailData__sinit: s64 = 0s64;
+var EmailData__sv_SERVER: s64 = 0s64;
+func EmailData__sget_SERVER() s64 {
+    EmailData__clinit();
+    return EmailData__sv_SERVER;
+    return 0s64;
+}
+func EmailData__sset_SERVER(v: s64) s64 {
+    EmailData__clinit();
+    EmailData__sv_SERVER = v;
+    return v;
+    return 0s64;
+}
+var EmailData__sv_NAME: s64 = 0s64;
+func EmailData__sget_NAME() s64 {
+    EmailData__clinit();
+    return EmailData__sv_NAME;
+    return 0s64;
+}
+func EmailData__sset_NAME(v: s64) s64 {
+    EmailData__clinit();
+    EmailData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var EmailData__sv_FROM: s64 = 0s64;
+func EmailData__sget_FROM() s64 {
+    EmailData__clinit();
+    return EmailData__sv_FROM;
+    return 0s64;
+}
+func EmailData__sset_FROM(v: s64) s64 {
+    EmailData__clinit();
+    EmailData__sv_FROM = v;
+    return v;
+    return 0s64;
+}
+var EmailData__sv_TO: s64 = 0s64;
+func EmailData__sget_TO() s64 {
+    EmailData__clinit();
+    return EmailData__sv_TO;
+    return 0s64;
+}
+func EmailData__sset_TO(v: s64) s64 {
+    EmailData__clinit();
+    EmailData__sv_TO = v;
+    return v;
+    return 0s64;
+}
+var EmailData__sv_CC: s64 = 0s64;
+func EmailData__sget_CC() s64 {
+    EmailData__clinit();
+    return EmailData__sv_CC;
+    return 0s64;
+}
+func EmailData__sset_CC(v: s64) s64 {
+    EmailData__clinit();
+    EmailData__sv_CC = v;
+    return v;
+    return 0s64;
+}
+var EmailData__sv_BCC: s64 = 0s64;
+func EmailData__sget_BCC() s64 {
+    EmailData__clinit();
+    return EmailData__sv_BCC;
+    return 0s64;
+}
+func EmailData__sset_BCC(v: s64) s64 {
+    EmailData__clinit();
+    EmailData__sv_BCC = v;
+    return v;
+    return 0s64;
+}
+var EmailData__sv_SUBJECT: s64 = 0s64;
+func EmailData__sget_SUBJECT() s64 {
+    EmailData__clinit();
+    return EmailData__sv_SUBJECT;
+    return 0s64;
+}
+func EmailData__sset_SUBJECT(v: s64) s64 {
+    EmailData__clinit();
+    EmailData__sv_SUBJECT = v;
+    return v;
+    return 0s64;
+}
+var EmailData__sv_CONTENT: s64 = 0s64;
+func EmailData__sget_CONTENT() s64 {
+    EmailData__clinit();
+    return EmailData__sv_CONTENT;
+    return 0s64;
+}
+func EmailData__sset_CONTENT(v: s64) s64 {
+    EmailData__clinit();
+    EmailData__sv_CONTENT = v;
+    return v;
+    return 0s64;
+}
+func EmailData__clinit() s64 {
+    if (EmailData__sinit != 0s64) {
+        return 0s64;
+    }
+    EmailData__sinit = 1s64;
+    Object__clinit();
+    EmailData__sv_SERVER = jr_literal(&jls_0f765bbb788f, startof("EMAIL_SERVER\0"), 12s64);
+    EmailData__sv_NAME = jr_literal(&jls_dce437128df7, startof("EMAIL_NAME\0"), 10s64);
+    EmailData__sv_FROM = jr_literal(&jls_e13bcf2e62cc, startof("EMAIL_FROM\0"), 10s64);
+    EmailData__sv_TO = jr_literal(&jls_f77e9ab33535, startof("EMAIL_TO\0"), 8s64);
+    EmailData__sv_CC = jr_literal(&jls_f6ed34118451, startof("EMAIL_CC\0"), 8s64);
+    EmailData__sv_BCC = jr_literal(&jls_dd203f9bc6e2, startof("EMAIL_BCC\0"), 9s64);
+    EmailData__sv_SUBJECT = jr_literal(&jls_3502c5e0f414, startof("EMAIL_SUBJECT\0"), 13s64);
+    EmailData__sv_CONTENT = jr_literal(&jls_ed856afab625, startof("EMAIL_CONTENT\0"), 13s64);
+    return 0s64;
+    return 0s64;
+}
+func EmailData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func EmailData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmailData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func EmailData__new_0() s64 {
+    EmailData__clinit();
+    var this: s64 = jnew(jcid_EmailData, jsize_EmailData);
+    EmailData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_0f765bbb788f: s64 = 0s64;
+var jls_dce437128df7: s64 = 0s64;
+var jls_e13bcf2e62cc: s64 = 0s64;
+var jls_f77e9ab33535: s64 = 0s64;
+var jls_f6ed34118451: s64 = 0s64;
+var jls_dd203f9bc6e2: s64 = 0s64;
+var jls_3502c5e0f414: s64 = 0s64;
+var jls_ed856afab625: s64 = 0s64;
+

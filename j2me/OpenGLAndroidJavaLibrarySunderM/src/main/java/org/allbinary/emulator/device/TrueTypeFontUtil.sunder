@@ -1,0 +1,414 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# * 
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# * 
+# * Created By: Travis Berthelot 
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.emulator.device
+# jclass TrueTypeFontUtil extends TrueTypeFontUtilBase
+# jfield TrueTypeFontUtil logUtil preResourceImageUtil realFontSize fontImage
+var TrueTypeFontUtil__sinit: s64 = 0s64;
+var TrueTypeFontUtil__sv_instance: s64 = 0s64;
+func TrueTypeFontUtil__sget_instance() s64 {
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sv_instance;
+    return 0s64;
+}
+func TrueTypeFontUtil__sset_instance(v: s64) s64 {
+    TrueTypeFontUtil__clinit();
+    TrueTypeFontUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TrueTypeFontUtil__clinit() s64 {
+    if (TrueTypeFontUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtil__sinit = 1s64;
+    TrueTypeFontUtilBase__clinit();
+    TrueTypeFontUtil__sv_instance = TrueTypeFontUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__initFields(this: s64) s64 {
+    TrueTypeFontUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtil__uset_preResourceImageUtil(this, PreResourceImageUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtil__uset_realFontSize(this, 18s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtil__uset_fontImage(this, OpenGLESImage__sget_NULL_OPENGL_IMAGE());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__s_getInstance_0() s64 {
+    TrueTypeFontUtil__clinit();
+    return TrueTypeFontUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__init_0(this: s64) s64 {
+    TrueTypeFontUtilBase__init_1(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrueTypeFontUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__new_0() s64 {
+    TrueTypeFontUtil__clinit();
+    var this: s64 = jnew(jcid_TrueTypeFontUtil, jsize_TrueTypeFontUtil);
+    TrueTypeFontUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: s64) s64 {
+    for true {
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_file: s64 = jm_getFilesDir_0(jm_getContext_0(ResourceUtil__s_getInstance_0()));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_path: s64 = jr_concat(jr_strOf(jm_getAbsolutePath_0(l_file)), jgetf_FONT_ATLAS(CanvasStrings__s_getInstance_0()));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSOS(TrueTypeFontUtil__uget_logUtil(this), l_path, this, jgetf_CONSTRUCTOR(l_commonStrings));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_fos: s64 = FileOutputStream__new_1(l_path);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_bitmap: s64 = jm_getBitmap_0((jm_getImage_0(jgetf_openGLBitmap(TrueTypeFontUtil__uget_fontImage(this)))));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_compress_3__hUIO(l_bitmap, jgetf_PNG(Bitmap__sget_CompressFormat()), 100s64, l_fos);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_EXCEPTION(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: s64, p_gl: s64, p_filename: s64, p_cellSize: s64, p_basicColor: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_filename: s64 = p_filename;
+    var l_cellSize: s64 = p_cellSize;
+    var l_basicColor: s64 = p_basicColor;
+    if jt(jb((TrueTypeFontUtil__uget_fontImage(this) == OpenGLESImage__sget_NULL_OPENGL_IMAGE()))) {
+        var l_cellsPerRow2: s64 = ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) *% 2s64));
+        var l_cellsPerRow3: s64 = ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) *% 3s64));
+        var l_cellsPerRow4: s64 = ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) *% 4s64));
+        var l_cellsPerRow5: s64 = ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) *% 5s64));
+        var l_cellsPerRow6: s64 = ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) *% 6s64));
+        var l_cellsPerRow7: s64 = ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) *% 7s64));
+        var l_typeface: s64 = Typeface__sget_DEFAULT();
+        var l_textureSize: s64 = jm_getAsTextureSize_1__hU(this, ji((TrueTypeFontUtil__uget_CELLS_PER_ROW(this) *% l_cellSize)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_bitmap: s64 = Bitmap__s_createBitmap_3__hIIU(l_textureSize, l_textureSize, jgetf_ARGB_8888(Bitmap__sget_Config()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_canvas: s64 = Canvas__new_1(l_bitmap);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_paint: s64 = Paint__new_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setTypeface_1__hO(l_paint, l_typeface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setTextSize_1__hD(l_paint, jd2f(jl2d(TrueTypeFontUtil__uget_realFontSize(this))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setAlpha_1__hI(l_paint, jgetf_alpha(l_basicColor));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_setColor_1__hI(l_paint, jm_intValue_0(l_basicColor));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_biggestHeight: s64 = 0s64;
+        var l_bounds: s64 = Rect__new_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_x: s64 = 0s64;
+        var l_y: s64 = 0s64;
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N84472: bool = true;
+            for true {
+                if (not jfirst_N84472) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N84472 = false;
+                if (not jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) {
+                    break;
+                }
+                jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0s64, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_getTextBounds_4__hUIIO(l_paint, TrueTypeFontUtil__uget_characterArray(this), 0s64, 1s64, l_bounds);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, jgetf_right(l_bounds));
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((jlsub(jgetf_bottom(l_bounds), jgetf_top(l_bounds)) > l_biggestHeight))) {
+                    l_biggestHeight = jlsub(jgetf_bottom(l_bounds), jgetf_top(l_bounds));
+                }
+                l_x = ji(((jirem(l_index, TrueTypeFontUtil__uget_CELLS_PER_ROW(this))) *% l_cellSize));
+                l_x = ji((l_x +% (jishr(l_cellSize, 1s64))));
+                l_x = ji((l_x -% (jishr(jr_aget(TrueTypeFontUtil__uget__characterWidth(this), l_index), 1s64))));
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_y = 0s64;
+                if jt(jb((l_index >= TrueTypeFontUtil__uget_CELLS_PER_ROW(this)))) {
+                    l_y = ji((l_y +% l_cellSize));
+                }
+                if jt(jb((l_index >= l_cellsPerRow2))) {
+                    l_y = ji((l_y +% l_cellSize));
+                }
+                if jt(jb((l_index >= l_cellsPerRow3))) {
+                    l_y = ji((l_y +% l_cellSize));
+                }
+                if jt(jb((l_index >= l_cellsPerRow4))) {
+                    l_y = ji((l_y +% l_cellSize));
+                }
+                if jt(jb((l_index >= l_cellsPerRow5))) {
+                    l_y = ji((l_y +% l_cellSize));
+                }
+                if jt(jb((l_index >= l_cellsPerRow6))) {
+                    l_y = ji((l_y +% l_cellSize));
+                }
+                if jt(jb((l_index >= l_cellsPerRow7))) {
+                    l_y = ji((l_y +% l_cellSize));
+                }
+                l_y = ji((l_y +% l_cellSize));
+                l_y = ji((l_y -% (jishr(l_cellSize, 2s64))));
+                jm_drawText_6__hUIIDDO(l_canvas, TrueTypeFontUtil__uget_characterArray(this), 0s64, 1s64, jd2f(jd((jf(jd2f(jl2d(l_x))) - jf(jd(3.0f64))))), jd2f(jd((jf(jd2f(jl2d(l_y))) - jf(jd(6.0f64))))), l_paint);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_save_0(l_canvas);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_image: s64 = AndroidImmutableImage__s_create_1__hO(l_bitmap);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return TrueTypeFontUtil__uget_fontImage(this);
+    } else {
+        return TrueTypeFontUtil__uget_fontImage(this);
+    }
+    return 0s64;
+    return 0s64;
+}
+func TrueTypeFontUtil__m_getFontWidths_2__pSI(this: s64, p_filename: s64, p_fontSize: s64) s64 {
+    var l_filename: s64 = p_filename;
+    var l_fontSize: s64 = p_fontSize;
+    var l_typeface: s64 = Typeface__sget_DEFAULT();
+    var l_paint: s64 = Paint__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setTypeface_1__hO(l_paint, l_typeface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setTextSize_1__hD(l_paint, jd2f(jl2d(l_fontSize)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setARGB_4__hIIII(l_paint, 255s64, 255s64, 255s64, 255s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bounds: s64 = Rect__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N86100: bool = true;
+        for true {
+            if (not jfirst_N86100) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N86100 = false;
+            if (not jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) {
+                break;
+            }
+            jr_aset(TrueTypeFontUtil__uget_characterArray(this), 0s64, jm_charAt_1__hI(TrueTypeFontUtil__uget_pattern(this), l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_getTextBounds_4__hUIIO(l_paint, TrueTypeFontUtil__uget_characterArray(this), 0s64, 1s64, l_bounds);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_index < TrueTypeFontUtil__uget_lastCapIndex(this)))) {
+                if jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 49s64))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) +% 3s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 74s64))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 86s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 50s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 57s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 73s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 78s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 85s64)))))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) +% 1s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 52s64))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 67s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 69s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 79s64)))))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) -% 2s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 66s64))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 68s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 71s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 72s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 84s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 87s64)))))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) -% 3s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 65s64))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 81s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 82s64)))))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) -% 5s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 77s64))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) -% 6s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 109s64))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) -% 8s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } else {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, jgetf_right(l_bounds));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            } else {
+                if jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 32s64))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) +% 10s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 108s64))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 105s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 106s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 46s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 33s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 124s64)))))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) +% 6s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 102s64))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 116s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 117s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 118s64)))))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) +% 1s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 114s64))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) +% 2s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jt(jb((jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 97s64))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 98s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 103s64)))))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 117s64)))))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) -% 1s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 111s64))) or jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 101s64)))))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) -% 2s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } elif jt(jb((jr_aget(TrueTypeFontUtil__uget_characterArray(this), 0s64) == 109s64))) {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, ji((jgetf_right(l_bounds) -% 7s64)));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                } else {
+                    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), l_index, jgetf_right(l_bounds));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(TrueTypeFontUtil__uget__characterWidth(this), 0s64, ji(((jishr(l_fontSize, 1s64)) -% 2s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TrueTypeFontUtil__uget__characterWidth(this);
+    return 0s64;
+    return 0s64;
+}
+

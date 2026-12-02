@@ -1,0 +1,107 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles.shader
+# jclass CompositeShaderUpdater extends ShaderUpdater
+# jfield CompositeShaderUpdater commonSeps shaderStrings uniformBlockHandleArray uniformBlockArray uniformHandleArray uniformArray attributeHandleArray attributeArray
+var CompositeShaderUpdater__sinit: s64 = 0s64;
+var CompositeShaderUpdater__sv_instanceC: s64 = 0s64;
+func CompositeShaderUpdater__sget_instanceC() s64 {
+    CompositeShaderUpdater__clinit();
+    return CompositeShaderUpdater__sv_instanceC;
+    return 0s64;
+}
+func CompositeShaderUpdater__sset_instanceC(v: s64) s64 {
+    CompositeShaderUpdater__clinit();
+    CompositeShaderUpdater__sv_instanceC = v;
+    return v;
+    return 0s64;
+}
+func CompositeShaderUpdater__clinit() s64 {
+    if (CompositeShaderUpdater__sinit != 0s64) {
+        return 0s64;
+    }
+    CompositeShaderUpdater__sinit = 1s64;
+    ShaderUpdater__clinit();
+    CompositeShaderUpdater__sv_instanceC = CompositeShaderUpdater__new_4(jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jm_getArrayInstance_0(StringUtil__s_getInstance_0()), jgetf_NULL_INT_ARRAY(NullUtil__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+func CompositeShaderUpdater__initFields(this: s64) s64 {
+    CompositeShaderUpdater__uset_commonSeps(this, CommonSeps__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompositeShaderUpdater__uset_shaderStrings(this, ShaderStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompositeShaderUpdater__s_getInstance_0() s64 {
+    CompositeShaderUpdater__clinit();
+    return CompositeShaderUpdater__sget_instanceC();
+    return 0s64;
+    return 0s64;
+}
+func CompositeShaderUpdater__init_4(this: s64, p_uniformBlockArray: s64, p_uniformArray: s64, p_attributeArray: s64, p_attributeHandleArray: s64) s64 {
+    var l_uniformBlockArray: s64 = p_uniformBlockArray;
+    var l_uniformArray: s64 = p_uniformArray;
+    var l_attributeArray: s64 = p_attributeArray;
+    var l_attributeHandleArray: s64 = p_attributeHandleArray;
+    ShaderUpdater__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompositeShaderUpdater__initFields(this);
+    CompositeShaderUpdater__uset_uniformBlockArray(this, l_uniformBlockArray);
+    CompositeShaderUpdater__uset_uniformBlockHandleArray(this, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformBlockArray(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompositeShaderUpdater__uset_uniformArray(this, l_uniformArray);
+    CompositeShaderUpdater__uset_uniformHandleArray(this, jr_newArray(jr_alen(CompositeShaderUpdater__uget_uniformArray(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CompositeShaderUpdater__uset_attributeArray(this, l_attributeArray);
+    CompositeShaderUpdater__uset_attributeHandleArray(this, l_attributeHandleArray);
+    return 0s64;
+    return 0s64;
+}
+func CompositeShaderUpdater__new_4(p_uniformBlockArray: s64, p_uniformArray: s64, p_attributeArray: s64, p_attributeHandleArray: s64) s64 {
+    CompositeShaderUpdater__clinit();
+    var this: s64 = jnew(jcid_CompositeShaderUpdater, jsize_CompositeShaderUpdater);
+    CompositeShaderUpdater__init_4(this, p_uniformBlockArray, p_uniformArray, p_attributeArray, p_attributeHandleArray);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CompositeShaderUpdater__m_onSurfaceCreated_3__pOOI(this: s64, p_gl: s64, p_eglConfig: s64, p_programHandle: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_eglConfig: s64 = p_eglConfig;
+    var l_programHandle: s64 = p_programHandle;
+    return 0s64;
+    return 0s64;
+}
+func CompositeShaderUpdater__m_onSurfaceDestroyed_1__pO(this: s64, p_gl: s64) s64 {
+    var l_gl: s64 = p_gl;
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,514 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.inventory
+# jclass InventoryUploadMediaUtil extends Object
+# jfield InventoryUploadMediaUtil logUtil mediaUtil LARGEWIDTH LARGEHEIGHT MEDIUMWIDTH MEDIUMHEIGHT SMALLWIDTH SMALLHEIGHT SMALL MEDIUM LARGE storeFrontInterface itemInterface
+var InventoryUploadMediaUtil__sinit: s64 = 0s64;
+func InventoryUploadMediaUtil__clinit() s64 {
+    if (InventoryUploadMediaUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func InventoryUploadMediaUtil__initFields(this: s64) s64 {
+    InventoryUploadMediaUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_mediaUtil(this, MediaUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_LARGEWIDTH(this, 1024s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_LARGEHEIGHT(this, 1024s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_MEDIUMWIDTH(this, 256s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_MEDIUMHEIGHT(this, 256s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_SMALLWIDTH(this, 128s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_SMALLHEIGHT(this, 128s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_SMALL(this, jr_literal(&jls_2fbf3af57f01, startof("Small\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_MEDIUM(this, jr_literal(&jls_fe2bfd0f3eaa, startof("Medium\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__uset_LARGE(this, jr_literal(&jls_3a9c995b3835, startof("Large\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InventoryUploadMediaUtil__init_2(this: s64, p_storeFrontInterface: s64, p_itemInterface: s64) s64 {
+    var l_storeFrontInterface: s64 = p_storeFrontInterface;
+    var l_itemInterface: s64 = p_itemInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InventoryUploadMediaUtil__initFields(this);
+    InventoryUploadMediaUtil__uset_storeFrontInterface(this, l_storeFrontInterface);
+    InventoryUploadMediaUtil__uset_itemInterface(this, l_itemInterface);
+    return 0s64;
+    return 0s64;
+}
+func InventoryUploadMediaUtil__new_2(p_storeFrontInterface: s64, p_itemInterface: s64) s64 {
+    InventoryUploadMediaUtil__clinit();
+    var this: s64 = jnew(jcid_InventoryUploadMediaUtil, jsize_InventoryUploadMediaUtil);
+    InventoryUploadMediaUtil__init_2(this, p_storeFrontInterface, p_itemInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InventoryUploadMediaUtil__m_saveFiles_3__pASO(this: s64, p_byteArray: s64, p_fileName: s64, p_mediaData: s64) s64 {
+    var l_byteArray: s64 = p_byteArray;
+    var l_fileName: s64 = p_fileName;
+    var l_mediaData: s64 = p_mediaData;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_literal(&jls_2b42f16d5cf4, startof("Start FileName: \0"), 16s64), l_fileName), this, jr_literal(&jls_0b79ff46fe53, startof("saveFiles()\0"), 11s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), l_fileName)) {
+        jthrow(Exception__new_1(jr_literal(&jls_e4b7d4d67872, startof("Image File Name Was Null\0"), 24s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_fileUtil: s64 = FileUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getCurrentHostNamePath_0(InventoryUploadMediaUtil__uget_storeFrontInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getCategory_0(InventoryUploadMediaUtil__uget_itemInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_fullPath: s64 = jm_toString_0(l_stringBuffer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_imageDirectoryFile: s64 = AbFile__s_createAbFile_1__hS(l_fullPath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jnot(jm_isDirectory_0(l_imageDirectoryFile))) {
+        jthrow(Exception__new_1(jr_literal(&jls_2e98250f65e3, startof("Unable to save file to non existant directory\0"), 45s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fullPath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_mediaData));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_originalImageFile: s64 = AbFile__s_createAbFile_1__hS(jm_toString_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_literal(&jls_42b7c2358614, startof("Saving Original Image: \0"), 23s64), jr_strOf(l_originalImageFile)), this, jr_literal(&jls_0b79ff46fe53, startof("saveFiles()\0"), 11s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_createNewFile_0(l_originalImageFile);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_originalImageFile);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_uploadMedia: s64 = UploadMediaSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_isMediaSupported: s64 = jb((jt(jm_isWriterSupported_1__hS(l_uploadMedia, jm_getName_0(l_mediaData))) or jt(jm_isReaderSupported_1__hS(l_uploadMedia, jm_getName_0(l_mediaData)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d2137bad49dc, startof("Is Image Type: \0"), 15s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jm_getName_0(l_mediaData));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_0a5a59233e24, startof(" supported: \0"), 12s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_appendboolean_1__hZ(l_stringBuffer, l_isMediaSupported);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_0b79ff46fe53, startof("saveFiles()\0"), 11s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_defaultMediaData: s64 = MediaData__s_getDefault_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setFileNames_1__hS(this, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(l_isMediaSupported) {
+        var l_isMediaResizable: s64 = jm_isWriterMedia_2__hSS(l_uploadMedia, jm_getName_0(l_mediaData), jgetf_RESIZABLE_MEDIA(MediaTypeData__s_getInstance_0()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_071f83907f8e, startof("Is \0"), 3s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jm_toString_0(l_mediaData));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_64631890ec3f, startof(" Image Resize Supported:\0"), 24s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_appendboolean_1__hZ(l_stringBuffer, jm_isSupported_1__hS(l_uploadMedia, jm_getName_0(l_mediaData)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5b3cbfd683ff, startof(" WriterMedia: \0"), 14s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_appendboolean_1__hZ(l_stringBuffer, l_isMediaResizable);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_0b79ff46fe53, startof("saveFiles()\0"), 11s64));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        if jt(l_isMediaResizable) {
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_literal(&jls_c3d6d67854ee, startof("Saving Small Image: \0"), 20s64), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_literal(&jls_0b79ff46fe53, startof("saveFiles()\0"), 11s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+            jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_mediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        } else {
+            var l_isConvertable: s64 = jm_isConvertableTo_1__hO(l_mediaData, l_defaultMediaData);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+                jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_6baa605fff9f, startof("Converting: \0"), 12s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(l_defaultMediaData));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_926a00eb2351, startof(" into \0"), 6s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(l_mediaData));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_append_1__hS(l_stringBuffer, jr_literal(&jls_14fe4ea2ddf6, startof(" if Convertable is it: \0"), 23s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_appendboolean_1__hZ(l_stringBuffer, l_isConvertable);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jr_literal(&jls_0b79ff46fe53, startof("saveFiles()\0"), 11s64));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+            if jt(l_isConvertable) {
+                if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+                    jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jr_concat(jr_literal(&jls_c3d6d67854ee, startof("Saving Small Image: \0"), 20s64), jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this))), this, jr_literal(&jls_0b79ff46fe53, startof("saveFiles()\0"), 11s64));
+                    if (jexc != 0s64) {
+                        return 0s64;
+                    }
+                }
+                jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_SMALLWIDTH(this), InventoryUploadMediaUtil__uget_SMALLHEIGHT(this));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_MEDIUMWIDTH(this), InventoryUploadMediaUtil__uget_MEDIUMHEIGHT(this));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_saveImageFile_6__hOSSOII(InventoryUploadMediaUtil__uget_mediaUtil(this), l_originalImageFile, jm_getLargeImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)), l_fullPath, l_defaultMediaData, InventoryUploadMediaUtil__uget_LARGEWIDTH(this), InventoryUploadMediaUtil__uget_LARGEHEIGHT(this));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            } else {
+                var l_smallImageFile: s64 = AbFile__s_createAbFile_1__hS(jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_createNewFile_0(l_smallImageFile);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_smallImageFile);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                var l_mediumImageFile: s64 = AbFile__s_createAbFile_1__hS(jm_getMediumImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_createNewFile_0(l_smallImageFile);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_mediumImageFile);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                var l_largeImageFile: s64 = AbFile__s_createAbFile_1__hS(jm_getSmallImage_0(InventoryUploadMediaUtil__uget_itemInterface(this)));
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_createNewFile_0(l_largeImageFile);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_write_2__hOO(l_fileUtil, ByteArrayInputStream__new_1(l_byteArray), l_largeImageFile);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+        }
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_CATEGORY(LogConfigTypeFactory__s_getInstance_0()))) {
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(InventoryUploadMediaUtil__uget_logUtil(this), jgetf_END(l_commonStrings), this, jr_literal(&jls_0b79ff46fe53, startof("saveFiles()\0"), 11s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return InventoryUploadMediaUtil__uget_itemInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func InventoryUploadMediaUtil__m_setFileNames_1__pS(this: s64, p_fileName: s64) s64 {
+    var l_fileName: s64 = p_fileName;
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getId_0(InventoryUploadMediaUtil__uget_itemInterface(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_EXTENSION_SEP(AbPathData__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(MediaData__s_getDefault_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_END: s64 = jm_toString_0(l_stringBuffer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, InventoryUploadMediaUtil__uget_SMALL(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_END);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_newImageFileName: s64 = jm_toString_0(l_stringBuffer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setSmallImage_1__hS(InventoryUploadMediaUtil__uget_itemInterface(this), l_newImageFileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, InventoryUploadMediaUtil__uget_MEDIUM(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_END);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_newImageFileName = jm_toString_0(l_stringBuffer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMediumImage_1__hS(InventoryUploadMediaUtil__uget_itemInterface(this), l_newImageFileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, InventoryUploadMediaUtil__uget_LARGE(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_END);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_newImageFileName = jm_toString_0(l_stringBuffer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLargeImage_1__hS(InventoryUploadMediaUtil__uget_itemInterface(this), l_newImageFileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_2fbf3af57f01: s64 = 0s64;
+var jls_fe2bfd0f3eaa: s64 = 0s64;
+var jls_3a9c995b3835: s64 = 0s64;
+var jls_2b42f16d5cf4: s64 = 0s64;
+var jls_0b79ff46fe53: s64 = 0s64;
+var jls_e4b7d4d67872: s64 = 0s64;
+var jls_2e98250f65e3: s64 = 0s64;
+var jls_42b7c2358614: s64 = 0s64;
+var jls_d2137bad49dc: s64 = 0s64;
+var jls_0a5a59233e24: s64 = 0s64;
+var jls_071f83907f8e: s64 = 0s64;
+var jls_64631890ec3f: s64 = 0s64;
+var jls_5b3cbfd683ff: s64 = 0s64;
+var jls_c3d6d67854ee: s64 = 0s64;
+var jls_6baa605fff9f: s64 = 0s64;
+var jls_926a00eb2351: s64 = 0s64;
+var jls_14fe4ea2ddf6: s64 = 0s64;
+

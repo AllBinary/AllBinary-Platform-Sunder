@@ -1,0 +1,92 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.math
+# jclass MathData extends Object
+# jfield MathData EQUALS PLUS GREATER_THAN MINUS DIVIDE MULTIPLY
+var MathData__sinit: s64 = 0s64;
+var MathData__sv_instance: s64 = 0s64;
+func MathData__sget_instance() s64 {
+    MathData__clinit();
+    return MathData__sv_instance;
+    return 0s64;
+}
+func MathData__sset_instance(v: s64) s64 {
+    MathData__clinit();
+    MathData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func MathData__clinit() s64 {
+    if (MathData__sinit != 0s64) {
+        return 0s64;
+    }
+    MathData__sinit = 1s64;
+    Object__clinit();
+    MathData__sv_instance = MathData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func MathData__initFields(this: s64) s64 {
+    MathData__uset_PLUS(this, jr_literal(&jls_996990f89d9f, startof("+\0"), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MathData__uset_GREATER_THAN(this, jr_literal(&jls_2c72223a6da3, startof(">\0"), 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MathData__s_getInstance_0() s64 {
+    MathData__clinit();
+    return MathData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func MathData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MathData__initFields(this);
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MathData__uset_EQUALS(this, jgetf_EQUALS(l_commonSeps));
+    MathData__uset_MINUS(this, jgetf_DASH(l_commonSeps));
+    MathData__uset_DIVIDE(this, jgetf_FORWARD_SLASH(l_commonSeps));
+    MathData__uset_MULTIPLY(this, jgetf_STAR(CommonPhoneStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MathData__new_0() s64 {
+    MathData__clinit();
+    var this: s64 = jnew(jcid_MathData, jsize_MathData);
+    MathData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_996990f89d9f: s64 = 0s64;
+var jls_2c72223a6da3: s64 = 0s64;
+

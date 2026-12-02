@@ -1,0 +1,63 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.util
+# jclass BasicArrayListS extends BasicArrayList
+var BasicArrayListS__sinit: s64 = 0s64;
+func BasicArrayListS__clinit() s64 {
+    if (BasicArrayListS__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicArrayListS__sinit = 1s64;
+    BasicArrayList__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListS__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListS__init_1(this: s64, p_size: s64) s64 {
+    var l_size: s64 = p_size;
+    BasicArrayList__init_1(this, jgetf_NULL_OBJECT_ARRAY(NullUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicArrayListS__initFields(this);
+    if jt(jb((l_size < 0s64))) {
+        jthrow(IllegalArgumentException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_fd3e2afd2a24, startof("Init Size Exception: \0"), 21s64)), l_size))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    BasicArrayListS__uset_objectArray(this, jr_newArray(l_size));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicArrayListS__new_1(p_size: s64) s64 {
+    BasicArrayListS__clinit();
+    var this: s64 = jnew(jcid_BasicArrayListS, jsize_BasicArrayListS);
+    BasicArrayListS__init_1(this, p_size);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_fd3e2afd2a24: s64 = 0s64;
+

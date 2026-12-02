@@ -1,0 +1,86 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input.form
+# jclass PrimaryWaypointHelper extends Object
+# jfield PrimaryWaypointHelper waypointLayer
+var PrimaryWaypointHelper__sinit: s64 = 0s64;
+var PrimaryWaypointHelper__sv_instance: s64 = 0s64;
+func PrimaryWaypointHelper__sget_instance() s64 {
+    PrimaryWaypointHelper__clinit();
+    return PrimaryWaypointHelper__sv_instance;
+    return 0s64;
+}
+func PrimaryWaypointHelper__sset_instance(v: s64) s64 {
+    PrimaryWaypointHelper__clinit();
+    PrimaryWaypointHelper__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PrimaryWaypointHelper__clinit() s64 {
+    if (PrimaryWaypointHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    PrimaryWaypointHelper__sinit = 1s64;
+    Object__clinit();
+    PrimaryWaypointHelper__sv_instance = PrimaryWaypointHelper__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PrimaryWaypointHelper__initFields(this: s64) s64 {
+    PrimaryWaypointHelper__uset_waypointLayer(this, NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PrimaryWaypointHelper__s_getInstance_0() s64 {
+    PrimaryWaypointHelper__clinit();
+    return PrimaryWaypointHelper__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func PrimaryWaypointHelper__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PrimaryWaypointHelper__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PrimaryWaypointHelper__new_0() s64 {
+    PrimaryWaypointHelper__clinit();
+    var this: s64 = jnew(jcid_PrimaryWaypointHelper, jsize_PrimaryWaypointHelper);
+    PrimaryWaypointHelper__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PrimaryWaypointHelper__m_getWaypointLayer_0(this: s64) s64 {
+    return PrimaryWaypointHelper__uget_waypointLayer(this);
+    return 0s64;
+    return 0s64;
+}
+func PrimaryWaypointHelper__m_setWaypointLayer_1__pO(this: s64, p_waypointLayer: s64) s64 {
+    var l_waypointLayer: s64 = p_waypointLayer;
+    PrimaryWaypointHelper__uset_waypointLayer(this, l_waypointLayer);
+    return 0s64;
+    return 0s64;
+}
+

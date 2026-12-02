@@ -1,0 +1,111 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.hud.event
+# jclass GameNotificationEventHandler extends BasicEventHandler
+# jfield GameNotificationEventHandler enabled
+var GameNotificationEventHandler__sinit: s64 = 0s64;
+var GameNotificationEventHandler__sv_instance: s64 = 0s64;
+func GameNotificationEventHandler__sget_instance() s64 {
+    GameNotificationEventHandler__clinit();
+    return GameNotificationEventHandler__sv_instance;
+    return 0s64;
+}
+func GameNotificationEventHandler__sset_instance(v: s64) s64 {
+    GameNotificationEventHandler__clinit();
+    GameNotificationEventHandler__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameNotificationEventHandler__clinit() s64 {
+    if (GameNotificationEventHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    GameNotificationEventHandler__sinit = 1s64;
+    BasicEventHandler__clinit();
+    GameNotificationEventHandler__sv_instance = GameNotificationEventHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEventHandler__initFields(this: s64) s64 {
+    GameNotificationEventHandler__uset_enabled(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEventHandler__init_0(this: s64) s64 {
+    BasicEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameNotificationEventHandler__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEventHandler__new_0() s64 {
+    GameNotificationEventHandler__clinit();
+    var this: s64 = jnew(jcid_GameNotificationEventHandler, jsize_GameNotificationEventHandler);
+    GameNotificationEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameNotificationEventHandler__m_removeAllListeners_0(this: s64) s64 {
+    var l_eventListenerInterface: s64 = NullEventListener__sget_NULL_EVENT_LISTENER();
+    var l_list: s64 = GameNotificationEventHandler__uget_eventListenerInterfaceList(this);
+    if jt(jb((jm_size_0(l_list) > 0s64))) {
+        l_eventListenerInterface = jr_aget(jgetf_objectArray(l_list), 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    BasicEventHandler__m_removeAllListeners_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_eventListenerInterface != NullEventListener__sget_NULL_EVENT_LISTENER()))) {
+        jm_addListenerInterface_1__hO(this, l_eventListenerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEventHandler__s_getInstance_0() s64 {
+    GameNotificationEventHandler__clinit();
+    return GameNotificationEventHandler__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    if jt(jnot(GameNotificationEventHandler__uget_enabled(this))) {
+        return 0s64;
+    }
+    var l_gameNotificationListenerInterface: s64 = l_eventListenerInterface;
+    jm_onGameNotificationEvent_1__hO(l_gameNotificationListenerInterface, l_eventObject);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

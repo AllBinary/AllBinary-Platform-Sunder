@@ -1,0 +1,117 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.actions.script.condition.processors.output
+# jclass ImageActionScriptOutputProcessor extends Object
+# jfield ImageActionScriptOutputProcessor logUtil
+var ImageActionScriptOutputProcessor__sinit: s64 = 0s64;
+func ImageActionScriptOutputProcessor__clinit() s64 {
+    if (ImageActionScriptOutputProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutputProcessor__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutputProcessor__initFields(this: s64) s64 {
+    ImageActionScriptOutputProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutputProcessor__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageActionScriptOutputProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageActionScriptOutputProcessor__new_0() s64 {
+    ImageActionScriptOutputProcessor__clinit();
+    var this: s64 = jnew(jcid_ImageActionScriptOutputProcessor, jsize_ImageActionScriptOutputProcessor);
+    ImageActionScriptOutputProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageActionScriptOutputProcessor__s_process_2__pOO(p_imageActionScriptOutputInterface: s64, p_frame: s64) s64 {
+    ImageActionScriptOutputProcessor__clinit();
+    var l_imageActionScriptOutputInterface: s64 = p_imageActionScriptOutputInterface;
+    var l_frame: s64 = p_frame;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSSS(l_logUtil, jr_concat(jr_literal(&jls_32b22b992d72, startof("Start - Processing at: \0"), 23s64), jm_toString_0(l_imageActionScriptOutputInterface)), jr_literal(&jls_150ea8abbbe2, startof("ImageActionScriptOutputProcessor\0"), 32s64), jgetf_PROCESS(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_imageTypes: s64 = jm_getImageTypes_0(l_imageActionScriptOutputInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_vector: s64 = jm_getVector_0(l_imageTypes);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(l_vector);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N68658: bool = true;
+        for true {
+            if (not jfirst_N68658) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68658 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_imageType: s64 = jm_get_1__hI(l_vector, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_imageIOInterface: s64 = InputImageIOInterfaceFactory__s_getInstance_1__hO(l_imageType);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_save_1__hO(l_imageIOInterface, l_frame);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_32b22b992d72: s64 = 0s64;
+var jls_150ea8abbbe2: s64 = 0s64;
+

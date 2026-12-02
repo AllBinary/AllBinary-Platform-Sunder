@@ -1,0 +1,68 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass ColorChangeEvent extends AllBinaryEventObject
+# jfield ColorChangeEvent basicColor
+var ColorChangeEvent__sinit: s64 = 0s64;
+func ColorChangeEvent__clinit() s64 {
+    if (ColorChangeEvent__sinit != 0s64) {
+        return 0s64;
+    }
+    ColorChangeEvent__sinit = 1s64;
+    AllBinaryEventObject__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ColorChangeEvent__initFields(this: s64) s64 {
+    ColorChangeEvent__uset_basicColor(this, jgetf_WHITE(BasicColorFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ColorChangeEvent__init_1(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    AllBinaryEventObject__init_1(this, l_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ColorChangeEvent__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ColorChangeEvent__new_1(p_anyType: s64) s64 {
+    ColorChangeEvent__clinit();
+    var this: s64 = jnew(jcid_ColorChangeEvent, jsize_ColorChangeEvent);
+    ColorChangeEvent__init_1(this, p_anyType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ColorChangeEvent__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    ColorChangeEvent__uset_basicColor(this, l_basicColor);
+    return 0s64;
+    return 0s64;
+}
+func ColorChangeEvent__m_getBasicColorP_0(this: s64) s64 {
+    return ColorChangeEvent__uget_basicColor(this);
+    return 0s64;
+    return 0s64;
+}
+

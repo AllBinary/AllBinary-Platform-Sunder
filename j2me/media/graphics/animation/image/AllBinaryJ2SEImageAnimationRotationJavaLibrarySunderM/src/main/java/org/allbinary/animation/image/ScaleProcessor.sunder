@@ -1,0 +1,112 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass ScaleProcessor extends ScaleBaseProcessor
+# jfield ScaleProcessor logUtil commonStrings imageScaleUtil
+var ScaleProcessor__sinit: s64 = 0s64;
+var ScaleProcessor__sv_instanceC: s64 = 0s64;
+func ScaleProcessor__sget_instanceC() s64 {
+    ScaleProcessor__clinit();
+    return ScaleProcessor__sv_instanceC;
+    return 0s64;
+}
+func ScaleProcessor__sset_instanceC(v: s64) s64 {
+    ScaleProcessor__clinit();
+    ScaleProcessor__sv_instanceC = v;
+    return v;
+    return 0s64;
+}
+func ScaleProcessor__clinit() s64 {
+    if (ScaleProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    ScaleProcessor__sinit = 1s64;
+    ScaleBaseProcessor__clinit();
+    ScaleProcessor__sv_instanceC = ScaleProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ScaleProcessor__initFields(this: s64) s64 {
+    ScaleProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ScaleProcessor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ScaleProcessor__uset_imageScaleUtil(this, ImageScaleUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ScaleProcessor__init_0(this: s64) s64 {
+    ScaleBaseProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ScaleProcessor__initFields(this);
+    return 0s64;
+}
+func ScaleProcessor__new_0() s64 {
+    ScaleProcessor__clinit();
+    var this: s64 = jnew(jcid_ScaleProcessor, jsize_ScaleProcessor);
+    ScaleProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ScaleProcessor__s_getInstance_0() s64 {
+    ScaleProcessor__clinit();
+    return ScaleProcessor__sget_instanceC();
+    return 0s64;
+    return 0s64;
+}
+func ScaleProcessor__m_update_8__pOAAIDDDD(this: s64, p_originalImage: s64, p_originalImageArray: s64, p_ximageToShowArray: s64, p_unused: s64, p_scaleX: s64, p_scaleY: s64, p_maxScaleX: s64, p_maxScaleY: s64) s64 {
+    var l_originalImage: s64 = p_originalImage;
+    var l_originalImageArray: s64 = p_originalImageArray;
+    var l_ximageToShowArray: s64 = p_ximageToShowArray;
+    var l_unused: s64 = p_unused;
+    var l_scaleX: s64 = p_scaleX;
+    var l_scaleY: s64 = p_scaleY;
+    var l_maxScaleX: s64 = p_maxScaleX;
+    var l_maxScaleY: s64 = p_maxScaleY;
+    for true {
+        jm_scale2_8__hOAAIDDDD(ScaleProcessor__uget_imageScaleUtil(this), l_originalImage, l_originalImageArray, l_ximageToShowArray, l_unused, l_scaleX, l_scaleY, l_maxScaleX, l_maxScaleY);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ScaleProcessor__uget_logUtil(this), jgetf_EXCEPTION(ScaleProcessor__uget_commonStrings(this)), this, jgetf_UPDATE(ScaleProcessor__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

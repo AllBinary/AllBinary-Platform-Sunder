@@ -1,0 +1,115 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os
+# jclass OperatingSystemFactory extends Object
+# jfield OperatingSystemFactory logUtil genericOperatingSystem
+var OperatingSystemFactory__sinit: s64 = 0s64;
+var OperatingSystemFactory__sv_instance: s64 = 0s64;
+func OperatingSystemFactory__sget_instance() s64 {
+    OperatingSystemFactory__clinit();
+    return OperatingSystemFactory__sv_instance;
+    return 0s64;
+}
+func OperatingSystemFactory__sset_instance(v: s64) s64 {
+    OperatingSystemFactory__clinit();
+    OperatingSystemFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OperatingSystemFactory__clinit() s64 {
+    if (OperatingSystemFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    OperatingSystemFactory__sinit = 1s64;
+    Object__clinit();
+    OperatingSystemFactory__sv_instance = OperatingSystemFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystemFactory__initFields(this: s64) s64 {
+    OperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystemFactory__uset_genericOperatingSystem(this, NoOperatingSystem__sget_NO_OPERATING_SYSTEM());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystemFactory__s_getInstance_0() s64 {
+    OperatingSystemFactory__clinit();
+    return OperatingSystemFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystemFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystemFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystemFactory__new_0() s64 {
+    OperatingSystemFactory__clinit();
+    var this: s64 = jnew(jcid_OperatingSystemFactory, jsize_OperatingSystemFactory);
+    OperatingSystemFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OperatingSystemFactory__m_getOperatingSystemInstance_0(this: s64) s64 {
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        var l_osString: s64 = jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_c98a7aa89aaf, startof("OperatingSystem Info: \0"), 22s64)), jm_toString_0(OperatingSystemFactory__uget_genericOperatingSystem(this))));
+        if (jexc != 0s64) {
+            break;
+        }
+        jr_println(l_osString);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSOS(OperatingSystemFactory__uget_logUtil(this), l_osString, this, jgetf_GET_INSTANCE(l_commonStrings));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(OperatingSystemFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OperatingSystemFactory__uget_genericOperatingSystem(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_c98a7aa89aaf: s64 = 0s64;
+

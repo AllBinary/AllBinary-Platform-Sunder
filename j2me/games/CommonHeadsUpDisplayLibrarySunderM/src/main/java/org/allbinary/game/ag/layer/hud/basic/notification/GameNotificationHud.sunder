@@ -1,0 +1,124 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.hud.basic.notification
+# jclass GameNotificationHud extends BasicHud implements GameNotificationListenerInterface
+# jfield GameNotificationHud METHOD_NAME lastGameNotificationEvent
+var GameNotificationHud__sinit: s64 = 0s64;
+var GameNotificationHud__sv_NULL_GAME_NOTIFICATION: s64 = 0s64;
+func GameNotificationHud__sget_NULL_GAME_NOTIFICATION() s64 {
+    GameNotificationHud__clinit();
+    return GameNotificationHud__sv_NULL_GAME_NOTIFICATION;
+    return 0s64;
+}
+func GameNotificationHud__sset_NULL_GAME_NOTIFICATION(v: s64) s64 {
+    GameNotificationHud__clinit();
+    GameNotificationHud__sv_NULL_GAME_NOTIFICATION = v;
+    return v;
+    return 0s64;
+}
+func GameNotificationHud__clinit() s64 {
+    if (GameNotificationHud__sinit != 0s64) {
+        return 0s64;
+    }
+    GameNotificationHud__sinit = 1s64;
+    BasicHud__clinit();
+    GameNotificationHud__sv_NULL_GAME_NOTIFICATION = GameNotificationHud__new_4(jgetf_TOPCENTER(BasicHudFactory__s_getInstance_0()), jgetf_HORIZONTAL(BasicHudFactory__s_getInstance_0()), 0s64, jgetf_RED(BasicColorFactory__s_getInstance_0()));
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationHud__initFields(this: s64) s64 {
+    GameNotificationHud__uset_METHOD_NAME(this, jr_literal(&jls_3f12efd2cbe2, startof("onGameNotificationEvent\0"), 23s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameNotificationHud__uset_lastGameNotificationEvent(this, GameNotification__sget_NULL_GAME_NOTIFICATION_EVENT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationHud__init_4(this: s64, p_location: s64, p_direction: s64, p_bufferZone: s64, p_basicColor: s64) s64 {
+    var l_location: s64 = p_location;
+    var l_direction: s64 = p_direction;
+    var l_bufferZone: s64 = p_bufferZone;
+    var l_basicColor: s64 = p_basicColor;
+    BasicHud__init_4(this, l_location, l_direction, l_bufferZone, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameNotificationHud__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationHud__new_4(p_location: s64, p_direction: s64, p_bufferZone: s64, p_basicColor: s64) s64 {
+    GameNotificationHud__clinit();
+    var this: s64 = jnew(jcid_GameNotificationHud, jsize_GameNotificationHud);
+    GameNotificationHud__init_4(this, p_location, p_direction, p_bufferZone, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameNotificationHud__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationHud__m_onGameNotificationEvent_1__pO(this: s64, p_gameNotificationEvent: s64) s64 {
+    var l_gameNotificationEvent: s64 = p_gameNotificationEvent;
+    if jt(jb((GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent))) {
+        GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent);
+        jm_putF_3__hSOS(GameNotificationHud__uget_logUtil(this), jm_getString_0(l_gameNotificationEvent), this, GameNotificationHud__uget_METHOD_NAME(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationHud__m_add_4__pSOOO(this: s64, p_string: s64, p_seconds: s64, p_basicColor: s64, p_permanent: s64) s64 {
+    var l_string: s64 = p_string;
+    var l_seconds: s64 = p_seconds;
+    var l_basicColor: s64 = p_basicColor;
+    var l_permanent: s64 = p_permanent;
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationHud__m_processTick_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationHud__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    return 0s64;
+    return 0s64;
+}
+func GameNotificationHud__m_clear_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+var jls_3f12efd2cbe2: s64 = 0s64;
+

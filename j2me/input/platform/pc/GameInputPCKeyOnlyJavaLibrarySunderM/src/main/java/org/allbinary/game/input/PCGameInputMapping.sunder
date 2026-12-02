@@ -1,0 +1,94 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass PCGameInputMapping extends PersistentInputMapping
+var PCGameInputMapping__sinit: s64 = 0s64;
+func PCGameInputMapping__clinit() s64 {
+    if (PCGameInputMapping__sinit != 0s64) {
+        return 0s64;
+    }
+    PCGameInputMapping__sinit = 1s64;
+    PersistentInputMapping__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PCGameInputMapping__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PCGameInputMapping__init_0(this: s64) s64 {
+    PersistentInputMapping__init_1(this, jgetf_SAVED_INPUT_CONFIGURATION_RECORD_ID(GamePersistanceStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCGameInputMapping__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PCGameInputMapping__new_0() s64 {
+    PCGameInputMapping__clinit();
+    var this: s64 = jnew(jcid_PCGameInputMapping, jsize_PCGameInputMapping);
+    PCGameInputMapping__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PCGameInputMapping__m_init_1__pO(this: s64, p_abeClientInformation: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    jm_putF_3__hSOS(PCGameInputMapping__uget_logUtil(this), jgetf_START(PCGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(PCGameInputMapping__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCKeyFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PersistentInputMapping__m_init_1__hO(this, l_abeClientInformation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jt(jb((jm_getTotalMapped_0(this) == 0s64))) or jt(jm_isDefaultNew_0(this))))) {
+        jm_addMapping_1__hU(jm_getInputMapping_0(this), jm_getDefault_0(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_save_1__hO(this, l_abeClientInformation);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func PCGameInputMapping__m_isDelete_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    if jt(jb((l_input == jgetf_DEL(PCKeyFactory__s_getInstance_0())))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PCGameInputMapping__m_isSystemInput_1__pO(this: s64, p_input: s64) s64 {
+    var l_input: s64 = p_input;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+

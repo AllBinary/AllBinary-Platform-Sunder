@@ -1,0 +1,108 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image.sprite
+# jclass AdjustedSpriteIndexedAnimation extends SpriteIndexedAnimation
+# jfield AdjustedSpriteIndexedAnimation dx dy
+var AdjustedSpriteIndexedAnimation__sinit: s64 = 0s64;
+func AdjustedSpriteIndexedAnimation__clinit() s64 {
+    if (AdjustedSpriteIndexedAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    AdjustedSpriteIndexedAnimation__sinit = 1s64;
+    SpriteIndexedAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AdjustedSpriteIndexedAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AdjustedSpriteIndexedAnimation__init_6(this: s64, p_sprite: s64, p_image: s64, p_basicColorArray: s64, p_dx: s64, p_dy: s64, p_animationBehavior: s64) s64 {
+    var l_sprite: s64 = p_sprite;
+    var l_image: s64 = p_image;
+    var l_basicColorArray: s64 = p_basicColorArray;
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    SpriteIndexedAnimation__init_4(this, l_sprite, l_image, l_basicColorArray, l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdjustedSpriteIndexedAnimation__initFields(this);
+    AdjustedSpriteIndexedAnimation__uset_dx(this, l_dx);
+    AdjustedSpriteIndexedAnimation__uset_dy(this, l_dy);
+    return 0s64;
+    return 0s64;
+}
+func AdjustedSpriteIndexedAnimation__new_6(p_sprite: s64, p_image: s64, p_basicColorArray: s64, p_dx: s64, p_dy: s64, p_animationBehavior: s64) s64 {
+    AdjustedSpriteIndexedAnimation__clinit();
+    var this: s64 = jnew(jcid_AdjustedSpriteIndexedAnimation, jsize_AdjustedSpriteIndexedAnimation);
+    AdjustedSpriteIndexedAnimation__init_6(this, p_sprite, p_image, p_basicColorArray, p_dx, p_dy, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AdjustedSpriteIndexedAnimation__m_paintFrame_4__pOIII(this: s64, p_graphics: s64, p_frame: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_frame: s64 = p_frame;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    jm_setFrame_1__hI(this, l_frame);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x +% AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y +% AdjustedSpriteIndexedAnimation__uget_dy(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SpriteIndexedAnimation__m_paint_1__hO(this, l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AdjustedSpriteIndexedAnimation__m_paintXY_3__pOII(this: s64, p_g: s64, p_x: s64, p_y: s64) s64 {
+    var l_g: s64 = p_g;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), ji((l_x +% AdjustedSpriteIndexedAnimation__uget_dx(this))), ji((l_y +% AdjustedSpriteIndexedAnimation__uget_dy(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AdjustedSpriteIndexedAnimation__m_paint_1__pO(this: s64, p_g: s64) s64 {
+    var l_g: s64 = p_g;
+    jm_setPosition_2__hII(AdjustedSpriteIndexedAnimation__uget_sprite(this), AdjustedSpriteIndexedAnimation__uget_dx(this), AdjustedSpriteIndexedAnimation__uget_dy(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SpriteIndexedAnimation__m_paint_1__hO(this, l_g);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

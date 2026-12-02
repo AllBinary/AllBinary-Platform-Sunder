@@ -1,0 +1,185 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonsPaintableComposite extends ProcessPaintable implements CompleteMotionGestureInputEventListenerInterface
+# jfield TouchButtonsPaintableComposite logUtil commonStrings inputMappingInterface touchButtonsPaintable timeHelper released METHOD_NAME RELEASE FAST_REPEAT IGNORE
+var TouchButtonsPaintableComposite__sinit: s64 = 0s64;
+func TouchButtonsPaintableComposite__clinit() s64 {
+    if (TouchButtonsPaintableComposite__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__sinit = 1s64;
+    ProcessPaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsPaintableComposite__initFields(this: s64) s64 {
+    TouchButtonsPaintableComposite__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__uset_timeHelper(this, TimeDelayHelper__new_1(250s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__uset_released(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__uset_METHOD_NAME(this, jr_literal(&jls_4c4ab3e6b2b4, startof("onCompleteMotionGestureInputEvent\0"), 33s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__uset_RELEASE(this, jr_literal(&jls_383f1be878f8, startof("Ignoring: MotionGestureInput Release\0"), 36s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__uset_FAST_REPEAT(this, jr_literal(&jls_24e492e13a15, startof("Ignoring: MotionGestureInput Repeated To Quickly\0"), 48s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__uset_IGNORE(this, jr_literal(&jls_351d53514533, startof("Ignoring: Until Released\0"), 24s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsPaintableComposite__init_2(this: s64, p_inputMappingInterface: s64, p_basicColor: s64) s64 {
+    var l_inputMappingInterface: s64 = p_inputMappingInterface;
+    var l_basicColor: s64 = p_basicColor;
+    ProcessPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__initFields(this);
+    TouchButtonsPaintableComposite__uset_inputMappingInterface(this, l_inputMappingInterface);
+    jm_addListenerInterface_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsPaintableComposite__uset_touchButtonsPaintable(this, TouchButtonsMappingPaintable__new_1(l_basicColor));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsPaintableComposite__new_2(p_inputMappingInterface: s64, p_basicColor: s64) s64 {
+    TouchButtonsPaintableComposite__clinit();
+    var this: s64 = jnew(jcid_TouchButtonsPaintableComposite, jsize_TouchButtonsPaintableComposite);
+    TouchButtonsPaintableComposite__init_2(this, p_inputMappingInterface, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TouchButtonsPaintableComposite__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsPaintableComposite__m_onCompleteMotionGestureInputEvent_1__pO(this: s64, p_completeMotionGestureInputEvent: s64) s64 {
+    var l_completeMotionGestureInputEvent: s64 = p_completeMotionGestureInputEvent;
+    for true {
+        jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), jgetf_START(TouchButtonsPaintableComposite__uget_commonStrings(this)), this, jr_literal(&jls_4c4ab3e6b2b4, startof("onCompleteMotionGestureInputEvent\0"), 33s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_touchMotionGestureFactory: s64 = TouchMotionGestureFactory__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_gameKeyCompleteMotionGestureInputEvent: s64 = l_completeMotionGestureInputEvent;
+        var l_gameKey: s64 = jm_getGameKey_0(l_gameKeyCompleteMotionGestureInputEvent);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_motionGestureInput: s64 = jm_getMotionGestureInput_0(l_completeMotionGestureInputEvent);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((l_motionGestureInput == jgetf_RELEASED(l_touchMotionGestureFactory)))) {
+            jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_RELEASE(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            TouchButtonsPaintableComposite__uset_released(this, 1s64);
+            return 0s64;
+        }
+        if jt(jb((jt(jb((l_motionGestureInput == jgetf_NO_MOTION(TouchMotionGestureFactory__s_getInstance_0())))) and jt(jnot(jm_isTimeTNT_0(TouchButtonsPaintableComposite__uget_timeHelper(this))))))) {
+            jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_FAST_REPEAT(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            return 0s64;
+        }
+        if jt(jnot(TouchButtonsPaintableComposite__uget_released(this))) {
+            jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), TouchButtonsPaintableComposite__uget_IGNORE(this), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            return 0s64;
+        }
+        TouchButtonsPaintableComposite__uset_released(this, 0s64);
+        jm_putF_3__hSOS(TouchButtonsPaintableComposite__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_6b43f9ee768e, startof("GameKey: \0"), 9s64)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_gameKey)), jr_literal(&jls_7a87b501aa36, startof(" MotionGestureInput: \0"), 21s64)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_motionGestureInput))), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_processInputMapping_2__hOO(TouchButtonsPaintableComposite__uget_inputMappingInterface(this), l_gameKey, l_motionGestureInput);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(TouchButtonsPaintableComposite__uget_logUtil(this), jgetf_EXCEPTION(TouchButtonsPaintableComposite__uget_commonStrings(this)), this, TouchButtonsPaintableComposite__uget_METHOD_NAME(this), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsPaintableComposite__m_process_0(this: s64) s64 {
+    jm_removeListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_4c4ab3e6b2b4: s64 = 0s64;
+var jls_383f1be878f8: s64 = 0s64;
+var jls_24e492e13a15: s64 = 0s64;
+var jls_351d53514533: s64 = 0s64;
+var jls_6b43f9ee768e: s64 = 0s64;
+var jls_7a87b501aa36: s64 = 0s64;
+

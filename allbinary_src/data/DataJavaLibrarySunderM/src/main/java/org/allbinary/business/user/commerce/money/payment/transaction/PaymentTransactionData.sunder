@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.transaction
+# jclass PaymentTransactionData extends Object
+var PaymentTransactionData__sinit: s64 = 0s64;
+var PaymentTransactionData__sv_NAME: s64 = 0s64;
+func PaymentTransactionData__sget_NAME() s64 {
+    PaymentTransactionData__clinit();
+    return PaymentTransactionData__sv_NAME;
+    return 0s64;
+}
+func PaymentTransactionData__sset_NAME(v: s64) s64 {
+    PaymentTransactionData__clinit();
+    PaymentTransactionData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func PaymentTransactionData__clinit() s64 {
+    if (PaymentTransactionData__sinit != 0s64) {
+        return 0s64;
+    }
+    PaymentTransactionData__sinit = 1s64;
+    Object__clinit();
+    PaymentTransactionData__sv_NAME = jr_literal(&jls_174695964024, startof("PAYMENTTRANSACTION_NAME\0"), 23s64);
+    return 0s64;
+    return 0s64;
+}
+func PaymentTransactionData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PaymentTransactionData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PaymentTransactionData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PaymentTransactionData__new_0() s64 {
+    PaymentTransactionData__clinit();
+    var this: s64 = jnew(jcid_PaymentTransactionData, jsize_PaymentTransactionData);
+    PaymentTransactionData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_174695964024: s64 = 0s64;
+

@@ -1,0 +1,163 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.gateway.modules.processor.authorizenet.aim
+# jclass AuthorizeNetAimData extends Object
+var AuthorizeNetAimData__sinit: s64 = 0s64;
+var AuthorizeNetAimData__sv_X_DELIM_DATA: s64 = 0s64;
+func AuthorizeNetAimData__sget_X_DELIM_DATA() s64 {
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DELIM_DATA;
+    return 0s64;
+}
+func AuthorizeNetAimData__sset_X_DELIM_DATA(v: s64) s64 {
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DELIM_DATA = v;
+    return v;
+    return 0s64;
+}
+var AuthorizeNetAimData__sv_X_DELIM_CHAR: s64 = 0s64;
+func AuthorizeNetAimData__sget_X_DELIM_CHAR() s64 {
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DELIM_CHAR;
+    return 0s64;
+}
+func AuthorizeNetAimData__sset_X_DELIM_CHAR(v: s64) s64 {
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DELIM_CHAR = v;
+    return v;
+    return 0s64;
+}
+var AuthorizeNetAimData__sv_X_ENCAP_CHAR: s64 = 0s64;
+func AuthorizeNetAimData__sget_X_ENCAP_CHAR() s64 {
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_ENCAP_CHAR;
+    return 0s64;
+}
+func AuthorizeNetAimData__sset_X_ENCAP_CHAR(v: s64) s64 {
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_ENCAP_CHAR = v;
+    return v;
+    return 0s64;
+}
+var AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR: s64 = 0s64;
+func AuthorizeNetAimData__sget_X_AUTHENTICATION_INDICATOR() s64 {
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR;
+    return 0s64;
+}
+func AuthorizeNetAimData__sset_X_AUTHENTICATION_INDICATOR(v: s64) s64 {
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = v;
+    return v;
+    return 0s64;
+}
+var AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE: s64 = 0s64;
+func AuthorizeNetAimData__sget_X_CARDHOLDER_AUTHENTICATION_VALUE() s64 {
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE;
+    return 0s64;
+}
+func AuthorizeNetAimData__sset_X_CARDHOLDER_AUTHENTICATION_VALUE(v: s64) s64 {
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = v;
+    return v;
+    return 0s64;
+}
+var AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM: s64 = 0s64;
+func AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_NUM() s64 {
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM;
+    return 0s64;
+}
+func AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_NUM(v: s64) s64 {
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = v;
+    return v;
+    return 0s64;
+}
+var AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE: s64 = 0s64;
+func AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_STATE() s64 {
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE;
+    return 0s64;
+}
+func AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_STATE(v: s64) s64 {
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = v;
+    return v;
+    return 0s64;
+}
+var AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB: s64 = 0s64;
+func AuthorizeNetAimData__sget_X_DRIVERS_LICENSE_DOB() s64 {
+    AuthorizeNetAimData__clinit();
+    return AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB;
+    return 0s64;
+}
+func AuthorizeNetAimData__sset_X_DRIVERS_LICENSE_DOB(v: s64) s64 {
+    AuthorizeNetAimData__clinit();
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = v;
+    return v;
+    return 0s64;
+}
+func AuthorizeNetAimData__clinit() s64 {
+    if (AuthorizeNetAimData__sinit != 0s64) {
+        return 0s64;
+    }
+    AuthorizeNetAimData__sinit = 1s64;
+    Object__clinit();
+    AuthorizeNetAimData__sv_X_DELIM_DATA = jr_literal(&jls_d75d92170c1b, startof("x_delim_data\0"), 12s64);
+    AuthorizeNetAimData__sv_X_DELIM_CHAR = jr_literal(&jls_3e557bfc8a27, startof("x_delim_char\0"), 12s64);
+    AuthorizeNetAimData__sv_X_ENCAP_CHAR = jr_literal(&jls_18c23aa7cdf4, startof("x_encap_char\0"), 12s64);
+    AuthorizeNetAimData__sv_X_AUTHENTICATION_INDICATOR = jr_literal(&jls_6c2c97bfbcaa, startof("x_authentication_indicator\0"), 26s64);
+    AuthorizeNetAimData__sv_X_CARDHOLDER_AUTHENTICATION_VALUE = jr_literal(&jls_179b2697b56a, startof("x_cardholder_authentication_value\0"), 33s64);
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_NUM = jr_literal(&jls_c536604421c1, startof("x_drivers_license_num\0"), 21s64);
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_STATE = jr_literal(&jls_e2ed310c1299, startof("x_drivers_license_state\0"), 23s64);
+    AuthorizeNetAimData__sv_X_DRIVERS_LICENSE_DOB = jr_literal(&jls_fbc5d75130b3, startof("x_drivers_license_dob\0"), 21s64);
+    return 0s64;
+    return 0s64;
+}
+func AuthorizeNetAimData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AuthorizeNetAimData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AuthorizeNetAimData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AuthorizeNetAimData__new_0() s64 {
+    AuthorizeNetAimData__clinit();
+    var this: s64 = jnew(jcid_AuthorizeNetAimData, jsize_AuthorizeNetAimData);
+    AuthorizeNetAimData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_d75d92170c1b: s64 = 0s64;
+var jls_3e557bfc8a27: s64 = 0s64;
+var jls_18c23aa7cdf4: s64 = 0s64;
+var jls_6c2c97bfbcaa: s64 = 0s64;
+var jls_179b2697b56a: s64 = 0s64;
+var jls_c536604421c1: s64 = 0s64;
+var jls_e2ed310c1299: s64 = 0s64;
+var jls_fbc5d75130b3: s64 = 0s64;
+

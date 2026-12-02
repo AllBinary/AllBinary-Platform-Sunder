@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass SetColorProcessor extends ModifierBaseProcessor
+var SetColorProcessor__sinit: s64 = 0s64;
+var SetColorProcessor__sv_instanceC: s64 = 0s64;
+func SetColorProcessor__sget_instanceC() s64 {
+    SetColorProcessor__clinit();
+    return SetColorProcessor__sv_instanceC;
+    return 0s64;
+}
+func SetColorProcessor__sset_instanceC(v: s64) s64 {
+    SetColorProcessor__clinit();
+    SetColorProcessor__sv_instanceC = v;
+    return v;
+    return 0s64;
+}
+func SetColorProcessor__clinit() s64 {
+    if (SetColorProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    SetColorProcessor__sinit = 1s64;
+    ModifierBaseProcessor__clinit();
+    SetColorProcessor__sv_instanceC = SetColorProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func SetColorProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SetColorProcessor__init_0(this: s64) s64 {
+    ModifierBaseProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return SetColorProcessor__initFields(this);
+    return 0s64;
+}
+func SetColorProcessor__new_0() s64 {
+    SetColorProcessor__clinit();
+    var this: s64 = jnew(jcid_SetColorProcessor, jsize_SetColorProcessor);
+    SetColorProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SetColorProcessor__s_getInstance_0() s64 {
+    SetColorProcessor__clinit();
+    return SetColorProcessor__sget_instanceC();
+    return 0s64;
+    return 0s64;
+}
+func SetColorProcessor__m_updateColor_5__pOOOIO(this: s64, p_imageModifierUtil: s64, p_originalImage: s64, p_imageToShow: s64, p_index: s64, p_basicColor: s64) s64 {
+    var l_imageModifierUtil: s64 = p_imageModifierUtil;
+    var l_originalImage: s64 = p_originalImage;
+    var l_imageToShow: s64 = p_imageToShow;
+    var l_index: s64 = p_index;
+    var l_basicColor: s64 = p_basicColor;
+    jm_setColor_4__hOOIO(l_imageModifierUtil, l_originalImage, l_imageToShow, l_index, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

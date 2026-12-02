@@ -1,0 +1,241 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category.store.theme
+# jclass StoreThemeCategory extends Category implements StoreThemeCategoryInterface
+# jfield StoreThemeCategory transformInfoInterface themeVector
+var StoreThemeCategory__sinit: s64 = 0s64;
+func StoreThemeCategory__clinit() s64 {
+    if (StoreThemeCategory__sinit != 0s64) {
+        return 0s64;
+    }
+    StoreThemeCategory__sinit = 1s64;
+    Category__clinit();
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__init_3(this: s64, p_transformInfoInterface: s64, p_categoryPropertiesFactoryInterface: s64, p_level: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_categoryPropertiesFactoryInterface: s64 = p_categoryPropertiesFactoryInterface;
+    var l_level: s64 = p_level;
+    Category__init_2(this, l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreThemeCategory__initFields(this);
+    StoreThemeCategory__uset_transformInfoInterface(this, l_transformInfoInterface);
+    StoreThemeCategory__uset_themeVector(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__new_3(p_transformInfoInterface: s64, p_categoryPropertiesFactoryInterface: s64, p_level: s64) s64 {
+    StoreThemeCategory__clinit();
+    var this: s64 = jnew(jcid_StoreThemeCategory, jsize_StoreThemeCategory);
+    StoreThemeCategory__init_3(this, p_transformInfoInterface, p_categoryPropertiesFactoryInterface, p_level);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreThemeCategory__init_4(this: s64, p_transformInfoInterface: s64, p_rootCategoryInterface: s64, p_parentCategoryInterface: s64, p_categoryPropertiesFactoryInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_rootCategoryInterface: s64 = p_rootCategoryInterface;
+    var l_parentCategoryInterface: s64 = p_parentCategoryInterface;
+    var l_categoryPropertiesFactoryInterface: s64 = p_categoryPropertiesFactoryInterface;
+    Category__init_3(this, l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreThemeCategory__initFields(this);
+    StoreThemeCategory__uset_transformInfoInterface(this, l_transformInfoInterface);
+    StoreThemeCategory__uset_themeVector(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__new_4(p_transformInfoInterface: s64, p_rootCategoryInterface: s64, p_parentCategoryInterface: s64, p_categoryPropertiesFactoryInterface: s64) s64 {
+    StoreThemeCategory__clinit();
+    var this: s64 = jnew(jcid_StoreThemeCategory, jsize_StoreThemeCategory);
+    StoreThemeCategory__init_4(this, p_transformInfoInterface, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPropertiesFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreThemeCategory__init_b_4(this: s64, p_transformInfoInterface: s64, p_node: s64, p_categoryPropertiesFactoryInterface: s64, p_level: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_node: s64 = p_node;
+    var l_categoryPropertiesFactoryInterface: s64 = p_categoryPropertiesFactoryInterface;
+    var l_level: s64 = p_level;
+    Category__init_2(this, l_categoryPropertiesFactoryInterface, l_level);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreThemeCategory__initFields(this);
+    StoreThemeCategory__uset_transformInfoInterface(this, l_transformInfoInterface);
+    StoreThemeCategory__uset_themeVector(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addThemes_1__hO(this, l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__new_b_4(p_transformInfoInterface: s64, p_node: s64, p_categoryPropertiesFactoryInterface: s64, p_level: s64) s64 {
+    StoreThemeCategory__clinit();
+    var this: s64 = jnew(jcid_StoreThemeCategory, jsize_StoreThemeCategory);
+    StoreThemeCategory__init_b_4(this, p_transformInfoInterface, p_node, p_categoryPropertiesFactoryInterface, p_level);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreThemeCategory__init_5(this: s64, p_transformInfoInterface: s64, p_node: s64, p_rootCategoryInterface: s64, p_parentCategoryInterface: s64, p_categoryPropertiesFactoryInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_node: s64 = p_node;
+    var l_rootCategoryInterface: s64 = p_rootCategoryInterface;
+    var l_parentCategoryInterface: s64 = p_parentCategoryInterface;
+    var l_categoryPropertiesFactoryInterface: s64 = p_categoryPropertiesFactoryInterface;
+    Category__init_3(this, l_rootCategoryInterface, l_parentCategoryInterface, l_categoryPropertiesFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    StoreThemeCategory__initFields(this);
+    StoreThemeCategory__uset_transformInfoInterface(this, l_transformInfoInterface);
+    StoreThemeCategory__uset_themeVector(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addThemes_1__hO(this, l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__new_5(p_transformInfoInterface: s64, p_node: s64, p_rootCategoryInterface: s64, p_parentCategoryInterface: s64, p_categoryPropertiesFactoryInterface: s64) s64 {
+    StoreThemeCategory__clinit();
+    var this: s64 = jnew(jcid_StoreThemeCategory, jsize_StoreThemeCategory);
+    StoreThemeCategory__init_5(this, p_transformInfoInterface, p_node, p_rootCategoryInterface, p_parentCategoryInterface, p_categoryPropertiesFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func StoreThemeCategory__m_getTransformInfoInterface_0(this: s64) s64 {
+    return StoreThemeCategory__uget_transformInfoInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__m_addThemes_1__pO(this: s64, p_node: s64) s64 {
+    var l_node: s64 = p_node;
+    var l_themesNode: s64 = DomSearchHelper__s_getNode_2__hSU(jgetf_NAME(ThemesData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nodeList: s64 = jm_getChildNodes_0(l_themesNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N71278: bool = true;
+        for true {
+            if (not jfirst_N71278) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N71278 = false;
+            if (not jt(jb((l_index < jm_getLength_0(l_nodeList))))) {
+                break;
+            }
+            var l_themeNode: s64 = jm_item_1__hI(l_nodeList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_themeNode), jgetf_NAME(ThemeData__s_getInstance_0())) == 0s64))) {
+                jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), ThemeValidation__new_2(this, l_themeNode));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__m_addTheme_1__pO(this: s64, p_themeValidation: s64) s64 {
+    var l_themeValidation: s64 = p_themeValidation;
+    jm_add_1__hO(StoreThemeCategory__uget_themeVector(this), l_themeValidation);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__m_getThemes_0(this: s64) s64 {
+    return StoreThemeCategory__uget_themeVector(this);
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__m_isValid_0(this: s64) s64 {
+    if jt(jnot(jm_booleanValue_0(Category__m_isValid_0(this)))) {
+        return 0s64;
+    }
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__m_toHashMap_0(this: s64) s64 {
+    var l_categoryHashMap: s64 = Category__m_toHashMap_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSO(l_categoryHashMap, jgetf_NAME(ThemesData__s_getInstance_0()), StoreThemeCategory__uget_themeVector(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_categoryHashMap;
+    return 0s64;
+    return 0s64;
+}
+func StoreThemeCategory__m_toVector_0(this: s64) s64 {
+    var l_categoryVector: s64 = Category__m_toVector_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_categoryVector;
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.advertisement.search
+# jclass AdvertisementSearchData extends Object
+# jfield AdvertisementSearchData TITLE PRICE RELEVANCY POPULARITY
+var AdvertisementSearchData__sinit: s64 = 0s64;
+var AdvertisementSearchData__sv_instance: s64 = 0s64;
+func AdvertisementSearchData__sget_instance() s64 {
+    AdvertisementSearchData__clinit();
+    return AdvertisementSearchData__sv_instance;
+    return 0s64;
+}
+func AdvertisementSearchData__sset_instance(v: s64) s64 {
+    AdvertisementSearchData__clinit();
+    AdvertisementSearchData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AdvertisementSearchData__clinit() s64 {
+    if (AdvertisementSearchData__sinit != 0s64) {
+        return 0s64;
+    }
+    AdvertisementSearchData__sinit = 1s64;
+    Object__clinit();
+    AdvertisementSearchData__sv_instance = AdvertisementSearchData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementSearchData__initFields(this: s64) s64 {
+    AdvertisementSearchData__uset_TITLE(this, jr_literal(&jls_7ec37ecf8930, startof("AFFILIATE_TITLE\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementSearchData__uset_PRICE(this, jr_literal(&jls_4cc00fc422cc, startof("AFFILIATE_PRICE\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementSearchData__uset_RELEVANCY(this, jr_literal(&jls_3dae0d9dba11, startof("AFFILIATE_RELEVANCY\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementSearchData__uset_POPULARITY(this, jr_literal(&jls_d93d26813747, startof("AFFILIATE_POPULARITY\0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementSearchData__s_getInstance_0() s64 {
+    AdvertisementSearchData__clinit();
+    return AdvertisementSearchData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementSearchData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementSearchData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementSearchData__new_0() s64 {
+    AdvertisementSearchData__clinit();
+    var this: s64 = jnew(jcid_AdvertisementSearchData, jsize_AdvertisementSearchData);
+    AdvertisementSearchData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_7ec37ecf8930: s64 = 0s64;
+var jls_4cc00fc422cc: s64 = 0s64;
+var jls_3dae0d9dba11: s64 = 0s64;
+var jls_d93d26813747: s64 = 0s64;
+

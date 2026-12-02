@@ -1,0 +1,155 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.platform
+# jclass BasicPlatormGeographicMapCellTypeFactory extends GeographicMapCellTypeFactory
+# jfield BasicPlatormGeographicMapCellTypeFactory enumerationUtil BLOCK_CELL_TYPE JUMP_THRU_CELL_TYPE LADDER_CELL_TYPE maxTileId
+var BasicPlatormGeographicMapCellTypeFactory__sinit: s64 = 0s64;
+func BasicPlatormGeographicMapCellTypeFactory__clinit() s64 {
+    if (BasicPlatormGeographicMapCellTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicPlatormGeographicMapCellTypeFactory__sinit = 1s64;
+    GeographicMapCellTypeFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicPlatormGeographicMapCellTypeFactory__initFields(this: s64) s64 {
+    BasicPlatormGeographicMapCellTypeFactory__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicPlatormGeographicMapCellTypeFactory__init_2(this: s64, p_tileTypeToTileIdsMap: s64, p_maxTileId: s64) s64 {
+    var l_tileTypeToTileIdsMap: s64 = p_tileTypeToTileIdsMap;
+    var l_maxTileId: s64 = p_maxTileId;
+    GeographicMapCellTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicPlatormGeographicMapCellTypeFactory__initFields(this);
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), jgetf_START(l_commonStrings), this, jgetf_INIT(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicPlatormGeographicMapCellTypeFactory__uset_maxTileId(this, l_maxTileId);
+    GeographicMapCellType__new_2(0s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_BLOCK_CELL_TYPE: s64 = BasicPlatormGeographicMapCellType__s_createType_1__hI(1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_JUMP_THRU_CELL_TYPE: s64 = l_BLOCK_CELL_TYPE;
+    var l_LADDER_CELL_TYPE: s64 = l_BLOCK_CELL_TYPE;
+    var l_PLATFORM: s64 = jr_literal(&jls_bde59c8dca47, startof("Platform\0"), 8s64);
+    var l_JUMP_TRHU: s64 = jr_literal(&jls_71ef994050c8, startof("JumpThru\0"), 8s64);
+    var l_LADDER: s64 = jr_literal(&jls_be05477b7abc, startof("Ladder\0"), 6s64);
+    var l_enumeration: s64 = jm_keys_0(l_tileTypeToTileIdsMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_idsWithTypeList: s64 = 0s64;
+    var l_key: s64 = 0s64;
+    var l_basicPlatormGeographicMapCellType: s64 = 0s64;
+    for (jt(jm_hasMoreElements_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration))) {
+        l_key = jm_nextElement_1__hO(BasicPlatormGeographicMapCellTypeFactory__uget_enumerationUtil(this), l_enumeration);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSOS(BasicPlatormGeographicMapCellTypeFactory__uget_logUtil(this), l_key, this, jgetf_INIT(l_commonStrings));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_idsWithTypeList = jm_get_1__hS(l_tileTypeToTileIdsMap, l_key);
+        if (jexc != 0s64) {
+            break;
+        }
+        l_basicPlatormGeographicMapCellType = BasicPlatormGeographicMapCellType__new_1(l_idsWithTypeList);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_equals_1__hS(l_key, l_PLATFORM)) {
+            l_BLOCK_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+        }
+        if jt(jm_equals_1__hS(l_key, l_JUMP_TRHU)) {
+            l_JUMP_THRU_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+        }
+        if jt(jm_equals_1__hS(l_key, l_LADDER)) {
+            l_LADDER_CELL_TYPE = l_basicPlatormGeographicMapCellType;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicPlatormGeographicMapCellTypeFactory__uset_BLOCK_CELL_TYPE(this, l_BLOCK_CELL_TYPE);
+    BasicPlatormGeographicMapCellTypeFactory__uset_JUMP_THRU_CELL_TYPE(this, l_JUMP_THRU_CELL_TYPE);
+    BasicPlatormGeographicMapCellTypeFactory__uset_LADDER_CELL_TYPE(this, l_LADDER_CELL_TYPE);
+    GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) -% 1s64)), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GeographicMapCellType__new_2(ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) -% 2s64)), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicPlatormGeographicMapCellTypeFactory__new_2(p_tileTypeToTileIdsMap: s64, p_maxTileId: s64) s64 {
+    BasicPlatormGeographicMapCellTypeFactory__clinit();
+    var this: s64 = jnew(jcid_BasicPlatormGeographicMapCellTypeFactory, jsize_BasicPlatormGeographicMapCellTypeFactory);
+    BasicPlatormGeographicMapCellTypeFactory__init_2(this, p_tileTypeToTileIdsMap, p_maxTileId);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicPlatormGeographicMapCellTypeFactory__m_getStartType_0(this: s64) s64 {
+    return ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) -% 1s64));
+    return 0s64;
+    return 0s64;
+}
+func BasicPlatormGeographicMapCellTypeFactory__m_getEndType_0(this: s64) s64 {
+    return ji((BasicPlatormGeographicMapCellTypeFactory__uget_maxTileId(this) -% 2s64));
+    return 0s64;
+    return 0s64;
+}
+func BasicPlatormGeographicMapCellTypeFactory__m_getEmptyType_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func BasicPlatormGeographicMapCellTypeFactory__m_isPath_1__pO(this: s64, p_cellType: s64) s64 {
+    var l_cellType: s64 = p_cellType;
+    if jt(jb((jm_getType_0(l_cellType) == 0s64))) {
+        return 1s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+var jls_bde59c8dca47: s64 = 0s64;
+var jls_71ef994050c8: s64 = 0s64;
+var jls_be05477b7abc: s64 = 0s64;
+

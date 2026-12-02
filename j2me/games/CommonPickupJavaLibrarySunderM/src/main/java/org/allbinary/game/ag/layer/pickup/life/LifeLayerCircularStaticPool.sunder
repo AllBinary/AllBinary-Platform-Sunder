@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.pickup.life
+# jclass LifeLayerCircularStaticPool extends AllBinaryLayerCircularPool
+var LifeLayerCircularStaticPool__sinit: s64 = 0s64;
+func LifeLayerCircularStaticPool__clinit() s64 {
+    if (LifeLayerCircularStaticPool__sinit != 0s64) {
+        return 0s64;
+    }
+    LifeLayerCircularStaticPool__sinit = 1s64;
+    AllBinaryLayerCircularPool__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LifeLayerCircularStaticPool__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func LifeLayerCircularStaticPool__init_2(this: s64, p_allbinaryLayerFactoryInterface: s64, p_total: s64) s64 {
+    var l_allbinaryLayerFactoryInterface: s64 = p_allbinaryLayerFactoryInterface;
+    var l_total: s64 = p_total;
+    AllBinaryLayerCircularPool__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LifeLayerCircularStaticPool__initFields(this);
+    AllBinaryLayerCircularPool__m_initAllBinaryLayerCircularPool_2__hOI(this, l_allbinaryLayerFactoryInterface, l_total);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LifeLayerCircularStaticPool__new_2(p_allbinaryLayerFactoryInterface: s64, p_total: s64) s64 {
+    LifeLayerCircularStaticPool__clinit();
+    var this: s64 = jnew(jcid_LifeLayerCircularStaticPool, jsize_LifeLayerCircularStaticPool);
+    LifeLayerCircularStaticPool__init_2(this, p_allbinaryLayerFactoryInterface, p_total);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LifeLayerCircularStaticPool__m_visit_1__pO(this: s64, p_sourceLayerInterface: s64) s64 {
+    var l_sourceLayerInterface: s64 = p_sourceLayerInterface;
+    var l_lifeLayer: s64 = jm_getNextInstance_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_lifeInterfaceCompositeInterface: s64 = l_sourceLayerInterface;
+    var l_lifeInterface: s64 = jm_getLifeInterface_0(l_lifeInterfaceCompositeInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_visit_1__hO(l_lifeLayer, l_lifeInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

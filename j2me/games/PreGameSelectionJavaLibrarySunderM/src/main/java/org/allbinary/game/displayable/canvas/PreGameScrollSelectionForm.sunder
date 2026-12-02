@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass PreGameScrollSelectionForm extends ScrollCurrentSelectionForm
+var PreGameScrollSelectionForm__sinit: s64 = 0s64;
+func PreGameScrollSelectionForm__clinit() s64 {
+    if (PreGameScrollSelectionForm__sinit != 0s64) {
+        return 0s64;
+    }
+    PreGameScrollSelectionForm__sinit = 1s64;
+    ScrollCurrentSelectionForm__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PreGameScrollSelectionForm__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PreGameScrollSelectionForm__init_5(this: s64, p_title: s64, p_items: s64, p_formPaintableFactory: s64, p_backgroundBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    var l_title: s64 = p_title;
+    var l_items: s64 = p_items;
+    var l_formPaintableFactory: s64 = p_formPaintableFactory;
+    var l_backgroundBasicColor: s64 = p_backgroundBasicColor;
+    var l_foregroundBasicColor: s64 = p_foregroundBasicColor;
+    ScrollCurrentSelectionForm__init_8(this, l_title, l_items, l_formPaintableFactory, 0s64, 3s64, 0s64, l_backgroundBasicColor, l_foregroundBasicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreGameScrollSelectionForm__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PreGameScrollSelectionForm__new_5(p_title: s64, p_items: s64, p_formPaintableFactory: s64, p_backgroundBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    PreGameScrollSelectionForm__clinit();
+    var this: s64 = jnew(jcid_PreGameScrollSelectionForm, jsize_PreGameScrollSelectionForm);
+    PreGameScrollSelectionForm__init_5(this, p_title, p_items, p_formPaintableFactory, p_backgroundBasicColor, p_foregroundBasicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PreGameScrollSelectionForm__m_init_1__pO(this: s64, p_rectangle: s64) s64 {
+    var l_rectangle: s64 = p_rectangle;
+    ScrollCurrentSelectionForm__m_init_2__hOU(this, l_rectangle, jgetf_TEMP_HORIZONTAL_FORM(FormTypeFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

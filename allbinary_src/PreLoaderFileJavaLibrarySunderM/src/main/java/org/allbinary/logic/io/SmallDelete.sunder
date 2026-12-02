@@ -1,0 +1,178 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass SmallDelete extends Object
+# jfield SmallDelete logUtil commonStrings fileName string
+var SmallDelete__sinit: s64 = 0s64;
+func SmallDelete__clinit() s64 {
+    if (SmallDelete__sinit != 0s64) {
+        return 0s64;
+    }
+    SmallDelete__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SmallDelete__initFields(this: s64) s64 {
+    SmallDelete__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallDelete__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SmallDelete__init_1(this: s64, p_fileName: s64) s64 {
+    var l_fileName: s64 = p_fileName;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallDelete__initFields(this);
+    SmallDelete__uset_fileName(this, l_fileName);
+    SmallDelete__uset_string(this, jm_readAsString_1__hS(AbFileSystem__s_getInstance_0(), l_fileName));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SmallDelete__new_1(p_fileName: s64) s64 {
+    SmallDelete__clinit();
+    var this: s64 = jnew(jcid_SmallDelete, jsize_SmallDelete);
+    SmallDelete__init_1(this, p_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SmallDelete__m_deleteAtStart_2__pSS(this: s64, p_start: s64, p_end: s64) s64 {
+    var l_start: s64 = p_start;
+    var l_end: s64 = p_end;
+    for true {
+        var l_beginIndex: s64 = 0s64;
+        var l_endIndex: s64 = 0s64;
+        l_beginIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start);
+        if (jexc != 0s64) {
+            break;
+        }
+        l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_endIndex > l_beginIndex))) and jt(jb((l_beginIndex >= 0s64)))))) and jt(jb((l_endIndex >= 0s64)))))) and jt(jb((l_beginIndex < 10s64)))))) and jt(jb((l_endIndex < 525s64)))))) {
+            var l_text: s64 = jm_substring_2__hII(SmallDelete__uget_string(this), l_endIndex, jm_length_0(SmallDelete__uget_string(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_idFile: s64 = FileOutputStream__new_1(SmallDelete__uget_fileName(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_idOutData: s64 = DataOutputStream__new_1(l_idFile);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_writeBytes_1__hS(l_idOutData, l_text);
+            if (jexc != 0s64) {
+                break;
+            }
+            return 1s64;
+        }
+        return 0s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_literal(&jls_d02d9d6f0f01, startof("deleteAtStart\0"), 13s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SmallDelete__m_deleteBetween_3__pSSS(this: s64, p_start: s64, p_end: s64, p_newText: s64) s64 {
+    var l_start: s64 = p_start;
+    var l_end: s64 = p_end;
+    var l_newText: s64 = p_newText;
+    for true {
+        var l_beginIndex: s64 = 0s64;
+        var l_endIndex: s64 = 0s64;
+        l_beginIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_start);
+        if (jexc != 0s64) {
+            break;
+        }
+        l_endIndex = jm_indexOf_1__hS(SmallDelete__uget_string(this), l_end);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jt(jb((jt(jb((jt(jb((jt(jb((l_endIndex > l_beginIndex))) and jt(jb((l_beginIndex >= 0s64)))))) and jt(jb((l_endIndex >= 0s64)))))) and jt(jb((l_beginIndex < 50s64)))))) and jt(jb((l_endIndex < 425s64)))))) {
+            var l_newStart: s64 = jm_substring_2__hII(SmallDelete__uget_string(this), 0s64, l_beginIndex);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_text: s64 = jm_substring_2__hII(SmallDelete__uget_string(this), ji((l_endIndex +% jm_length_0(l_end))), jm_length_0(SmallDelete__uget_string(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_idFile: s64 = FileOutputStream__new_1(SmallDelete__uget_fileName(this));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_idOutData: s64 = DataOutputStream__new_1(l_idFile);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_writeBytes_1__hS(l_idOutData, jr_concat(jr_concat(l_newStart, l_newText), l_text));
+            if (jexc != 0s64) {
+                break;
+            }
+            return 1s64;
+        }
+        return 0s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(SmallDelete__uget_logUtil(this), jgetf_EXCEPTION(SmallDelete__uget_commonStrings(this)), this, jr_literal(&jls_d02d9d6f0f01, startof("deleteAtStart\0"), 13s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_d02d9d6f0f01: s64 = 0s64;
+

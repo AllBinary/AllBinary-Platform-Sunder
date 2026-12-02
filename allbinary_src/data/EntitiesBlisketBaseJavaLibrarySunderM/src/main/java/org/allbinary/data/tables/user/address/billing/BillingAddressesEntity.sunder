@@ -1,0 +1,62 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.address.billing
+# jclass BillingAddressesEntity extends StreetAddressesEntity
+# jfield BillingAddressesEntity TABLENAME
+var BillingAddressesEntity__sinit: s64 = 0s64;
+func BillingAddressesEntity__clinit() s64 {
+    if (BillingAddressesEntity__sinit != 0s64) {
+        return 0s64;
+    }
+    BillingAddressesEntity__sinit = 1s64;
+    StreetAddressesEntity__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BillingAddressesEntity__initFields(this: s64) s64 {
+    BillingAddressesEntity__uset_TABLENAME(this, jr_literal(&jls_bde46d365dac, startof("billing\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BillingAddressesEntity__init_1(this: s64, p_userName: s64) s64 {
+    var l_userName: s64 = p_userName;
+    StreetAddressesEntity__init_1(this, l_userName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BillingAddressesEntity__initFields(this);
+    BillingAddressesEntity__u_setTableName_1__hS(this, BillingAddressesEntity__uget_TABLENAME(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BillingAddressesEntity__new_1(p_userName: s64) s64 {
+    BillingAddressesEntity__clinit();
+    var this: s64 = jnew(jcid_BillingAddressesEntity, jsize_BillingAddressesEntity);
+    BillingAddressesEntity__init_1(this, p_userName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_bde46d365dac: s64 = 0s64;
+

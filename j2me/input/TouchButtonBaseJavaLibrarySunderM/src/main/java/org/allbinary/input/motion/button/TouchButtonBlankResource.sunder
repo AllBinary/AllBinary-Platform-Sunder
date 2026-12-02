@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonBlankResource extends TouchButtonResource
+var TouchButtonBlankResource__sinit: s64 = 0s64;
+var TouchButtonBlankResource__sv_instance: s64 = 0s64;
+func TouchButtonBlankResource__sget_instance() s64 {
+    TouchButtonBlankResource__clinit();
+    return TouchButtonBlankResource__sv_instance;
+    return 0s64;
+}
+func TouchButtonBlankResource__sset_instance(v: s64) s64 {
+    TouchButtonBlankResource__clinit();
+    TouchButtonBlankResource__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TouchButtonBlankResource__clinit() s64 {
+    if (TouchButtonBlankResource__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchButtonBlankResource__sinit = 1s64;
+    TouchButtonResource__clinit();
+    TouchButtonBlankResource__sv_instance = TouchButtonBlankResource__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonBlankResource__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonBlankResource__s_getInstance_0() s64 {
+    TouchButtonBlankResource__clinit();
+    return TouchButtonBlankResource__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonBlankResource__init_0(this: s64) s64 {
+    TouchButtonResource__init_2(this, jr_literal(&jls_c968a1ca7315, startof("/touch_button_64_by_64.png\0"), 26s64), jr_literal(&jls_7f28191b4365, startof("/touch_button_hint_64_by_64.png\0"), 31s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonBlankResource__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonBlankResource__new_0() s64 {
+    TouchButtonBlankResource__clinit();
+    var this: s64 = jnew(jcid_TouchButtonBlankResource, jsize_TouchButtonBlankResource);
+    TouchButtonBlankResource__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_c968a1ca7315: s64 = 0s64;
+var jls_7f28191b4365: s64 = 0s64;
+

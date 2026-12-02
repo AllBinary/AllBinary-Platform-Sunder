@@ -1,0 +1,102 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.address.billing
+# jclass BillingAddressesEntityFactory extends Object
+# jfield BillingAddressesEntityFactory logUtil
+var BillingAddressesEntityFactory__sinit: s64 = 0s64;
+var BillingAddressesEntityFactory__sv_instance: s64 = 0s64;
+func BillingAddressesEntityFactory__sget_instance() s64 {
+    BillingAddressesEntityFactory__clinit();
+    return BillingAddressesEntityFactory__sv_instance;
+    return 0s64;
+}
+func BillingAddressesEntityFactory__sset_instance(v: s64) s64 {
+    BillingAddressesEntityFactory__clinit();
+    BillingAddressesEntityFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func BillingAddressesEntityFactory__clinit() s64 {
+    if (BillingAddressesEntityFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BillingAddressesEntityFactory__sinit = 1s64;
+    Object__clinit();
+    BillingAddressesEntityFactory__sv_instance = BillingAddressesEntityFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BillingAddressesEntityFactory__initFields(this: s64) s64 {
+    BillingAddressesEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BillingAddressesEntityFactory__s_getInstance_0() s64 {
+    BillingAddressesEntityFactory__clinit();
+    return BillingAddressesEntityFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func BillingAddressesEntityFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BillingAddressesEntityFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BillingAddressesEntityFactory__new_0() s64 {
+    BillingAddressesEntityFactory__clinit();
+    var this: s64 = jnew(jcid_BillingAddressesEntityFactory, jsize_BillingAddressesEntityFactory);
+    BillingAddressesEntityFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BillingAddressesEntityFactory__m_getInstance_1__pS(this: s64, p_userName: s64) s64 {
+    var l_userName: s64 = p_userName;
+    for true {
+        return BillingAddressesEntity__new_1(l_userName);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(BillingAddressesEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

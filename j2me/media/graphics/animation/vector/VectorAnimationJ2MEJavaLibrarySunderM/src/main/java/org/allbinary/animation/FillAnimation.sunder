@@ -1,0 +1,127 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass FillAnimation extends IndexedAnimation
+# jfield FillAnimation pixelBuffer width height
+var FillAnimation__sinit: s64 = 0s64;
+func FillAnimation__clinit() s64 {
+    if (FillAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    FillAnimation__sinit = 1s64;
+    IndexedAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__init_4(this: s64, p_pixelBuffer: s64, p_width: s64, p_height: s64, p_animationBehavior: s64) s64 {
+    var l_pixelBuffer: s64 = p_pixelBuffer;
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    IndexedAnimation__init_1(this, l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FillAnimation__initFields(this);
+    FillAnimation__uset_width(this, 100s64);
+    FillAnimation__uset_height(this, 100s64);
+    FillAnimation__uset_pixelBuffer(this, l_pixelBuffer);
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__new_4(p_pixelBuffer: s64, p_width: s64, p_height: s64, p_animationBehavior: s64) s64 {
+    FillAnimation__clinit();
+    var this: s64 = jnew(jcid_FillAnimation, jsize_FillAnimation);
+    FillAnimation__init_4(this, p_pixelBuffer, p_width, p_height, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FillAnimation__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    var l_changed: s64 = 0s64;
+    if jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0s64))) or jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) {
+        l_changed = 1s64;
+    }
+    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(l_changed) {
+        jm_updateModifiers_0(this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__m_changeBasicColor_1__pO(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    var l_changed: s64 = 0s64;
+    if jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0s64))) or jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))))))) {
+        l_changed = 1s64;
+    }
+    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(l_changed) {
+        jm_updateModifiers_0(this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__m_setAlpha_1__pI(this: s64, p_alpha: s64) s64 {
+    var l_alpha: s64 = p_alpha;
+    var l_changed: s64 = 0s64;
+    if jt(jb((FillAnimation__uget_alphaP(this) != l_alpha))) {
+        l_changed = 1s64;
+    }
+    IndexedAnimation__m_setAlpha_1__hI(this, l_alpha);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(l_changed) {
+        jm_updateModifiers_0(this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__m_setScale_2__pDD(this: s64, p_scaleX: s64, p_scaleY: s64) s64 {
+    var l_scaleX: s64 = p_scaleX;
+    var l_scaleY: s64 = p_scaleY;
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__m_setMaxScale_2__pDD(this: s64, p_maxScaleX: s64, p_maxScaleY: s64) s64 {
+    var l_maxScaleX: s64 = p_maxScaleX;
+    var l_maxScaleY: s64 = p_maxScaleY;
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__m_updateModifiers_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func FillAnimation__m_paint_1__pO(this: s64, p_g: s64) s64 {
+    var l_g: s64 = p_g;
+    jm_drawRGB_8__hAIIIIIIZ(l_g, FillAnimation__uget_pixelBuffer(this), 0s64, FillAnimation__uget_width(this), 0s64, 0s64, FillAnimation__uget_width(this), FillAnimation__uget_height(this), 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,132 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os.android
+# jclass AndroidOperatingSystemFactory extends Object
+# jfield AndroidOperatingSystemFactory logUtil tsUtil
+var AndroidOperatingSystemFactory__sinit: s64 = 0s64;
+var AndroidOperatingSystemFactory__sv_instance: s64 = 0s64;
+func AndroidOperatingSystemFactory__sget_instance() s64 {
+    AndroidOperatingSystemFactory__clinit();
+    return AndroidOperatingSystemFactory__sv_instance;
+    return 0s64;
+}
+func AndroidOperatingSystemFactory__sset_instance(v: s64) s64 {
+    AndroidOperatingSystemFactory__clinit();
+    AndroidOperatingSystemFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AndroidOperatingSystemFactory__clinit() s64 {
+    if (AndroidOperatingSystemFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AndroidOperatingSystemFactory__sinit = 1s64;
+    Object__clinit();
+    AndroidOperatingSystemFactory__sv_instance = AndroidOperatingSystemFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AndroidOperatingSystemFactory__initFields(this: s64) s64 {
+    AndroidOperatingSystemFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidOperatingSystemFactory__uset_tsUtil(this, TsUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidOperatingSystemFactory__s_getInstance_0() s64 {
+    AndroidOperatingSystemFactory__clinit();
+    return AndroidOperatingSystemFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AndroidOperatingSystemFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidOperatingSystemFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AndroidOperatingSystemFactory__new_0() s64 {
+    AndroidOperatingSystemFactory__clinit();
+    var this: s64 = jnew(jcid_AndroidOperatingSystemFactory, jsize_AndroidOperatingSystemFactory);
+    AndroidOperatingSystemFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AndroidOperatingSystemFactory__m_getOperatingSystemInstance_0(this: s64) s64 {
+    for true {
+        var l_GenericOperatingSystem: s64 = 0s64;
+        var l_systemProperties: s64 = SystemProperties__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_osName: s64 = jm_getName_0(l_systemProperties);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_compareTo_2__hSS(AndroidOperatingSystemFactory__uget_tsUtil(this), l_osName, jgetf_ANDROID(OperatingSystems__s_getInstance_0())) == 0s64))) {
+            l_GenericOperatingSystem = AndroidOS__new_0();
+            if (jexc != 0s64) {
+                break;
+            }
+        } else {
+            if jt(jm_isUnknownSpecificOSAllowed_0(OperatingSystems__s_getInstance_0())) {
+                l_GenericOperatingSystem = AndroidOS__new_0();
+                if (jexc != 0s64) {
+                    break;
+                }
+            } else {
+                jthrow(Exception__new_1(jr_concat(jr_literal(&jls_f538f4381608, startof("Specific Android OS Not Supported: \0"), 35s64), l_osName)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        return l_GenericOperatingSystem;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(AndroidOperatingSystemFactory__uget_logUtil(this), jr_literal(&jls_90e59e33e5ce, startof("Failed to get OperatingSystem returning NoOperatingSystem\0"), 57s64), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return NoOperatingSystem__sget_NO_OPERATING_SYSTEM();
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_f538f4381608: s64 = 0s64;
+var jls_90e59e33e5ce: s64 = 0s64;
+

@@ -1,0 +1,161 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.media.image
+# jclass InputImageType extends Object
+# jfield InputImageType name index
+var InputImageType__sinit: s64 = 0s64;
+var InputImageType__sv_hashMap: s64 = 0s64;
+func InputImageType__sget_hashMap() s64 {
+    InputImageType__clinit();
+    return InputImageType__sv_hashMap;
+    return 0s64;
+}
+func InputImageType__sset_hashMap(v: s64) s64 {
+    InputImageType__clinit();
+    InputImageType__sv_hashMap = v;
+    return v;
+    return 0s64;
+}
+var InputImageType__sv_TYPE_VECTOR: s64 = 0s64;
+func InputImageType__sget_TYPE_VECTOR() s64 {
+    InputImageType__clinit();
+    return InputImageType__sv_TYPE_VECTOR;
+    return 0s64;
+}
+func InputImageType__sset_TYPE_VECTOR(v: s64) s64 {
+    InputImageType__clinit();
+    InputImageType__sv_TYPE_VECTOR = v;
+    return v;
+    return 0s64;
+}
+var InputImageType__sv_CAPTURE: s64 = 0s64;
+func InputImageType__sget_CAPTURE() s64 {
+    InputImageType__clinit();
+    return InputImageType__sv_CAPTURE;
+    return 0s64;
+}
+func InputImageType__sset_CAPTURE(v: s64) s64 {
+    InputImageType__clinit();
+    InputImageType__sv_CAPTURE = v;
+    return v;
+    return 0s64;
+}
+var InputImageType__sv_COMPARISON: s64 = 0s64;
+func InputImageType__sget_COMPARISON() s64 {
+    InputImageType__clinit();
+    return InputImageType__sv_COMPARISON;
+    return 0s64;
+}
+func InputImageType__sset_COMPARISON(v: s64) s64 {
+    InputImageType__clinit();
+    InputImageType__sv_COMPARISON = v;
+    return v;
+    return 0s64;
+}
+var InputImageType__sv_MOTION: s64 = 0s64;
+func InputImageType__sget_MOTION() s64 {
+    InputImageType__clinit();
+    return InputImageType__sv_MOTION;
+    return 0s64;
+}
+func InputImageType__sset_MOTION(v: s64) s64 {
+    InputImageType__clinit();
+    InputImageType__sv_MOTION = v;
+    return v;
+    return 0s64;
+}
+func InputImageType__clinit() s64 {
+    if (InputImageType__sinit != 0s64) {
+        return 0s64;
+    }
+    InputImageType__sinit = 1s64;
+    Object__clinit();
+    InputImageType__sv_hashMap = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    InputImageType__sv_TYPE_VECTOR = BasicArrayListD__new_0();
+    InputImageType__sv_CAPTURE = InputImageType__new_2(jr_literal(&jls_d56ed9195eaf, startof("Capture\0"), 7s64), 0s64);
+    InputImageType__sv_COMPARISON = InputImageType__new_2(jr_literal(&jls_3f89531a9440, startof("Comparison\0"), 10s64), 1s64);
+    InputImageType__sv_MOTION = InputImageType__new_2(jr_literal(&jls_fed65c0e07ce, startof("Motion\0"), 6s64), 2s64);
+    return 0s64;
+    return 0s64;
+}
+func InputImageType__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputImageType__init_2(this: s64, p_name: s64, p_index: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_index: s64 = p_index;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputImageType__initFields(this);
+    InputImageType__uset_name(this, l_name);
+    InputImageType__uset_index(this, l_index);
+    jm_add_1__hO(InputImageType__sget_TYPE_VECTOR(), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSO(InputImageType__sget_hashMap(), jm_getName_0(this), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InputImageType__new_2(p_name: s64, p_index: s64) s64 {
+    InputImageType__clinit();
+    var this: s64 = jnew(jcid_InputImageType, jsize_InputImageType);
+    InputImageType__init_2(this, p_name, p_index);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InputImageType__m_toString_0(this: s64) s64 {
+    return jr_concat(jr_literal(&jls_c0cf81e44bdf, startof("ImageType: \0"), 11s64), jm_getName_0(this));
+    return 0s64;
+    return 0s64;
+}
+func InputImageType__m_getName_0(this: s64) s64 {
+    return InputImageType__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+func InputImageType__s_getInstance_1__pS(p_imageTypeString: s64) s64 {
+    InputImageType__clinit();
+    var l_imageTypeString: s64 = p_imageTypeString;
+    return jm_get_1__hS(InputImageType__sget_hashMap(), l_imageTypeString);
+    return 0s64;
+    return 0s64;
+}
+func InputImageType__s_getAllAsVector_0() s64 {
+    InputImageType__clinit();
+    return InputImageType__sget_TYPE_VECTOR();
+    return 0s64;
+    return 0s64;
+}
+func InputImageType__m_getIndex_0(this: s64) s64 {
+    return InputImageType__uget_index(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_d56ed9195eaf: s64 = 0s64;
+var jls_3f89531a9440: s64 = 0s64;
+var jls_fed65c0e07ce: s64 = 0s64;
+var jls_c0cf81e44bdf: s64 = 0s64;
+

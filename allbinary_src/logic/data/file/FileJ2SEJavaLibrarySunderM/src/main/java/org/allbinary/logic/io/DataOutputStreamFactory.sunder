@@ -1,0 +1,102 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass DataOutputStreamFactory extends Object
+var DataOutputStreamFactory__sinit: s64 = 0s64;
+var DataOutputStreamFactory__sv_instance: s64 = 0s64;
+func DataOutputStreamFactory__sget_instance() s64 {
+    DataOutputStreamFactory__clinit();
+    return DataOutputStreamFactory__sv_instance;
+    return 0s64;
+}
+func DataOutputStreamFactory__sset_instance(v: s64) s64 {
+    DataOutputStreamFactory__clinit();
+    DataOutputStreamFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func DataOutputStreamFactory__clinit() s64 {
+    if (DataOutputStreamFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    DataOutputStreamFactory__sinit = 1s64;
+    Object__clinit();
+    DataOutputStreamFactory__sv_instance = DataOutputStreamFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func DataOutputStreamFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DataOutputStreamFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return DataOutputStreamFactory__initFields(this);
+    return 0s64;
+}
+func DataOutputStreamFactory__new_0() s64 {
+    DataOutputStreamFactory__clinit();
+    var this: s64 = jnew(jcid_DataOutputStreamFactory, jsize_DataOutputStreamFactory);
+    DataOutputStreamFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DataOutputStreamFactory__s_getInstance_0() s64 {
+    DataOutputStreamFactory__clinit();
+    return DataOutputStreamFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func DataOutputStreamFactory__m_getInstanceForAbFile_1__pO(this: s64, p_file: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_idFileOutputStream: s64 = AbFileOutputStream__s_createFromAbFile_1__hO(l_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_idOutData: s64 = AbDataOutputStream__new_1(l_idFileOutputStream);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_idOutData;
+    return 0s64;
+    return 0s64;
+}
+func DataOutputStreamFactory__m_getInstance_2__pSS(this: s64, p_filePath: s64, p_fileName: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    var l_fileName: s64 = p_fileName;
+    var l_fileStreamFactory: s64 = FileStreamFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_fileOutputStream: s64 = jm_getFileOutputStreamInstance_2__hSS(l_fileStreamFactory, l_filePath, l_fileName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_idOutData: s64 = AbDataOutputStream__new_1(l_fileOutputStream);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_idOutData;
+    return 0s64;
+    return 0s64;
+}
+

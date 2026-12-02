@@ -1,0 +1,391 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.gui
+# jclass CreateIconImagesJPanel extends JPanel implements ImageProcessorInputCompositeInterface
+# jfield CreateIconImagesJPanel logUtil commonStrings imageProcessorInput aboveJButton
+var CreateIconImagesJPanel__sinit: s64 = 0s64;
+func CreateIconImagesJPanel__clinit() s64 {
+    if (CreateIconImagesJPanel__sinit != 0s64) {
+        return 0s64;
+    }
+    CreateIconImagesJPanel__sinit = 1s64;
+    JPanel__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel__initFields(this: s64) s64 {
+    CreateIconImagesJPanel__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreateIconImagesJPanel__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel__init_1(this: s64, p_imageProcessorInput: s64) s64 {
+    var l_imageProcessorInput: s64 = p_imageProcessorInput;
+    JPanel__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreateIconImagesJPanel__initFields(this);
+    CreateIconImagesJPanel__u_initComponents_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreateIconImagesJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
+    var l_numberStringArray: s64 = jr_newArray(101s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_numberStringArray, 0s64, jr_strOfLong(((-1s64))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 1s64;
+        var jfirst_N72981: bool = true;
+        for true {
+            if (not jfirst_N72981) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N72981 = false;
+            if (not jt(jb((l_index < 100s64)))) {
+                break;
+            }
+            jr_aset(l_numberStringArray, l_index, jr_strOfLong(l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_araster: s64 = jm_getAlphaRaster_0(jr_aget(jm_getBufferedImageArray_0(CreateIconImagesJPanel__uget_imageProcessorInput(this)), 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_araster == 0s64))) {
+        jr_println(jr_literal(&jls_bfef617887f6, startof("there is no Alpha channel!!!!!!!!!\0"), 34s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jr_println(jr_literal(&jls_7320f075a892, startof("Alpha channel found !\0"), 21s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel__new_1(p_imageProcessorInput: s64) s64 {
+    CreateIconImagesJPanel__clinit();
+    var this: s64 = jnew(jcid_CreateIconImagesJPanel, jsize_CreateIconImagesJPanel);
+    CreateIconImagesJPanel__init_1(this, p_imageProcessorInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CreateIconImagesJPanel__m_process_0(this: s64) s64 {
+    jm_start_0(CreateIconImagesJPanel_1__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel__m_getImageProcessorInput_0(this: s64) s64 {
+    return CreateIconImagesJPanel__uget_imageProcessorInput(this);
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel__m_setImageProcessorInput_1__pO(this: s64, p_imageProcessorInput: s64) s64 {
+    var l_imageProcessorInput: s64 = p_imageProcessorInput;
+    CreateIconImagesJPanel__uset_imageProcessorInput(this, l_imageProcessorInput);
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel__m_initComponents_0(this: s64) s64 {
+    CreateIconImagesJPanel__uset_aboveJButton(this, JButton__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(CreateIconImagesJPanel__uget_aboveJButton(this), jr_literal(&jls_9123c244b0c9, startof("Process\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(CreateIconImagesJPanel__uget_aboveJButton(this), CreateIconImagesJPanel_2__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_layout: s64 = GroupLayout__new_1(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(this, l_layout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addGap_3__hIII(jm_addComponent_1__hO(jm_createSequentialGroup_0(l_layout), CreateIconImagesJPanel__uget_aboveJButton(this)), 0s64, 335s64, Short__sget_MAX_VALUE())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_layout, jm_addGroup_1__hU(jm_createParallelGroup_1__hU(l_layout, jgetf_LEADING(GroupLayout__sget_Alignment())), jm_addContainerGap_2__hII(jm_addComponent_1__hO(jm_addContainerGap_0(jm_createSequentialGroup_0(l_layout)), CreateIconImagesJPanel__uget_aboveJButton(this)), 286s64, Short__sget_MAX_VALUE())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel__m_aboveJButtonActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_process_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass CreateIconImagesJPanel_1 extends Thread
+# jfield CreateIconImagesJPanel_1 jouter
+# jouter CreateIconImagesJPanel_1 CreateIconImagesJPanel
+func CreateIconImagesJPanel_1__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel_1__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel_1__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_CreateIconImagesJPanel_1, jsize_CreateIconImagesJPanel_1);
+    CreateIconImagesJPanel_1__uset_jouter(this, p_jouter);
+    Thread__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreateIconImagesJPanel_1__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CreateIconImagesJPanel_1__m_run_0(this: s64) s64 {
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        var l_imageUtil: s64 = ImageUtil__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_stringMaker: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_imageProcessorInput: s64 = jm_getImageProcessorInput_0(CreateIconImagesJPanel_1__uget_jouter(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_files: s64 = jm_getFiles_0(l_imageProcessorInput);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_iconWidthList: s64 = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_iconHeightList: s64 = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hI(l_iconWidthList, 864s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hI(l_iconHeightList, 864s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_ANDROID: s64 = jr_literal(&jls_e0be491e37cf, startof("android-icon-\0"), 13s64);
+        var l_IOS: s64 = jr_literal(&jls_b35d5973ae48, startof("ios-icon-\0"), 9s64);
+        var l_size: s64 = jm_size_0(l_iconWidthList);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_width: s64 = 0s64;
+        var l_height: s64 = 0s64;
+        if true {
+            var l_index2: s64 = 0s64;
+            var jfirst_N73960: bool = true;
+            for true {
+                if (not jfirst_N73960) {
+                    l_index2 = ji((l_index2 +% 1s64));
+                }
+                jfirst_N73960 = false;
+                if (not jt(jb((l_index2 < l_size)))) {
+                    break;
+                }
+                l_width = jm_intValue_0((jm_get_1__hI(l_iconWidthList, l_index2)));
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_height = jm_intValue_0((jm_get_1__hI(l_iconHeightList, l_index2)));
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_generatedBufferedImageArray: s64 = jm_createBufferedImage3_4__hUIIZ(l_imageUtil, jm_getBufferedImageArray_0(l_imageProcessorInput), l_width, l_height, 1s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_imagePersistanceUtil: s64 = ImagePersistanceUtil__s_getInstance_0();
+                if (jexc != 0s64) {
+                    break;
+                }
+                if true {
+                    var l_index: s64 = 0s64;
+                    var jfirst_N74241: bool = true;
+                    for true {
+                        if (not jfirst_N74241) {
+                            l_index = ji((l_index +% 1s64));
+                        }
+                        jfirst_N74241 = false;
+                        if (not jt(jb((l_index < jr_alen(l_generatedBufferedImageArray))))) {
+                            break;
+                        }
+                        var l_filePath: s64 = jm_getAbsolutePath_0(jr_aget(l_files, l_index));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        var l_endIndex: s64 = String__m_lastIndexOfChar_1(l_filePath, 92s64);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        var l_path: s64 = jm_substring_2__hII(l_filePath, 0s64, ji((l_endIndex +% 1s64)));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jm_delete_2__hII(l_stringMaker, 0s64, jm_length_0(l_stringMaker));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_path), l_ANDROID), l_width), jgetf__PNG(CanvasStrings__s_getInstance_0()));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        var l_newFilePath: s64 = jm_toString_0(l_stringMaker);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jm_saveWithBatik_2__hUO(l_imagePersistanceUtil, AbFile__s_createAbFile_1__hS(l_newFilePath), jr_aget(l_generatedBufferedImageArray, l_index));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jm_delete_2__hII(l_stringMaker, 0s64, jm_length_0(l_stringMaker));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(l_stringMaker, l_path), l_IOS), l_width), jgetf__PNG(CanvasStrings__s_getInstance_0()));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        l_newFilePath = jm_toString_0(l_stringMaker);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        jm_saveWithBatik_2__hUO(l_imagePersistanceUtil, AbFile__s_createAbFile_1__hS(l_newFilePath), jr_aget(l_generatedBufferedImageArray, l_index));
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                }
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_repaint_0(jm_getParent_0(CreateIconImagesJPanel_1__uget_jouter(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(l_logUtil, jgetf_EXCEPTION(CreateIconImagesJPanel_1__uget_commonStrings(this)), this, jgetf_RUN(CreateIconImagesJPanel_1__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass CreateIconImagesJPanel_2 extends ActionListener
+# jfield CreateIconImagesJPanel_2 jouter
+# jouter CreateIconImagesJPanel_2 CreateIconImagesJPanel
+func CreateIconImagesJPanel_2__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel_2__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CreateIconImagesJPanel_2__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_CreateIconImagesJPanel_2, jsize_CreateIconImagesJPanel_2);
+    CreateIconImagesJPanel_2__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreateIconImagesJPanel_2__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CreateIconImagesJPanel_2__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    CreateIconImagesJPanel_2__u_aboveJButtonActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_bfef617887f6: s64 = 0s64;
+var jls_7320f075a892: s64 = 0s64;
+var jls_9123c244b0c9: s64 = 0s64;
+var jls_e0be491e37cf: s64 = 0s64;
+var jls_b35d5973ae48: s64 = 0s64;
+

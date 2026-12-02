@@ -1,0 +1,183 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.role
+# jclass BasicUserRoleFactory extends Object
+# jfield BasicUserRoleFactory INACTIVITYTIMEOUT CUSTOMERTIMEOUT CUSTOMERMAXSESSIONTIME MAXSESSIONTIME INSTALLER ADMINISTRATOR CUSTOMER SUBSCRIBERCUSTOMER WHOLESALECUSTOMER STOREMANAGER PRODUCTMANAGER CUSTOMERMANAGER PAYMENTMANAGER ORDERMANAGER WEBMANAGER REVIEWER SHIPPING ADJUSTER WORKFLOWEDITOR WIZARD VIEWEDITOR
+var BasicUserRoleFactory__sinit: s64 = 0s64;
+var BasicUserRoleFactory__sv_instance: s64 = 0s64;
+func BasicUserRoleFactory__sget_instance() s64 {
+    BasicUserRoleFactory__clinit();
+    return BasicUserRoleFactory__sv_instance;
+    return 0s64;
+}
+func BasicUserRoleFactory__sset_instance(v: s64) s64 {
+    BasicUserRoleFactory__clinit();
+    BasicUserRoleFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func BasicUserRoleFactory__clinit() s64 {
+    if (BasicUserRoleFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__sinit = 1s64;
+    Object__clinit();
+    BasicUserRoleFactory__sv_instance = BasicUserRoleFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BasicUserRoleFactory__initFields(this: s64) s64 {
+    BasicUserRoleFactory__uset_INACTIVITYTIMEOUT(this, 360000000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_CUSTOMERTIMEOUT(this, 360000000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_CUSTOMERMAXSESSIONTIME(this, 360000000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_MAXSESSIONTIME(this, 360000000s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_INSTALLER(this, BasicUserRole__new_4(jr_literal(&jls_75a57f9b4789, startof("Installer\0"), 9s64), 16s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_ADMINISTRATOR(this, BasicUserRole__new_4(jr_literal(&jls_22b8cb75f31a, startof("Administrator\0"), 13s64), 0s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_CUSTOMER(this, BasicUserRole__new_5(jr_literal(&jls_16f293e6b5b7, startof("CustomerUser\0"), 12s64), jr_literal(&jls_62b47802a765, startof("Customer User\0"), 13s64), 1s64, BasicUserRoleFactory__uget_CUSTOMERTIMEOUT(this), BasicUserRoleFactory__uget_CUSTOMERMAXSESSIONTIME(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_SUBSCRIBERCUSTOMER(this, BasicUserRole__new_5(jr_literal(&jls_2b4b9838d08f, startof("SubscriberUser\0"), 14s64), jr_literal(&jls_14cb8650b8c0, startof("Subscriber User\0"), 15s64), 2s64, BasicUserRoleFactory__uget_CUSTOMERTIMEOUT(this), BasicUserRoleFactory__uget_CUSTOMERMAXSESSIONTIME(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_WHOLESALECUSTOMER(this, BasicUserRole__new_5(jr_literal(&jls_2e9a1185ec18, startof("WholesaleUser\0"), 13s64), jr_literal(&jls_6cf3abf276db, startof("Wholesale User\0"), 14s64), 3s64, BasicUserRoleFactory__uget_CUSTOMERTIMEOUT(this), BasicUserRoleFactory__uget_CUSTOMERMAXSESSIONTIME(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_STOREMANAGER(this, BasicUserRole__new_5(jr_literal(&jls_c241382bff3d, startof("StoreManager\0"), 12s64), jr_literal(&jls_8327900a2a2f, startof("Store Manager\0"), 13s64), 4s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_PRODUCTMANAGER(this, BasicUserRole__new_5(jr_literal(&jls_d35fbf4c7538, startof("ProductManager\0"), 14s64), jr_literal(&jls_b5bccf569cf1, startof("Product Manager\0"), 15s64), 5s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_CUSTOMERMANAGER(this, BasicUserRole__new_5(jr_literal(&jls_82d25a4c499e, startof("UserManager\0"), 11s64), jr_literal(&jls_c4c2eca3e305, startof("User Manager\0"), 12s64), 6s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_PAYMENTMANAGER(this, BasicUserRole__new_5(jr_literal(&jls_af30455f432c, startof("PaymentManager\0"), 14s64), jr_literal(&jls_6300f958d590, startof("Payment Manager\0"), 15s64), 7s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_ORDERMANAGER(this, BasicUserRole__new_5(jr_literal(&jls_e4958fe74069, startof("OrderManager\0"), 12s64), jr_literal(&jls_70899c33e4bd, startof("Order Manager\0"), 13s64), 8s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_WEBMANAGER(this, BasicUserRole__new_5(jr_literal(&jls_e49d3ca55782, startof("WebManager\0"), 10s64), jr_literal(&jls_311ec23e892f, startof("Web Manager\0"), 11s64), 9s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_REVIEWER(this, BasicUserRole__new_4(jr_literal(&jls_270504748282, startof("Reviewer\0"), 8s64), 10s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_SHIPPING(this, BasicUserRole__new_4(jr_literal(&jls_60498306c256, startof("Shipping\0"), 8s64), 11s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_ADJUSTER(this, BasicUserRole__new_4(jr_literal(&jls_21728d7bb13a, startof("Adjuster\0"), 8s64), 12s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_WORKFLOWEDITOR(this, BasicUserRole__new_5(jr_literal(&jls_fc9037cc4a75, startof("WorkFlowEditor\0"), 14s64), jr_literal(&jls_d8d95584a545, startof("WorkFlow Editor\0"), 15s64), 13s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_WIZARD(this, BasicUserRole__new_5(jr_literal(&jls_428bc4f32784, startof("WizardUser\0"), 10s64), jr_literal(&jls_158cdd3338a4, startof("Wizard User\0"), 11s64), 14s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicUserRoleFactory__uset_VIEWEDITOR(this, BasicUserRole__new_5(jr_literal(&jls_6ddc290c1394, startof("ViewEditor\0"), 10s64), jr_literal(&jls_3e9cb096cfd0, startof("View Editor\0"), 11s64), 15s64, BasicUserRoleFactory__uget_MAXSESSIONTIME(this), BasicUserRoleFactory__uget_INACTIVITYTIMEOUT(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicUserRoleFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return BasicUserRoleFactory__initFields(this);
+    return 0s64;
+}
+func BasicUserRoleFactory__new_0() s64 {
+    BasicUserRoleFactory__clinit();
+    var this: s64 = jnew(jcid_BasicUserRoleFactory, jsize_BasicUserRoleFactory);
+    BasicUserRoleFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicUserRoleFactory__s_getInstance_0() s64 {
+    BasicUserRoleFactory__clinit();
+    return BasicUserRoleFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_75a57f9b4789: s64 = 0s64;
+var jls_22b8cb75f31a: s64 = 0s64;
+var jls_16f293e6b5b7: s64 = 0s64;
+var jls_62b47802a765: s64 = 0s64;
+var jls_2b4b9838d08f: s64 = 0s64;
+var jls_14cb8650b8c0: s64 = 0s64;
+var jls_2e9a1185ec18: s64 = 0s64;
+var jls_6cf3abf276db: s64 = 0s64;
+var jls_c241382bff3d: s64 = 0s64;
+var jls_8327900a2a2f: s64 = 0s64;
+var jls_d35fbf4c7538: s64 = 0s64;
+var jls_b5bccf569cf1: s64 = 0s64;
+var jls_82d25a4c499e: s64 = 0s64;
+var jls_c4c2eca3e305: s64 = 0s64;
+var jls_af30455f432c: s64 = 0s64;
+var jls_6300f958d590: s64 = 0s64;
+var jls_e4958fe74069: s64 = 0s64;
+var jls_70899c33e4bd: s64 = 0s64;
+var jls_e49d3ca55782: s64 = 0s64;
+var jls_311ec23e892f: s64 = 0s64;
+var jls_270504748282: s64 = 0s64;
+var jls_60498306c256: s64 = 0s64;
+var jls_21728d7bb13a: s64 = 0s64;
+var jls_fc9037cc4a75: s64 = 0s64;
+var jls_d8d95584a545: s64 = 0s64;
+var jls_428bc4f32784: s64 = 0s64;
+var jls_158cdd3338a4: s64 = 0s64;
+var jls_6ddc290c1394: s64 = 0s64;
+var jls_3e9cb096cfd0: s64 = 0s64;
+

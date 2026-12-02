@@ -1,0 +1,88 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.category
+# jclass CategoryUtil extends Object
+var CategoryUtil__sinit: s64 = 0s64;
+func CategoryUtil__clinit() s64 {
+    if (CategoryUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    CategoryUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CategoryUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CategoryUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CategoryUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CategoryUtil__new_0() s64 {
+    CategoryUtil__clinit();
+    var this: s64 = jnew(jcid_CategoryUtil, jsize_CategoryUtil);
+    CategoryUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CategoryUtil__s_getPathLevel_1__pO(p_categoryPath: s64) s64 {
+    CategoryUtil__clinit();
+    var l_categoryPath: s64 = p_categoryPath;
+    var l_count: s64 = StringUtils__s_countMatches_2__hSS(jm_toString_0(l_categoryPath), jgetf_SEPARATOR(AbPathData__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_count;
+    return 0s64;
+    return 0s64;
+}
+func CategoryUtil__s_getNameFromNode_1__pO(p_node: s64) s64 {
+    CategoryUtil__clinit();
+    var l_node: s64 = p_node;
+    var l_attributes: s64 = jm_getAttributes_0(l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_attrNode: s64 = jm_getNamedItem_1__hS(l_attributes, jgetf_LABEL(CategoryData__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_attrNode != 0s64))) {
+        return jm_getValue_0(l_attrNode);
+    } else {
+        var l_labelNode: s64 = DomSearchHelper__s_getNodeNoThrow_2__hSU(jgetf_LABEL(CategoryData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((l_labelNode != 0s64))) {
+            return DomNodeHelper__s_getTextNodeValue_1__hO(l_labelNode);
+        }
+    }
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+

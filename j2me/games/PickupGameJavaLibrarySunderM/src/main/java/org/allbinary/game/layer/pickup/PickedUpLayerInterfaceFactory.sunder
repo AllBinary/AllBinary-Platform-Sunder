@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.pickup
+# jclass PickedUpLayerInterfaceFactory extends PickedUpLayerInterfaceFactoryBase
+# jfield PickedUpLayerInterfaceFactory pickedUpLayerType iconLayer animationInterface
+var PickedUpLayerInterfaceFactory__sinit: s64 = 0s64;
+func PickedUpLayerInterfaceFactory__clinit() s64 {
+    if (PickedUpLayerInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PickedUpLayerInterfaceFactory__sinit = 1s64;
+    PickedUpLayerInterfaceFactoryBase__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PickedUpLayerInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PickedUpLayerInterfaceFactory__init_3(this: s64, p_pickeUpLayerType: s64, p_iconLayer: s64, p_animationInterface: s64) s64 {
+    var l_pickeUpLayerType: s64 = p_pickeUpLayerType;
+    var l_iconLayer: s64 = p_iconLayer;
+    var l_animationInterface: s64 = p_animationInterface;
+    PickedUpLayerInterfaceFactoryBase__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PickedUpLayerInterfaceFactory__initFields(this);
+    PickedUpLayerInterfaceFactory__uset_pickedUpLayerType(this, l_pickeUpLayerType);
+    PickedUpLayerInterfaceFactory__uset_animationInterface(this, l_animationInterface);
+    PickedUpLayerInterfaceFactory__uset_iconLayer(this, l_iconLayer);
+    return 0s64;
+    return 0s64;
+}
+func PickedUpLayerInterfaceFactory__new_3(p_pickeUpLayerType: s64, p_iconLayer: s64, p_animationInterface: s64) s64 {
+    PickedUpLayerInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_PickedUpLayerInterfaceFactory, jsize_PickedUpLayerInterfaceFactory);
+    PickedUpLayerInterfaceFactory__init_3(this, p_pickeUpLayerType, p_iconLayer, p_animationInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PickedUpLayerInterfaceFactory__m_getIconLayer_0(this: s64) s64 {
+    return PickedUpLayerInterfaceFactory__uget_iconLayer(this);
+    return 0s64;
+    return 0s64;
+}
+func PickedUpLayerInterfaceFactory__m_getAnimationInterface_0(this: s64) s64 {
+    return PickedUpLayerInterfaceFactory__uget_animationInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func PickedUpLayerInterfaceFactory__m_getPickedUpLayerType_0(this: s64) s64 {
+    return PickedUpLayerInterfaceFactory__uget_pickedUpLayerType(this);
+    return 0s64;
+    return 0s64;
+}
+

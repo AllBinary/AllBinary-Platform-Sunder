@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.comparison.motion
+# jclass MotionRectangle extends Object implements Cloneable
+# jfield MotionRectangle rectangle pixelDeltaVector
+var MotionRectangle__sinit: s64 = 0s64;
+func MotionRectangle__clinit() s64 {
+    if (MotionRectangle__sinit != 0s64) {
+        return 0s64;
+    }
+    MotionRectangle__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func MotionRectangle__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func MotionRectangle__init_1(this: s64, p_rectangle: s64) s64 {
+    var l_rectangle: s64 = p_rectangle;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MotionRectangle__initFields(this);
+    jm_setRectangle_1__hO(this, l_rectangle);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setPixelDeltaVector_1__hO(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MotionRectangle__new_1(p_rectangle: s64) s64 {
+    MotionRectangle__clinit();
+    var this: s64 = jnew(jcid_MotionRectangle, jsize_MotionRectangle);
+    MotionRectangle__init_1(this, p_rectangle);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MotionRectangle__m_getRectangle_0(this: s64) s64 {
+    return MotionRectangle__uget_rectangle(this);
+    return 0s64;
+    return 0s64;
+}
+func MotionRectangle__m_setRectangle_1__pO(this: s64, p_rectangle: s64) s64 {
+    var l_rectangle: s64 = p_rectangle;
+    MotionRectangle__uset_rectangle(this, l_rectangle);
+    return 0s64;
+    return 0s64;
+}
+func MotionRectangle__m_getPixelDeltaVector_0(this: s64) s64 {
+    return MotionRectangle__uget_pixelDeltaVector(this);
+    return 0s64;
+    return 0s64;
+}
+func MotionRectangle__m_setPixelDeltaVector_1__pO(this: s64, p_pixelDeltaVector: s64) s64 {
+    var l_pixelDeltaVector: s64 = p_pixelDeltaVector;
+    MotionRectangle__uset_pixelDeltaVector(this, l_pixelDeltaVector);
+    return 0s64;
+    return 0s64;
+}
+func MotionRectangle__m_clone_0(this: s64) s64 {
+    var l_motionRectangle: s64 = MotionRectangle__new_1(jm_clone_0(jm_getRectangle_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setPixelDeltaVector_1__hO(l_motionRectangle, jm_clone_0(jm_getPixelDeltaVector_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_motionRectangle;
+    return 0s64;
+    return 0s64;
+}
+

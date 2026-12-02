@@ -1,0 +1,168 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage javax.microedition.lcdui
+# jclass ChoiceGroupImageFactory extends Object
+# jfield ChoiceGroupImageFactory multiOff multiOn radioOff radioOn midpUtil imgMultiOffO imgMultiOnO imgRadioOffO imgRadioOnO imgMultiOff imgMultiOn imgRadioOff imgRadioOn imageArray
+var ChoiceGroupImageFactory__sinit: s64 = 0s64;
+var ChoiceGroupImageFactory__sv_instance: s64 = 0s64;
+func ChoiceGroupImageFactory__sget_instance() s64 {
+    ChoiceGroupImageFactory__clinit();
+    return ChoiceGroupImageFactory__sv_instance;
+    return 0s64;
+}
+func ChoiceGroupImageFactory__sset_instance(v: s64) s64 {
+    ChoiceGroupImageFactory__clinit();
+    ChoiceGroupImageFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ChoiceGroupImageFactory__clinit() s64 {
+    if (ChoiceGroupImageFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__sinit = 1s64;
+    Object__clinit();
+    ChoiceGroupImageFactory__sv_instance = ChoiceGroupImageFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ChoiceGroupImageFactory__initFields(this: s64) s64 {
+    ChoiceGroupImageFactory__uset_multiOff(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(105s64), 0s64, jr_i8(((-119s64)))), 1s64, 80s64), 2s64, 78s64), 3s64, 71s64), 4s64, 13s64), 5s64, 10s64), 6s64, 26s64), 7s64, 10s64), 8s64, 0s64), 9s64, 0s64), 10s64, 0s64), 11s64, 13s64), 12s64, 73s64), 13s64, 72s64), 14s64, 68s64), 15s64, 82s64), 16s64, 0s64), 17s64, 0s64), 18s64, 0s64), 19s64, 10s64), 20s64, 0s64), 21s64, 0s64), 22s64, 0s64), 23s64, 11s64), 24s64, 2s64), 25s64, 3s64), 26s64, 0s64), 27s64, 0s64), 28s64, 0s64), 29s64, 59s64), 30s64, 0s64), 31s64, jr_i8(((-12s64)))), 32s64, jr_i8(((-117s64)))), 33s64, 0s64), 34s64, 0s64), 35s64, 0s64), 36s64, 6s64), 37s64, 80s64), 38s64, 76s64), 39s64, 84s64), 40s64, 69s64), 41s64, jr_i8(((-1s64)))), 42s64, jr_i8(((-1s64)))), 43s64, jr_i8(((-1s64)))), 44s64, jr_i8(((-69s64)))), 45s64, jr_i8(((-69s64)))), 46s64, jr_i8(((-69s64)))), 47s64, jr_i8(((-57s64)))), 48s64, 75s64), 49s64, jr_i8(((-33s64)))), 50s64, jr_i8(((-8s64)))), 51s64, 0s64), 52s64, 0s64), 53s64, 0s64), 54s64, 30s64), 55s64, 73s64), 56s64, 68s64), 57s64, 65s64), 58s64, 84s64), 59s64, 120s64), 60s64, jr_i8(((-38s64)))), 61s64, 99s64), 62s64, 96s64), 63s64, 96s64), 64s64, 96s64), 65s64, 96s64), 66s64, 12s64), 67s64, 101s64), 68s64, jr_i8(((-8s64)))), 69s64, jr_i8(((-51s64)))), 70s64, jr_i8(((-32s64)))), 71s64, jr_i8(((-64s64)))), 72s64, 32s64), 73s64, jr_i8(((-64s64)))), 74s64, jr_i8(((-60s64)))), 75s64, jr_i8(((-64s64)))), 76s64, jr_i8(((-64s64)))), 77s64, jr_i8(((-128s64)))), 78s64, 11s64), 79s64, 51s64), 80s64, jr_i8(((-122s64)))), 81s64, 50s64), 82s64, jr_i8(((-4s64)))), 83s64, 6s64), 84s64, 0s64), 85s64, 63s64), 86s64, 116s64), 87s64, 3s64), 88s64, 1s64), 89s64, 53s64), 90s64, jr_i8(((-108s64)))), 91s64, 39s64), 92s64, jr_i8(((-26s64)))), 93s64, 0s64), 94s64, 0s64), 95s64, 0s64), 96s64, 0s64), 97s64, 73s64), 98s64, 69s64), 99s64, 78s64), 100s64, 68s64), 101s64, jr_i8(((-82s64)))), 102s64, 66s64), 103s64, 96s64), 104s64, jr_i8(((-126s64)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_multiOn(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(134s64), 0s64, jr_i8(((-119s64)))), 1s64, 80s64), 2s64, 78s64), 3s64, 71s64), 4s64, 13s64), 5s64, 10s64), 6s64, 26s64), 7s64, 10s64), 8s64, 0s64), 9s64, 0s64), 10s64, 0s64), 11s64, 13s64), 12s64, 73s64), 13s64, 72s64), 14s64, 68s64), 15s64, 82s64), 16s64, 0s64), 17s64, 0s64), 18s64, 0s64), 19s64, 10s64), 20s64, 0s64), 21s64, 0s64), 22s64, 0s64), 23s64, 11s64), 24s64, 2s64), 25s64, 3s64), 26s64, 0s64), 27s64, 0s64), 28s64, 0s64), 29s64, 59s64), 30s64, 0s64), 31s64, jr_i8(((-12s64)))), 32s64, jr_i8(((-117s64)))), 33s64, 0s64), 34s64, 0s64), 35s64, 0s64), 36s64, 12s64), 37s64, 80s64), 38s64, 76s64), 39s64, 84s64), 40s64, 69s64), 41s64, jr_i8(((-1s64)))), 42s64, jr_i8(((-1s64)))), 43s64, jr_i8(((-1s64)))), 44s64, jr_i8(((-69s64)))), 45s64, jr_i8(((-69s64)))), 46s64, jr_i8(((-69s64)))), 47s64, 106s64), 48s64, 106s64), 49s64, 106s64), 50s64, 2s64), 51s64, 2s64), 52s64, 2s64), 53s64, 106s64), 54s64, jr_i8(((-103s64)))), 55s64, 14s64), 56s64, jr_i8(((-47s64)))), 57s64, 0s64), 58s64, 0s64), 59s64, 0s64), 60s64, 53s64), 61s64, 73s64), 62s64, 68s64), 63s64, 65s64), 64s64, 84s64), 65s64, 120s64), 66s64, jr_i8(((-38s64)))), 67s64, 99s64), 68s64, 96s64), 69s64, 96s64), 70s64, 124s64), 71s64, jr_i8(((-64s64)))), 72s64, jr_i8(((-16s64)))), 73s64, jr_i8(((-1s64)))), 74s64, jr_i8(((-77s64)))), 75s64, 3s64), 76s64, jr_i8(((-45s64)))), 77s64, 65s64), 78s64, jr_i8(((-111s64)))), 79s64, 15s64), 80s64, 76s64), 81s64, 12s64), 82s64, 108s64), 83s64, 12s64), 84s64, 76s64), 85s64, 12s64), 86s64, jr_i8(((-4s64)))), 87s64, 12s64), 88s64, 76s64), 89s64, 12s64), 90s64, 18s64), 91s64, 12s64), 92s64, 76s64), 93s64, jr_i8(((-68s64)))), 94s64, 127s64), 95s64, 24s64), 96s64, jr_i8(((-104s64)))), 97s64, 126s64), 98s64, 45s64), 99s64, 96s64), 100s64, 96s64), 101s64, jr_i8(((-7s64)))), 102s64, jr_i8(((-11s64)))), 103s64, jr_i8(((-109s64)))), 104s64, jr_i8(((-127s64)))), 105s64, jr_i8(((-23s64)))), 106s64, jr_i8(((-65s64)))), 107s64, 3s64), 108s64, 3s64), 109s64, jr_i8(((-29s64)))), 110s64, 127s64), 111s64, jr_i8(((-122s64)))), 112s64, jr_i8(((-113s64)))), 113s64, 0s64), 114s64, 5s64), 115s64, 37s64), 116s64, 12s64), 117s64, jr_i8(((-34s64)))), 118s64, 1s64), 119s64, jr_i8(((-99s64)))), 120s64, jr_i8(((-83s64)))), 121s64, 100s64), 122s64, 0s64), 123s64, 0s64), 124s64, 0s64), 125s64, 0s64), 126s64, 73s64), 127s64, 69s64), 128s64, 78s64), 129s64, 68s64), 130s64, jr_i8(((-82s64)))), 131s64, 66s64), 132s64, 96s64), 133s64, jr_i8(((-126s64)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_radioOff(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(120s64), 0s64, jr_i8(((-119s64)))), 1s64, 80s64), 2s64, 78s64), 3s64, 71s64), 4s64, 13s64), 5s64, 10s64), 6s64, 26s64), 7s64, 10s64), 8s64, 0s64), 9s64, 0s64), 10s64, 0s64), 11s64, 13s64), 12s64, 73s64), 13s64, 72s64), 14s64, 68s64), 15s64, 82s64), 16s64, 0s64), 17s64, 0s64), 18s64, 0s64), 19s64, 11s64), 20s64, 0s64), 21s64, 0s64), 22s64, 0s64), 23s64, 11s64), 24s64, 2s64), 25s64, 3s64), 26s64, 0s64), 27s64, 0s64), 28s64, 0s64), 29s64, jr_i8(((-44s64)))), 30s64, jr_i8(((-62s64)))), 31s64, jr_i8(((-97s64)))), 32s64, jr_i8(((-75s64)))), 33s64, 0s64), 34s64, 0s64), 35s64, 0s64), 36s64, 9s64), 37s64, 80s64), 38s64, 76s64), 39s64, 84s64), 40s64, 69s64), 41s64, jr_i8(((-1s64)))), 42s64, jr_i8(((-1s64)))), 43s64, jr_i8(((-1s64)))), 44s64, jr_i8(((-69s64)))), 45s64, jr_i8(((-69s64)))), 46s64, jr_i8(((-69s64)))), 47s64, 106s64), 48s64, 106s64), 49s64, 106s64), 50s64, jr_i8(((-44s64)))), 51s64, 13s64), 52s64, jr_i8(((-1s64)))), 53s64, jr_i8(((-24s64)))), 54s64, 0s64), 55s64, 0s64), 56s64, 0s64), 57s64, 42s64), 58s64, 73s64), 59s64, 68s64), 60s64, 65s64), 61s64, 84s64), 62s64, 120s64), 63s64, jr_i8(((-38s64)))), 64s64, 99s64), 65s64, 96s64), 66s64, 90s64), 67s64, jr_i8(((-59s64)))), 68s64, jr_i8(((-64s64)))), 69s64, 32s64), 70s64, jr_i8(((-63s64)))), 71s64, 48s64), 72s64, jr_i8(((-127s64)))), 73s64, 65s64), 74s64, jr_i8(((-127s64)))), 75s64, 65s64), 76s64, jr_i8(((-127s64)))), 77s64, 41s64), 78s64, jr_i8(((-127s64)))), 79s64, jr_i8(((-31s64)))), 80s64, 5s64), 81s64, 19s64), 82s64, 3s64), 83s64, 3s64), 84s64, 3s64), 85s64, 50s64), 86s64, 102s64), 87s64, 80s64), 88s64, 96s64), 89s64, 80s64), 90s64, 96s64), 91s64, jr_i8(((-6s64)))), 92s64, jr_i8(((-63s64)))), 93s64, 80s64), 94s64, jr_i8(((-64s64)))), 95s64, jr_i8(((-64s64)))), 96s64, jr_i8(((-76s64)))), 97s64, jr_i8(((-118s64)))), 98s64, 1s64), 99s64, 0s64), 100s64, 113s64), 101s64, 24s64), 102s64, 5s64), 103s64, 61s64), 104s64, 73s64), 105s64, jr_i8(((-68s64)))), 106s64, jr_i8(((-100s64)))), 107s64, 98s64), 108s64, 0s64), 109s64, 0s64), 110s64, 0s64), 111s64, 0s64), 112s64, 73s64), 113s64, 69s64), 114s64, 78s64), 115s64, 68s64), 116s64, jr_i8(((-82s64)))), 117s64, 66s64), 118s64, 96s64), 119s64, jr_i8(((-126s64)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_radioOn(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(131s64), 0s64, jr_i8(((-119s64)))), 1s64, 80s64), 2s64, 78s64), 3s64, 71s64), 4s64, 13s64), 5s64, 10s64), 6s64, 26s64), 7s64, 10s64), 8s64, 0s64), 9s64, 0s64), 10s64, 0s64), 11s64, 13s64), 12s64, 73s64), 13s64, 72s64), 14s64, 68s64), 15s64, 82s64), 16s64, 0s64), 17s64, 0s64), 18s64, 0s64), 19s64, 11s64), 20s64, 0s64), 21s64, 0s64), 22s64, 0s64), 23s64, 11s64), 24s64, 2s64), 25s64, 3s64), 26s64, 0s64), 27s64, 0s64), 28s64, 0s64), 29s64, jr_i8(((-44s64)))), 30s64, jr_i8(((-62s64)))), 31s64, jr_i8(((-97s64)))), 32s64, jr_i8(((-75s64)))), 33s64, 0s64), 34s64, 0s64), 35s64, 0s64), 36s64, 12s64), 37s64, 80s64), 38s64, 76s64), 39s64, 84s64), 40s64, 69s64), 41s64, jr_i8(((-1s64)))), 42s64, jr_i8(((-1s64)))), 43s64, jr_i8(((-1s64)))), 44s64, jr_i8(((-69s64)))), 45s64, jr_i8(((-69s64)))), 46s64, jr_i8(((-69s64)))), 47s64, 106s64), 48s64, 106s64), 49s64, 106s64), 50s64, 2s64), 51s64, 2s64), 52s64, 2s64), 53s64, 106s64), 54s64, jr_i8(((-103s64)))), 55s64, 14s64), 56s64, jr_i8(((-47s64)))), 57s64, 0s64), 58s64, 0s64), 59s64, 0s64), 60s64, 50s64), 61s64, 73s64), 62s64, 68s64), 63s64, 65s64), 64s64, 84s64), 65s64, 120s64), 66s64, jr_i8(((-38s64)))), 67s64, 5s64), 68s64, jr_i8(((-63s64)))), 69s64, 65s64), 70s64, 13s64), 71s64, 0s64), 72s64, 32s64), 73s64, 12s64), 74s64, 4s64), 75s64, jr_i8(((-63s64)))), 76s64, jr_i8(((-19s64)))), 77s64, jr_i8(((-11s64)))), 78s64, jr_i8(((-117s64)))), 79s64, 1s64), 80s64, 18s64), 81s64, 68s64), 82s64, jr_i8(((-100s64)))), 83s64, 10s64), 84s64, 52s64), 85s64, 19s64), 86s64, 94s64), 87s64, 72s64), 88s64, 64s64), 89s64, 17s64), 90s64, 101s64), 91s64, jr_i8(((-122s64)))), 92s64, 44s64), 93s64, jr_i8(((-44s64)))), 94s64, jr_i8(((-29s64)))), 95s64, 98s64), 96s64, jr_i8(((-52s64)))), 97s64, 89s64), 98s64, 77s64), 99s64, jr_i8(((-102s64)))), 100s64, 40s64), 101s64, 2s64), 102s64, 85s64), 103s64, jr_i8(((-95s64)))), 104s64, jr_i8(((-73s64)))), 105s64, jr_i8(((-63s64)))), 106s64, jr_i8(((-104s64)))), 107s64, jr_i8(((-63s64)))), 108s64, 37s64), 109s64, jr_i8(((-117s64)))), 110s64, 15s64), 111s64, jr_i8(((-40s64)))), 112s64, 119s64), 113s64, 10s64), 114s64, 41s64), 115s64, 78s64), 116s64, 26s64), 117s64, jr_i8(((-79s64)))), 118s64, 59s64), 119s64, 0s64), 120s64, 0s64), 121s64, 0s64), 122s64, 0s64), 123s64, 73s64), 124s64, 69s64), 125s64, 78s64), 126s64, 68s64), 127s64, jr_i8(((-82s64)))), 128s64, 66s64), 129s64, 96s64), 130s64, jr_i8(((-126s64)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_midpUtil(this, MIDPUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOffO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOff(this), 0s64, jr_alen(ChoiceGroupImageFactory__uget_multiOff(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOnO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_multiOn(this), 0s64, jr_alen(ChoiceGroupImageFactory__uget_multiOn(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOffO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOff(this), 0s64, jr_alen(ChoiceGroupImageFactory__uget_radioOff(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOnO(this, jm_createImageFromByteArray_3__hAII(ChoiceGroupImageFactory__uget_midpUtil(this), ChoiceGroupImageFactory__uget_radioOn(this), 0s64, jr_alen(ChoiceGroupImageFactory__uget_radioOn(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOff(this, ChoiceGroupImageFactory__uget_imgMultiOffO(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOn(this, ChoiceGroupImageFactory__uget_imgMultiOnO(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOff(this, ChoiceGroupImageFactory__uget_imgRadioOffO(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOn(this, ChoiceGroupImageFactory__uget_imgRadioOnO(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imageArray(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(4s64), 0s64, ChoiceGroupImageFactory__uget_imgMultiOff(this)), 1s64, ChoiceGroupImageFactory__uget_imgMultiOn(this)), 2s64, ChoiceGroupImageFactory__uget_imgRadioOff(this)), 3s64, ChoiceGroupImageFactory__uget_imgRadioOn(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ChoiceGroupImageFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ChoiceGroupImageFactory__initFields(this);
+    return 0s64;
+}
+func ChoiceGroupImageFactory__new_0() s64 {
+    ChoiceGroupImageFactory__clinit();
+    var this: s64 = jnew(jcid_ChoiceGroupImageFactory, jsize_ChoiceGroupImageFactory);
+    ChoiceGroupImageFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ChoiceGroupImageFactory__s_getInstance_0() s64 {
+    ChoiceGroupImageFactory__clinit();
+    return ChoiceGroupImageFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ChoiceGroupImageFactory__m_getImageArray_0(this: s64) s64 {
+    return ChoiceGroupImageFactory__uget_imageArray(this);
+    return 0s64;
+    return 0s64;
+}
+func ChoiceGroupImageFactory__m_init_1__pA(this: s64, p_imageArray: s64) s64 {
+    var l_imageArray: s64 = p_imageArray;
+    ChoiceGroupImageFactory__uset_imgMultiOff(this, jr_aget(l_imageArray, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 0s64, ChoiceGroupImageFactory__uget_imgMultiOff(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgMultiOn(this, jr_aget(l_imageArray, 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 1s64, ChoiceGroupImageFactory__uget_imgMultiOn(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOff(this, jr_aget(l_imageArray, 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 2s64, ChoiceGroupImageFactory__uget_imgRadioOff(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ChoiceGroupImageFactory__uset_imgRadioOn(this, jr_aget(l_imageArray, 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(ChoiceGroupImageFactory__uget_imageArray(this), 3s64, ChoiceGroupImageFactory__uget_imgRadioOn(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

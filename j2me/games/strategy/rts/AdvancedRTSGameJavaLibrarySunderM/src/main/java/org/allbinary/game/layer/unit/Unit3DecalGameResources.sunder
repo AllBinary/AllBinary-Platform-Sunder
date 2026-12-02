@@ -1,0 +1,108 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.unit
+# jclass Unit3DecalGameResources extends BasicGameResources
+var Unit3DecalGameResources__sinit: s64 = 0s64;
+var Unit3DecalGameResources__sv_instance: s64 = 0s64;
+func Unit3DecalGameResources__sget_instance() s64 {
+    Unit3DecalGameResources__clinit();
+    return Unit3DecalGameResources__sv_instance;
+    return 0s64;
+}
+func Unit3DecalGameResources__sset_instance(v: s64) s64 {
+    Unit3DecalGameResources__clinit();
+    Unit3DecalGameResources__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func Unit3DecalGameResources__clinit() s64 {
+    if (Unit3DecalGameResources__sinit != 0s64) {
+        return 0s64;
+    }
+    Unit3DecalGameResources__sinit = 1s64;
+    BasicGameResources__clinit();
+    Unit3DecalGameResources__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func Unit3DecalGameResources__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func Unit3DecalGameResources__s_getInstance_0() s64 {
+    Unit3DecalGameResources__clinit();
+    if jt(jb((Unit3DecalGameResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        Unit3DecalGameResources__sset_instance(Unit3DecalGameResources__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return Unit3DecalGameResources__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func Unit3DecalGameResources__init_0(this: s64) s64 {
+    BasicGameResources__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Unit3DecalGameResources__initFields(this);
+    var l_ROOT: s64 = jr_literal(&jls_00cf78929265, startof("/unit_decal\0"), 11s64);
+    var l_SMALL: s64 = jr_literal(&jls_29a69677dfdb, startof("_40_by_40.png\0"), 13s64);
+    var l_MEDIUM: s64 = l_SMALL;
+    var l_SIZE_FOUR: s64 = l_SMALL;
+    var l_SIZE_FIVE: s64 = l_SMALL;
+    var l_SIZE_SIX: s64 = l_SMALL;
+    var l_SIZE: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, l_SMALL), 1s64, l_MEDIUM), 2s64, l_SIZE_FOUR), 3s64, l_SIZE_FIVE), 4s64, l_SIZE_SIX);
+    BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func Unit3DecalGameResources__new_0() s64 {
+    Unit3DecalGameResources__clinit();
+    var this: s64 = jnew(jcid_Unit3DecalGameResources, jsize_Unit3DecalGameResources);
+    Unit3DecalGameResources__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func Unit3DecalGameResources__m_append_2__pSS(this: s64, p_ROOT: s64, p_sizeString: s64) s64 {
+    var l_ROOT: s64 = p_ROOT;
+    var l_sizeString: s64 = p_sizeString;
+    BasicGameResources__m_append_2__hSS(this, l_ROOT, l_sizeString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func Unit3DecalGameResources__m_getString_0(this: s64) s64 {
+    if jt(AndroidUtil__s_isAndroid_0()) {
+        return jm_getStringForFeature_1__hU(GameGraphicsResourceUtil__s_getInstance_0(), jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(GraphicsFeatureFactory__s_getInstance_0()));
+    } else {
+        return BasicGameResources__m_getString_0(this);
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_00cf78929265: s64 = 0s64;
+var jls_29a69677dfdb: s64 = 0s64;
+

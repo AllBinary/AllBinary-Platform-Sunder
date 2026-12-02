@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack
+# jclass RaceTrackGameFeature extends GameFeature
+var RaceTrackGameFeature__sinit: s64 = 0s64;
+var RaceTrackGameFeature__sv_MINI_MAP: s64 = 0s64;
+func RaceTrackGameFeature__sget_MINI_MAP() s64 {
+    RaceTrackGameFeature__clinit();
+    return RaceTrackGameFeature__sv_MINI_MAP;
+    return 0s64;
+}
+func RaceTrackGameFeature__sset_MINI_MAP(v: s64) s64 {
+    RaceTrackGameFeature__clinit();
+    RaceTrackGameFeature__sv_MINI_MAP = v;
+    return v;
+    return 0s64;
+}
+var RaceTrackGameFeature__sv_AUTO_FINISH_AI: s64 = 0s64;
+func RaceTrackGameFeature__sget_AUTO_FINISH_AI() s64 {
+    RaceTrackGameFeature__clinit();
+    return RaceTrackGameFeature__sv_AUTO_FINISH_AI;
+    return 0s64;
+}
+func RaceTrackGameFeature__sset_AUTO_FINISH_AI(v: s64) s64 {
+    RaceTrackGameFeature__clinit();
+    RaceTrackGameFeature__sv_AUTO_FINISH_AI = v;
+    return v;
+    return 0s64;
+}
+func RaceTrackGameFeature__clinit() s64 {
+    if (RaceTrackGameFeature__sinit != 0s64) {
+        return 0s64;
+    }
+    RaceTrackGameFeature__sinit = 1s64;
+    GameFeature__clinit();
+    RaceTrackGameFeature__sv_MINI_MAP = RaceTrackGameFeature__new_1(jr_literal(&jls_bc674280cfb7, startof("Mini Map\0"), 8s64));
+    RaceTrackGameFeature__sv_AUTO_FINISH_AI = RaceTrackGameFeature__new_1(jr_literal(&jls_8c679ae45e37, startof("Auto Finish AI\0"), 14s64));
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackGameFeature__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackGameFeature__init_1(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    GameFeature__init_1(this, l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RaceTrackGameFeature__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func RaceTrackGameFeature__new_1(p_name: s64) s64 {
+    RaceTrackGameFeature__clinit();
+    var this: s64 = jnew(jcid_RaceTrackGameFeature, jsize_RaceTrackGameFeature);
+    RaceTrackGameFeature__init_1(this, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_bc674280cfb7: s64 = 0s64;
+var jls_8c679ae45e37: s64 = 0s64;
+

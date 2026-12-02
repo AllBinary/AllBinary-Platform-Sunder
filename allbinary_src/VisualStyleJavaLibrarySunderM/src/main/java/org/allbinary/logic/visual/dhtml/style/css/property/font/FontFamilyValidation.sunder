@@ -1,0 +1,159 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.style.css.property.font
+# jclass FontFamilyValidation extends FontFamilyView implements ValidationInterface
+# jfield FontFamilyValidation logUtil
+var FontFamilyValidation__sinit: s64 = 0s64;
+func FontFamilyValidation__clinit() s64 {
+    if (FontFamilyValidation__sinit != 0s64) {
+        return 0s64;
+    }
+    FontFamilyValidation__sinit = 1s64;
+    FontFamilyView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func FontFamilyValidation__initFields(this: s64) s64 {
+    FontFamilyValidation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FontFamilyValidation__init_0(this: s64) s64 {
+    FontFamilyView__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FontFamilyValidation__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FontFamilyValidation__new_0() s64 {
+    FontFamilyValidation__clinit();
+    var this: s64 = jnew(jcid_FontFamilyValidation, jsize_FontFamilyValidation);
+    FontFamilyValidation__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FontFamilyValidation__init_1(this: s64, p_node: s64) s64 {
+    var l_node: s64 = p_node;
+    FontFamilyView__init_1(this, l_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FontFamilyValidation__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FontFamilyValidation__new_1(p_node: s64) s64 {
+    FontFamilyValidation__clinit();
+    var this: s64 = jnew(jcid_FontFamilyValidation, jsize_FontFamilyValidation);
+    FontFamilyValidation__init_1(this, p_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FontFamilyValidation__m_isValid_0(this: s64) s64 {
+    for true {
+        var l_valid: s64 = 1s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(FontFamilyValidation__uget_logUtil(this), jr_literal(&jls_41aa37b43afc, startof("FontFamilyValidation\0"), 20s64), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(FontFamilyValidation__uget_logUtil(this), jr_concat(jr_literal(&jls_8d9b02b15b24, startof("CssValidation: \0"), 15s64), jr_strOf(l_valid)), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return l_valid;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(FontFamilyValidation__uget_logUtil(this), jr_literal(&jls_8505b19580c4, startof("Failed to validate data\0"), 23s64), this, jgetf_IS_VALID(FontFamilyValidation__uget_commonStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FontFamilyValidation__m_validationInfo_0(this: s64) s64 {
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8cd5022ed76e, startof("Css Font Family Property Validation Error\0"), 41s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(FontFamilyValidation__uget_logUtil(this), jr_literal(&jls_e5b4ddedbeb5, startof("Failed to generate validation info error\0"), 40s64), this, jr_literal(&jls_ac2c9841e1b7, startof("validationInfo()\0"), 16s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_497ed7bf3b22, startof("Error Validating Data\0"), 21s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func FontFamilyValidation__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func FontFamilyValidation__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+var jls_41aa37b43afc: s64 = 0s64;
+var jls_8d9b02b15b24: s64 = 0s64;
+var jls_8505b19580c4: s64 = 0s64;
+var jls_8cd5022ed76e: s64 = 0s64;
+var jls_e5b4ddedbeb5: s64 = 0s64;
+var jls_ac2c9841e1b7: s64 = 0s64;
+var jls_497ed7bf3b22: s64 = 0s64;
+

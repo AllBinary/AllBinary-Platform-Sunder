@@ -1,0 +1,110 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.opengles
+# jclass OpenGLESImageProcessor extends Object
+var OpenGLESImageProcessor__sinit: s64 = 0s64;
+var OpenGLESImageProcessor__sv_instance: s64 = 0s64;
+func OpenGLESImageProcessor__sget_instance() s64 {
+    OpenGLESImageProcessor__clinit();
+    return OpenGLESImageProcessor__sv_instance;
+    return 0s64;
+}
+func OpenGLESImageProcessor__sset_instance(v: s64) s64 {
+    OpenGLESImageProcessor__clinit();
+    OpenGLESImageProcessor__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OpenGLESImageProcessor__clinit() s64 {
+    if (OpenGLESImageProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLESImageProcessor__sinit = 1s64;
+    Object__clinit();
+    OpenGLESImageProcessor__sv_instance = OpenGLESImageProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLESImageProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLESImageProcessor__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OpenGLESImageProcessor__initFields(this);
+    return 0s64;
+}
+func OpenGLESImageProcessor__new_0() s64 {
+    OpenGLESImageProcessor__clinit();
+    var this: s64 = jnew(jcid_OpenGLESImageProcessor, jsize_OpenGLESImageProcessor);
+    OpenGLESImageProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLESImageProcessor__s_getInstance_0() s64 {
+    OpenGLESImageProcessor__clinit();
+    return OpenGLESImageProcessor__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLESImageProcessor__m_translate_3__pODD(this: s64, p_gl: s64, p_translateX: s64, p_translateY: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_translateX: s64 = p_translateX;
+    var l_translateY: s64 = p_translateY;
+    jm_glTranslatef_3__hDDI(l_gl, l_translateX, l_translateY, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLESImageProcessor__m_rotate_2__pOD(this: s64, p_gl: s64, p_angle: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_angle: s64 = p_angle;
+    jm_glRotatef_4__hDIII(l_gl, jd((0.0f64 - jf(l_angle))), 0s64, 0s64, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLESImageProcessor__m_scale_3__pODD(this: s64, p_gl: s64, p_scaleX: s64, p_scaleY: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_scaleX: s64 = p_scaleX;
+    var l_scaleY: s64 = p_scaleY;
+    jm_glScalef_3__hDDI(l_gl, l_scaleX, l_scaleY, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLESImageProcessor__m_colorMask_5__pODDDD(this: s64, p_gl: s64, p_red: s64, p_green: s64, p_blue: s64, p_alpha: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_red: s64 = p_red;
+    var l_green: s64 = p_green;
+    var l_blue: s64 = p_blue;
+    var l_alpha: s64 = p_alpha;
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,152 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass IndexedAnimation extends Animation implements IndexedAnimationInterface
+# jfield IndexedAnimation logUtil commonStrings animationBehaviorP
+var IndexedAnimation__sinit: s64 = 0s64;
+func IndexedAnimation__clinit() s64 {
+    if (IndexedAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    IndexedAnimation__sinit = 1s64;
+    Animation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__initFields(this: s64) s64 {
+    IndexedAnimation__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    IndexedAnimation__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__init_1(this: s64, p_animationBehavior: s64) s64 {
+    var l_animationBehavior: s64 = p_animationBehavior;
+    Animation__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    IndexedAnimation__initFields(this);
+    IndexedAnimation__uset_animationBehaviorP(this, l_animationBehavior);
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__new_1(p_animationBehavior: s64) s64 {
+    IndexedAnimation__clinit();
+    var this: s64 = jnew(jcid_IndexedAnimation, jsize_IndexedAnimation);
+    IndexedAnimation__init_1(this, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func IndexedAnimation__m_getAnimationBehavior_0(this: s64) s64 {
+    return IndexedAnimation__uget_animationBehaviorP(this);
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_reset_0(this: s64) s64 {
+    jm_reset_0(IndexedAnimation__uget_animationBehaviorP(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setFrame_1__hI(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_setFrame_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_getFrame_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_getAnimationSize_0(this: s64) s64 {
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(IndexedAnimation__uget_commonStrings(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_getSize_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_previousFrame_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_isLastFrame_0(this: s64) s64 {
+    if jt(jb((jm_getFrame_0(this) == ji((jm_getSize_0(this) -% 1s64))))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+    var l_sequence: s64 = p_sequence;
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_getSequence_0(this: s64) s64 {
+    return PrimitiveIntUtil__s_getArrayInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_setState_1__pO(this: s64, p_indexedAnimation: s64) s64 {
+    var l_indexedAnimation: s64 = p_indexedAnimation;
+    jm_setFrame_1__hI(this, jm_getFrame_0(l_indexedAnimation));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setDx_1__hI(this, jm_getDx_0(l_indexedAnimation));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setDy_1__hI(this, jm_getDy_0(l_indexedAnimation));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_getWidth_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func IndexedAnimation__m_getHeight_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+

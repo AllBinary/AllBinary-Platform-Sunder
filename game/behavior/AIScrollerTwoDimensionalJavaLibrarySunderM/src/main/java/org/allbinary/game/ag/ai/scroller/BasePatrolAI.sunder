@@ -1,0 +1,186 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai.scroller
+# jclass BasePatrolAI extends BasicAI
+# jfield BasePatrolAI maxDistance currentDistance xTotalDistance lastKeyDirection keyDirection
+var BasePatrolAI__sinit: s64 = 0s64;
+var BasePatrolAI__sv_MAX_DISTANCE: s64 = 0s64;
+func BasePatrolAI__sget_MAX_DISTANCE() s64 {
+    BasePatrolAI__clinit();
+    return BasePatrolAI__sv_MAX_DISTANCE;
+    return 0s64;
+}
+func BasePatrolAI__sset_MAX_DISTANCE(v: s64) s64 {
+    BasePatrolAI__clinit();
+    BasePatrolAI__sv_MAX_DISTANCE = v;
+    return v;
+    return 0s64;
+}
+var BasePatrolAI__sv_DIRECTION_ARRAY: s64 = 0s64;
+func BasePatrolAI__sget_DIRECTION_ARRAY() s64 {
+    BasePatrolAI__clinit();
+    return BasePatrolAI__sv_DIRECTION_ARRAY;
+    return 0s64;
+}
+func BasePatrolAI__sset_DIRECTION_ARRAY(v: s64) s64 {
+    BasePatrolAI__clinit();
+    BasePatrolAI__sv_DIRECTION_ARRAY = v;
+    return v;
+    return 0s64;
+}
+var BasePatrolAI__sv_FIRING_DISTANCE: s64 = 0s64;
+func BasePatrolAI__sget_FIRING_DISTANCE() s64 {
+    BasePatrolAI__clinit();
+    return BasePatrolAI__sv_FIRING_DISTANCE;
+    return 0s64;
+}
+func BasePatrolAI__sset_FIRING_DISTANCE(v: s64) s64 {
+    BasePatrolAI__clinit();
+    BasePatrolAI__sv_FIRING_DISTANCE = v;
+    return v;
+    return 0s64;
+}
+var BasePatrolAI__sv_SPEED: s64 = 0s64;
+func BasePatrolAI__sget_SPEED() s64 {
+    BasePatrolAI__clinit();
+    return BasePatrolAI__sv_SPEED;
+    return 0s64;
+}
+func BasePatrolAI__sset_SPEED(v: s64) s64 {
+    BasePatrolAI__clinit();
+    BasePatrolAI__sv_SPEED = v;
+    return v;
+    return 0s64;
+}
+func BasePatrolAI__clinit() s64 {
+    if (BasePatrolAI__sinit != 0s64) {
+        return 0s64;
+    }
+    BasePatrolAI__sinit = 1s64;
+    BasicAI__clinit();
+    BasePatrolAI__sv_MAX_DISTANCE = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 2s64);
+    BasePatrolAI__sv_DIRECTION_ARRAY = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 3s64);
+    BasePatrolAI__sv_FIRING_DISTANCE = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 4s64);
+    BasePatrolAI__sv_SPEED = jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 5s64);
+    return 0s64;
+    return 0s64;
+}
+func BasePatrolAI__initFields(this: s64) s64 {
+    BasePatrolAI__uset_lastKeyDirection(this, Canvas__sget_RIGHT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasePatrolAI__uset_keyDirection(this, Canvas__sget_RIGHT());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasePatrolAI__init_3(this: s64, p_hashtable: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    var l_hashtable: s64 = p_hashtable;
+    var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
+    var l_gameInput: s64 = p_gameInput;
+    BasicAI__init_2(this, l_ownerLayerInterface, l_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasePatrolAI__initFields(this);
+    BasePatrolAI__uset_maxDistance(this, jm_get_1__hO(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasePatrolAI__uset_currentDistance(this, jm_intValue_0(BasePatrolAI__uget_maxDistance(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasePatrolAI__new_3(p_hashtable: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    BasePatrolAI__clinit();
+    var this: s64 = jnew(jcid_BasePatrolAI, jsize_BasePatrolAI);
+    BasePatrolAI__init_3(this, p_hashtable, p_ownerLayerInterface, p_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasePatrolAI__m_update_0(this: s64) s64 {
+    jm_updateTotalDistance_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_changeDirectionIfReachedPacingAreaMax_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasePatrolAI__m_updateTotalDistance_0(this: s64) s64 {
+    var l_velocityInterfaceCompositeInterface: s64 = jm_getOwnerLayerInterface_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_velocityProperties: s64 = jm_getVelocityProperties_0(l_velocityInterfaceCompositeInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasePatrolAI__uset_xTotalDistance(this, ji((BasePatrolAI__uget_xTotalDistance(this) +% jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(l_velocityProperties)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasePatrolAI__m_changeDirectionIfReachedPacingAreaMax_0(this: s64) s64 {
+    var l_mathUtil: s64 = MathUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_totalDistance: s64 = jm_abs_1__hI(l_mathUtil, BasePatrolAI__uget_xTotalDistance(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_totalDistance > BasePatrolAI__uget_currentDistance(this)))) {
+        jm_nextDirection_0(this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasePatrolAI__m_nextDirection_0(this: s64) s64 {
+    if jt(jb((BasePatrolAI__uget_lastKeyDirection(this) == Canvas__sget_LEFT()))) {
+        BasePatrolAI__uset_keyDirection(this, Canvas__sget_RIGHT());
+        BasePatrolAI__uset_lastKeyDirection(this, BasePatrolAI__uget_keyDirection(this));
+        BasePatrolAI__uset_xTotalDistance(this, 0s64);
+    } elif jt(jb((BasePatrolAI__uget_lastKeyDirection(this) == Canvas__sget_RIGHT()))) {
+        BasePatrolAI__uset_keyDirection(this, Canvas__sget_LEFT());
+        BasePatrolAI__uset_lastKeyDirection(this, BasePatrolAI__uget_keyDirection(this));
+        BasePatrolAI__uset_xTotalDistance(this, 0s64);
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasePatrolAI__m_disable_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+

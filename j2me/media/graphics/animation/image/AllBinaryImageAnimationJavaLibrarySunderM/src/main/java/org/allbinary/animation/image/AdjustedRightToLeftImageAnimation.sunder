@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass AdjustedRightToLeftImageAnimation extends RightToLeftImageAnimation
+# jfield AdjustedRightToLeftImageAnimation dx dy
+var AdjustedRightToLeftImageAnimation__sinit: s64 = 0s64;
+func AdjustedRightToLeftImageAnimation__clinit() s64 {
+    if (AdjustedRightToLeftImageAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    AdjustedRightToLeftImageAnimation__sinit = 1s64;
+    RightToLeftImageAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func AdjustedRightToLeftImageAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AdjustedRightToLeftImageAnimation__init_4(this: s64, p_image: s64, p_dx: s64, p_dy: s64, p_animationBehavior: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    RightToLeftImageAnimation__init_2(this, l_image, l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdjustedRightToLeftImageAnimation__initFields(this);
+    jm_init_2__hII(this, l_dx, l_dy);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AdjustedRightToLeftImageAnimation__new_4(p_image: s64, p_dx: s64, p_dy: s64, p_animationBehavior: s64) s64 {
+    AdjustedRightToLeftImageAnimation__clinit();
+    var this: s64 = jnew(jcid_AdjustedRightToLeftImageAnimation, jsize_AdjustedRightToLeftImageAnimation);
+    AdjustedRightToLeftImageAnimation__init_4(this, p_image, p_dx, p_dy, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AdjustedRightToLeftImageAnimation__m_init_2__pII(this: s64, p_dx: s64, p_dy: s64) s64 {
+    var l_dx: s64 = p_dx;
+    var l_dy: s64 = p_dy;
+    AdjustedRightToLeftImageAnimation__uset_dx(this, l_dx);
+    AdjustedRightToLeftImageAnimation__uset_dy(this, l_dy);
+    return 0s64;
+    return 0s64;
+}
+func AdjustedRightToLeftImageAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    RightToLeftImageAnimation__m_paintXY_3__hOII(this, l_graphics, ji((l_x +% AdjustedRightToLeftImageAnimation__uget_dx(this))), ji((l_y +% AdjustedRightToLeftImageAnimation__uget_dy(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

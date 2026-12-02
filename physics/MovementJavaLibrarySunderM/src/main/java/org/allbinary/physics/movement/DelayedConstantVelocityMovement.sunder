@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.physics.movement
+# jclass DelayedConstantVelocityMovement extends BasicConstantVelocityMovement
+# jfield DelayedConstantVelocityMovement timeDelayHelper
+var DelayedConstantVelocityMovement__sinit: s64 = 0s64;
+func DelayedConstantVelocityMovement__clinit() s64 {
+    if (DelayedConstantVelocityMovement__sinit != 0s64) {
+        return 0s64;
+    }
+    DelayedConstantVelocityMovement__sinit = 1s64;
+    BasicConstantVelocityMovement__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DelayedConstantVelocityMovement__initFields(this: s64) s64 {
+    DelayedConstantVelocityMovement__uset_timeDelayHelper(this, TimeDelayHelper__new_1(60s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DelayedConstantVelocityMovement__init_2(this: s64, p_basicDecimal: s64, p_velocityProperties: s64) s64 {
+    var l_basicDecimal: s64 = p_basicDecimal;
+    var l_velocityProperties: s64 = p_velocityProperties;
+    BasicConstantVelocityMovement__init_2(this, l_basicDecimal, l_velocityProperties);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DelayedConstantVelocityMovement__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func DelayedConstantVelocityMovement__new_2(p_basicDecimal: s64, p_velocityProperties: s64) s64 {
+    DelayedConstantVelocityMovement__clinit();
+    var this: s64 = jnew(jcid_DelayedConstantVelocityMovement, jsize_DelayedConstantVelocityMovement);
+    DelayedConstantVelocityMovement__init_2(this, p_basicDecimal, p_velocityProperties);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DelayedConstantVelocityMovement__m_init_3__pOII(this: s64, p_speedBasicDecimal: s64, p_angle: s64, p_otherAngle: s64) s64 {
+    var l_speedBasicDecimal: s64 = p_speedBasicDecimal;
+    var l_angle: s64 = p_angle;
+    var l_otherAngle: s64 = p_otherAngle;
+    return 0s64;
+    return 0s64;
+}
+func DelayedConstantVelocityMovement__m_process_1__pO(this: s64, p_layer: s64) s64 {
+    var l_layer: s64 = p_layer;
+    if jt(jm_isTime_1__hL(DelayedConstantVelocityMovement__uget_timeDelayHelper(this), jgetf_startTime(GameTickTimeDelayHelperFactory__s_getInstance_0()))) {
+        BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+

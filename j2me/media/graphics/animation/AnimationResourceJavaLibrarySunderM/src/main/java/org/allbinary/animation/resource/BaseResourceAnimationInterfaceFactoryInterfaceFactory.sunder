@@ -1,0 +1,225 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.resource
+# jclass BaseResourceAnimationInterfaceFactoryInterfaceFactory extends Object implements FeatureResourceAnimationInterfaceFactoryInterface
+# jfield BaseResourceAnimationInterfaceFactoryInterfaceFactory logUtil commonStrings hashtable rectangleHashtable rectangleArrayOfArraysHashtable name initialized
+var BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit: s64 = 0s64;
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__clinit() s64 {
+    if (BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this: s64) s64 {
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__init_4(this: s64, p_name: s64, p_hashtable: s64, p_rectangleHashtable: s64, p_rectangleArrayHashtable: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_hashtable: s64 = p_hashtable;
+    var l_rectangleHashtable: s64 = p_rectangleHashtable;
+    var l_rectangleArrayHashtable: s64 = p_rectangleArrayHashtable;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_hashtable(this, l_hashtable);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_rectangleHashtable(this, l_rectangleHashtable);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_rectangleArrayOfArraysHashtable(this, l_rectangleArrayHashtable);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_name(this, l_name);
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__new_4(p_name: s64, p_hashtable: s64, p_rectangleHashtable: s64, p_rectangleArrayHashtable: s64) s64 {
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_BaseResourceAnimationInterfaceFactoryInterfaceFactory, jsize_BaseResourceAnimationInterfaceFactoryInterfaceFactory);
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__init_4(this, p_name, p_hashtable, p_rectangleHashtable, p_rectangleArrayHashtable);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getName_0(this: s64) s64 {
+    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_df75825e0d58, startof("Available List of Animations: \0"), 30s64)), jm_toString_0(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this)))), this, jgetf_INIT(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setInitialized_1__hZ(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: s64, p_imageCache: s64, p_level: s64) s64 {
+    var l_imageCache: s64 = p_imageCache;
+    var l_level: s64 = p_level;
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_add_2__pSO(this: s64, p_resource: s64, p_animationInterfaceFactoryInterface: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_animationInterfaceFactoryInterface: s64 = p_animationInterfaceFactoryInterface;
+    if jt(jm_containsKey_1__hO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource)) {
+        jthrow(Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_e58578d6dc73, startof("Resource Already Created: \0"), 26s64)), l_resource))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource, l_animationInterfaceFactoryInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getBasicAnimationInterfaceFactoryInstance_1__pS(this: s64, p_resource: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_basicAnimationInterfaceFactoryInterfaceCanBeNull: s64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this), l_resource);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_basicAnimationInterfaceFactoryInterfaceCanBeNull == 0s64))) {
+        return NullAnimationFactory__sget_NULL_NOT_FOR_USE_ANIMATION_FACTORY();
+    }
+    return l_basicAnimationInterfaceFactoryInterfaceCanBeNull;
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangle_1__pS(this: s64, p_resource: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_rectangleCanBeNull: s64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_rectangleCanBeNull == 0s64))) {
+        return RectangleFactory__sget_SINGLETON();
+    }
+    return l_rectangleCanBeNull;
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangle_2__pSO(this: s64, p_resource: s64, p_rectangle: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_rectangle: s64 = p_rectangle;
+    jm_put_2__hSO(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this), l_resource, l_rectangle);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArrays_1__pS(this: s64, p_resource: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_valueCanBeNull: s64 = jm_get_1__hS(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_valueCanBeNull != 0s64))) {
+        var l_rectangleArrayOfArrays: s64 = l_valueCanBeNull;
+        return l_rectangleArrayOfArrays;
+    } else {
+        return RectangleFactory__sget_ARRAY_OF_ARRAYS();
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_addRectangleArrayOfArrays_2__pSA(this: s64, p_resource: s64, p_rectangleArrayOfArrays: s64) s64 {
+    var l_resource: s64 = p_resource;
+    var l_rectangleArrayOfArrays: s64 = p_rectangleArrayOfArrays;
+    jm_put_2__hSA(BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this), l_resource, l_rectangleArrayOfArrays);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    var l_resourceLoadingLevelFactory: s64 = ResourceLoadingLevelFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory))))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_toString_0(this: s64) s64 {
+    return jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_classNameOf(this)), jgetf_SEMICOLON(CommonSeps__s_getInstance_0())), jgetf_SPACE(CommonSeps__s_getInstance_0())), BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_name(this)));
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getHashtable_0(this: s64) s64 {
+    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_hashtable(this);
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleHashtable_0(this: s64) s64 {
+    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleHashtable(this);
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_getRectangleArrayOfArraysHashtable_0(this: s64) s64 {
+    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_rectangleArrayOfArraysHashtable(this);
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_setInitialized_1__pZ(this: s64, p_initialized: s64) s64 {
+    var l_initialized: s64 = p_initialized;
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__uset_initialized(this, l_initialized);
+    return 0s64;
+    return 0s64;
+}
+func BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isInitialized_0(this: s64) s64 {
+    return BaseResourceAnimationInterfaceFactoryInterfaceFactory__uget_initialized(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_df75825e0d58: s64 = 0s64;
+var jls_e58578d6dc73: s64 = 0s64;
+

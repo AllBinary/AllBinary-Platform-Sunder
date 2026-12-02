@@ -1,0 +1,85 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2011 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.emulator
+# jclass InitEmulatorFactory extends Object
+# jfield InitEmulatorFactory initEmulator
+var InitEmulatorFactory__sinit: s64 = 0s64;
+var InitEmulatorFactory__sv_instance: s64 = 0s64;
+func InitEmulatorFactory__sget_instance() s64 {
+    InitEmulatorFactory__clinit();
+    return InitEmulatorFactory__sv_instance;
+    return 0s64;
+}
+func InitEmulatorFactory__sset_instance(v: s64) s64 {
+    InitEmulatorFactory__clinit();
+    InitEmulatorFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func InitEmulatorFactory__clinit() s64 {
+    if (InitEmulatorFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    InitEmulatorFactory__sinit = 1s64;
+    Object__clinit();
+    InitEmulatorFactory__sv_instance = InitEmulatorFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func InitEmulatorFactory__initFields(this: s64) s64 {
+    InitEmulatorFactory__uset_initEmulator(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func InitEmulatorFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return InitEmulatorFactory__initFields(this);
+    return 0s64;
+}
+func InitEmulatorFactory__new_0() s64 {
+    InitEmulatorFactory__clinit();
+    var this: s64 = jnew(jcid_InitEmulatorFactory, jsize_InitEmulatorFactory);
+    InitEmulatorFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func InitEmulatorFactory__s_getInstance_0() s64 {
+    InitEmulatorFactory__clinit();
+    return InitEmulatorFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func InitEmulatorFactory__m_setInitEmulator_1__pZ(this: s64, p_initEmulator: s64) s64 {
+    var l_initEmulator: s64 = p_initEmulator;
+    InitEmulatorFactory__uset_initEmulator(this, l_initEmulator);
+    return 0s64;
+    return 0s64;
+}
+func InitEmulatorFactory__m_isInitEmulator_0(this: s64) s64 {
+    return InitEmulatorFactory__uget_initEmulator(this);
+    return 0s64;
+    return 0s64;
+}
+

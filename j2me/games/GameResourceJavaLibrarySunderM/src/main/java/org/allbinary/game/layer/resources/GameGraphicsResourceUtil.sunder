@@ -1,0 +1,203 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.resources
+# jclass GameGraphicsResourceUtil extends Object
+# jfield GameGraphicsResourceUtil logUtil SPRITE QUARTER name
+var GameGraphicsResourceUtil__sinit: s64 = 0s64;
+var GameGraphicsResourceUtil__sv_instance: s64 = 0s64;
+func GameGraphicsResourceUtil__sget_instance() s64 {
+    GameGraphicsResourceUtil__clinit();
+    return GameGraphicsResourceUtil__sv_instance;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__sset_instance(v: s64) s64 {
+    GameGraphicsResourceUtil__clinit();
+    GameGraphicsResourceUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__clinit() s64 {
+    if (GameGraphicsResourceUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    GameGraphicsResourceUtil__sinit = 1s64;
+    Object__clinit();
+    GameGraphicsResourceUtil__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__initFields(this: s64) s64 {
+    GameGraphicsResourceUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameGraphicsResourceUtil__uset_SPRITE(this, jr_literal(&jls_f029ebdb61d1, startof("_sprite\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameGraphicsResourceUtil__uset_QUARTER(this, jr_literal(&jls_8e74daead4ce, startof("_quarter\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameGraphicsResourceUtil__uset_name(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__s_getInstance_0() s64 {
+    GameGraphicsResourceUtil__clinit();
+    if jt(jb((GameGraphicsResourceUtil__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        GameGraphicsResourceUtil__sset_instance(GameGraphicsResourceUtil__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return GameGraphicsResourceUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameGraphicsResourceUtil__initFields(this);
+    for true {
+        GameGraphicsResourceUtil__uset_name(this, jm_getString_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(GameGraphicsResourceUtil__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__new_0() s64 {
+    GameGraphicsResourceUtil__clinit();
+    var this: s64 = jnew(jcid_GameGraphicsResourceUtil, jsize_GameGraphicsResourceUtil);
+    GameGraphicsResourceUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__m_getString_0(this: s64) s64 {
+    var l_graphicsFeatureFactory: s64 = GraphicsFeatureFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_graphicsFeature: s64 = jgetf_NONE(l_graphicsFeatureFactory);
+    var l_features: s64 = Features__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory))) {
+        l_graphicsFeature = jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory);
+    } elif jt(jm_isFeature_1__hU(l_features, jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory))) {
+        l_graphicsFeature = jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory);
+    } elif jt(jm_isFeature_1__hU(l_features, jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory))) {
+        l_graphicsFeature = jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory);
+    } elif jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))) {
+        l_graphicsFeature = jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory);
+    }
+    return jm_getStringForFeature_1__hO(this, l_graphicsFeature);
+    return 0s64;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__m_getStringForFeature_1__pO(this: s64, p_graphicsFeature: s64) s64 {
+    var l_graphicsFeature: s64 = p_graphicsFeature;
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_graphicsFeatureFactory: s64 = GraphicsFeatureFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_features: s64 = Features__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isFeature_1__hU(l_features, jgetf_VECTOR_GRAPHICS(l_graphicsFeatureFactory))) {
+    } elif jt(jm_isFeature_1__hU(l_features, jgetf_IMAGE_GRAPHICS(l_graphicsFeatureFactory))) {
+        if jt(jb((jt(jb((l_graphicsFeature == jgetf_IMAGE_TO_ARRAY_GRAPHICS(l_graphicsFeatureFactory)))) or jt(jb((l_graphicsFeature == jgetf_IMAGE_ROTATION_ON_THE_FLY(l_graphicsFeatureFactory))))))) {
+        } elif jt(jb((l_graphicsFeature == jgetf_SPRITE_FULL_GRAPHICS(l_graphicsFeatureFactory)))) {
+            jm_append_1__hS(l_stringBuffer, GameGraphicsResourceUtil__uget_SPRITE(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        } elif jt(jb((l_graphicsFeature == jgetf_SPRITE_QUARTER_ROTATION_GRAPHICS(l_graphicsFeatureFactory)))) {
+            jm_append_1__hS(l_stringBuffer, GameGraphicsResourceUtil__uget_QUARTER(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_append_1__hS(l_stringBuffer, GameGraphicsResourceUtil__uget_SPRITE(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        } else {
+            jthrow(Exception__new_1(jr_literal(&jls_2a7d53a66b67, startof("None/Unknown Sub Image Resource Type Specified\0"), 46s64)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    } elif jt(jm_isAnyThreed_0(OpenGLFeatureUtil__s_getInstance_0())) {
+        jm_append_1__hS(l_stringBuffer, jgetf_OBJ_MODEL(CanvasStrings__s_getInstance_0()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_12019b9b59ee, startof("None/Unknown Main Image Resource Type Specified\0"), 47s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+func GameGraphicsResourceUtil__m_getName_0(this: s64) s64 {
+    return GameGraphicsResourceUtil__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_f029ebdb61d1: s64 = 0s64;
+var jls_8e74daead4ce: s64 = 0s64;
+var jls_2a7d53a66b67: s64 = 0s64;
+var jls_12019b9b59ee: s64 = 0s64;
+

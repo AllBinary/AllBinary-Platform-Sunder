@@ -1,0 +1,179 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom
+# jclass DomSearchHelper extends Object
+var DomSearchHelper__sinit: s64 = 0s64;
+func DomSearchHelper__clinit() s64 {
+    if (DomSearchHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    DomSearchHelper__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DomSearchHelper__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DomSearchHelper__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DomSearchHelper__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func DomSearchHelper__new_0() s64 {
+    DomSearchHelper__clinit();
+    var this: s64 = jnew(jcid_DomSearchHelper, jsize_DomSearchHelper);
+    DomSearchHelper__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DomSearchHelper__s_getNodeNoThrow_2__pSO(p_nodeName: s64, p_nodeList: s64) s64 {
+    DomSearchHelper__clinit();
+    var l_nodeName: s64 = p_nodeName;
+    var l_nodeList: s64 = p_nodeList;
+    var l_numberOfNodes: s64 = jm_getLength_0(l_nodeList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67134: bool = true;
+        for true {
+            if (not jfirst_N67134) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67134 = false;
+            if (not jt(jb((l_index < l_numberOfNodes)))) {
+                break;
+            }
+            var l_node: s64 = jm_item_1__hI(l_nodeList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0s64))) {
+                return l_node;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func DomSearchHelper__s_getNode_2__pSO(p_nodeName: s64, p_nodeList: s64) s64 {
+    DomSearchHelper__clinit();
+    var l_nodeName: s64 = p_nodeName;
+    var l_nodeList: s64 = p_nodeList;
+    var l_node: s64 = DomSearchHelper__s_getNodeNoThrow_2__hSO(l_nodeName, l_nodeList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_node != 0s64))) {
+        return l_node;
+    } else {
+        jthrow(Exception__new_1(jr_concat(l_nodeName, jr_literal(&jls_df55631104a3, startof(" Node Not Found in search\0"), 25s64))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func DomSearchHelper__s_getChildNodeList_2__pSO(p_nodeName: s64, p_nodeList: s64) s64 {
+    DomSearchHelper__clinit();
+    var l_nodeName: s64 = p_nodeName;
+    var l_nodeList: s64 = p_nodeList;
+    var l_node: s64 = DomSearchHelper__s_getNode_2__hSO(l_nodeName, l_nodeList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_getChildNodes_0(l_node);
+    return 0s64;
+    return 0s64;
+}
+func DomSearchHelper__s_getAllNodes_2__pSO(p_nodeName: s64, p_nodeList: s64) s64 {
+    DomSearchHelper__clinit();
+    var l_nodeName: s64 = p_nodeName;
+    var l_nodeList: s64 = p_nodeList;
+    var l_vector: s64 = DomSearchHelper__s_getAllNodesNoThrow_2__hSO(l_nodeName, l_nodeList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_vector == 0s64))) {
+        jthrow(Exception__new_1(jr_concat(l_nodeName, jr_literal(&jls_df55631104a3, startof(" Node Not Found in search\0"), 25s64))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        return l_vector;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DomSearchHelper__s_getAllNodesNoThrow_2__pSO(p_nodeName: s64, p_nodeList: s64) s64 {
+    DomSearchHelper__clinit();
+    var l_nodeName: s64 = p_nodeName;
+    var l_nodeList: s64 = p_nodeList;
+    var l_nodeVector: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_numberOfNodes: s64 = jm_getLength_0(l_nodeList);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N68120: bool = true;
+        for true {
+            if (not jfirst_N68120) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68120 = false;
+            if (not jt(jb((l_index < l_numberOfNodes)))) {
+                break;
+            }
+            var l_node: s64 = jm_item_1__hI(l_nodeList, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jm_compareTo_1__hS(jm_getNodeName_0(l_node), l_nodeName) == 0s64))) {
+                jm_add_1__hO(l_nodeVector, l_node);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_nodeVector;
+    return 0s64;
+    return 0s64;
+}
+var jls_df55631104a3: s64 = 0s64;
+

@@ -1,0 +1,137 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.configuration.user.event
+# jclass UserEmailEventsConfiguration extends Object implements UserEmailEventsConfigurationInterface
+# jfield UserEmailEventsConfiguration logUtil commonStrings emailEventHashMap
+var UserEmailEventsConfiguration__sinit: s64 = 0s64;
+func UserEmailEventsConfiguration__clinit() s64 {
+    if (UserEmailEventsConfiguration__sinit != 0s64) {
+        return 0s64;
+    }
+    UserEmailEventsConfiguration__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__initFields(this: s64) s64 {
+    UserEmailEventsConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UserEmailEventsConfiguration__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UserEmailEventsConfiguration__initFields(this);
+    jm_init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__new_0() s64 {
+    UserEmailEventsConfiguration__clinit();
+    var this: s64 = jnew(jcid_UserEmailEventsConfiguration, jsize_UserEmailEventsConfiguration);
+    UserEmailEventsConfiguration__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__init_1(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UserEmailEventsConfiguration__initFields(this);
+    jm_init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__new_1(p_hashMap: s64) s64 {
+    UserEmailEventsConfiguration__clinit();
+    var this: s64 = jnew(jcid_UserEmailEventsConfiguration, jsize_UserEmailEventsConfiguration);
+    UserEmailEventsConfiguration__init_1(this, p_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__m_init_0(this: s64) s64 {
+    UserEmailEventsConfiguration__uset_emailEventHashMap(this, jm_createHashMap_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jgetf_CONSTRUCTOR(UserEmailEventsConfiguration__uget_commonStrings(this)), this, jr_literal(&jls_50867c89f1fe, startof(" Constructor\0"), 12s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__m_getEventConfigurationHashMap_0(this: s64) s64 {
+    return UserEmailEventsConfiguration__uget_emailEventHashMap(this);
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__m_addUserEmailEventConfiguration_1__pO(this: s64, p_userEmailEventConfigurationInterface: s64) s64 {
+    var l_userEmailEventConfigurationInterface: s64 = p_userEmailEventConfigurationInterface;
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_EMAILLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(UserEmailEventsConfiguration__uget_logUtil(this), jr_concat(jr_literal(&jls_7500623687d9, startof("Adding: \0"), 8s64), jm_log_0(l_userEmailEventConfigurationInterface)), this, jr_literal(&jls_d8a695499f81, startof("addUserEmailEventConfiguration\0"), 30s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_put_2__hSO(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_getName_0(l_userEmailEventConfigurationInterface), l_userEmailEventConfigurationInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UserEmailEventsConfiguration__m_getEventListener_3__pOOO(this: s64, p_abeClientInformation: s64, p_userEmailEventNameData: s64, p_userInterface: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_userEmailEventNameData: s64 = p_userEmailEventNameData;
+    var l_userInterface: s64 = p_userInterface;
+    var l_userEmailEventConfigurationInterface: s64 = jm_get_1__hS(UserEmailEventsConfiguration__uget_emailEventHashMap(this), jm_toString_0(l_userEmailEventNameData));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return UserEmailEventListenerFactory__s_getInstance_3__hOOO(l_abeClientInformation, l_userEmailEventConfigurationInterface, l_userInterface);
+    return 0s64;
+    return 0s64;
+}
+var jls_50867c89f1fe: s64 = 0s64;
+var jls_7500623687d9: s64 = 0s64;
+var jls_d8a695499f81: s64 = 0s64;
+

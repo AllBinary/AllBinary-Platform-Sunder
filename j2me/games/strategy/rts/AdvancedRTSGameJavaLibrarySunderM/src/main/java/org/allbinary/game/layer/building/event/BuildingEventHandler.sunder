@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.building.event
+# jclass BuildingEventHandler extends BasicEventHandler
+var BuildingEventHandler__sinit: s64 = 0s64;
+var BuildingEventHandler__sv_eventHandler: s64 = 0s64;
+func BuildingEventHandler__sget_eventHandler() s64 {
+    BuildingEventHandler__clinit();
+    return BuildingEventHandler__sv_eventHandler;
+    return 0s64;
+}
+func BuildingEventHandler__sset_eventHandler(v: s64) s64 {
+    BuildingEventHandler__clinit();
+    BuildingEventHandler__sv_eventHandler = v;
+    return v;
+    return 0s64;
+}
+func BuildingEventHandler__clinit() s64 {
+    if (BuildingEventHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    BuildingEventHandler__sinit = 1s64;
+    BasicEventHandler__clinit();
+    BuildingEventHandler__sv_eventHandler = BuildingEventHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BuildingEventHandler__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BuildingEventHandler__init_0(this: s64) s64 {
+    BasicEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BuildingEventHandler__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BuildingEventHandler__new_0() s64 {
+    BuildingEventHandler__clinit();
+    var this: s64 = jnew(jcid_BuildingEventHandler, jsize_BuildingEventHandler);
+    BuildingEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BuildingEventHandler__s_getInstance_0() s64 {
+    BuildingEventHandler__clinit();
+    return BuildingEventHandler__sget_eventHandler();
+    return 0s64;
+    return 0s64;
+}
+func BuildingEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    var l_buildingEventListenerInterface: s64 = (l_eventListenerInterface);
+    jm_onBuildingEvent_1__hO(l_buildingEventListenerInterface, l_eventObject);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

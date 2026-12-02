@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.commerce.inventory.item.options
+# jclass BasicOptionItemsEntityFactory extends Object
+# jfield BasicOptionItemsEntityFactory logUtil
+var BasicOptionItemsEntityFactory__sinit: s64 = 0s64;
+var BasicOptionItemsEntityFactory__sv_instance: s64 = 0s64;
+func BasicOptionItemsEntityFactory__sget_instance() s64 {
+    BasicOptionItemsEntityFactory__clinit();
+    return BasicOptionItemsEntityFactory__sv_instance;
+    return 0s64;
+}
+func BasicOptionItemsEntityFactory__sset_instance(v: s64) s64 {
+    BasicOptionItemsEntityFactory__clinit();
+    BasicOptionItemsEntityFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func BasicOptionItemsEntityFactory__clinit() s64 {
+    if (BasicOptionItemsEntityFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicOptionItemsEntityFactory__sinit = 1s64;
+    Object__clinit();
+    BasicOptionItemsEntityFactory__sv_instance = BasicOptionItemsEntityFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BasicOptionItemsEntityFactory__initFields(this: s64) s64 {
+    BasicOptionItemsEntityFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicOptionItemsEntityFactory__s_getInstance_0() s64 {
+    BasicOptionItemsEntityFactory__clinit();
+    return BasicOptionItemsEntityFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func BasicOptionItemsEntityFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicOptionItemsEntityFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicOptionItemsEntityFactory__new_0() s64 {
+    BasicOptionItemsEntityFactory__clinit();
+    var this: s64 = jnew(jcid_BasicOptionItemsEntityFactory, jsize_BasicOptionItemsEntityFactory);
+    BasicOptionItemsEntityFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicOptionItemsEntityFactory__m_getBasicOptionItemsEntityInstance_0(this: s64) s64 {
+    for true {
+        return BasicOptionItemsEntity__new_0();
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_ENTITYFACTORYERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(BasicOptionItemsEntityFactory__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

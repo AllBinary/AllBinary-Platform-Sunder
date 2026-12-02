@@ -1,0 +1,178 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.generic.basket.mini
+# jclass MiniBasketView extends HttpStoreComponentView implements DomNodeInterface
+# jfield MiniBasketView logUtil
+var MiniBasketView__sinit: s64 = 0s64;
+func MiniBasketView__clinit() s64 {
+    if (MiniBasketView__sinit != 0s64) {
+        return 0s64;
+    }
+    MiniBasketView__sinit = 1s64;
+    HttpStoreComponentView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func MiniBasketView__initFields(this: s64) s64 {
+    MiniBasketView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MiniBasketView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MiniBasketView__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func MiniBasketView__new_1(p_transformInfoInterface: s64) s64 {
+    MiniBasketView__clinit();
+    var this: s64 = jnew(jcid_MiniBasketView, jsize_MiniBasketView);
+    MiniBasketView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MiniBasketView__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    for true {
+        var l_basketInterface: s64 = jm_getBasket_0(jm_getOrder_0(jm_getWeblisketSession_0(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_basketNode: s64 = jm_createElement_1__hS(l_document, BasketData__sget_BASKET());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_totalNumberNode: s64 = jm_createElement_1__hS(l_document, SearchData__sget_TOTAL_NUMBER_ITEMS());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_totalNumberTextNode: s64 = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getNumberOfItems_0(l_basketInterface)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendChild_1__hO(l_totalNumberNode, l_totalNumberTextNode);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_totalWeightNode: s64 = jm_createElement_1__hS(l_document, BasketData__sget_TOTALWEIGHT());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_totalWeightTextNode: s64 = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getTotalWeight_0(l_basketInterface)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendChild_1__hO(l_totalWeightNode, l_totalWeightTextNode);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_subTotalNode: s64 = jm_createElement_1__hS(l_document, BasketData__sget_SUBTOTAL());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_subTotalTextNode: s64 = jm_createTextNode_1__hS(l_document, jm_toString_0(jm_getSubTotal_0(l_basketInterface)));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendChild_1__hO(l_subTotalNode, l_subTotalTextNode);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendChild_1__hO(l_basketNode, l_totalNumberNode);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendChild_1__hO(l_basketNode, l_totalWeightNode);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_appendChild_1__hO(l_basketNode, l_subTotalNode);
+        if (jexc != 0s64) {
+            break;
+        }
+        return l_basketNode;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(MiniBasketView__uget_logUtil(this), jgetf_FAILURE(MiniBasketView__uget_commonStrings(this)), this, jr_literal(&jls_b52ed93c601f, startof("toXmlNode\0"), 9s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MiniBasketView__m_addDomNodeInterfaces_0(this: s64) s64 {
+    jm_addDomNodeInterface_1__hO(this, this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MiniBasketView__m_view_0(this: s64) s64 {
+    for true {
+        jm_addDomNodeInterfaces_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        return HttpStoreComponentView__m_view_0(this);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(MiniBasketView__uget_logUtil(this), jgetf_EXCEPTION(MiniBasketView__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_b52ed93c601f: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+

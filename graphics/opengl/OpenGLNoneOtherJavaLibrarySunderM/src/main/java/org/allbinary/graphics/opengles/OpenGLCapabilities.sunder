@@ -1,0 +1,157 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass OpenGLCapabilities extends Object
+# jfield OpenGLCapabilities CUSTOM_GL_SURFACE_VIEW VERSION_1_0 VERSION_1_1 VERSION_2_0 VERSION_3_0 VERSION_3_1 VERSION_3_2 VERSION_HIGHER_THAN_EXISTS glVersion shaderVersion glInstanceVersion maxTextureSize
+var OpenGLCapabilities__sinit: s64 = 0s64;
+var OpenGLCapabilities__sv_instance: s64 = 0s64;
+func OpenGLCapabilities__sget_instance() s64 {
+    OpenGLCapabilities__clinit();
+    return OpenGLCapabilities__sv_instance;
+    return 0s64;
+}
+func OpenGLCapabilities__sset_instance(v: s64) s64 {
+    OpenGLCapabilities__clinit();
+    OpenGLCapabilities__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OpenGLCapabilities__clinit() s64 {
+    if (OpenGLCapabilities__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__sinit = 1s64;
+    Object__clinit();
+    OpenGLCapabilities__sv_instance = OpenGLCapabilities__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__initFields(this: s64) s64 {
+    OpenGLCapabilities__uset_CUSTOM_GL_SURFACE_VIEW(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_VERSION_1_0(this, jr_literal(&jls_a3ba80c201f5, startof("1.0\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_VERSION_1_1(this, jr_literal(&jls_035ae905c9ab, startof("1.1\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_VERSION_2_0(this, jr_literal(&jls_b0d0881d8760, startof("2.0\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_VERSION_3_0(this, jr_literal(&jls_2b3536cf1ae2, startof("3.0\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_VERSION_3_1(this, jr_literal(&jls_e5f0df180beb, startof("3.1\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_VERSION_3_2(this, jr_literal(&jls_df6c0379ecf7, startof("3.2\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_VERSION_HIGHER_THAN_EXISTS(this, jr_literal(&jls_79b8dc6154a1, startof("999.999\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_glVersion(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_shaderVersion(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_glInstanceVersion(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__uset_maxTextureSize(this, 64s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__s_getInstance_0() s64 {
+    OpenGLCapabilities__clinit();
+    return OpenGLCapabilities__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OpenGLCapabilities__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__new_0() s64 {
+    OpenGLCapabilities__clinit();
+    var this: s64 = jnew(jcid_OpenGLCapabilities, jsize_OpenGLCapabilities);
+    OpenGLCapabilities__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLCapabilities__m_isInitialized_0(this: s64) s64 {
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
+    var l_gl: s64 = p_gl;
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__m_isGlExtensionDrawTexture_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__m_getGlVersion_0(this: s64) s64 {
+    return OpenGLCapabilities__uget_glVersion(this);
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__m_isVertexBufferObjectSupport_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func OpenGLCapabilities__m_isTextureSizeValid_1__pI(this: s64, p_widthAndHeight: s64) s64 {
+    var l_widthAndHeight: s64 = p_widthAndHeight;
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+var jls_a3ba80c201f5: s64 = 0s64;
+var jls_035ae905c9ab: s64 = 0s64;
+var jls_b0d0881d8760: s64 = 0s64;
+var jls_2b3536cf1ae2: s64 = 0s64;
+var jls_e5f0df180beb: s64 = 0s64;
+var jls_df6c0379ecf7: s64 = 0s64;
+var jls_79b8dc6154a1: s64 = 0s64;
+

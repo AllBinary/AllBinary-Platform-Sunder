@@ -1,0 +1,251 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.http.file.upload
+# jclass HttpFileUploadUtil extends Object
+# jfield HttpFileUploadUtil logUtil
+var HttpFileUploadUtil__sinit: s64 = 0s64;
+var HttpFileUploadUtil__sv_instance: s64 = 0s64;
+func HttpFileUploadUtil__sget_instance() s64 {
+    HttpFileUploadUtil__clinit();
+    return HttpFileUploadUtil__sv_instance;
+    return 0s64;
+}
+func HttpFileUploadUtil__sset_instance(v: s64) s64 {
+    HttpFileUploadUtil__clinit();
+    HttpFileUploadUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func HttpFileUploadUtil__clinit() s64 {
+    if (HttpFileUploadUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    HttpFileUploadUtil__sinit = 1s64;
+    Object__clinit();
+    HttpFileUploadUtil__sv_instance = HttpFileUploadUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func HttpFileUploadUtil__initFields(this: s64) s64 {
+    HttpFileUploadUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HttpFileUploadUtil__s_getInstance_0() s64 {
+    HttpFileUploadUtil__clinit();
+    return HttpFileUploadUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func HttpFileUploadUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HttpFileUploadUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HttpFileUploadUtil__new_0() s64 {
+    HttpFileUploadUtil__clinit();
+    var this: s64 = jnew(jcid_HttpFileUploadUtil, jsize_HttpFileUploadUtil);
+    HttpFileUploadUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HttpFileUploadUtil__m_isValid_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    if jt(jb((jt(jb((l_anyType != 0s64))) and jt(jnot((jb(jisa(jclass(l_anyType), jcid_String)))))))) {
+        if jt(jb(jisa(jclass(l_anyType), jcid_FileItem))) {
+            return 1s64;
+        } else {
+            jthrow(Exception__new_1(jr_concat(jr_literal(&jls_87367d3c9215, startof("Object Not Instance Of FileItem but is: \0"), 40s64), ClassUtil__s_viewAll_2__hOS(l_anyType, jgetf_NEW_LINE(CommonSeps__s_getInstance_0())))));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func HttpFileUploadUtil__s_log_1__pO(p_fileItem: s64) s64 {
+    HttpFileUploadUtil__clinit();
+    var l_fileItem: s64 = p_fileItem;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5c362f2dd9e1, startof("FileItem Log:\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8811562641f7, startof("Content Type:\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hU(l_stringBuffer, jm_getContentType_0(l_fileItem));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_7eb0188a7415, startof("Field Name:\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hU(l_stringBuffer, jm_getFieldName_0(l_fileItem));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_06f4f52e256c, startof("Name:\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fileItem));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_15353f9a83b3, startof("Size:\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_61566122624c, startof(" Not Calculated Yet\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTP(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_literal(&jls_f2358de4e1da, startof("log()\0"), 5s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func HttpFileUploadUtil__s_log_1__pO(p_fileItem: s64) s64 {
+    HttpFileUploadUtil__clinit();
+    var l_fileItem: s64 = p_fileItem;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5c362f2dd9e1, startof("FileItem Log:\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_8811562641f7, startof("Content Type:\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hU(l_stringBuffer, jm_getContentType_0(l_fileItem));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_7eb0188a7415, startof("Field Name:\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hU(l_stringBuffer, jm_getFieldName_0(l_fileItem));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_06f4f52e256c, startof("Name:\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(l_fileItem));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jgetf_NEW_LINE(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_15353f9a83b3, startof("Size:\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendlong_1__hU(l_stringBuffer, jm_getSize_0(l_fileItem));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_HTTPREQUEST(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(l_logUtil, jm_toString_0(l_stringBuffer), HttpFileUploadUtil__s_getInstance_0(), jr_literal(&jls_f2358de4e1da, startof("log()\0"), 5s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_87367d3c9215: s64 = 0s64;
+var jls_5c362f2dd9e1: s64 = 0s64;
+var jls_8811562641f7: s64 = 0s64;
+var jls_7eb0188a7415: s64 = 0s64;
+var jls_06f4f52e256c: s64 = 0s64;
+var jls_15353f9a83b3: s64 = 0s64;
+var jls_61566122624c: s64 = 0s64;
+var jls_f2358de4e1da: s64 = 0s64;
+

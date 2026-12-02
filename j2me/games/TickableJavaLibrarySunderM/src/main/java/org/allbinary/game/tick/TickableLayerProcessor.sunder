@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.tick
+# jclass TickableLayerProcessor extends LayerProcessor
+var TickableLayerProcessor__sinit: s64 = 0s64;
+func TickableLayerProcessor__clinit() s64 {
+    if (TickableLayerProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    TickableLayerProcessor__sinit = 1s64;
+    LayerProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TickableLayerProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TickableLayerProcessor__init_0(this: s64) s64 {
+    LayerProcessor__init_1(this, TickableLayerManager__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TickableLayerProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TickableLayerProcessor__new_0() s64 {
+    TickableLayerProcessor__clinit();
+    var this: s64 = jnew(jcid_TickableLayerProcessor, jsize_TickableLayerProcessor);
+    TickableLayerProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TickableLayerProcessor__m_processAt_3__pOOI(this: s64, p_allBinaryLayerManager: s64, p_layerInterface: s64, p_index: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_index: s64 = p_index;
+    var l_tickableInterface: s64 = l_layerInterface;
+    jm_processTick_1__hO(l_tickableInterface, l_allBinaryLayerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TickableLayerProcessor__m_isProcessorLayer_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    if jt(jm_implmentsTickableInterface_0(l_layerInterface)) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

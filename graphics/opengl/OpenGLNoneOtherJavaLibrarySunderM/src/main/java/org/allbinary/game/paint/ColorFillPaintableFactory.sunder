@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.paint
+# jclass ColorFillPaintableFactory extends Object
+var ColorFillPaintableFactory__sinit: s64 = 0s64;
+var ColorFillPaintableFactory__sv_instance: s64 = 0s64;
+func ColorFillPaintableFactory__sget_instance() s64 {
+    ColorFillPaintableFactory__clinit();
+    return ColorFillPaintableFactory__sv_instance;
+    return 0s64;
+}
+func ColorFillPaintableFactory__sset_instance(v: s64) s64 {
+    ColorFillPaintableFactory__clinit();
+    ColorFillPaintableFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ColorFillPaintableFactory__clinit() s64 {
+    if (ColorFillPaintableFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ColorFillPaintableFactory__sinit = 1s64;
+    Object__clinit();
+    ColorFillPaintableFactory__sv_instance = ColorFillPaintableFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ColorFillPaintableFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ColorFillPaintableFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ColorFillPaintableFactory__initFields(this);
+    return 0s64;
+}
+func ColorFillPaintableFactory__new_0() s64 {
+    ColorFillPaintableFactory__clinit();
+    var this: s64 = jnew(jcid_ColorFillPaintableFactory, jsize_ColorFillPaintableFactory);
+    ColorFillPaintableFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ColorFillPaintableFactory__s_getInstance_0() s64 {
+    ColorFillPaintableFactory__clinit();
+    return ColorFillPaintableFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ColorFillPaintableFactory__m_getInstance_2__pOZ(this: s64, p_basicColor: s64, p_forThreedCanvas: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    var l_forThreedCanvas: s64 = p_forThreedCanvas;
+    var l_operatingSystem: s64 = jm_getOperatingSystemInstance_0(OperatingSystemFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isOverScan_0(l_operatingSystem)) {
+        return OverScanColorFillPaintable__new_1(l_basicColor);
+    } else {
+        return ColorFillPaintable__new_1(l_basicColor);
+    }
+    return 0s64;
+    return 0s64;
+}
+

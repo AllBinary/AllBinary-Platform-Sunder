@@ -1,0 +1,104 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.vector
+# jclass VectorInfo extends Object
+# jfield VectorInfo width height points totalFrames
+var VectorInfo__sinit: s64 = 0s64;
+func VectorInfo__clinit() s64 {
+    if (VectorInfo__sinit != 0s64) {
+        return 0s64;
+    }
+    VectorInfo__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__init_4(this: s64, p_width: s64, p_height: s64, p_points: s64, p_totalFrames: s64) s64 {
+    var l_width: s64 = p_width;
+    var l_height: s64 = p_height;
+    var l_points: s64 = p_points;
+    var l_totalFrames: s64 = p_totalFrames;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VectorInfo__initFields(this);
+    VectorInfo__uset_width(this, l_width);
+    VectorInfo__uset_height(this, l_height);
+    VectorInfo__uset_points(this, l_points);
+    VectorInfo__uset_totalFrames(this, l_totalFrames);
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__new_4(p_width: s64, p_height: s64, p_points: s64, p_totalFrames: s64) s64 {
+    VectorInfo__clinit();
+    var this: s64 = jnew(jcid_VectorInfo, jsize_VectorInfo);
+    VectorInfo__init_4(this, p_width, p_height, p_points, p_totalFrames);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func VectorInfo__m_getWidth_0(this: s64) s64 {
+    return VectorInfo__uget_width(this);
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__m_setWidth_1__pI(this: s64, p_width: s64) s64 {
+    var l_width: s64 = p_width;
+    VectorInfo__uset_width(this, l_width);
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__m_getHeight_0(this: s64) s64 {
+    return VectorInfo__uget_height(this);
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__m_setHeight_1__pI(this: s64, p_height: s64) s64 {
+    var l_height: s64 = p_height;
+    VectorInfo__uset_height(this, l_height);
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__m_getPoints_0(this: s64) s64 {
+    return VectorInfo__uget_points(this);
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__m_setPoints_1__pA(this: s64, p_points: s64) s64 {
+    var l_points: s64 = p_points;
+    VectorInfo__uset_points(this, l_points);
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__m_getTotalFrames_0(this: s64) s64 {
+    return VectorInfo__uget_totalFrames(this);
+    return 0s64;
+    return 0s64;
+}
+func VectorInfo__m_setTotalFrames_1__pI(this: s64, p_totalFrames: s64) s64 {
+    var l_totalFrames: s64 = p_totalFrames;
+    VectorInfo__uset_totalFrames(this, l_totalFrames);
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,70 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.communication.smtp.queue
+# jclass EmailQueueFactory extends Object
+var EmailQueueFactory__sinit: s64 = 0s64;
+var EmailQueueFactory__sv_emailQueueInterface: s64 = 0s64;
+func EmailQueueFactory__sget_emailQueueInterface() s64 {
+    EmailQueueFactory__clinit();
+    return EmailQueueFactory__sv_emailQueueInterface;
+    return 0s64;
+}
+func EmailQueueFactory__sset_emailQueueInterface(v: s64) s64 {
+    EmailQueueFactory__clinit();
+    EmailQueueFactory__sv_emailQueueInterface = v;
+    return v;
+    return 0s64;
+}
+func EmailQueueFactory__clinit() s64 {
+    if (EmailQueueFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    EmailQueueFactory__sinit = 1s64;
+    Object__clinit();
+    EmailQueueFactory__sv_emailQueueInterface = BasicEmailQueue__s_getInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func EmailQueueFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func EmailQueueFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmailQueueFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func EmailQueueFactory__new_0() s64 {
+    EmailQueueFactory__clinit();
+    var this: s64 = jnew(jcid_EmailQueueFactory, jsize_EmailQueueFactory);
+    EmailQueueFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EmailQueueFactory__s_getInstance_0() s64 {
+    EmailQueueFactory__clinit();
+    return EmailQueueFactory__sget_emailQueueInterface();
+    return 0s64;
+    return 0s64;
+}
+

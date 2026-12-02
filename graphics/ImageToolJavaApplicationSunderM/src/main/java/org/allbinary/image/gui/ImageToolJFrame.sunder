@@ -1,0 +1,1698 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.image.gui
+# jclass ImageToolJFrame extends JFrame implements FileJDialogListenerInterface
+# jfield ImageToolJFrame logUtil commonStrings fileJDialog imageProcessorInput analysisActionJDialog analyzeJMenuItem blueJLabel colorRangeJLabel createStripImageJMenuItem fileJMenu generateSpriteSplitterMenuItem generateRotationMenuItem generateMirrorSpriteMenuItem generateRotationSpriteJMenuItem greenJLabel jPanel1 mainJMenuBar maxBlueJTextField maxGreenJTextField maxJLabel maxRedJTextField minBlueJTextField minGreenJTextField minJLabel minRedJTextField mirrorJMenuItem okJButton openImageJMenuItem processingJMenu redJLabel scaleImagesJMenuItem canvasImagesJMenuItem createIconImagesJMenuItem titleJLabel
+var ImageToolJFrame__sinit: s64 = 0s64;
+var ImageToolJFrame__sv_imageProcessorInputCompositeInterface: s64 = 0s64;
+func ImageToolJFrame__sget_imageProcessorInputCompositeInterface() s64 {
+    ImageToolJFrame__clinit();
+    return ImageToolJFrame__sv_imageProcessorInputCompositeInterface;
+    return 0s64;
+}
+func ImageToolJFrame__sset_imageProcessorInputCompositeInterface(v: s64) s64 {
+    ImageToolJFrame__clinit();
+    ImageToolJFrame__sv_imageProcessorInputCompositeInterface = v;
+    return v;
+    return 0s64;
+}
+func ImageToolJFrame__clinit() s64 {
+    if (ImageToolJFrame__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__sinit = 1s64;
+    JFrame__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__initFields(this: s64) s64 {
+    ImageToolJFrame__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__init_0(this: s64) s64 {
+    JFrame__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__initFields(this);
+    jm_initComponents_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonPhoneStrings: s64 = CommonPhoneStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setSize_2__hII(this, 640s64, 480s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(jm_getMaxRedJTextField_0(this), jr_literal(&jls_1eab19e9cd70, startof("255\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(jm_getMaxGreenJTextField_0(this), jr_literal(&jls_1eab19e9cd70, startof("255\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(jm_getMaxBlueJTextField_0(this), jr_literal(&jls_1eab19e9cd70, startof("255\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(jm_getMinRedJTextField_0(this), jgetf_ZERO(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(jm_getMinGreenJTextField_0(this), jgetf_ZERO(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(jm_getMinBlueJTextField_0(this), jgetf_ZERO(l_commonPhoneStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_fileJDialog(this, FileJDialog__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addFinishedListener_1__hO(ImageToolJFrame__uget_fileJDialog(this), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__new_0() s64 {
+    ImageToolJFrame__clinit();
+    var this: s64 = jnew(jcid_ImageToolJFrame, jsize_ImageToolJFrame);
+    ImageToolJFrame__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame__m_initComponents_0(this: s64) s64 {
+    ImageToolJFrame__uset_analysisActionJDialog(this, JDialog__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_titleJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_colorRangeJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_redJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_minJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_maxJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_greenJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_blueJLabel(this, JLabel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_minRedJTextField(this, JTextField__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_maxRedJTextField(this, JTextField__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_maxGreenJTextField(this, JTextField__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_minBlueJTextField(this, JTextField__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_maxBlueJTextField(this, JTextField__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_okJButton(this, JButton__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_minGreenJTextField(this, JTextField__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_jPanel1(this, JPanel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_mainJMenuBar(this, JMenuBar__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_fileJMenu(this, JMenu__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_openImageJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_processingJMenu(this, JMenu__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_analyzeJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_generateSpriteSplitterMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_generateRotationMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_generateMirrorSpriteMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_generateRotationSpriteJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_createStripImageJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_mirrorJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_scaleImagesJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_canvasImagesJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__uset_createIconImagesJMenuItem(this, JMenuItem__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinimumSize_1__hO(ImageToolJFrame__uget_analysisActionJDialog(this), Dimension__new_2(350s64, 250s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_titleJLabel(this), jr_literal(&jls_e935f13a5420, startof("              Color At Action Options            \0"), 49s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_colorRangeJLabel(this), jr_literal(&jls_8d2de056e69d, startof("Color Range\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_redJLabel(this), jr_literal(&jls_ab7e66ecd9b5, startof("Red:\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_minJLabel(this), jr_literal(&jls_3d1f1da196e7, startof("Minimum\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_maxJLabel(this), jr_literal(&jls_0699d82d7c0e, startof("Maximum\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_greenJLabel(this), jr_literal(&jls_0b798f5292ee, startof("Green:\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_blueJLabel(this), jr_literal(&jls_2b20b8c408b3, startof("Blue:\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_okJButton(this), jr_literal(&jls_3ca1f9d93c49, startof("OK\0"), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_okJButton(this), ImageToolJFrame_1__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_analysisActionJDialogLayout: s64 = GroupLayout__new_1(jm_getContentPane_0(ImageToolJFrame__uget_analysisActionJDialog(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(jm_getContentPane_0(ImageToolJFrame__uget_analysisActionJDialog(this)), l_analysisActionJDialogLayout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setHorizontalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_addContainerGap_0(jm_createSequentialGroup_0(l_analysisActionJDialogLayout)), jm_add_2__hUU(jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_0(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_add_3__hIII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this)), ImageToolJFrame__uget_greenJLabel(this)), ImageToolJFrame__uget_redJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this))), 29s64, 29s64, 29s64), jm_add_1__hU(jm_add_5__hUOUII(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minJLabel(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 58s64, Short__sget_MAX_VALUE()), jm_add_2__hUO(jm_add_5__hUOUII(jm_add_2__hUO(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0s64), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minBlueJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minGreenJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_minRedJTextField(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 42s64, Short__sget_MAX_VALUE()), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_okJButton(this)))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_5__hUOUII(jm_add_2__hUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_addPreferredGap_3__hUII(jm_add_1__hU(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), jm_add_2__hUU(jm_add_2__hUO(jm_createParallelGroup_2__hUZ(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 0s64), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxRedJTextField(this)), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_1__hU(jm_add_3__hIII(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), 1s64, 1s64, 1s64), jm_add_4__hOUIU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this)), ImageToolJFrame__uget_maxGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 43s64, jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop()))), 17s64, Short__sget_MAX_VALUE())), jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), ImageToolJFrame__uget_maxJLabel(this), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), 61s64, Short__sget_MAX_VALUE())))), jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jm_add_3__hIII(jm_add_1__hO(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), 25s64, 25s64, 25s64)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setVerticalGroup_1__hU(l_analysisActionJDialogLayout, jm_add_1__hU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_LEADING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), jm_addContainerGap_2__hUI(jm_add_1__hO(jm_add_3__hIII(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hU(jm_addPreferredGap_1__hU(jm_add_1__hO(jm_createSequentialGroup_0(l_analysisActionJDialogLayout), ImageToolJFrame__uget_titleJLabel(this)), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hO(jm_add_1__hO(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minJLabel(this)), ImageToolJFrame__uget_colorRangeJLabel(this)), ImageToolJFrame__uget_maxJLabel(this))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_redJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minRedJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxRedJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_greenJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxGreenJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), jgetf_RELATED(jgetf_LayoutStyle(jgetf_layout(org__sget_jdesktop())))), jm_add_1__hU(jm_add_1__hO(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_TRAILING(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_blueJLabel(this)), jm_add_4__hOUUU(jm_add_4__hOUUU(jm_createParallelGroup_1__hU(l_analysisActionJDialogLayout, jgetf_BASELINE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_minBlueJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))), ImageToolJFrame__uget_maxBlueJTextField(this), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), jgetf_PREFERRED_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop())))))), 16s64, 16s64, 16s64), ImageToolJFrame__uget_okJButton(this)), jgetf_DEFAULT_SIZE(jgetf_GroupLayout(jgetf_layout(org__sget_jdesktop()))), Short__sget_MAX_VALUE())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__u_setDefaultCloseOperation_1__hU(this, WindowConstants__sget_EXIT_ON_CLOSE());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(ImageToolJFrame__u_getContentPane_0(this), GridLayout__new_2(1s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(ImageToolJFrame__uget_jPanel1(this), GridLayout__new_2(1s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__u_getContentPane_0(this), ImageToolJFrame__uget_jPanel1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_fileJMenu(this), jr_literal(&jls_157547da9914, startof("File\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_fileJMenu(this), ImageToolJFrame_2__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_openImageJMenuItem(this), jr_literal(&jls_5ba766e764df, startof("Open\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_openImageJMenuItem(this), ImageToolJFrame_3__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_fileJMenu(this), ImageToolJFrame__uget_openImageJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_mainJMenuBar(this), ImageToolJFrame__uget_fileJMenu(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_processingJMenu(this), jr_literal(&jls_af64c700d97b, startof("Processing\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame_4__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_analyzeJMenuItem(this), jr_literal(&jls_e3023461fb17, startof("Image Analyze\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_analyzeJMenuItem(this), ImageToolJFrame_5__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_analyzeJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this), jr_literal(&jls_36dba0e1a9e7, startof("Mirror Sprite Generator\0"), 23s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this), ImageToolJFrame_6__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_generateMirrorSpriteMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this), jr_literal(&jls_a7aaf91e6cad, startof("Rotation Sprite Generator\0"), 25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this), ImageToolJFrame_7__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_generateRotationSpriteJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this), jr_literal(&jls_5aa5fa03b48e, startof("Sprite Splitter Generator\0"), 25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this), ImageToolJFrame_8__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_generateSpriteSplitterMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_generateRotationMenuItem(this), jr_literal(&jls_c5d0348b962d, startof("Rotate Image Generator\0"), 22s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_generateRotationMenuItem(this), ImageToolJFrame_9__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_generateRotationMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_createStripImageJMenuItem(this), jr_literal(&jls_e5a37f959443, startof("Multi Image Unifier\0"), 19s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_createStripImageJMenuItem(this), ImageToolJFrame_10__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_createStripImageJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_mirrorJMenuItem(this), jr_literal(&jls_f7151e133ebd, startof("Mirror Image(s)\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_mirrorJMenuItem(this), ImageToolJFrame_11__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_mirrorJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_scaleImagesJMenuItem(this), jr_literal(&jls_e2a7690db16a, startof("Scale Image(s)\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_scaleImagesJMenuItem(this), ImageToolJFrame_12__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_scaleImagesJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_canvasImagesJMenuItem(this), jr_literal(&jls_9b3309135878, startof("Canvas Image(s)\0"), 15s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_canvasImagesJMenuItem(this), ImageToolJFrame_13__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_canvasImagesJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setText_1__hS(ImageToolJFrame__uget_createIconImagesJMenuItem(this), jr_literal(&jls_49eec2f1a689, startof("Create Icon Image(s)\0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addActionListener_1__hO(ImageToolJFrame__uget_createIconImagesJMenuItem(this), ImageToolJFrame_14__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_processingJMenu(this), ImageToolJFrame__uget_createIconImagesJMenuItem(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(ImageToolJFrame__uget_mainJMenuBar(this), ImageToolJFrame__uget_processingJMenu(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__u_setJMenuBar_1__hO(this, ImageToolJFrame__uget_mainJMenuBar(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame__u_pack_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_createStripImageJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        var l_imageUnifierJPanel: s64 = ImageUnifierJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_imageUnifierJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_imageUnifierJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_60ecf2bbfa3f, startof("createStripImageJMenuItemActionPerformed\0"), 40s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_okJButtonActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_7d5c3f09d7d9, startof("okJButtonActionPerformed\0"), 24s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_imageAnalysisResultsArray: s64 = jm_process_2__hUO(ImageAnalysis__s_getInstance_0(), jm_getBufferedImageArray_0(ImageToolJFrame__uget_imageProcessorInput(this)), jm_getColorRangeInterface_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), ImageAnalysisResultsJPanel__new_1(l_imageAnalysisResultsArray));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setVisible_1__hZ(ImageToolJFrame__uget_analysisActionJDialog(this), 0s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(0s64);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_7d5c3f09d7d9, startof("okJButtonActionPerformed\0"), 24s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_processingJMenuActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_openImageJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_0ecd0dc894e8, startof("openImageJMenuItemActionPerformed\0"), 33s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setVisible_1__hZ(ImageToolJFrame__uget_fileJDialog(this), 1s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_0ecd0dc894e8, startof("openImageJMenuItemActionPerformed\0"), 33s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_onFiles_1__pA(this: s64, p_files: s64) s64 {
+    var l_files: s64 = p_files;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_concat(jr_concat(jr_literal(&jls_ecc8d76ef443, startof("Reading \0"), 8s64), jr_strOfLong(jr_alen(l_files))), jr_literal(&jls_7b0041eb1b3b, startof(" files.\0"), 7s64)), this, jr_literal(&jls_91e12a9dc784, startof("onFiles\0"), 7s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        Arrays__s_sort_2__hAO(l_files, ImageToolJFrame_15__new_1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_bufferedImageArray: s64 = jr_newArray(jr_alen(l_files));
+        if (jexc != 0s64) {
+            break;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N82111: bool = true;
+            for true {
+                if (not jfirst_N82111) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N82111 = false;
+                if (not jt(jb((l_index < jr_alen(l_files))))) {
+                    break;
+                }
+                jr_aset(l_bufferedImageArray, l_index, ImageIO__s_read_1__hO(jr_aget(l_files, l_index)));
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((jr_aget(l_bufferedImageArray, l_index) == 0s64))) {
+                    jthrow(Exception__new_1(jr_concat(jr_literal(&jls_982fca5ab35f, startof("Unable to read file: \0"), 21s64), jr_strOf(jm_getPath_0(jr_aget(l_files, l_index))))));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__uset_imageProcessorInput(this, ImageProcessorInput__new_2(l_files, l_bufferedImageArray));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setVisible_1__hZ(ImageToolJFrame__uget_fileJDialog(this), 0s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((ImageToolJFrame__sget_imageProcessorInputCompositeInterface() != 0s64))) {
+            jm_setImageProcessorInput_1__hO(ImageToolJFrame__sget_imageProcessorInputCompositeInterface(), ImageToolJFrame__uget_imageProcessorInput(this));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_91e12a9dc784, startof("onFiles\0"), 7s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_fileJMenuActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_analyzeJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_2f5d7c1fef41, startof("analyzeJMenuItemActionPerformed\0"), 31s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setVisible_1__hZ(ImageToolJFrame__uget_analysisActionJDialog(this), 1s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_2f5d7c1fef41, startof("analyzeJMenuItemActionPerformed\0"), 31s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_generateRotationSpriteJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_830907a8d9ba, startof("generateRotationSpriteJMenuItemActionPerformed\0"), 46s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_spriteImageJPanel: s64 = RotationSpriteImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_spriteImageJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_spriteImageJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_830907a8d9ba, startof("generateRotationSpriteJMenuItemActionPerformed\0"), 46s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_generateSpriteSplitterMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_830907a8d9ba, startof("generateRotationSpriteJMenuItemActionPerformed\0"), 46s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_imageJPanel: s64 = SpriteSplitterImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_imageJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_imageJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_becfe354b737, startof("generateRotationMenuItemActionPerformed\0"), 39s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_generateRotationMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_830907a8d9ba, startof("generateRotationSpriteJMenuItemActionPerformed\0"), 46s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_rotationImageJPanel: s64 = RotationImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_rotationImageJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_rotationImageJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_becfe354b737, startof("generateRotationMenuItemActionPerformed\0"), 39s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_scaleImagesJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_aa07c3442eb2, startof("scaleImagesJMenuItemActionPerformed\0"), 35s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_resizeImageJPanel: s64 = ResizeImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_resizeImageJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_resizeImageJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_aa07c3442eb2, startof("scaleImagesJMenuItemActionPerformed\0"), 35s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_createIconsJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_36428c803ed0, startof("createIconsJMenuItemActionPerformed\0"), 35s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_createIconImagesJPanel: s64 = CreateIconImagesJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_createIconImagesJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_createIconImagesJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_aa07c3442eb2, startof("scaleImagesJMenuItemActionPerformed\0"), 35s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_canvasImagesJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jgetf_START(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_ec230cbc2591, startof("canvasImagesJMenuItemActionPerformed\0"), 36s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_resizeImageJPanel: s64 = CanvasImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_resizeImageJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_resizeImageJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_aa07c3442eb2, startof("scaleImagesJMenuItemActionPerformed\0"), 35s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_generateMirrorSpriteMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_e8f43069760f, startof("generateMirrorSpriteJMenuItemActionPerformed\0"), 44s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_spriteImageJPanel: s64 = MirrorSpriteImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_spriteImageJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_spriteImageJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_e8f43069760f, startof("generateMirrorSpriteJMenuItemActionPerformed\0"), 44s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_mirrorJMenuItemActionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    for true {
+        jm_putF_3__hSOS(ImageToolJFrame__uget_logUtil(this), jr_literal(&jls_d937fab46999, startof("Starting\0"), 8s64), this, jr_literal(&jls_600a3fbc8525, startof("generateMirrorJMenuItemActionPerformed\0"), 38s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_mirrorImageJPanel: s64 = MirrorImageJPanel__new_1(ImageToolJFrame__uget_imageProcessorInput(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_removeAll_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(ImageToolJFrame__uget_jPanel1(this), l_mirrorImageJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_updateUI_0(ImageToolJFrame__uget_jPanel1(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        ImageToolJFrame__sset_imageProcessorInputCompositeInterface(l_mirrorImageJPanel);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ImageToolJFrame__uget_logUtil(this), jgetf_EXCEPTION(ImageToolJFrame__uget_commonStrings(this)), this, jr_literal(&jls_600a3fbc8525, startof("generateMirrorJMenuItemActionPerformed\0"), 38s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_getColorRangeInterface_0(this: s64) s64 {
+    var l_colorRangeInterface: s64 = ColorRange__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinRed_1__hI(l_colorRangeInterface, jm_intValue_0(Integer__new_1(jm_getText_0(jm_getMinRedJTextField_0(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMaxRed_1__hI(l_colorRangeInterface, jm_intValue_0(Integer__new_1(jm_getText_0(jm_getMaxRedJTextField_0(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinGreen_1__hI(l_colorRangeInterface, jm_intValue_0(Integer__new_1(jm_getText_0(jm_getMinGreenJTextField_0(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMaxGreen_1__hI(l_colorRangeInterface, jm_intValue_0(Integer__new_1(jm_getText_0(jm_getMaxGreenJTextField_0(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinBlue_1__hI(l_colorRangeInterface, jm_intValue_0(Integer__new_1(jm_getText_0(jm_getMinBlueJTextField_0(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMaxBlue_1__hI(l_colorRangeInterface, jm_intValue_0(Integer__new_1(jm_getText_0(jm_getMaxBlueJTextField_0(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_colorRangeInterface;
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_getMaxBlueJTextField_0(this: s64) s64 {
+    return ImageToolJFrame__uget_maxBlueJTextField(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_setMaxBlueJTextField_1__pO(this: s64, p_maxBlueJTextField: s64) s64 {
+    var l_maxBlueJTextField: s64 = p_maxBlueJTextField;
+    ImageToolJFrame__uset_maxBlueJTextField(this, ImageToolJFrame__uget_maxBlueJTextField(this));
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_getMaxGreenJTextField_0(this: s64) s64 {
+    return ImageToolJFrame__uget_maxGreenJTextField(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_setMaxGreenJTextField_1__pO(this: s64, p_maxGreenJTextField: s64) s64 {
+    var l_maxGreenJTextField: s64 = p_maxGreenJTextField;
+    ImageToolJFrame__uset_maxGreenJTextField(this, ImageToolJFrame__uget_maxGreenJTextField(this));
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_getMaxRedJTextField_0(this: s64) s64 {
+    return ImageToolJFrame__uget_maxRedJTextField(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_setMaxRedJTextField_1__pO(this: s64, p_maxRedJTextField: s64) s64 {
+    var l_maxRedJTextField: s64 = p_maxRedJTextField;
+    ImageToolJFrame__uset_maxRedJTextField(this, ImageToolJFrame__uget_maxRedJTextField(this));
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_getMinBlueJTextField_0(this: s64) s64 {
+    return ImageToolJFrame__uget_minBlueJTextField(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_setMinBlueJTextField_1__pO(this: s64, p_minBlueJTextField: s64) s64 {
+    var l_minBlueJTextField: s64 = p_minBlueJTextField;
+    ImageToolJFrame__uset_minBlueJTextField(this, ImageToolJFrame__uget_minBlueJTextField(this));
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_getMinGreenJTextField_0(this: s64) s64 {
+    return ImageToolJFrame__uget_minGreenJTextField(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_setMinGreenJTextField_1__pO(this: s64, p_minGreenJTextField: s64) s64 {
+    var l_minGreenJTextField: s64 = p_minGreenJTextField;
+    ImageToolJFrame__uset_minGreenJTextField(this, ImageToolJFrame__uget_minGreenJTextField(this));
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_getMinRedJTextField_0(this: s64) s64 {
+    return ImageToolJFrame__uget_minRedJTextField(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame__m_setMinRedJTextField_1__pO(this: s64, p_minRedJTextField: s64) s64 {
+    var l_minRedJTextField: s64 = p_minRedJTextField;
+    ImageToolJFrame__uset_minRedJTextField(this, ImageToolJFrame__uget_minRedJTextField(this));
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_1 extends ActionListener
+# jfield ImageToolJFrame_1 jouter
+# jouter ImageToolJFrame_1 ImageToolJFrame
+func ImageToolJFrame_1__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_1__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_1__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_1, jsize_ImageToolJFrame_1);
+    ImageToolJFrame_1__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_1__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_1__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_1__u_okJButtonActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_2 extends ActionListener
+# jfield ImageToolJFrame_2 jouter
+# jouter ImageToolJFrame_2 ImageToolJFrame
+func ImageToolJFrame_2__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_2__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_2__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_2, jsize_ImageToolJFrame_2);
+    ImageToolJFrame_2__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_2__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_2__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_2__u_fileJMenuActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_3 extends ActionListener
+# jfield ImageToolJFrame_3 jouter
+# jouter ImageToolJFrame_3 ImageToolJFrame
+func ImageToolJFrame_3__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_3__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_3__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_3, jsize_ImageToolJFrame_3);
+    ImageToolJFrame_3__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_3__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_3__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_3__u_openImageJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_4 extends ActionListener
+# jfield ImageToolJFrame_4 jouter
+# jouter ImageToolJFrame_4 ImageToolJFrame
+func ImageToolJFrame_4__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_4__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_4__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_4, jsize_ImageToolJFrame_4);
+    ImageToolJFrame_4__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_4__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_4__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_4__u_processingJMenuActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_5 extends ActionListener
+# jfield ImageToolJFrame_5 jouter
+# jouter ImageToolJFrame_5 ImageToolJFrame
+func ImageToolJFrame_5__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_5__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_5__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_5, jsize_ImageToolJFrame_5);
+    ImageToolJFrame_5__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_5__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_5__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_5__u_analyzeJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_6 extends ActionListener
+# jfield ImageToolJFrame_6 jouter
+# jouter ImageToolJFrame_6 ImageToolJFrame
+func ImageToolJFrame_6__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_6__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_6__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_6, jsize_ImageToolJFrame_6);
+    ImageToolJFrame_6__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_6__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_6__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_6__u_generateMirrorSpriteMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_7 extends ActionListener
+# jfield ImageToolJFrame_7 jouter
+# jouter ImageToolJFrame_7 ImageToolJFrame
+func ImageToolJFrame_7__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_7__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_7__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_7, jsize_ImageToolJFrame_7);
+    ImageToolJFrame_7__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_7__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_7__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_7__u_generateRotationSpriteJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_8 extends ActionListener
+# jfield ImageToolJFrame_8 jouter
+# jouter ImageToolJFrame_8 ImageToolJFrame
+func ImageToolJFrame_8__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_8__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_8__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_8, jsize_ImageToolJFrame_8);
+    ImageToolJFrame_8__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_8__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_8__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_8__u_generateSpriteSplitterMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_9 extends ActionListener
+# jfield ImageToolJFrame_9 jouter
+# jouter ImageToolJFrame_9 ImageToolJFrame
+func ImageToolJFrame_9__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_9__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_9__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_9, jsize_ImageToolJFrame_9);
+    ImageToolJFrame_9__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_9__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_9__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_9__u_generateRotationMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_10 extends ActionListener
+# jfield ImageToolJFrame_10 jouter
+# jouter ImageToolJFrame_10 ImageToolJFrame
+func ImageToolJFrame_10__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_10__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_10__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_10, jsize_ImageToolJFrame_10);
+    ImageToolJFrame_10__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_10__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_10__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_10__u_createStripImageJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_11 extends ActionListener
+# jfield ImageToolJFrame_11 jouter
+# jouter ImageToolJFrame_11 ImageToolJFrame
+func ImageToolJFrame_11__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_11__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_11__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_11, jsize_ImageToolJFrame_11);
+    ImageToolJFrame_11__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_11__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_11__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_11__u_mirrorJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_12 extends ActionListener
+# jfield ImageToolJFrame_12 jouter
+# jouter ImageToolJFrame_12 ImageToolJFrame
+func ImageToolJFrame_12__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_12__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_12__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_12, jsize_ImageToolJFrame_12);
+    ImageToolJFrame_12__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_12__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_12__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_12__u_scaleImagesJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_13 extends ActionListener
+# jfield ImageToolJFrame_13 jouter
+# jouter ImageToolJFrame_13 ImageToolJFrame
+func ImageToolJFrame_13__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_13__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_13__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_13, jsize_ImageToolJFrame_13);
+    ImageToolJFrame_13__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_13__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_13__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_13__u_canvasImagesJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_14 extends ActionListener
+# jfield ImageToolJFrame_14 jouter
+# jouter ImageToolJFrame_14 ImageToolJFrame
+func ImageToolJFrame_14__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_14__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_14__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_14, jsize_ImageToolJFrame_14);
+    ImageToolJFrame_14__uset_jouter(this, p_jouter);
+    ActionListener__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_14__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_14__m_actionPerformed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    ImageToolJFrame_14__u_createIconsJMenuItemActionPerformed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass ImageToolJFrame_15 extends Comparator
+# jfield ImageToolJFrame_15 jouter
+# jouter ImageToolJFrame_15 ImageToolJFrame
+func ImageToolJFrame_15__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_15__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_15__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_ImageToolJFrame_15, jsize_ImageToolJFrame_15);
+    ImageToolJFrame_15__uset_jouter(this, p_jouter);
+    Comparator__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageToolJFrame_15__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageToolJFrame_15__m_compare_2__pOO(this: s64, p_file1: s64, p_file2: s64) s64 {
+    var l_file1: s64 = p_file1;
+    var l_file2: s64 = p_file2;
+    var l_fileNameIndexValue1: s64 = ImageToolJFrame_15__u_extractIndexNumberIfAnyFromFileName_1__hS(this, jm_getName_0(l_file1));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_fileNameIndexValue2: s64 = ImageToolJFrame_15__u_extractIndexNumberIfAnyFromFileName_1__hS(this, jm_getName_0(l_file2));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ji((l_fileNameIndexValue1 -% l_fileNameIndexValue2));
+    return 0s64;
+    return 0s64;
+}
+func ImageToolJFrame_15__m_extractIndexNumberIfAnyFromFileName_1__pS(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_i: s64 = 0s64;
+    for true {
+        var l_start: s64 = ji((String__m_lastIndexOfChar_1(l_name, 95s64) +% 1s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_end: s64 = String__m_lastIndexOfChar_1(l_name, 46s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_number: s64 = jm_substring_2__hII(l_name, l_start, l_end);
+        if (jexc != 0s64) {
+            break;
+        }
+        l_i = Integer__s_parseInt_1__hS(l_number);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        l_i = 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_i;
+    return 0s64;
+    return 0s64;
+}
+var jls_1eab19e9cd70: s64 = 0s64;
+var jls_e935f13a5420: s64 = 0s64;
+var jls_8d2de056e69d: s64 = 0s64;
+var jls_ab7e66ecd9b5: s64 = 0s64;
+var jls_3d1f1da196e7: s64 = 0s64;
+var jls_0699d82d7c0e: s64 = 0s64;
+var jls_0b798f5292ee: s64 = 0s64;
+var jls_2b20b8c408b3: s64 = 0s64;
+var jls_3ca1f9d93c49: s64 = 0s64;
+var jls_157547da9914: s64 = 0s64;
+var jls_5ba766e764df: s64 = 0s64;
+var jls_af64c700d97b: s64 = 0s64;
+var jls_e3023461fb17: s64 = 0s64;
+var jls_36dba0e1a9e7: s64 = 0s64;
+var jls_a7aaf91e6cad: s64 = 0s64;
+var jls_5aa5fa03b48e: s64 = 0s64;
+var jls_c5d0348b962d: s64 = 0s64;
+var jls_e5a37f959443: s64 = 0s64;
+var jls_f7151e133ebd: s64 = 0s64;
+var jls_e2a7690db16a: s64 = 0s64;
+var jls_9b3309135878: s64 = 0s64;
+var jls_49eec2f1a689: s64 = 0s64;
+var jls_60ecf2bbfa3f: s64 = 0s64;
+var jls_d937fab46999: s64 = 0s64;
+var jls_7d5c3f09d7d9: s64 = 0s64;
+var jls_0ecd0dc894e8: s64 = 0s64;
+var jls_ecc8d76ef443: s64 = 0s64;
+var jls_7b0041eb1b3b: s64 = 0s64;
+var jls_91e12a9dc784: s64 = 0s64;
+var jls_982fca5ab35f: s64 = 0s64;
+var jls_2f5d7c1fef41: s64 = 0s64;
+var jls_830907a8d9ba: s64 = 0s64;
+var jls_becfe354b737: s64 = 0s64;
+var jls_aa07c3442eb2: s64 = 0s64;
+var jls_36428c803ed0: s64 = 0s64;
+var jls_ec230cbc2591: s64 = 0s64;
+var jls_e8f43069760f: s64 = 0s64;
+var jls_600a3fbc8525: s64 = 0s64;
+

@@ -1,0 +1,81 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.tracking
+# jclass TrackingEventHandler extends BasicEventHandler
+var TrackingEventHandler__sinit: s64 = 0s64;
+var TrackingEventHandler__sv_instance: s64 = 0s64;
+func TrackingEventHandler__sget_instance() s64 {
+    TrackingEventHandler__clinit();
+    return TrackingEventHandler__sv_instance;
+    return 0s64;
+}
+func TrackingEventHandler__sset_instance(v: s64) s64 {
+    TrackingEventHandler__clinit();
+    TrackingEventHandler__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TrackingEventHandler__clinit() s64 {
+    if (TrackingEventHandler__sinit != 0s64) {
+        return 0s64;
+    }
+    TrackingEventHandler__sinit = 1s64;
+    BasicEventHandler__clinit();
+    TrackingEventHandler__sv_instance = TrackingEventHandler__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TrackingEventHandler__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TrackingEventHandler__s_getInstance_0() s64 {
+    TrackingEventHandler__clinit();
+    return TrackingEventHandler__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TrackingEventHandler__init_0(this: s64) s64 {
+    BasicEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TrackingEventHandler__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TrackingEventHandler__new_0() s64 {
+    TrackingEventHandler__clinit();
+    var this: s64 = jnew(jcid_TrackingEventHandler, jsize_TrackingEventHandler);
+    TrackingEventHandler__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TrackingEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+    var l_eventObject: s64 = p_eventObject;
+    var l_eventListenerInterface: s64 = p_eventListenerInterface;
+    var l_trackingEventListenerInterface: s64 = l_eventListenerInterface;
+    jm_onMovement_1__hO(l_trackingEventListenerInterface, l_eventObject);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

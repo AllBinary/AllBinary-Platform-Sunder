@@ -1,0 +1,104 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass ImageArrayRotationAnimation extends ImageArrayBaseRotationAnimation
+# jfield ImageArrayRotationAnimation expectedTotalFrames
+var ImageArrayRotationAnimation__sinit: s64 = 0s64;
+func ImageArrayRotationAnimation__clinit() s64 {
+    if (ImageArrayRotationAnimation__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageArrayRotationAnimation__sinit = 1s64;
+    ImageArrayBaseRotationAnimation__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageArrayRotationAnimation__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageArrayRotationAnimation__s_createAnimation_2__pOO(p_anyType: s64, p_animationBehavior: s64) s64 {
+    ImageArrayRotationAnimation__clinit();
+    var l_anyType: s64 = p_anyType;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    var l_imageRotationAnimationInfo: s64 = l_anyType;
+    return ImageArrayRotationAnimation__new_4(jm_getImageArray_0(l_imageRotationAnimationInfo), jm_getAngleInfoP_0(l_imageRotationAnimationInfo), jm_getTotalAngle_0(l_imageRotationAnimationInfo), l_animationBehavior);
+    return 0s64;
+    return 0s64;
+}
+func ImageArrayRotationAnimation__init_4(this: s64, p_imageArray: s64, p_angleInfo: s64, p_totalAngle: s64, p_animationBehavior: s64) s64 {
+    var l_imageArray: s64 = p_imageArray;
+    var l_angleInfo: s64 = p_angleInfo;
+    var l_totalAngle: s64 = p_totalAngle;
+    var l_animationBehavior: s64 = p_animationBehavior;
+    ImageArrayBaseRotationAnimation__init_3(this, l_imageArray, l_angleInfo, l_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageArrayRotationAnimation__initFields(this);
+    jm_initImageArray_3__hAOI(this, l_imageArray, l_angleInfo, l_totalAngle);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageArrayRotationAnimation__new_4(p_imageArray: s64, p_angleInfo: s64, p_totalAngle: s64, p_animationBehavior: s64) s64 {
+    ImageArrayRotationAnimation__clinit();
+    var this: s64 = jnew(jcid_ImageArrayRotationAnimation, jsize_ImageArrayRotationAnimation);
+    ImageArrayRotationAnimation__init_4(this, p_imageArray, p_angleInfo, p_totalAngle, p_animationBehavior);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageArrayRotationAnimation__m_initImageArray_3__pAOI(this: s64, p_imageArray: s64, p_angleInfo: s64, p_totalAngle: s64) s64 {
+    var l_imageArray: s64 = p_imageArray;
+    var l_angleInfo: s64 = p_angleInfo;
+    var l_totalAngle: s64 = p_totalAngle;
+    ImageArrayRotationAnimation__uset_expectedTotalFrames(this, jidiv(l_totalAngle, jm_getAngleIncrement_0(jm_getAngleIncrementInfo_0(ImageArrayRotationAnimation__uget_angleInfo(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((ImageArrayRotationAnimation__uget_expectedTotalFrames(this) != jm_getSize_0(this)))) {
+        jthrow(Exception__new_1(jr_literal(&jls_c8288abcb888, startof("Wrong Number of Frames\0"), 22s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageArrayRotationAnimation__m_setImageArray_1__pA(this: s64, p_imageArray: s64) s64 {
+    var l_imageArray: s64 = p_imageArray;
+    ImageArrayBaseRotationAnimation__m_setImageArray_1__hA(this, l_imageArray);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_adjustAngle_1__hI(ImageArrayRotationAnimation__uget_angleInfo(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_c8288abcb888: s64 = 0s64;
+

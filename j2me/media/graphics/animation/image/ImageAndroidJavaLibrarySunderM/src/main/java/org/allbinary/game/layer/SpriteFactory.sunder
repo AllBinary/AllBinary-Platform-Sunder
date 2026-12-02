@@ -1,0 +1,82 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass SpriteFactory extends Object implements SpriteFactoryInterface
+# jfield SpriteFactory logUtil
+var SpriteFactory__sinit: s64 = 0s64;
+var SpriteFactory__sv_instance: s64 = 0s64;
+func SpriteFactory__sget_instance() s64 {
+    SpriteFactory__clinit();
+    return SpriteFactory__sv_instance;
+    return 0s64;
+}
+func SpriteFactory__sset_instance(v: s64) s64 {
+    SpriteFactory__clinit();
+    SpriteFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func SpriteFactory__clinit() s64 {
+    if (SpriteFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    SpriteFactory__sinit = 1s64;
+    Object__clinit();
+    SpriteFactory__sv_instance = SpriteFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func SpriteFactory__initFields(this: s64) s64 {
+    SpriteFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SpriteFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return SpriteFactory__initFields(this);
+    return 0s64;
+}
+func SpriteFactory__new_0() s64 {
+    SpriteFactory__clinit();
+    var this: s64 = jnew(jcid_SpriteFactory, jsize_SpriteFactory);
+    SpriteFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SpriteFactory__s_getInstance_0() s64 {
+    SpriteFactory__clinit();
+    return SpriteFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func SpriteFactory__m_createSprite_3__pOII(this: s64, p_image: s64, p_frameWidth: s64, p_frameHeight: s64) s64 {
+    var l_image: s64 = p_image;
+    var l_frameWidth: s64 = p_frameWidth;
+    var l_frameHeight: s64 = p_frameHeight;
+    return Sprite__new_5(l_image, l_frameWidth, l_frameHeight, jidiv(jm_getWidth_0(l_image), l_frameWidth), jidiv(jm_getHeight_0(l_image), l_frameHeight));
+    return 0s64;
+    return 0s64;
+}
+

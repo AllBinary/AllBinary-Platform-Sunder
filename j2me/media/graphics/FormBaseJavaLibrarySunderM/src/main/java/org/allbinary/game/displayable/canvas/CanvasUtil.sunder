@@ -1,0 +1,74 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass CanvasUtil extends Object
+var CanvasUtil__sinit: s64 = 0s64;
+func CanvasUtil__clinit() s64 {
+    if (CanvasUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    CanvasUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CanvasUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CanvasUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CanvasUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CanvasUtil__new_0() s64 {
+    CanvasUtil__clinit();
+    var this: s64 = jnew(jcid_CanvasUtil, jsize_CanvasUtil);
+    CanvasUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CanvasUtil__s_getKeyName_1__pI(p_key: s64) s64 {
+    CanvasUtil__clinit();
+    var l_key: s64 = p_key;
+    var l_commonPhoneStrings: s64 = CommonPhoneStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_key == Canvas__sget_UP()))) {
+        return jgetf_UP(l_commonPhoneStrings);
+    } elif jt(jb((l_key == Canvas__sget_DOWN()))) {
+        return jgetf_DOWN(l_commonPhoneStrings);
+    } elif jt(jb((l_key == Canvas__sget_RIGHT()))) {
+        return jgetf_RIGHT(l_commonPhoneStrings);
+    } elif jt(jb((l_key == Canvas__sget_LEFT()))) {
+        return jgetf_LEFT(l_commonPhoneStrings);
+    } elif jt(jb((l_key == Canvas__sget_FIRE()))) {
+        return jgetf_FIRE(l_commonPhoneStrings);
+    }
+    return jr_literal(&jls_c4c15b4a137c, startof("UNKNOWN KEY\0"), 11s64);
+    return 0s64;
+    return 0s64;
+}
+var jls_c4c15b4a137c: s64 = 0s64;
+

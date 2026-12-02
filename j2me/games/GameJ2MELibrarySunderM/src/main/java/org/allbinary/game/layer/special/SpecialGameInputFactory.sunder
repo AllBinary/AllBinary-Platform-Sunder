@@ -1,0 +1,63 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.special
+# jclass SpecialGameInputFactory extends Object
+var SpecialGameInputFactory__sinit: s64 = 0s64;
+var SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT: s64 = 0s64;
+func SpecialGameInputFactory__sget_NO_SPECIAL_GAME_INPUT() s64 {
+    SpecialGameInputFactory__clinit();
+    return SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT;
+    return 0s64;
+}
+func SpecialGameInputFactory__sset_NO_SPECIAL_GAME_INPUT(v: s64) s64 {
+    SpecialGameInputFactory__clinit();
+    SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT = v;
+    return v;
+    return 0s64;
+}
+func SpecialGameInputFactory__clinit() s64 {
+    if (SpecialGameInputFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    SpecialGameInputFactory__sinit = 1s64;
+    Object__clinit();
+    SpecialGameInputFactory__sv_NO_SPECIAL_GAME_INPUT = SpecialGameInput__new_0();
+    return 0s64;
+    return 0s64;
+}
+func SpecialGameInputFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SpecialGameInputFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return SpecialGameInputFactory__initFields(this);
+    return 0s64;
+}
+func SpecialGameInputFactory__new_0() s64 {
+    SpecialGameInputFactory__clinit();
+    var this: s64 = jnew(jcid_SpecialGameInputFactory, jsize_SpecialGameInputFactory);
+    SpecialGameInputFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

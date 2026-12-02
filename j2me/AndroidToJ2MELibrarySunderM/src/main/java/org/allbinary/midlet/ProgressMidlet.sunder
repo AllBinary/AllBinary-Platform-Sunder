@@ -1,0 +1,123 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.midlet
+# jclass ProgressMidlet extends AllBinaryMidlet
+# jfield ProgressMidlet abeClientInformation
+var ProgressMidlet__sinit: s64 = 0s64;
+func ProgressMidlet__clinit() s64 {
+    if (ProgressMidlet__sinit != 0s64) {
+        return 0s64;
+    }
+    ProgressMidlet__sinit = 1s64;
+    AllBinaryMidlet__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ProgressMidlet__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ProgressMidlet__init_1(this: s64, p_clientInformationFactory: s64) s64 {
+    var l_clientInformationFactory: s64 = p_clientInformationFactory;
+    AllBinaryMidlet__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ProgressMidlet__initFields(this);
+    jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassClassLoader_1__hO(TsUtil__s_getInstance_0(), this), jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_preInit_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ProgressMidlet__uset_abeClientInformation(this, jm_getInstance_0(l_clientInformationFactory));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ProgressMidlet__new_1(p_clientInformationFactory: s64) s64 {
+    ProgressMidlet__clinit();
+    var this: s64 = jnew(jcid_ProgressMidlet, jsize_ProgressMidlet);
+    ProgressMidlet__init_1(this, p_clientInformationFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ProgressMidlet__m_preInit_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ProgressMidlet__m_exitProgress_1__pZ(this: s64, p_isProgress: s64) s64 {
+    var l_isProgress: s64 = p_isProgress;
+    var l_processor: s64 = jm_getExitInstance_1__hO(MidletExitProcessorFactory__s_getInstance_0(), this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        var l_primaryThreadPool: s64 = PrimaryThreadPool__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_runnable: s64 = ExitRunnable__new_3(this, l_processor, l_isProgress);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_runTask_1__hO(l_primaryThreadPool, l_runnable);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_literal(&jls_1ce4ba6f5059, startof("exit\0"), 4s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        for true {
+            jm_process_0(l_processor);
+            if (jexc != 0s64) {
+                break;
+            }
+            break;
+        }
+        if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+            var l_e2: s64 = jexc;
+            jexc = 0s64;
+            jm_put_4__hSOSU(ProgressMidlet__uget_logUtil(this), jgetf_EXCEPTION(ProgressMidlet__uget_commonStrings(this)), this, jr_literal(&jls_1ce4ba6f5059, startof("exit\0"), 4s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_1ce4ba6f5059: s64 = 0s64;
+

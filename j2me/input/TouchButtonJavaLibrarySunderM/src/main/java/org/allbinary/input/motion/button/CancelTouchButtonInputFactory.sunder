@@ -1,0 +1,127 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass CancelTouchButtonInputFactory extends Object
+# jfield CancelTouchButtonInputFactory cancelInputArray
+var CancelTouchButtonInputFactory__sinit: s64 = 0s64;
+var CancelTouchButtonInputFactory__sv_instance: s64 = 0s64;
+func CancelTouchButtonInputFactory__sget_instance() s64 {
+    CancelTouchButtonInputFactory__clinit();
+    return CancelTouchButtonInputFactory__sv_instance;
+    return 0s64;
+}
+func CancelTouchButtonInputFactory__sset_instance(v: s64) s64 {
+    CancelTouchButtonInputFactory__clinit();
+    CancelTouchButtonInputFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func CancelTouchButtonInputFactory__clinit() s64 {
+    if (CancelTouchButtonInputFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    CancelTouchButtonInputFactory__sinit = 1s64;
+    Object__clinit();
+    CancelTouchButtonInputFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func CancelTouchButtonInputFactory__initFields(this: s64) s64 {
+    CancelTouchButtonInputFactory__uset_cancelInputArray(this, jr_newArray(jgetf_MAX(InputFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CancelTouchButtonInputFactory__s_getInstance_0() s64 {
+    CancelTouchButtonInputFactory__clinit();
+    if jt(jb((CancelTouchButtonInputFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        CancelTouchButtonInputFactory__sset_instance(CancelTouchButtonInputFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return CancelTouchButtonInputFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func CancelTouchButtonInputFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CancelTouchButtonInputFactory__initFields(this);
+    var l_basicTouchInputFactory: s64 = BasicTouchInputFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = ji((jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) -% 1s64));
+        var jfirst_N67580: bool = true;
+        for true {
+            if (not jfirst_N67580) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N67580 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), l_index, jgetf_NONE(l_basicTouchInputFactory));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getSourceId_0(jgetf_UP(l_basicTouchInputFactory)), jgetf_DOWN(l_basicTouchInputFactory));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getSourceId_0(jgetf_DOWN(l_basicTouchInputFactory)), jgetf_UP(l_basicTouchInputFactory));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getSourceId_0(jgetf_LEFT(l_basicTouchInputFactory)), jgetf_RIGHT(l_basicTouchInputFactory));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getSourceId_0(jgetf_RIGHT(l_basicTouchInputFactory)), jgetf_LEFT(l_basicTouchInputFactory));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CancelTouchButtonInputFactory__new_0() s64 {
+    CancelTouchButtonInputFactory__clinit();
+    var this: s64 = jnew(jcid_CancelTouchButtonInputFactory, jsize_CancelTouchButtonInputFactory);
+    CancelTouchButtonInputFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CancelTouchButtonInputFactory__m_getCancel_1__pO(this: s64, p_touchButtonInput: s64) s64 {
+    var l_touchButtonInput: s64 = p_touchButtonInput;
+    return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getSourceId_0(l_touchButtonInput));
+    return 0s64;
+    return 0s64;
+}
+

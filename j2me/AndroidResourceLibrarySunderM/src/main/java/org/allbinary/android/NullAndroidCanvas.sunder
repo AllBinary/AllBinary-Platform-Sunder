@@ -1,0 +1,76 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android
+# jclass NullAndroidCanvas extends Object
+var NullAndroidCanvas__sinit: s64 = 0s64;
+var NullAndroidCanvas__sv_NULL_CANVAS: s64 = 0s64;
+func NullAndroidCanvas__sget_NULL_CANVAS() s64 {
+    NullAndroidCanvas__clinit();
+    return NullAndroidCanvas__sv_NULL_CANVAS;
+    return 0s64;
+}
+func NullAndroidCanvas__sset_NULL_CANVAS(v: s64) s64 {
+    NullAndroidCanvas__clinit();
+    NullAndroidCanvas__sv_NULL_CANVAS = v;
+    return v;
+    return 0s64;
+}
+var NullAndroidCanvas__sv_NULL_MEDIA_PLAYER: s64 = 0s64;
+func NullAndroidCanvas__sget_NULL_MEDIA_PLAYER() s64 {
+    NullAndroidCanvas__clinit();
+    return NullAndroidCanvas__sv_NULL_MEDIA_PLAYER;
+    return 0s64;
+}
+func NullAndroidCanvas__sset_NULL_MEDIA_PLAYER(v: s64) s64 {
+    NullAndroidCanvas__clinit();
+    NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = v;
+    return v;
+    return 0s64;
+}
+func NullAndroidCanvas__clinit() s64 {
+    if (NullAndroidCanvas__sinit != 0s64) {
+        return 0s64;
+    }
+    NullAndroidCanvas__sinit = 1s64;
+    Object__clinit();
+    NullAndroidCanvas__sv_NULL_CANVAS = Canvas__new_0();
+    NullAndroidCanvas__sv_NULL_MEDIA_PLAYER = MediaPlayer__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NullAndroidCanvas__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NullAndroidCanvas__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NullAndroidCanvas__initFields(this);
+    return 0s64;
+}
+func NullAndroidCanvas__new_0() s64 {
+    NullAndroidCanvas__clinit();
+    var this: s64 = jnew(jcid_NullAndroidCanvas, jsize_NullAndroidCanvas);
+    NullAndroidCanvas__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

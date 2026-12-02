@@ -1,0 +1,85 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass PlayerGameInputGameLayer extends AllBinaryGameLayer implements PlayerGameInputCompositeInterface
+# jfield PlayerGameInputGameLayer playerGameInput
+var PlayerGameInputGameLayer__sinit: s64 = 0s64;
+func PlayerGameInputGameLayer__clinit() s64 {
+    if (PlayerGameInputGameLayer__sinit != 0s64) {
+        return 0s64;
+    }
+    PlayerGameInputGameLayer__sinit = 1s64;
+    AllBinaryGameLayer__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PlayerGameInputGameLayer__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PlayerGameInputGameLayer__init_1(this: s64, p_playerInputId: s64) s64 {
+    var l_playerInputId: s64 = p_playerInputId;
+    AllBinaryGameLayer__init_3(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()), Rectangle__new_3(jgetf_ZERO_ZERO(PointFactory__s_getInstance_0()), 0s64, 0s64), StaticViewPosition__new_3(0s64, 0s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PlayerGameInputGameLayer__initFields(this);
+    PlayerGameInputGameLayer__uset_playerGameInput(this, PlayerGameInput__new_3(jm_getGameKeyEventList_0(this), BasicArrayListD__new_0(), l_playerInputId));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_canvasStrings: s64 = CanvasStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(PlayerGameInputGameLayer__uget_logUtil(this), jr_literal(&jls_51f437944e66, startof("Danger Danger Danger: Should Not Be Called Except For Testing Input\0"), 67s64), this, jgetf_PAINT(l_canvasStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PlayerGameInputGameLayer__new_1(p_playerInputId: s64) s64 {
+    PlayerGameInputGameLayer__clinit();
+    var this: s64 = jnew(jcid_PlayerGameInputGameLayer, jsize_PlayerGameInputGameLayer);
+    PlayerGameInputGameLayer__init_1(this, p_playerInputId);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PlayerGameInputGameLayer__m_getPlayerGameInput_0(this: s64) s64 {
+    return PlayerGameInputGameLayer__uget_playerGameInput(this);
+    return 0s64;
+    return 0s64;
+}
+func PlayerGameInputGameLayer__m_initInputProcessors_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PlayerGameInputGameLayer__m_processInput_1__pO(this: s64, p_myManager: s64) s64 {
+    var l_myManager: s64 = p_myManager;
+    return 0s64;
+    return 0s64;
+}
+func PlayerGameInputGameLayer__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    return 0s64;
+    return 0s64;
+}
+var jls_51f437944e66: s64 = 0s64;
+

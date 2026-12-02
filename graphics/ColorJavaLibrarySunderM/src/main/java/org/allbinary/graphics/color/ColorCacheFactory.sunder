@@ -1,0 +1,107 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.color
+# jclass ColorCacheFactory extends Object
+var ColorCacheFactory__sinit: s64 = 0s64;
+var ColorCacheFactory__sv_cacheInterface: s64 = 0s64;
+func ColorCacheFactory__sget_cacheInterface() s64 {
+    ColorCacheFactory__clinit();
+    return ColorCacheFactory__sv_cacheInterface;
+    return 0s64;
+}
+func ColorCacheFactory__sset_cacheInterface(v: s64) s64 {
+    ColorCacheFactory__clinit();
+    ColorCacheFactory__sv_cacheInterface = v;
+    return v;
+    return 0s64;
+}
+func ColorCacheFactory__clinit() s64 {
+    if (ColorCacheFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ColorCacheFactory__sinit = 1s64;
+    Object__clinit();
+    ColorCacheFactory__sv_cacheInterface = 0s64;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_STATIC_BLOCK: s64 = jr_literal(&jls_4e994bf9df16, startof("Static Block\0"), 12s64);
+    for true {
+        jm_putF_3__hSUS(l_logUtil, jgetf_START(l_commonStrings), jr_literal(&jls_c0781e434bc9, startof("ColorCacheFactory\0"), 17s64), l_STATIC_BLOCK);
+        if (jexc != 0s64) {
+            break;
+        }
+        ColorCacheFactory__sset_cacheInterface(AutomaticCacheInterfaceFactory__s_getInstance_3__hOUU(ColorCacheableFactory__new_0(), jgetf_CACHE(CacheTypeFactory__s_getInstance_0()), jgetf_THIRTY_MINUTES_TEN_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSUS(l_logUtil, jgetf_END(l_commonStrings), jr_literal(&jls_c0781e434bc9, startof("ColorCacheFactory\0"), 17s64), l_STATIC_BLOCK);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSUSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), jr_literal(&jls_c0781e434bc9, startof("ColorCacheFactory\0"), 17s64), l_STATIC_BLOCK, l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ColorCacheFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ColorCacheFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ColorCacheFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ColorCacheFactory__new_0() s64 {
+    ColorCacheFactory__clinit();
+    var this: s64 = jnew(jcid_ColorCacheFactory, jsize_ColorCacheFactory);
+    ColorCacheFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ColorCacheFactory__s_getInstance_0() s64 {
+    ColorCacheFactory__clinit();
+    return ColorCacheFactory__sget_cacheInterface();
+    return 0s64;
+    return 0s64;
+}
+var jls_4e994bf9df16: s64 = 0s64;
+var jls_c0781e434bc9: s64 = 0s64;
+

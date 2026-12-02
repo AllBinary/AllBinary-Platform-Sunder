@@ -1,0 +1,105 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary
+# jclass TsUtil extends Object
+var TsUtil__sinit: s64 = 0s64;
+var TsUtil__sv_instance: s64 = 0s64;
+func TsUtil__sget_instance() s64 {
+    TsUtil__clinit();
+    return TsUtil__sv_instance;
+    return 0s64;
+}
+func TsUtil__sset_instance(v: s64) s64 {
+    TsUtil__clinit();
+    TsUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TsUtil__clinit() s64 {
+    if (TsUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    TsUtil__sinit = 1s64;
+    Object__clinit();
+    TsUtil__sv_instance = TsUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TsUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TsUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TsUtil__initFields(this);
+    return 0s64;
+}
+func TsUtil__new_0() s64 {
+    TsUtil__clinit();
+    var this: s64 = jnew(jcid_TsUtil, jsize_TsUtil);
+    TsUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TsUtil__s_getInstance_0() s64 {
+    TsUtil__clinit();
+    return TsUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TsUtil__m_longBitsToDouble_1__pL(this: s64, p_bits: s64) s64 {
+    var l_bits: s64 = p_bits;
+    return Double__s_longBitsToDouble_1__hL(l_bits);
+    return 0s64;
+    return 0s64;
+}
+func TsUtil__m_intBitsToFloat_1__pI(this: s64, p_bits: s64) s64 {
+    var l_bits: s64 = p_bits;
+    return Float__s_intBitsToFloat_1__hI(l_bits);
+    return 0s64;
+    return 0s64;
+}
+func TsUtil__m_hashCode_1__pO(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    return jm_hashCode_0(l_anyType);
+    return 0s64;
+    return 0s64;
+}
+func TsUtil__m_waitFor_2__pOL(this: s64, p_any: s64, p_timeoutMillis: s64) s64 {
+    var l_any: s64 = p_any;
+    var l_timeoutMillis: s64 = p_timeoutMillis;
+    var l_anyType: s64 = l_any;
+    jm_wait_1__hL(l_anyType, l_timeoutMillis);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TsUtil__m_compareTo_2__pSS(this: s64, p_a: s64, p_b: s64) s64 {
+    var l_a: s64 = p_a;
+    var l_b: s64 = p_b;
+    return jm_compareTo_1__hS(l_a, l_b);
+    return 0s64;
+    return 0s64;
+}
+

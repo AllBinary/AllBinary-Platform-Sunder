@@ -1,0 +1,175 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.bundle.logic.system.loader
+# jclass CryptService extends Object
+# jfield CryptService logUtil commonStrings abCryptUtil
+var CryptService__sinit: s64 = 0s64;
+func CryptService__clinit() s64 {
+    if (CryptService__sinit != 0s64) {
+        return 0s64;
+    }
+    CryptService__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CryptService__initFields(this: s64) s64 {
+    CryptService__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CryptService__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CryptService__uset_abCryptUtil(this, AbCryptUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CryptService__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CryptService__initFields(this);
+    jm_init_2__hUS(Globals__s_getInstance_0(), jm_getClassLoader_0(jr_classNameOf(this)), jr_literal(&jls_6691d21c059d, startof("./\0"), 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(CryptService__uget_logUtil(this), jr_concat(jr_literal(&jls_1697ff2feeba, startof("Set Globals: \0"), 13s64), URLGLOBALS__s_getWebappPath_0()), this, jgetf_CONSTRUCTOR(CryptService__uget_commonStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CryptService__new_0() s64 {
+    CryptService__clinit();
+    var this: s64 = jnew(jcid_CryptService, jsize_CryptService);
+    CryptService__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CryptService__m_getDecryptedInputStream_3__pOSO(this: s64, p_abeClientInformation: s64, p_name: s64, p_inputStream: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_name: s64 = p_name;
+    var l_inputStream: s64 = p_inputStream;
+    for true {
+        var l_key: s64 = jm_getKey_2__hOS(AbKeys__s_getInstance_0(), l_abeClientInformation, l_name);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_decrypted: s64 = jm_decrypt_2__hOS(CryptService__uget_abCryptUtil(this), l_inputStream, l_key);
+        if (jexc != 0s64) {
+            break;
+        }
+        return ByteArrayInputStream__new_1(l_decrypted);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_LicensingException))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_showLicenseDialog_2__hOU(this, l_abeClientInformation, l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_showLicenseDialog_2__hOU(this, l_abeClientInformation, l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func CryptService__m_showLicenseDialog_2__pOO(this: s64, p_abeClientInformation: s64, p_e: s64) s64 {
+    var l_abeClientInformation: s64 = p_abeClientInformation;
+    var l_e: s64 = p_e;
+    for true {
+        jm_put_4__hSOSO(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_basicTextJDialog: s64 = BasicTextJDialog__new_1(jm_getMessage_0(l_e));
+        if (jexc != 0s64) {
+            break;
+        }
+        for true {
+            var l_abeLicenseInterface: s64 = jm_getLicenseInstance_1__hO(AbeLicenseInterfaceFactory__s_getInstance_0(), l_abeClientInformation);
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_abeLicenseInterface != AbeNoLicense__s_getInstance_0()))) {
+                if jt(jm_isValid_0(l_abeLicenseInterface)) {
+                    jm_setText_1__hS(l_basicTextJDialog, jr_literal(&jls_4cc2eebc4fbe, startof("Subscription Invalid\0"), 20s64));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+            break;
+        }
+        if ((jexc != 0s64) and (jr_catch(jcid_LicensingException))) {
+            var l_e2: s64 = jexc;
+            jexc = 0s64;
+            jm_put_4__hSOSU(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e2);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addCloseListener_1__hO(l_basicTextJDialog, ExitCloseListener__new_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setVisible_1__hZ(l_basicTextJDialog, 1s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e3: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(CryptService__uget_logUtil(this), jgetf_EXCEPTION(CryptService__uget_commonStrings(this)), this, jgetf_INIT(CryptService__uget_commonStrings(this)), l_e3);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_6691d21c059d: s64 = 0s64;
+var jls_1697ff2feeba: s64 = 0s64;
+var jls_4cc2eebc4fbe: s64 = 0s64;
+

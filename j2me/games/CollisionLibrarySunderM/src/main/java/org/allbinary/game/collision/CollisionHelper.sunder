@@ -1,0 +1,71 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.collision
+# jclass CollisionHelper extends Object
+# jfield CollisionHelper sourceLayerInterface
+var CollisionHelper__sinit: s64 = 0s64;
+func CollisionHelper__clinit() s64 {
+    if (CollisionHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    CollisionHelper__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CollisionHelper__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CollisionHelper__init_1(this: s64, p_sourceLayerInterface: s64) s64 {
+    var l_sourceLayerInterface: s64 = p_sourceLayerInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CollisionHelper__initFields(this);
+    CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface);
+    return 0s64;
+    return 0s64;
+}
+func CollisionHelper__new_1(p_sourceLayerInterface: s64) s64 {
+    CollisionHelper__clinit();
+    var this: s64 = jnew(jcid_CollisionHelper, jsize_CollisionHelper);
+    CollisionHelper__init_1(this, p_sourceLayerInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CollisionHelper__m_isCollidable_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func CollisionHelper__m_getOwnerLayerInterface_0(this: s64) s64 {
+    return CollisionHelper__uget_sourceLayerInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func CollisionHelper__m_setOwnerLayerInterface_1__pO(this: s64, p_sourceLayerInterface: s64) s64 {
+    var l_sourceLayerInterface: s64 = p_sourceLayerInterface;
+    CollisionHelper__uset_sourceLayerInterface(this, l_sourceLayerInterface);
+    return 0s64;
+    return 0s64;
+}
+

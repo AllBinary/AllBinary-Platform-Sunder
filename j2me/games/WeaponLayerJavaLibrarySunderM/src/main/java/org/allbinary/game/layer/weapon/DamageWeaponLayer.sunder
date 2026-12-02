@@ -1,0 +1,66 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.weapon
+# jclass DamageWeaponLayer extends WeaponLayer
+var DamageWeaponLayer__sinit: s64 = 0s64;
+func DamageWeaponLayer__clinit() s64 {
+    if (DamageWeaponLayer__sinit != 0s64) {
+        return 0s64;
+    }
+    DamageWeaponLayer__sinit = 1s64;
+    WeaponLayer__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DamageWeaponLayer__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DamageWeaponLayer__init_11(this: s64, p_name: s64, p_remoteInfo: s64, p_movement: s64, p_animationInterface: s64, p_destroyedAnimationInterface: s64, p_rectangle: s64, p_viewPosition: s64, p_username: s64, p_actorSessionId: s64, p_id: s64, p_multiPlayerType: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_remoteInfo: s64 = p_remoteInfo;
+    var l_movement: s64 = p_movement;
+    var l_animationInterface: s64 = p_animationInterface;
+    var l_destroyedAnimationInterface: s64 = p_destroyedAnimationInterface;
+    var l_rectangle: s64 = p_rectangle;
+    var l_viewPosition: s64 = p_viewPosition;
+    var l_username: s64 = p_username;
+    var l_actorSessionId: s64 = p_actorSessionId;
+    var l_id: s64 = p_id;
+    var l_multiPlayerType: s64 = p_multiPlayerType;
+    WeaponLayer__init_8(this, l_name, l_remoteInfo, l_multiPlayerType, l_movement, l_animationInterface, l_destroyedAnimationInterface, l_rectangle, l_viewPosition);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DamageWeaponLayer__initFields(this);
+    jm_setCollidableInferface_1__hO(this, CollidableDamageWeaponBehavior__new_1(1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DamageWeaponLayer__new_11(p_name: s64, p_remoteInfo: s64, p_movement: s64, p_animationInterface: s64, p_destroyedAnimationInterface: s64, p_rectangle: s64, p_viewPosition: s64, p_username: s64, p_actorSessionId: s64, p_id: s64, p_multiPlayerType: s64) s64 {
+    DamageWeaponLayer__clinit();
+    var this: s64 = jnew(jcid_DamageWeaponLayer, jsize_DamageWeaponLayer);
+    DamageWeaponLayer__init_11(this, p_name, p_remoteInfo, p_movement, p_animationInterface, p_destroyedAnimationInterface, p_rectangle, p_viewPosition, p_username, p_actorSessionId, p_id, p_multiPlayerType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

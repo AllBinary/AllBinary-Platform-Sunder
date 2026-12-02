@@ -1,0 +1,142 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass AndroidAPI12KeyFactory extends AndroidAPI9KeyFactory
+var AndroidAPI12KeyFactory__sinit: s64 = 0s64;
+var AndroidAPI12KeyFactory__sv_instance12: s64 = 0s64;
+func AndroidAPI12KeyFactory__sget_instance12() s64 {
+    AndroidAPI12KeyFactory__clinit();
+    return AndroidAPI12KeyFactory__sv_instance12;
+    return 0s64;
+}
+func AndroidAPI12KeyFactory__sset_instance12(v: s64) s64 {
+    AndroidAPI12KeyFactory__clinit();
+    AndroidAPI12KeyFactory__sv_instance12 = v;
+    return v;
+    return 0s64;
+}
+func AndroidAPI12KeyFactory__clinit() s64 {
+    if (AndroidAPI12KeyFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__sinit = 1s64;
+    AndroidAPI9KeyFactory__clinit();
+    AndroidAPI12KeyFactory__sv_instance12 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func AndroidAPI12KeyFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func AndroidAPI12KeyFactory__s_getAPI12Instance_0() s64 {
+    AndroidAPI12KeyFactory__clinit();
+    if jt(jb((AndroidAPI12KeyFactory__sget_instance12() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        AndroidAPI12KeyFactory__sset_instance12(AndroidAPI12KeyFactory__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return AndroidAPI12KeyFactory__sget_instance12();
+    return 0s64;
+    return 0s64;
+}
+func AndroidAPI12KeyFactory__init_0(this: s64) s64 {
+    AndroidAPI9KeyFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__initFields(this);
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_1(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_1(), jr_literal(&jls_5cc10c3da290, startof("BUTTON 1\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_10(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_10(), jr_literal(&jls_078b26053f83, startof("BUTTON 10\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_11(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_11(), jr_literal(&jls_ff05dae57a94, startof("BUTTON 11\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_12(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_12(), jr_literal(&jls_35b4a4153aeb, startof("BUTTON 12\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_13(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_13(), jr_literal(&jls_3421bff355f1, startof("BUTTON 13\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_14(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_14(), jr_literal(&jls_e6ec26f769bb, startof("BUTTON 14\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_15(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_15(), jr_literal(&jls_5090270849bf, startof("BUTTON 15\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_16(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_16(), jr_literal(&jls_18a4d115d584, startof("BUTTON 16\0"), 9s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_2(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_2(), jr_literal(&jls_42d6ebbab8b0, startof("BUTTON 2\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_3(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_3(), jr_literal(&jls_0b6323baef95, startof("BUTTON 3\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_4(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_4(), jr_literal(&jls_7011e7a7b7a7, startof("BUTTON 4\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_5(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_5(), jr_literal(&jls_9ebe5e1df757, startof("BUTTON 5\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_6(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_6(), jr_literal(&jls_b188d57b8fcb, startof("BUTTON 6\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_7(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_7(), jr_literal(&jls_02f7787d1237, startof("BUTTON 7\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_8(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_8(), jr_literal(&jls_87dde2b6ad8c, startof("BUTTON 8\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AndroidAPI12KeyFactory__uset_KEYCODE_BUTTON_9(this, AndroidGameKey__new_2(KeyEvent__sget_KEYCODE_BUTTON_9(), jr_literal(&jls_40fe188837e7, startof("BUTTON 9\0"), 8s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AndroidAPI12KeyFactory__new_0() s64 {
+    AndroidAPI12KeyFactory__clinit();
+    var this: s64 = jnew(jcid_AndroidAPI12KeyFactory, jsize_AndroidAPI12KeyFactory);
+    AndroidAPI12KeyFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_5cc10c3da290: s64 = 0s64;
+var jls_078b26053f83: s64 = 0s64;
+var jls_ff05dae57a94: s64 = 0s64;
+var jls_35b4a4153aeb: s64 = 0s64;
+var jls_3421bff355f1: s64 = 0s64;
+var jls_e6ec26f769bb: s64 = 0s64;
+var jls_5090270849bf: s64 = 0s64;
+var jls_18a4d115d584: s64 = 0s64;
+var jls_42d6ebbab8b0: s64 = 0s64;
+var jls_0b6323baef95: s64 = 0s64;
+var jls_7011e7a7b7a7: s64 = 0s64;
+var jls_9ebe5e1df757: s64 = 0s64;
+var jls_b188d57b8fcb: s64 = 0s64;
+var jls_02f7787d1237: s64 = 0s64;
+var jls_87dde2b6ad8c: s64 = 0s64;
+var jls_40fe188837e7: s64 = 0s64;
+

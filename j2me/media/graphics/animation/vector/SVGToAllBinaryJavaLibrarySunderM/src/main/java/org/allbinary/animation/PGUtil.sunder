@@ -1,0 +1,135 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation
+# jclass PGUtil extends Object
+var PGUtil__sinit: s64 = 0s64;
+var PGUtil__sv_instance: s64 = 0s64;
+func PGUtil__sget_instance() s64 {
+    PGUtil__clinit();
+    return PGUtil__sv_instance;
+    return 0s64;
+}
+func PGUtil__sset_instance(v: s64) s64 {
+    PGUtil__clinit();
+    PGUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PGUtil__clinit() s64 {
+    if (PGUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    PGUtil__sinit = 1s64;
+    Object__clinit();
+    PGUtil__sv_instance = PGUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PGUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PGUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PGUtil__initFields(this);
+    return 0s64;
+}
+func PGUtil__new_0() s64 {
+    PGUtil__clinit();
+    var this: s64 = jnew(jcid_PGUtil, jsize_PGUtil);
+    PGUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PGUtil__s_getInstance_0() s64 {
+    PGUtil__clinit();
+    return PGUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func PGUtil__m_flattenCubicBezier_12__pIIIIIIIIAAAI(this: s64, p_x0: s64, p_y0: s64, p_x1: s64, p_y1: s64, p_x2: s64, p_y2: s64, p_x3: s64, p_y3: s64, p_outX: s64, p_outY: s64, p_count: s64, p_maxPoints: s64) s64 {
+    var l_x0: s64 = p_x0;
+    var l_y0: s64 = p_y0;
+    var l_x1: s64 = p_x1;
+    var l_y1: s64 = p_y1;
+    var l_x2: s64 = p_x2;
+    var l_y2: s64 = p_y2;
+    var l_x3: s64 = p_x3;
+    var l_y3: s64 = p_y3;
+    var l_outX: s64 = p_outX;
+    var l_outY: s64 = p_outY;
+    var l_count: s64 = p_count;
+    var l_maxPoints: s64 = p_maxPoints;
+    var l_fixedPoint: s64 = FixedPoint__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_steps: s64 = 10s64;
+    if true {
+        var l_i: s64 = 1s64;
+        var jfirst_N65848: bool = true;
+        for true {
+            if (not jfirst_N65848) {
+                l_i = ji((l_i +% 1s64));
+            }
+            jfirst_N65848 = false;
+            if (not jt(jb((l_i <= l_steps)))) {
+                break;
+            }
+            var l_t: s64 = jm_div_2__hII(l_fixedPoint, jm_toFixed_1__hD(l_fixedPoint, jl2d(l_i)), jm_toFixed_1__hI(l_fixedPoint, l_steps));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_mt: s64 = ji((jgetf_ONE(l_fixedPoint) -% l_t));
+            var l_mt3: s64 = jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_mt), l_mt);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_mt2t3: s64 = ji((3s64 *% jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_mt), l_t)));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_mtt23: s64 = ji((3s64 *% jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_mt, l_t), l_t)));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_t3: s64 = jm_mul_2__hII(l_fixedPoint, jm_mul_2__hII(l_fixedPoint, l_t, l_t), l_t);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_x: s64 = ji((ji((ji((jm_mul_2__hII(l_fixedPoint, l_mt3, l_x0) +% jm_mul_2__hII(l_fixedPoint, l_mt2t3, l_x1))) +% jm_mul_2__hII(l_fixedPoint, l_mtt23, l_x2))) +% jm_mul_2__hII(l_fixedPoint, l_t3, l_x3)));
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_y: s64 = ji((ji((ji((jm_mul_2__hII(l_fixedPoint, l_mt3, l_y0) +% jm_mul_2__hII(l_fixedPoint, l_mt2t3, l_y1))) +% jm_mul_2__hII(l_fixedPoint, l_mtt23, l_y2))) +% jm_mul_2__hII(l_fixedPoint, l_t3, l_y3)));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((jr_aget(l_count, 0s64) < l_maxPoints))) {
+                jr_aset(l_outX, jr_aget(l_count, 0s64), l_x);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jr_aset(l_outY, jr_aget(l_count, 0s64), l_y);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jr_aset(l_count, 0s64, ji((jr_aget(l_count, 0s64) +% 1s64)));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,201 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.customizers
+# jclass CustomizersView extends HttpStoreComponentView implements DomNodeInterface
+# jfield CustomizersView logUtil commonStrings customizersVector
+var CustomizersView__sinit: s64 = 0s64;
+func CustomizersView__clinit() s64 {
+    if (CustomizersView__sinit != 0s64) {
+        return 0s64;
+    }
+    CustomizersView__sinit = 1s64;
+    HttpStoreComponentView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func CustomizersView__initFields(this: s64) s64 {
+    CustomizersView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomizersView__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CustomizersView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    HttpStoreComponentView__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomizersView__initFields(this);
+    CustomizersView__uset_customizersVector(this, jm_getNames_1__hS(TransformInfoEntityBuilder__s_getInstance_0(), jm_getStoreName_0(jm_getWeblisketSession_0(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CustomizersView__new_1(p_transformInfoInterface: s64) s64 {
+    CustomizersView__clinit();
+    var this: s64 = jnew(jcid_CustomizersView, jsize_CustomizersView);
+    CustomizersView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CustomizersView__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    for true {
+        var l_node: s64 = jm_createElement_1__hS(l_document, TransformTemplateCustomizersData__sget_NAME());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_unsortedCustomizerViewVector: s64 = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_size: s64 = jm_size_0(CustomizersView__uget_customizersVector(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N73153: bool = true;
+            for true {
+                if (not jfirst_N73153) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N73153 = false;
+                if (not jt(jb((l_index < l_size)))) {
+                    break;
+                }
+                var l_viewName: s64 = jm_get_1__hI(CustomizersView__uget_customizersVector(this), l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jb((jt(jb((jt(jb((jt(jb((jm_indexOf_1__hS(l_viewName, CustomizerTransformInfoData__sget_NAME()) > 0s64))) and jt(jb((jm_indexOf_1__hS(l_viewName, GLOBALS2__sget_EDIT()) > 0s64)))))) and jt(jb((jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(BodyData__s_getInstance_0())) > 0s64)))))) and jt(jb((jm_indexOf_1__hS(l_viewName, jgetf_VIEWNAMEKEY(TitleData__s_getInstance_0())) > 0s64)))))) {
+                    jm_add_1__hS(l_unsortedCustomizerViewVector, l_viewName);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_objectArray: s64 = jm_toArray_0(l_unsortedCustomizerViewVector);
+        if (jexc != 0s64) {
+            break;
+        }
+        Arrays__s_sort_2__hAO(l_objectArray, StringComparator__new_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N73675: bool = true;
+            for true {
+                if (not jfirst_N73675) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N73675 = false;
+                if (not jt(jb((l_index < jr_alen(l_objectArray))))) {
+                    break;
+                }
+                var l_viewName: s64 = jr_aget(l_objectArray, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_viewNameNode: s64 = ModDomHelper__s_createNameValueNodes_4__hOSSS(l_document, TransformTemplateCustomizerData__sget_NAME(), l_viewName, jm_getPageNameHack_2__hSS(TransformTemplateCustomizerUtil__s_getInstance_0(), l_viewName, jm_getStoreName_0(jm_getWeblisketSession_0(this))));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_appendChild_1__hO(l_node, l_viewNameNode);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        return l_node;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_XSLLOGGINGERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CustomizersView__uget_logUtil(this), jgetf_FAILURE(CustomizersView__uget_commonStrings(this)), this, jr_literal(&jls_b52ed93c601f, startof("toXmlNode\0"), 9s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CustomizersView__m_addDomNodeInterfaces_0(this: s64) s64 {
+    jm_addDomNodeInterface_1__hO(this, this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CustomizersView__m_view_0(this: s64) s64 {
+    for true {
+        jm_addDomNodeInterfaces_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        return HttpStoreComponentView__m_view_0(this);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(CustomizersView__uget_logUtil(this), jgetf_EXCEPTION(CustomizersView__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_b52ed93c601f: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+

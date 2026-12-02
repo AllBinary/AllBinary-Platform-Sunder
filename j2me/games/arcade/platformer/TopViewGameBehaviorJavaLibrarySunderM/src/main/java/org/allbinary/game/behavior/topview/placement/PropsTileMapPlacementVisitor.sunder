@@ -1,0 +1,273 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.behavior.topview.placement
+# jclass PropsTileMapPlacementVisitor extends TileMapPlacementVisitor
+# jfield PropsTileMapPlacementVisitor logUtil randomFactory
+var PropsTileMapPlacementVisitor__sinit: s64 = 0s64;
+func PropsTileMapPlacementVisitor__clinit() s64 {
+    if (PropsTileMapPlacementVisitor__sinit != 0s64) {
+        return 0s64;
+    }
+    PropsTileMapPlacementVisitor__sinit = 1s64;
+    TileMapPlacementVisitor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PropsTileMapPlacementVisitor__initFields(this: s64) s64 {
+    PropsTileMapPlacementVisitor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PropsTileMapPlacementVisitor__uset_randomFactory(this, MyRandomFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PropsTileMapPlacementVisitor__init_0(this: s64) s64 {
+    TileMapPlacementVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PropsTileMapPlacementVisitor__initFields(this);
+    return 0s64;
+}
+func PropsTileMapPlacementVisitor__new_0() s64 {
+    PropsTileMapPlacementVisitor__clinit();
+    var this: s64 = jnew(jcid_PropsTileMapPlacementVisitor, jsize_PropsTileMapPlacementVisitor);
+    PropsTileMapPlacementVisitor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PropsTileMapPlacementVisitor__m_visit_2__pOA(this: s64, p_lastMap: s64, p_mapData: s64) s64 {
+    var l_lastMap: s64 = p_lastMap;
+    var l_mapData: s64 = p_mapData;
+    var l_layerIndex: s64 = 0s64;
+    var l_tileLayer: s64 = (jm_getLayer_1__hI(l_lastMap, l_layerIndex));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_mapArray: s64 = jm_getMapArray_0(l_tileLayer);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jr_alen(l_mapData);
+    var l_size2: s64 = jr_alen(jr_aget(l_mapData, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N70340: bool = true;
+        for true {
+            if (not jfirst_N70340) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N70340 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            if true {
+                var l_index2: s64 = 0s64;
+                var jfirst_N70348: bool = true;
+                for true {
+                    if (not jfirst_N70348) {
+                        l_index2 = ji((l_index2 +% 1s64));
+                    }
+                    jfirst_N70348 = false;
+                    if (not jt(jb((l_index2 < l_size2)))) {
+                        break;
+                    }
+                    if jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 14s64))) {
+                    } else {
+                        jm_visit2_4__hAAII(this, l_mapArray, l_mapData, l_index, l_index2);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                    if jt(jb((jirem(l_index, 7s64) == 0s64))) {
+                        if jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 19s64))) {
+                            var l_randomInt: s64 = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 3s64);
+                            if (jexc != 0s64) {
+                                break;
+                            }
+                            if jt(jb((l_randomInt == 0s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 1s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            } elif jt(jb((l_randomInt == 1s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 81s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            } elif jt(jb((l_randomInt == 2s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 97s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            }
+                        } elif jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 17s64))) {
+                            var l_randomInt: s64 = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 3s64);
+                            if (jexc != 0s64) {
+                                break;
+                            }
+                            if jt(jb((l_randomInt == 0s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 17s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            } elif jt(jb((l_randomInt == 1s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 81s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            } elif jt(jb((l_randomInt == 2s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 97s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                    if jt(jb((jirem(l_index2, 7s64) == 0s64))) {
+                        if jt(jb((jr_aget(jr_aget(l_mapArray, l_index), l_index2) == 34s64))) {
+                            var l_randomInt: s64 = jm_getAbsoluteNextIntAllowZero_1__hI(PropsTileMapPlacementVisitor__uget_randomFactory(this), 4s64);
+                            if (jexc != 0s64) {
+                                break;
+                            }
+                            if jt(jb((l_randomInt == 0s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 33s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            } elif jt(jb((l_randomInt == 1s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 65s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            } elif jt(jb((l_randomInt == 2s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 81s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            } elif jt(jb((l_randomInt == 3s64))) {
+                                jr_aset(jr_aget(l_mapData, l_index), l_index2, 97s64);
+                                if (jexc != 0s64) {
+                                    break;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PropsTileMapPlacementVisitor__m_visit2_4__pAAII(this: s64, p_mapArray: s64, p_mapData: s64, p_index: s64, p_index2: s64) s64 {
+    var l_mapArray: s64 = p_mapArray;
+    var l_mapData: s64 = p_mapData;
+    var l_index: s64 = p_index;
+    var l_index2: s64 = p_index2;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_countX: s64 = 0s64;
+    var l_countY: s64 = 0s64;
+    var l_index3: s64 = ji((l_index -% 1s64));
+    if true {
+        var l_index4: s64 = ji((l_index2 -% 1s64));
+        var jfirst_N71962: bool = true;
+        for true {
+            if (not jfirst_N71962) {
+                l_index4 = ji((l_index4 -% 1s64));
+            }
+            jfirst_N71962 = false;
+            if (not jt(jb((l_index4 > 0s64)))) {
+                break;
+            }
+            l_index3 = ji((l_index3 -% 1s64));
+            if jt(jb((jt(jb((l_index3 < 0s64))) or jt(jb((l_index4 < 0s64)))))) {
+                return 0s64;
+            }
+            if jt(jb((jt(jb((jr_aget(jr_aget(l_mapArray, l_index3), l_index4) != 14s64))) or jt(jb((jr_aget(jr_aget(l_mapData, l_index3), l_index4) != 0s64)))))) {
+                if jt(jb((jt(jb((l_countX > 10s64))) and jt(jb((l_countY > 10s64)))))) {
+                    if true {
+                        var l_index5: s64 = ji((l_index3 +% 1s64));
+                        var jfirst_N72182: bool = true;
+                        for true {
+                            if (not jfirst_N72182) {
+                                l_index5 = ji((l_index5 +% 1s64));
+                            }
+                            jfirst_N72182 = false;
+                            if (not jt(jb((l_index5 < ji((l_index -% 1s64)))))) {
+                                break;
+                            }
+                            if true {
+                                var l_index6: s64 = ji((l_index4 +% 1s64));
+                                var jfirst_N72190: bool = true;
+                                for true {
+                                    if (not jfirst_N72190) {
+                                        l_index6 = ji((l_index6 +% 1s64));
+                                    }
+                                    jfirst_N72190 = false;
+                                    if (not jt(jb((l_index6 < ji((l_index2 -% 1s64)))))) {
+                                        break;
+                                    }
+                                    if jt(jb((jt(jb((jr_aget(jr_aget(l_mapArray, l_index5), l_index6) != 14s64))) or jt(jb((jr_aget(jr_aget(l_mapData, l_index5), l_index6) != 0s64)))))) {
+                                        return 0s64;
+                                    }
+                                }
+                            }
+                            if (jexc != 0s64) {
+                                break;
+                            }
+                        }
+                    }
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                    var l_x: s64 = ji((l_index -% (jidiv(l_countX, 2s64))));
+                    var l_y: s64 = ji((l_index2 -% (jidiv(l_countY, 2s64))));
+                    if jt(jb((jt(jb((jt(jb((jt(jb((l_x >= 0s64))) and jt(jb((l_y >= 0s64)))))) and jt(jb((l_x < jr_alen(l_mapData))))))) and jt(jb((l_y < jr_alen(jr_aget(l_mapData, 0s64)))))))) {
+                    }
+                }
+                return 0s64;
+            }
+            l_countY = ji((l_countY +% 1s64));
+            l_countX = ji((l_countX +% 1s64));
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

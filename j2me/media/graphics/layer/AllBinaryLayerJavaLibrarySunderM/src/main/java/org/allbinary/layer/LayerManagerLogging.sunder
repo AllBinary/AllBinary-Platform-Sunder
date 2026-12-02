@@ -1,0 +1,286 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass LayerManagerLogging extends LayerManagerLoggingBase
+# jfield LayerManagerLogging logUtil stringBuilder APPEND APPEND_ _AT_ ATTEMPT_REMOVE_ REMOVE_ REMOVE DID_NOT_REMOVE CLEAR
+var LayerManagerLogging__sinit: s64 = 0s64;
+var LayerManagerLogging__sv_instance: s64 = 0s64;
+func LayerManagerLogging__sget_instance() s64 {
+    LayerManagerLogging__clinit();
+    return LayerManagerLogging__sv_instance;
+    return 0s64;
+}
+func LayerManagerLogging__sset_instance(v: s64) s64 {
+    LayerManagerLogging__clinit();
+    LayerManagerLogging__sv_instance = v;
+    return v;
+    return 0s64;
+}
+var LayerManagerLogging__sv_removeFailed: s64 = 0s64;
+func LayerManagerLogging__sget_removeFailed() s64 {
+    LayerManagerLogging__clinit();
+    return LayerManagerLogging__sv_removeFailed;
+    return 0s64;
+}
+func LayerManagerLogging__sset_removeFailed(v: s64) s64 {
+    LayerManagerLogging__clinit();
+    LayerManagerLogging__sv_removeFailed = v;
+    return v;
+    return 0s64;
+}
+func LayerManagerLogging__clinit() s64 {
+    if (LayerManagerLogging__sinit != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__sinit = 1s64;
+    LayerManagerLoggingBase__clinit();
+    LayerManagerLogging__sv_instance = LayerManagerLogging__new_0();
+    LayerManagerLogging__sv_removeFailed = 0s64;
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerLogging__initFields(this: s64) s64 {
+    LayerManagerLogging__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset_stringBuilder(this, StringMaker__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset_APPEND(this, jr_literal(&jls_a142803044da, startof("append\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset_APPEND_(this, jr_literal(&jls_9b0e16a08a4a, startof(" append: \0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset__AT_(this, jr_literal(&jls_78b92e862c7d, startof(" at: \0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset_ATTEMPT_REMOVE_(this, jr_literal(&jls_c08fdb540502, startof(" Remove Attempt: \0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset_REMOVE_(this, jr_literal(&jls_62915eaf6e1d, startof(" Remove: \0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset_REMOVE(this, jr_literal(&jls_1d2e8a8d9e02, startof("remove\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset_DID_NOT_REMOVE(this, jr_literal(&jls_7ebe212a334b, startof(" Did not remove: \0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerManagerLogging__uset_CLEAR(this, jr_literal(&jls_16734f5f5d9d, startof(" Clear List\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerLogging__init_0(this: s64) s64 {
+    LayerManagerLoggingBase__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return LayerManagerLogging__initFields(this);
+    return 0s64;
+}
+func LayerManagerLogging__new_0() s64 {
+    LayerManagerLogging__clinit();
+    var this: s64 = jnew(jcid_LayerManagerLogging, jsize_LayerManagerLogging);
+    LayerManagerLogging__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LayerManagerLogging__s_getInstance_0() s64 {
+    LayerManagerLogging__clinit();
+    return LayerManagerLogging__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerLogging__m_append_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_APPEND_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_APPEND(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerLogging__m_appendAt_2__pOI(this: s64, p_layerInterface: s64, p_index: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_index: s64 = p_index;
+    jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_APPEND_(this)), jm_getName_0(l_layerInterface)), LayerManagerLogging__uget__AT_(this)), l_index)), this, LayerManagerLogging__uget_APPEND(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerLogging__m_remove_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    if jt(jb((l_layerInterface == 0s64))) {
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } else {
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_ATTEMPT_REMOVE_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerLogging__m_removeResult_3__pOOZ(this: s64, p_layerManager: s64, p_layerInterface: s64, p_result: s64) s64 {
+    var l_layerManager: s64 = p_layerManager;
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_result: s64 = p_result;
+    if jt(jb((l_layerInterface == 0s64))) {
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_REMOVE_(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt(l_result) {
+        if jt(LayerManagerLogging__sget_removeFailed()) {
+            jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_REMOVE_(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    } else {
+        jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_DID_NOT_REMOVE(this)), jm_getName_0(l_layerInterface))), this, LayerManagerLogging__uget_REMOVE(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        LayerManagerLogging__sset_removeFailed(1s64);
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerLogging__m_log_1__pO(this: s64, p_layerManager: s64) s64 {
+    var l_layerManager: s64 = p_layerManager;
+    jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_getSize_0(l_layerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this), Integer__s_toHexString_1__hI(jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_layerManager))), jgetf_COLON_SEP(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), l_size), jgetf_COLON_SEP(l_commonSeps));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_allBinaryLayer: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N72931: bool = true;
+        for true {
+            if (not jfirst_N72931) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N72931 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            l_allBinaryLayer = (jm_getLayerAt_1__hI(l_layerManager, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_append_1__hS(jm_append_1__hS(LayerManagerLogging__uget_stringBuilder(this), jm_getName_0(l_allBinaryLayer)), jgetf_COMMA(l_commonSeps));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(LayerManagerLogging__uget_stringBuilder(this)), this, LayerManagerLogging__uget_REMOVE(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerManagerLogging__m_clear_0(this: s64) s64 {
+    jm_delete_2__hII(LayerManagerLogging__uget_stringBuilder(this), 0s64, jm_length_0(LayerManagerLogging__uget_stringBuilder(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(LayerManagerLogging__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(LayerManagerLogging__uget_stringBuilder(this), jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this)), LayerManagerLogging__uget_CLEAR(this))), this, LayerManagerLogging__uget_CLEAR(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_a142803044da: s64 = 0s64;
+var jls_9b0e16a08a4a: s64 = 0s64;
+var jls_78b92e862c7d: s64 = 0s64;
+var jls_c08fdb540502: s64 = 0s64;
+var jls_62915eaf6e1d: s64 = 0s64;
+var jls_1d2e8a8d9e02: s64 = 0s64;
+var jls_7ebe212a334b: s64 = 0s64;
+var jls_16734f5f5d9d: s64 = 0s64;
+

@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.advertisement.area
+# jclass AdvertisementAreaData extends Object
+# jfield AdvertisementAreaData NAME DESCRIPTION CONSTRAINTS
+var AdvertisementAreaData__sinit: s64 = 0s64;
+var AdvertisementAreaData__sv_instance: s64 = 0s64;
+func AdvertisementAreaData__sget_instance() s64 {
+    AdvertisementAreaData__clinit();
+    return AdvertisementAreaData__sv_instance;
+    return 0s64;
+}
+func AdvertisementAreaData__sset_instance(v: s64) s64 {
+    AdvertisementAreaData__clinit();
+    AdvertisementAreaData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AdvertisementAreaData__clinit() s64 {
+    if (AdvertisementAreaData__sinit != 0s64) {
+        return 0s64;
+    }
+    AdvertisementAreaData__sinit = 1s64;
+    Object__clinit();
+    AdvertisementAreaData__sv_instance = AdvertisementAreaData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementAreaData__initFields(this: s64) s64 {
+    AdvertisementAreaData__uset_NAME(this, jr_literal(&jls_304a6d45cf4b, startof("ADVERTISEMENT_NAME\0"), 18s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementAreaData__uset_DESCRIPTION(this, jr_literal(&jls_7ff76450ad6d, startof("ADVERTISEMENT_DESCRIPTION\0"), 25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementAreaData__uset_CONSTRAINTS(this, jr_literal(&jls_2cde45bd2296, startof("ADVERTISEMENT_CONSTRAINTS\0"), 25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementAreaData__s_getInstance_0() s64 {
+    AdvertisementAreaData__clinit();
+    return AdvertisementAreaData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementAreaData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AdvertisementAreaData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func AdvertisementAreaData__new_0() s64 {
+    AdvertisementAreaData__clinit();
+    var this: s64 = jnew(jcid_AdvertisementAreaData, jsize_AdvertisementAreaData);
+    AdvertisementAreaData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_304a6d45cf4b: s64 = 0s64;
+var jls_7ff76450ad6d: s64 = 0s64;
+var jls_2cde45bd2296: s64 = 0s64;
+

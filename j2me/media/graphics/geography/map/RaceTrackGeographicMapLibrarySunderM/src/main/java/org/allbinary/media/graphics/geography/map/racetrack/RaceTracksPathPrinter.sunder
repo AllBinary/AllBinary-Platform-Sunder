@@ -1,0 +1,120 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack
+# jclass RaceTracksPathPrinter extends Object
+var RaceTracksPathPrinter__sinit: s64 = 0s64;
+func RaceTracksPathPrinter__clinit() s64 {
+    if (RaceTracksPathPrinter__sinit != 0s64) {
+        return 0s64;
+    }
+    RaceTracksPathPrinter__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func RaceTracksPathPrinter__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RaceTracksPathPrinter__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return RaceTracksPathPrinter__initFields(this);
+    return 0s64;
+}
+func RaceTracksPathPrinter__new_0() s64 {
+    RaceTracksPathPrinter__clinit();
+    var this: s64 = jnew(jcid_RaceTracksPathPrinter, jsize_RaceTracksPathPrinter);
+    RaceTracksPathPrinter__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func RaceTracksPathPrinter__m_printPath_1__pO(this: s64, p_list: s64) s64 {
+    var l_list: s64 = p_list;
+    var l_size: s64 = jm_size_0(l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67053: bool = true;
+        for true {
+            if (not jfirst_N67053) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67053 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_anyType: s64 = jm_get_1__hI(l_list, l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_88d2ced8f2f2, startof("pathList.add(cellPositionFactory.getInstance\0"), 44s64)), jm_toString_0(l_anyType)), jr_literal(&jls_01fbf6bf15de, startof(");\0"), 2s64))), this, jr_literal(&jls_66c0e40e2768, startof("printPath\0"), 9s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func RaceTracksPathPrinter__m_printPaths_1__pO(this: s64, p_list: s64) s64 {
+    var l_list: s64 = p_list;
+    var l_size: s64 = jm_size_0(l_list);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N67383: bool = true;
+        for true {
+            if (not jfirst_N67383) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N67383 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jr_println(jm_toString_0(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_713ce861e952, startof(" Path \0"), 6s64)), l_index), jgetf_COLON_SEP(CommonLabels__s_getInstance_0()))));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_printPath_1__hO(this, jm_get_1__hI(l_list, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_88d2ced8f2f2: s64 = 0s64;
+var jls_01fbf6bf15de: s64 = 0s64;
+var jls_66c0e40e2768: s64 = 0s64;
+var jls_713ce861e952: s64 = 0s64;
+

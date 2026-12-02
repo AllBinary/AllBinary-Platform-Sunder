@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass BasicTextEmailHelper extends TagHelper
+# jfield BasicTextEmailHelper abeClientInformation hashMap pageContext
+var BasicTextEmailHelper__sinit: s64 = 0s64;
+func BasicTextEmailHelper__clinit() s64 {
+    if (BasicTextEmailHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicTextEmailHelper__sinit = 1s64;
+    TagHelper__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicTextEmailHelper__initFields(this: s64) s64 {
+    BasicTextEmailHelper__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicTextEmailHelper__init_2(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    TagHelper__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicTextEmailHelper__initFields(this);
+    BasicTextEmailHelper__uset_pageContext(this, l_pageContext);
+    BasicTextEmailHelper__uset_hashMap(this, l_hashMap);
+    return 0s64;
+    return 0s64;
+}
+func BasicTextEmailHelper__new_2(p_hashMap: s64, p_pageContext: s64) s64 {
+    BasicTextEmailHelper__clinit();
+    var this: s64 = jnew(jcid_BasicTextEmailHelper, jsize_BasicTextEmailHelper);
+    BasicTextEmailHelper__init_2(this, p_hashMap, p_pageContext);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicTextEmailHelper__m_send_0(this: s64) s64 {
+    var l_adminEmailSubject: s64 = jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_literal(&jls_3a83b1cd00c2, startof("Subject\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminEmailTextBody: s64 = jm_get_1__hS(BasicTextEmailHelper__uget_hashMap(this), jr_literal(&jls_471d907e2c45, startof("Body\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminBasicEmailInfo: s64 = AdminEmailInfo__new_2(l_adminEmailSubject, l_adminEmailTextBody);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminEmailInfo: s64 = EmailInfo__new_1(l_adminBasicEmailInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_adminUserEmailEventHandler: s64 = jm_getInstance_2__hOU(AdminUserEmailEventHandlerSingletons__s_getInstance_0(), BasicTextEmailHelper__uget_abeClientInformation(this), UserEmailEventNameData__sget_INSTALLER());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_receiveEmailInfo_2__hUO(l_adminUserEmailEventHandler, UserEmailEventNameData__sget_INSTALLER(), l_adminEmailInfo);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_3a83b1cd00c2: s64 = 0s64;
+var jls_471d907e2c45: s64 = 0s64;
+

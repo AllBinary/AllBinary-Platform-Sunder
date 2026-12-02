@@ -1,0 +1,76 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack
+# jclass NormalRaceTrackGeographicMapCellTypeFactory extends RaceTrackGeographicMapCellTypeFactory
+var NormalRaceTrackGeographicMapCellTypeFactory__sinit: s64 = 0s64;
+var NormalRaceTrackGeographicMapCellTypeFactory__sv_instanceC: s64 = 0s64;
+func NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC() s64 {
+    NormalRaceTrackGeographicMapCellTypeFactory__clinit();
+    return NormalRaceTrackGeographicMapCellTypeFactory__sv_instanceC;
+    return 0s64;
+}
+func NormalRaceTrackGeographicMapCellTypeFactory__sset_instanceC(v: s64) s64 {
+    NormalRaceTrackGeographicMapCellTypeFactory__clinit();
+    NormalRaceTrackGeographicMapCellTypeFactory__sv_instanceC = v;
+    return v;
+    return 0s64;
+}
+func NormalRaceTrackGeographicMapCellTypeFactory__clinit() s64 {
+    if (NormalRaceTrackGeographicMapCellTypeFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    NormalRaceTrackGeographicMapCellTypeFactory__sinit = 1s64;
+    RaceTrackGeographicMapCellTypeFactory__clinit();
+    NormalRaceTrackGeographicMapCellTypeFactory__sv_instanceC = NormalRaceTrackGeographicMapCellTypeFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NormalRaceTrackGeographicMapCellTypeFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NormalRaceTrackGeographicMapCellTypeFactory__s_getInstance_0() s64 {
+    NormalRaceTrackGeographicMapCellTypeFactory__clinit();
+    return NormalRaceTrackGeographicMapCellTypeFactory__sget_instanceC();
+    return 0s64;
+    return 0s64;
+}
+func NormalRaceTrackGeographicMapCellTypeFactory__init_0(this: s64) s64 {
+    RaceTrackGeographicMapCellTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NormalRaceTrackGeographicMapCellTypeFactory__initFields(this);
+    NormalRaceTrackGeographicMapCellTypeFactory__uset_EMPTY_CELL_TYPE(this, jgetf_EMPTY_CELL_TYPE(EmptyRaceRaceTrackGeographicMapCellTypeFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NormalRaceTrackGeographicMapCellTypeFactory__uset_EASY_CELL_TYPE(this, NormalRaceTrackGeographicMapCellTypeFactory__uget_EMPTY_CELL_TYPE(this));
+    NormalRaceTrackGeographicMapCellTypeFactory__uset_FINISH_LINE_ROAD_CELL_TYPE(this, NormalRaceTrackGeographicMapCellTypeFactory__uget_DEFAULT_FINISH_LINE_ROAD_CELL_TYPE(this));
+    return 0s64;
+    return 0s64;
+}
+func NormalRaceTrackGeographicMapCellTypeFactory__new_0() s64 {
+    NormalRaceTrackGeographicMapCellTypeFactory__clinit();
+    var this: s64 = jnew(jcid_NormalRaceTrackGeographicMapCellTypeFactory, jsize_NormalRaceTrackGeographicMapCellTypeFactory);
+    NormalRaceTrackGeographicMapCellTypeFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

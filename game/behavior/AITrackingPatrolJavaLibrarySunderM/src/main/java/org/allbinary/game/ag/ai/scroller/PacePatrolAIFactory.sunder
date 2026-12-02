@@ -1,0 +1,62 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai.scroller
+# jclass PacePatrolAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+var PacePatrolAIFactory__sinit: s64 = 0s64;
+func PacePatrolAIFactory__clinit() s64 {
+    if (PacePatrolAIFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PacePatrolAIFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PacePatrolAIFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PacePatrolAIFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PacePatrolAIFactory__initFields(this);
+    return 0s64;
+}
+func PacePatrolAIFactory__new_0() s64 {
+    PacePatrolAIFactory__clinit();
+    var this: s64 = jnew(jcid_PacePatrolAIFactory, jsize_PacePatrolAIFactory);
+    PacePatrolAIFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PacePatrolAIFactory__m_getInstance_3__pOOO(this: s64, p_hashtable: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    var l_hashtable: s64 = p_hashtable;
+    var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
+    var l_gameInput: s64 = p_gameInput;
+    jm_put_2__hUU(l_hashtable, BasePatrolAI__sget_MAX_DISTANCE(), jm_getAt_1__hI(SmallIntegerSingletonFactory__s_getInstance_0(), 220s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return PacePatrolAI__new_3(l_hashtable, l_ownerLayerInterface, l_gameInput);
+    return 0s64;
+    return 0s64;
+}
+

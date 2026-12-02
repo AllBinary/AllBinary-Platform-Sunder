@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass BasicLayerProcessor extends Object
+# jfield BasicLayerProcessor logUtil list
+var BasicLayerProcessor__sinit: s64 = 0s64;
+var BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR: s64 = 0s64;
+func BasicLayerProcessor__sget_NULL_LAYER_PROCESSOR() s64 {
+    BasicLayerProcessor__clinit();
+    return BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR;
+    return 0s64;
+}
+func BasicLayerProcessor__sset_NULL_LAYER_PROCESSOR(v: s64) s64 {
+    BasicLayerProcessor__clinit();
+    BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = v;
+    return v;
+    return 0s64;
+}
+func BasicLayerProcessor__clinit() s64 {
+    if (BasicLayerProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicLayerProcessor__sinit = 1s64;
+    Object__clinit();
+    BasicLayerProcessor__sv_NULL_LAYER_PROCESSOR = BasicLayerProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func BasicLayerProcessor__initFields(this: s64) s64 {
+    BasicLayerProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicLayerProcessor__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicLayerProcessor__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicLayerProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicLayerProcessor__new_0() s64 {
+    BasicLayerProcessor__clinit();
+    var this: s64 = jnew(jcid_BasicLayerProcessor, jsize_BasicLayerProcessor);
+    BasicLayerProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicLayerProcessor__m_add_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    if jt(jnot(jm_contains_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface))) {
+        jm_add_1__hO(BasicLayerProcessor__uget_list(this), l_layerInterface);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicLayerProcessor__m_process_1__pO(this: s64, p_allBinaryLayerManager: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicLayerProcessor__m_getList_0(this: s64) s64 {
+    return BasicLayerProcessor__uget_list(this);
+    return 0s64;
+    return 0s64;
+}
+

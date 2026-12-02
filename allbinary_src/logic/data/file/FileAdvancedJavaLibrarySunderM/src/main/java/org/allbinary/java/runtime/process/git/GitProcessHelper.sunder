@@ -1,0 +1,193 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2026 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.java.runtime.process.git
+# jclass GitProcessHelper extends Object
+# jfield GitProcessHelper trackedStrings
+var GitProcessHelper__sinit: s64 = 0s64;
+var GitProcessHelper__sv_instance: s64 = 0s64;
+func GitProcessHelper__sget_instance() s64 {
+    GitProcessHelper__clinit();
+    return GitProcessHelper__sv_instance;
+    return 0s64;
+}
+func GitProcessHelper__sset_instance(v: s64) s64 {
+    GitProcessHelper__clinit();
+    GitProcessHelper__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GitProcessHelper__clinit() s64 {
+    if (GitProcessHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    GitProcessHelper__sinit = 1s64;
+    Object__clinit();
+    GitProcessHelper__sv_instance = GitProcessHelper__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GitProcessHelper__initFields(this: s64) s64 {
+    GitProcessHelper__uset_trackedStrings(this, TrackedStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GitProcessHelper__s_getInstance_0() s64 {
+    GitProcessHelper__clinit();
+    return GitProcessHelper__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func GitProcessHelper__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GitProcessHelper__initFields(this);
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_THIS_IS_SLOW: s64 = jr_literal(&jls_76143a91400f, startof("This is slow consider path exclusion instead\0"), 44s64);
+    jm_putF_3__hSOS(l_logUtil, l_THIS_IS_SLOW, this, jgetf_CONSTRUCTOR(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GitProcessHelper__new_0() s64 {
+    GitProcessHelper__clinit();
+    var this: s64 = jnew(jcid_GitProcessHelper, jsize_GitProcessHelper);
+    GitProcessHelper__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GitProcessHelper__m_trackedFiles_2__pSS(this: s64, p_rootAsString: s64, p_pathspec: s64) s64 {
+    var l_rootAsString: s64 = p_rootAsString;
+    var l_pathspec: s64 = p_pathspec;
+    return jm_trackedFiles_3__hSSS(this, l_rootAsString, l_pathspec, jr_literal(&jls_7042949d2c82, startof(".java\0"), 5s64));
+    return 0s64;
+    return 0s64;
+}
+func GitProcessHelper__m_trackedFiles_3__pSSS(this: s64, p_rootAsString: s64, p_pathspec: s64, p_suffix: s64) s64 {
+    var l_rootAsString: s64 = p_rootAsString;
+    var l_pathspec: s64 = p_pathspec;
+    var l_suffix: s64 = p_suffix;
+    var l_process: s64 = jm_start_0(jm_redirectError_1__hU(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), l_rootAsString, jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_SEP_BY_NULL_CHAR_INSTEAD_OF_NEW_LINE(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), l_pathspec), jgetf_INHERIT(ProcessBuilder__sget_Redirect())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_output: s64 = jm_readAllBytes_0(jm_getInputStream_0(l_process));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_exitCode: s64 = jm_waitFor_0(l_process);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_exitCode != 0s64))) {
+        jthrow(IllegalStateException__new_1(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_6cffb443029e, startof("git ls-files failed for \0"), 24s64)), l_rootAsString), jr_literal(&jls_8ef30e623c94, startof(" with exit code \0"), 16s64)), l_exitCode))));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_files: s64 = ArrayList__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_start: s64 = 0s64;
+    var l_relativePath: s64 = 0s64;
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N78428: bool = true;
+        for true {
+            if (not jfirst_N78428) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N78428 = false;
+            if (not jt(jb((l_index < jr_alen(l_output))))) {
+                break;
+            }
+            if jt(jb((jr_aget(l_output, l_index) == 0s64))) {
+                l_relativePath = jr_newString1(l_output);
+                if (jexc != 0s64) {
+                    break;
+                }
+                if jt(jm_endsWith_1__hS(l_relativePath, l_suffix)) {
+                    jm_add_1__hS(l_files, l_relativePath);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+                l_start = ji((l_index +% 1s64));
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_files;
+    return 0s64;
+    return 0s64;
+}
+func GitProcessHelper__m_isTracked_1__pO(this: s64, p_file: s64) s64 {
+    var l_file: s64 = p_file;
+    for true {
+        var l_nativeFile: s64 = AbFileNativeUtil__s_get_1__hO(l_file);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_parentFile: s64 = jm_getParentFile_0(l_nativeFile);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_process: s64 = jm_start_0(jm_redirectErrorStream_1__hZ(ProcessBuilder__new_7(jgetf_GIT_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_CHANGE_DIRECTORY_OPTION(GitProcessHelper__uget_trackedStrings(this)), jm_getPath_0(l_parentFile), jgetf_LIST_FILES_COMMAND(GitProcessHelper__uget_trackedStrings(this)), jgetf_ERROR_UNMATCH_OPTION(GitProcessHelper__uget_trackedStrings(this)), jgetf_PATHSPEC_SEPARATOR(GitProcessHelper__uget_trackedStrings(this)), jm_getName_0(l_nativeFile)), 1s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_readAllBytes_0(jm_getInputStream_0(l_process));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jb((jm_waitFor_0(l_process) == 0s64));
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_76143a91400f: s64 = 0s64;
+var jls_7042949d2c82: s64 = 0s64;
+var jls_6cffb443029e: s64 = 0s64;
+var jls_8ef30e623c94: s64 = 0s64;
+

@@ -1,0 +1,210 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonsMappingPaintable extends Paintable
+# jfield TouchButtonsMappingPaintable logUtil foregroundColor paintableTable touchButtonLocationHelper
+var TouchButtonsMappingPaintable__sinit: s64 = 0s64;
+func TouchButtonsMappingPaintable__clinit() s64 {
+    if (TouchButtonsMappingPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsMappingPaintable__sinit = 1s64;
+    Paintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsMappingPaintable__initFields(this: s64) s64 {
+    TouchButtonsMappingPaintable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsMappingPaintable__uset_paintableTable(this, jr_newArray2(0s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsMappingPaintable__uset_touchButtonLocationHelper(this, TouchButtonLocationHelper__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsMappingPaintable__init_1(this: s64, p_basicColor: s64) s64 {
+    var l_basicColor: s64 = p_basicColor;
+    Paintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonsMappingPaintable__initFields(this);
+    TouchButtonsMappingPaintable__uset_foregroundColor(this, jm_intValue_0(l_basicColor));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsMappingPaintable__new_1(p_basicColor: s64) s64 {
+    TouchButtonsMappingPaintable__clinit();
+    var this: s64 = jnew(jcid_TouchButtonsMappingPaintable, jsize_TouchButtonsMappingPaintable);
+    TouchButtonsMappingPaintable__init_1(this, p_basicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TouchButtonsMappingPaintable__m_init_0(this: s64) s64 {
+    for true {
+        TouchButtonsMappingPaintable__uset_paintableTable(this, jm_createPaintableTable_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(TouchButtonsMappingPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_caa6f3578682, startof("updateRectangle\0"), 15s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsMappingPaintable__m_createPaintableTable_0(this: s64) s64 {
+    var l_totalColumns: s64 = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_totalRows: s64 = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_paintableTable: s64 = jr_newArray2(l_totalColumns, l_totalRows);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_cellPositionFactory: s64 = CellPositionFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonButtons: s64 = CommonButtons__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = ji((l_totalColumns -% 1s64));
+        var jfirst_N70377: bool = true;
+        for true {
+            if (not jfirst_N70377) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N70377 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            if true {
+                var l_rowIndex: s64 = ji((l_totalRows -% 1s64));
+                var jfirst_N70385: bool = true;
+                for true {
+                    if (not jfirst_N70385) {
+                        l_rowIndex = ji((l_rowIndex -% 1s64));
+                    }
+                    jfirst_N70385 = false;
+                    if (not jt(jb((l_rowIndex >= 0s64)))) {
+                        break;
+                    }
+                    jr_aset(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex, TouchButton__s_createButton_6__hUUUUII(jgetf_NONE(BasicTouchInputFactory__s_getInstance_0()), TouchButtonBlankResource__s_getInstance_0(), jgetf_NORMAL_BUTTON(l_commonButtons), jm_getInstanceColRow_2__hII(l_cellPositionFactory, l_index, l_rowIndex), jm_getColumnsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this)), jm_getRowsRemainderHalf_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this))));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_paintableTable;
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonsMappingPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_totalColumns: s64 = jm_getTotalColumns_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_totalRows: s64 = jm_getTotalRows_0(TouchButtonsMappingPaintable__uget_touchButtonLocationHelper(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = ji((l_totalColumns -% 1s64));
+        var jfirst_N70882: bool = true;
+        for true {
+            if (not jfirst_N70882) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N70882 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            if true {
+                var l_rowIndex: s64 = ji((l_totalRows -% 1s64));
+                var jfirst_N70890: bool = true;
+                for true {
+                    if (not jfirst_N70890) {
+                        l_rowIndex = ji((l_rowIndex -% 1s64));
+                    }
+                    jfirst_N70890 = false;
+                    if (not jt(jb((l_rowIndex >= 0s64)))) {
+                        break;
+                    }
+                    jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics);
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_caa6f3578682: s64 = 0s64;
+

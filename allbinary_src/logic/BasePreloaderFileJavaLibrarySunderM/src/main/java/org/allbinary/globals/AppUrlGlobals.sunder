@@ -1,0 +1,99 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.globals
+# jclass AppUrlGlobals extends UrlGlobalsInterface
+# jfield AppUrlGlobals path
+var AppUrlGlobals__sinit: s64 = 0s64;
+var AppUrlGlobals__sv_NULL_APP_URL_GLOBALS: s64 = 0s64;
+func AppUrlGlobals__sget_NULL_APP_URL_GLOBALS() s64 {
+    AppUrlGlobals__clinit();
+    return AppUrlGlobals__sv_NULL_APP_URL_GLOBALS;
+    return 0s64;
+}
+func AppUrlGlobals__sset_NULL_APP_URL_GLOBALS(v: s64) s64 {
+    AppUrlGlobals__clinit();
+    AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = v;
+    return v;
+    return 0s64;
+}
+func AppUrlGlobals__clinit() s64 {
+    if (AppUrlGlobals__sinit != 0s64) {
+        return 0s64;
+    }
+    AppUrlGlobals__sinit = 1s64;
+    UrlGlobalsInterface__clinit();
+    AppUrlGlobals__sv_NULL_APP_URL_GLOBALS = AppUrlGlobals__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AppUrlGlobals__initFields(this: s64) s64 {
+    AppUrlGlobals__uset_path(this, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AppUrlGlobals__init_0(this: s64) s64 {
+    UrlGlobalsInterface__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AppUrlGlobals__initFields(this);
+    return 0s64;
+}
+func AppUrlGlobals__new_0() s64 {
+    AppUrlGlobals__clinit();
+    var this: s64 = jnew(jcid_AppUrlGlobals, jsize_AppUrlGlobals);
+    AppUrlGlobals__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AppUrlGlobals__m_isTestingMode_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func AppUrlGlobals__m_getWebappPath_0(this: s64) s64 {
+    return AppUrlGlobals__uget_path(this);
+    return 0s64;
+    return 0s64;
+}
+func AppUrlGlobals__m_setWebappPath_1__pS(this: s64, p_path: s64) s64 {
+    var l_path: s64 = p_path;
+    AppUrlGlobals__uset_path(this, l_path);
+    if jt(jnot((jb((jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_literal(&jls_520fbe6c8715, startof("\\\0"), 1s64))) or jt(jm_endsWith_1__hS(AppUrlGlobals__uget_path(this), jr_literal(&jls_2c791a75f204, startof("/\0"), 1s64)))))))) {
+        AppUrlGlobals__uset_path(this, jr_concat(AppUrlGlobals__uget_path(this), jr_literal(&jls_520fbe6c8715, startof("\\\0"), 1s64)));
+    }
+    return 0s64;
+    return 0s64;
+}
+func AppUrlGlobals__m_getTestHtmlPath_0(this: s64) s64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func AppUrlGlobals__m_getMainPath_0(this: s64) s64 {
+    return AppUrlGlobals__uget_path(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_520fbe6c8715: s64 = 0s64;
+var jls_2c791a75f204: s64 = 0s64;
+

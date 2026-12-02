@@ -1,0 +1,152 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass GamePerformanceInitUpdatePaintable extends InitUpdatePaintable implements UpdateMyFontInterface
+# jfield GamePerformanceInitUpdatePaintable halfHeight yArray myFontProcessor baseRefreshHelperCharArray defaultStringWidth RED
+var GamePerformanceInitUpdatePaintable__sinit: s64 = 0s64;
+func GamePerformanceInitUpdatePaintable__clinit() s64 {
+    if (GamePerformanceInitUpdatePaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    GamePerformanceInitUpdatePaintable__sinit = 1s64;
+    InitUpdatePaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GamePerformanceInitUpdatePaintable__initFields(this: s64) s64 {
+    GamePerformanceInitUpdatePaintable__uset_halfHeight(this, jm_getLastHalfHeight_0(DisplayInfoSingleton__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GamePerformanceInitUpdatePaintable__uset_yArray(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(8s64), 0s64, ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(this) +% 30s64))), 1s64, ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(this) +% 30s64))), 2s64, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(this) +% 30s64)) +% 15s64))), 3s64, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(this) +% 30s64)) +% 15s64))), 4s64, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(this) +% 30s64)) +% 30s64))), 5s64, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(this) +% 30s64)) +% 30s64))), 6s64, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(this) +% 30s64)) +% 45s64))), 7s64, ji((ji((GamePerformanceInitUpdatePaintable__uget_halfHeight(this) +% 30s64)) +% 45s64))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GamePerformanceInitUpdatePaintable__uset_myFontProcessor(this, UpdateMyFontProcessor__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GamePerformanceInitUpdatePaintable__uset_baseRefreshHelperCharArray(this, jr_newArray2(0s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GamePerformanceInitUpdatePaintable__uset_RED(this, jm_intValue_0(jgetf_RED(BasicColorFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GamePerformanceInitUpdatePaintable__init_0(this: s64) s64 {
+    InitUpdatePaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GamePerformanceInitUpdatePaintable__initFields(this);
+    return 0s64;
+}
+func GamePerformanceInitUpdatePaintable__new_0() s64 {
+    GamePerformanceInitUpdatePaintable__clinit();
+    var this: s64 = jnew(jcid_GamePerformanceInitUpdatePaintable, jsize_GamePerformanceInitUpdatePaintable);
+    GamePerformanceInitUpdatePaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GamePerformanceInitUpdatePaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    var l_font: s64 = jm_getFont_0(l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GamePerformanceInitUpdatePaintable__uset_defaultStringWidth(this, MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GamePerformanceInitUpdatePaintable__uset_myFontProcessor(this, MyFontProcessor__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GamePerformanceInitUpdatePaintable__m_init_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GamePerformanceInitUpdatePaintable__m_update_0(this: s64) s64 {
+    GamePerformanceInitUpdatePaintable__uset_baseRefreshHelperCharArray(this, jm_to2DCharArray_0(GameStatisticsFactory__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GamePerformanceInitUpdatePaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    jm_process_1__hO(GamePerformanceInitUpdatePaintable__uget_myFontProcessor(this), l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setColor_1__hI(l_graphics, GamePerformanceInitUpdatePaintable__uget_RED(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_charArray: s64 = 0s64;
+    var l_charArray2: s64 = 0s64;
+    var l_size2: s64 = 0s64;
+    var l_size3: s64 = 0s64;
+    var l_size: s64 = ji((jr_alen(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this)) -% 2s64));
+    if true {
+        var l_index: s64 = l_size;
+        var jfirst_N71240: bool = true;
+        for true {
+            if (not jfirst_N71240) {
+                l_index = ji((l_index -% 2s64));
+            }
+            jfirst_N71240 = false;
+            if (not jt(jb((l_index >= 0s64)))) {
+                break;
+            }
+            l_charArray = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            l_charArray2 = jr_aget(GamePerformanceInitUpdatePaintable__uget_baseRefreshHelperCharArray(this), ji((l_index +% 1s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+            l_size2 = jr_alen(l_charArray);
+            l_size3 = jr_alen(l_charArray2);
+            jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0s64, l_size2, 0s64, jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), l_index), 0s64);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0s64, l_size3, ji((l_size2 *% GamePerformanceInitUpdatePaintable__uget_defaultStringWidth(this))), jr_aget(GamePerformanceInitUpdatePaintable__uget_yArray(this), ji((l_index +% 1s64))), 0s64);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

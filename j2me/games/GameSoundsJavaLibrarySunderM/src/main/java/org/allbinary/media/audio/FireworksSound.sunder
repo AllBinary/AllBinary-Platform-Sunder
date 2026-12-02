@@ -1,0 +1,71 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.audio
+# jclass FireworksSound extends CompositeSound
+var FireworksSound__sinit: s64 = 0s64;
+var FireworksSound__sv_soundInterface: s64 = 0s64;
+func FireworksSound__sget_soundInterface() s64 {
+    FireworksSound__clinit();
+    return FireworksSound__sv_soundInterface;
+    return 0s64;
+}
+func FireworksSound__sset_soundInterface(v: s64) s64 {
+    FireworksSound__clinit();
+    FireworksSound__sv_soundInterface = v;
+    return v;
+    return 0s64;
+}
+func FireworksSound__clinit() s64 {
+    if (FireworksSound__sinit != 0s64) {
+        return 0s64;
+    }
+    FireworksSound__sinit = 1s64;
+    CompositeSound__clinit();
+    FireworksSound__sv_soundInterface = FireworksSound__new_0();
+    return 0s64;
+    return 0s64;
+}
+func FireworksSound__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func FireworksSound__init_0(this: s64) s64 {
+    CompositeSound__init_1(this, jr_literal(&jls_67fcae3364ae, startof("resource:/wav/fireworks.wav\0"), 27s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    FireworksSound__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func FireworksSound__new_0() s64 {
+    FireworksSound__clinit();
+    var this: s64 = jnew(jcid_FireworksSound, jsize_FireworksSound);
+    FireworksSound__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func FireworksSound__s_getInstance_0() s64 {
+    FireworksSound__clinit();
+    return FireworksSound__sget_soundInterface();
+    return 0s64;
+    return 0s64;
+}
+var jls_67fcae3364ae: s64 = 0s64;
+

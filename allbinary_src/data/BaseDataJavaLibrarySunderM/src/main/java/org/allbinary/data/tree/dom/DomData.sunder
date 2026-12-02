@@ -1,0 +1,121 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tree.dom
+# jclass DomData extends Object
+var DomData__sinit: s64 = 0s64;
+var DomData__sv_ID: s64 = 0s64;
+func DomData__sget_ID() s64 {
+    DomData__clinit();
+    return DomData__sv_ID;
+    return 0s64;
+}
+func DomData__sset_ID(v: s64) s64 {
+    DomData__clinit();
+    DomData__sv_ID = v;
+    return v;
+    return 0s64;
+}
+var DomData__sv_CHILD: s64 = 0s64;
+func DomData__sget_CHILD() s64 {
+    DomData__clinit();
+    return DomData__sv_CHILD;
+    return 0s64;
+}
+func DomData__sset_CHILD(v: s64) s64 {
+    DomData__clinit();
+    DomData__sv_CHILD = v;
+    return v;
+    return 0s64;
+}
+var DomData__sv_NAME: s64 = 0s64;
+func DomData__sget_NAME() s64 {
+    DomData__clinit();
+    return DomData__sv_NAME;
+    return 0s64;
+}
+func DomData__sset_NAME(v: s64) s64 {
+    DomData__clinit();
+    DomData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var DomData__sv_VALUE: s64 = 0s64;
+func DomData__sget_VALUE() s64 {
+    DomData__clinit();
+    return DomData__sv_VALUE;
+    return 0s64;
+}
+func DomData__sset_VALUE(v: s64) s64 {
+    DomData__clinit();
+    DomData__sv_VALUE = v;
+    return v;
+    return 0s64;
+}
+var DomData__sv_INDEX: s64 = 0s64;
+func DomData__sget_INDEX() s64 {
+    DomData__clinit();
+    return DomData__sv_INDEX;
+    return 0s64;
+}
+func DomData__sset_INDEX(v: s64) s64 {
+    DomData__clinit();
+    DomData__sv_INDEX = v;
+    return v;
+    return 0s64;
+}
+func DomData__clinit() s64 {
+    if (DomData__sinit != 0s64) {
+        return 0s64;
+    }
+    DomData__sinit = 1s64;
+    Object__clinit();
+    DomData__sv_ID = jr_literal(&jls_cf62567f6c53, startof("id\0"), 2s64);
+    DomData__sv_CHILD = jr_literal(&jls_aa3852088b64, startof("child\0"), 5s64);
+    DomData__sv_NAME = jr_literal(&jls_a25b1e70e090, startof("name\0"), 4s64);
+    DomData__sv_VALUE = jr_literal(&jls_b00c7780816b, startof("value\0"), 5s64);
+    DomData__sv_INDEX = jr_literal(&jls_26d6e862730f, startof("index\0"), 5s64);
+    return 0s64;
+    return 0s64;
+}
+func DomData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DomData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DomData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func DomData__new_0() s64 {
+    DomData__clinit();
+    var this: s64 = jnew(jcid_DomData, jsize_DomData);
+    DomData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_cf62567f6c53: s64 = 0s64;
+var jls_aa3852088b64: s64 = 0s64;
+var jls_a25b1e70e090: s64 = 0s64;
+var jls_b00c7780816b: s64 = 0s64;
+var jls_26d6e862730f: s64 = 0s64;
+

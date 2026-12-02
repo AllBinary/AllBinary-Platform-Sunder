@@ -1,0 +1,106 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.analysis
+# jclass ImageColorResults extends Object
+# jfield ImageColorResults colorRange colorAverage
+var ImageColorResults__sinit: s64 = 0s64;
+func ImageColorResults__clinit() s64 {
+    if (ImageColorResults__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageColorResults__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageColorResults__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageColorResults__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ImageColorResults__initFields(this);
+    jm_setColorRange_1__hO(this, ColorRange__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMaxRed_1__hI(jm_getColorRange_0(this), ((-1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMaxGreen_1__hI(jm_getColorRange_0(this), ((-1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMaxBlue_1__hI(jm_getColorRange_0(this), ((-1s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinRed_1__hI(jm_getColorRange_0(this), 256s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinGreen_1__hI(jm_getColorRange_0(this), 256s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setMinBlue_1__hI(jm_getColorRange_0(this), 256s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setColorAverage_1__hO(this, ColorAverage__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ImageColorResults__new_0() s64 {
+    ImageColorResults__clinit();
+    var this: s64 = jnew(jcid_ImageColorResults, jsize_ImageColorResults);
+    ImageColorResults__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageColorResults__m_getColorRange_0(this: s64) s64 {
+    return ImageColorResults__uget_colorRange(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageColorResults__m_setColorRange_1__pO(this: s64, p_colorRange: s64) s64 {
+    var l_colorRange: s64 = p_colorRange;
+    ImageColorResults__uset_colorRange(this, l_colorRange);
+    return 0s64;
+    return 0s64;
+}
+func ImageColorResults__m_getColorAverage_0(this: s64) s64 {
+    return ImageColorResults__uget_colorAverage(this);
+    return 0s64;
+    return 0s64;
+}
+func ImageColorResults__m_setColorAverage_1__pO(this: s64, p_colorAverage: s64) s64 {
+    var l_colorAverage: s64 = p_colorAverage;
+    ImageColorResults__uset_colorAverage(this, l_colorAverage);
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,62 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass GameProcessor extends Processor
+# jfield GameProcessor gameCanvas
+var GameProcessor__sinit: s64 = 0s64;
+func GameProcessor__clinit() s64 {
+    if (GameProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    GameProcessor__sinit = 1s64;
+    Processor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GameProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameProcessor__init_1(this: s64, p_gameCanvas: s64) s64 {
+    var l_gameCanvas: s64 = p_gameCanvas;
+    Processor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GameProcessor__initFields(this);
+    GameProcessor__uset_gameCanvas(this, l_gameCanvas);
+    return 0s64;
+    return 0s64;
+}
+func GameProcessor__new_1(p_gameCanvas: s64) s64 {
+    GameProcessor__clinit();
+    var this: s64 = jnew(jcid_GameProcessor, jsize_GameProcessor);
+    GameProcessor__init_1(this, p_gameCanvas);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameProcessor__m_process_0(this: s64) s64 {
+    jm_processPlayingGame_0(GameProcessor__uget_gameCanvas(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

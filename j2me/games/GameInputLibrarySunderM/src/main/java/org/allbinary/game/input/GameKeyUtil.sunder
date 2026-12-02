@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass GameKeyUtil extends Object
+var GameKeyUtil__sinit: s64 = 0s64;
+var GameKeyUtil__sv_instance: s64 = 0s64;
+func GameKeyUtil__sget_instance() s64 {
+    GameKeyUtil__clinit();
+    return GameKeyUtil__sv_instance;
+    return 0s64;
+}
+func GameKeyUtil__sset_instance(v: s64) s64 {
+    GameKeyUtil__clinit();
+    GameKeyUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func GameKeyUtil__clinit() s64 {
+    if (GameKeyUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    GameKeyUtil__sinit = 1s64;
+    Object__clinit();
+    GameKeyUtil__sv_instance = GameKeyUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func GameKeyUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameKeyUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GameKeyUtil__initFields(this);
+    return 0s64;
+}
+func GameKeyUtil__new_0() s64 {
+    GameKeyUtil__clinit();
+    var this: s64 = jnew(jcid_GameKeyUtil, jsize_GameKeyUtil);
+    GameKeyUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameKeyUtil__m_isDirectionKey_1__pI(this: s64, p_key: s64) s64 {
+    var l_key: s64 = p_key;
+    if jt(jb((jt(jb((jt(jb((jt(jb((l_key == Canvas__sget_UP()))) or jt(jb((l_key == Canvas__sget_DOWN())))))) or jt(jb((l_key == Canvas__sget_LEFT())))))) or jt(jb((l_key == Canvas__sget_RIGHT())))))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func GameKeyUtil__s_getInstance_0() s64 {
+    GameKeyUtil__clinit();
+    return GameKeyUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+

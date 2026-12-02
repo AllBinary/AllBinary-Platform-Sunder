@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.time.created
+# jclass TimeCreatedView extends Object implements DomNodeInterface
+# jfield TimeCreatedView timeCreated
+var TimeCreatedView__sinit: s64 = 0s64;
+func TimeCreatedView__clinit() s64 {
+    if (TimeCreatedView__sinit != 0s64) {
+        return 0s64;
+    }
+    TimeCreatedView__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TimeCreatedView__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TimeCreatedView__init_1(this: s64, p_timeCreated: s64) s64 {
+    var l_timeCreated: s64 = p_timeCreated;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TimeCreatedView__initFields(this);
+    jm_setTimeCreated_1__hO(this, l_timeCreated);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeCreatedView__new_1(p_timeCreated: s64) s64 {
+    TimeCreatedView__clinit();
+    var this: s64 = jnew(jcid_TimeCreatedView, jsize_TimeCreatedView);
+    TimeCreatedView__init_1(this, p_timeCreated);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TimeCreatedView__init_b_1(this: s64, p_node: s64) s64 {
+    var l_node: s64 = p_node;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TimeCreatedView__initFields(this);
+    jm_setTimeCreated_1__hO(this, TimeCreated__new_1(DomNodeHelper__s_getTextNodeValue_1__hO(l_node)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeCreatedView__new_b_1(p_node: s64) s64 {
+    TimeCreatedView__clinit();
+    var this: s64 = jnew(jcid_TimeCreatedView, jsize_TimeCreatedView);
+    TimeCreatedView__init_b_1(this, p_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TimeCreatedView__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return ModDomHelper__s_createTextNode_3__hOSS(l_document, jgetf_TIMECREATED(EntryData__s_getInstance_0()), jm_toString_0(jm_getTimeCreated_0(this)));
+    return 0s64;
+    return 0s64;
+}
+func TimeCreatedView__m_getTimeCreated_0(this: s64) s64 {
+    return TimeCreatedView__uget_timeCreated(this);
+    return 0s64;
+    return 0s64;
+}
+func TimeCreatedView__m_setTimeCreated_1__pO(this: s64, p_timeCreated: s64) s64 {
+    var l_timeCreated: s64 = p_timeCreated;
+    TimeCreatedView__uset_timeCreated(this, l_timeCreated);
+    return 0s64;
+    return 0s64;
+}
+

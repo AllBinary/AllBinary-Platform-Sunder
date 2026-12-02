@@ -1,0 +1,121 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.form
+# jclass ABCustomForm extends CustomScreen
+# jfield ABCustomForm logUtil commonStrings
+var ABCustomForm__sinit: s64 = 0s64;
+func ABCustomForm__clinit() s64 {
+    if (ABCustomForm__sinit != 0s64) {
+        return 0s64;
+    }
+    ABCustomForm__sinit = 1s64;
+    CustomScreen__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__initFields(this: s64) s64 {
+    ABCustomForm__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ABCustomForm__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__init_4(this: s64, p_title: s64, p_items: s64, p_backgroundBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    var l_title: s64 = p_title;
+    var l_items: s64 = p_items;
+    var l_backgroundBasicColor: s64 = p_backgroundBasicColor;
+    var l_foregroundBasicColor: s64 = p_foregroundBasicColor;
+    CustomScreen__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ABCustomForm__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__new_4(p_title: s64, p_items: s64, p_backgroundBasicColor: s64, p_foregroundBasicColor: s64) s64 {
+    ABCustomForm__clinit();
+    var this: s64 = jnew(jcid_ABCustomForm, jsize_ABCustomForm);
+    ABCustomForm__init_4(this, p_title, p_items, p_backgroundBasicColor, p_foregroundBasicColor);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ABCustomForm__m_getAllitems_0(this: s64) s64 {
+    return jr_newArray(0s64);
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_size_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_setSelectedIndex_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_getSelectedIndex_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_deleteAll_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_delete_1__pI(this: s64, p_itemNum: s64) s64 {
+    var l_itemNum: s64 = p_itemNum;
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_append_1__pO(this: s64, p_item: s64) s64 {
+    var l_item: s64 = p_item;
+    return ((-1s64));
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_insert_2__pIO(this: s64, p_itemNum: s64, p_item: s64) s64 {
+    var l_itemNum: s64 = p_itemNum;
+    var l_item: s64 = p_item;
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_set_2__pIO(this: s64, p_itemNum: s64, p_item: s64) s64 {
+    var l_itemNum: s64 = p_itemNum;
+    var l_item: s64 = p_item;
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_get_1__pI(this: s64, p_itemNum: s64) s64 {
+    var l_itemNum: s64 = p_itemNum;
+    return ABCustomItem__s_getNullInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_getWidth_0(this: s64) s64 {
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    return 0s64;
+    return 0s64;
+}
+func ABCustomForm__m_getTitle_0(this: s64) s64 {
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+

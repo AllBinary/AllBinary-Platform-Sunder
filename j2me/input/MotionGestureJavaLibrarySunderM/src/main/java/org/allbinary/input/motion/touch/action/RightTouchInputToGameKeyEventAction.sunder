@@ -1,0 +1,77 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.touch.action
+# jclass RightTouchInputToGameKeyEventAction extends GameKeyCompleteMotionGestureInputEvent
+var RightTouchInputToGameKeyEventAction__sinit: s64 = 0s64;
+var RightTouchInputToGameKeyEventAction__sv_instance: s64 = 0s64;
+func RightTouchInputToGameKeyEventAction__sget_instance() s64 {
+    RightTouchInputToGameKeyEventAction__clinit();
+    return RightTouchInputToGameKeyEventAction__sv_instance;
+    return 0s64;
+}
+func RightTouchInputToGameKeyEventAction__sset_instance(v: s64) s64 {
+    RightTouchInputToGameKeyEventAction__clinit();
+    RightTouchInputToGameKeyEventAction__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func RightTouchInputToGameKeyEventAction__clinit() s64 {
+    if (RightTouchInputToGameKeyEventAction__sinit != 0s64) {
+        return 0s64;
+    }
+    RightTouchInputToGameKeyEventAction__sinit = 1s64;
+    GameKeyCompleteMotionGestureInputEvent__clinit();
+    RightTouchInputToGameKeyEventAction__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func RightTouchInputToGameKeyEventAction__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func RightTouchInputToGameKeyEventAction__s_getInstance_0() s64 {
+    RightTouchInputToGameKeyEventAction__clinit();
+    if jt(jb((RightTouchInputToGameKeyEventAction__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        RightTouchInputToGameKeyEventAction__sset_instance(RightTouchInputToGameKeyEventAction__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return RightTouchInputToGameKeyEventAction__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func RightTouchInputToGameKeyEventAction__init_0(this: s64) s64 {
+    GameKeyCompleteMotionGestureInputEvent__init_3(this, jr_literal(&jls_748b07c27a9f, startof("Right Action\0"), 12s64), jgetf_RIGHT(TouchMotionGestureFactory__s_getInstance_0()), jm_getInputMapping_0(jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    RightTouchInputToGameKeyEventAction__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func RightTouchInputToGameKeyEventAction__new_0() s64 {
+    RightTouchInputToGameKeyEventAction__clinit();
+    var this: s64 = jnew(jcid_RightTouchInputToGameKeyEventAction, jsize_RightTouchInputToGameKeyEventAction);
+    RightTouchInputToGameKeyEventAction__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_748b07c27a9f: s64 = 0s64;
+

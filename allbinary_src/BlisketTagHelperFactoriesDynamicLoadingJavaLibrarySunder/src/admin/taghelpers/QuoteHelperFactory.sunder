@@ -1,0 +1,86 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage admin.taghelpers
+# jclass QuoteHelperFactory extends Object implements TagHelperFactoryInterface
+var QuoteHelperFactory__sinit: s64 = 0s64;
+var QuoteHelperFactory__sv_CLASSNAME: s64 = 0s64;
+func QuoteHelperFactory__sget_CLASSNAME() s64 {
+    QuoteHelperFactory__clinit();
+    return QuoteHelperFactory__sv_CLASSNAME;
+    return 0s64;
+}
+func QuoteHelperFactory__sset_CLASSNAME(v: s64) s64 {
+    QuoteHelperFactory__clinit();
+    QuoteHelperFactory__sv_CLASSNAME = v;
+    return v;
+    return 0s64;
+}
+var QuoteHelperFactory__sv_FACTORYNAME: s64 = 0s64;
+func QuoteHelperFactory__sget_FACTORYNAME() s64 {
+    QuoteHelperFactory__clinit();
+    return QuoteHelperFactory__sv_FACTORYNAME;
+    return 0s64;
+}
+func QuoteHelperFactory__sset_FACTORYNAME(v: s64) s64 {
+    QuoteHelperFactory__clinit();
+    QuoteHelperFactory__sv_FACTORYNAME = v;
+    return v;
+    return 0s64;
+}
+func QuoteHelperFactory__clinit() s64 {
+    if (QuoteHelperFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    QuoteHelperFactory__sinit = 1s64;
+    Object__clinit();
+    QuoteHelperFactory__sv_CLASSNAME = jr_literal(&jls_c6ce7bf03136, startof("admin.taghelpers.QuoteHelper\0"), 28s64);
+    QuoteHelperFactory__sv_FACTORYNAME = jr_literal(&jls_0cb1d6de44dc, startof("QuoteHelperFactory\0"), 18s64);
+    return 0s64;
+    return 0s64;
+}
+func QuoteHelperFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func QuoteHelperFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    QuoteHelperFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func QuoteHelperFactory__new_0() s64 {
+    QuoteHelperFactory__clinit();
+    var this: s64 = jnew(jcid_QuoteHelperFactory, jsize_QuoteHelperFactory);
+    QuoteHelperFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func QuoteHelperFactory__m_getInstance_2__pOO(this: s64, p_hashMap: s64, p_pageContext: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    var l_pageContext: s64 = p_pageContext;
+    return HelperFactory__s_getInstance_4__hSSOO(QuoteHelperFactory__uget_FACTORYNAME(this), QuoteHelperFactory__uget_CLASSNAME(this), l_hashMap, l_pageContext);
+    return 0s64;
+    return 0s64;
+}
+var jls_c6ce7bf03136: s64 = 0s64;
+var jls_0cb1d6de44dc: s64 = 0s64;
+

@@ -1,0 +1,170 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.media
+# jclass MediaDataFactory extends Object
+# jfield MediaDataFactory AVI BMP CEL FITS FLI GBR GIF GIH JPG PIX PNG PNM PSD PSP PS SGI SWF TGA TIFF WMF
+var MediaDataFactory__sinit: s64 = 0s64;
+var MediaDataFactory__sv_instance: s64 = 0s64;
+func MediaDataFactory__sget_instance() s64 {
+    MediaDataFactory__clinit();
+    return MediaDataFactory__sv_instance;
+    return 0s64;
+}
+func MediaDataFactory__sset_instance(v: s64) s64 {
+    MediaDataFactory__clinit();
+    MediaDataFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func MediaDataFactory__clinit() s64 {
+    if (MediaDataFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__sinit = 1s64;
+    Object__clinit();
+    MediaDataFactory__sv_instance = MediaDataFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func MediaDataFactory__initFields(this: s64) s64 {
+    MediaDataFactory__uset_AVI(this, MediaData__new_1(jr_literal(&jls_6609e8347fec, startof("avi\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_BMP(this, MediaData__new_1(jr_literal(&jls_b50668c85029, startof("bmp\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_CEL(this, MediaData__new_1(jr_literal(&jls_e0fbb890adb0, startof("cel\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_FITS(this, MediaData__new_1(jr_literal(&jls_f420f92d11e8, startof("fits\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_FLI(this, MediaData__new_1(jr_literal(&jls_b54e05a3c4d2, startof("fli\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_GBR(this, MediaData__new_1(jr_literal(&jls_b5adbcb377c0, startof("gbr\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_GIF(this, MediaData__new_1(jr_literal(&jls_96dabe00d5c0, startof("gif\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_GIH(this, MediaData__new_1(jr_literal(&jls_daa4759e9374, startof("gih\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_JPG(this, MediaData__new_1(jr_literal(&jls_c39e7c743d24, startof("jpg\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_PIX(this, MediaData__new_1(jr_literal(&jls_b4f23f4eae8e, startof("pix\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_PNG(this, MediaData__new_1(jr_literal(&jls_b87dc1906993, startof("png\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_PNM(this, MediaData__new_1(jr_literal(&jls_50ab6f0e755d, startof("pnm\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_PSD(this, MediaData__new_1(jr_literal(&jls_d4b05e038063, startof("psd\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_PSP(this, MediaData__new_1(jr_literal(&jls_9ce0b46c0097, startof("psp\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_PS(this, MediaData__new_1(jr_literal(&jls_eca0a6a0809c, startof("ps\0"), 2s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_SGI(this, MediaData__new_1(jr_literal(&jls_105c6769d6af, startof("SGI\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_SWF(this, MediaData__new_1(jr_literal(&jls_f63ae5e55819, startof("swf\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_TGA(this, MediaData__new_1(jr_literal(&jls_63b78db6e3de, startof("tga\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_TIFF(this, MediaData__new_1(jr_literal(&jls_8984aa3fc56d, startof("tiff\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MediaDataFactory__uset_WMF(this, MediaData__new_1(jr_literal(&jls_4c6e4c8fdd81, startof("wmf\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MediaDataFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return MediaDataFactory__initFields(this);
+    return 0s64;
+}
+func MediaDataFactory__new_0() s64 {
+    MediaDataFactory__clinit();
+    var this: s64 = jnew(jcid_MediaDataFactory, jsize_MediaDataFactory);
+    MediaDataFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MediaDataFactory__s_getInstance_0() s64 {
+    MediaDataFactory__clinit();
+    return MediaDataFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_6609e8347fec: s64 = 0s64;
+var jls_b50668c85029: s64 = 0s64;
+var jls_e0fbb890adb0: s64 = 0s64;
+var jls_f420f92d11e8: s64 = 0s64;
+var jls_b54e05a3c4d2: s64 = 0s64;
+var jls_b5adbcb377c0: s64 = 0s64;
+var jls_96dabe00d5c0: s64 = 0s64;
+var jls_daa4759e9374: s64 = 0s64;
+var jls_c39e7c743d24: s64 = 0s64;
+var jls_b4f23f4eae8e: s64 = 0s64;
+var jls_b87dc1906993: s64 = 0s64;
+var jls_50ab6f0e755d: s64 = 0s64;
+var jls_d4b05e038063: s64 = 0s64;
+var jls_9ce0b46c0097: s64 = 0s64;
+var jls_eca0a6a0809c: s64 = 0s64;
+var jls_105c6769d6af: s64 = 0s64;
+var jls_f63ae5e55819: s64 = 0s64;
+var jls_63b78db6e3de: s64 = 0s64;
+var jls_8984aa3fc56d: s64 = 0s64;
+var jls_4c6e4c8fdd81: s64 = 0s64;
+

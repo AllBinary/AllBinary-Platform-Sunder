@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.physics.acceleration
+# jclass BasicAccelerationProperties extends Object
+# jfield BasicAccelerationProperties forward reverse
+var BasicAccelerationProperties__sinit: s64 = 0s64;
+func BasicAccelerationProperties__clinit() s64 {
+    if (BasicAccelerationProperties__sinit != 0s64) {
+        return 0s64;
+    }
+    BasicAccelerationProperties__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BasicAccelerationProperties__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BasicAccelerationProperties__init_2(this: s64, p_forward: s64, p_reverse: s64) s64 {
+    var l_forward: s64 = p_forward;
+    var l_reverse: s64 = p_reverse;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BasicAccelerationProperties__initFields(this);
+    jm_setForward_1__hI(this, l_forward);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setReverse_1__hI(this, l_reverse);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BasicAccelerationProperties__new_2(p_forward: s64, p_reverse: s64) s64 {
+    BasicAccelerationProperties__clinit();
+    var this: s64 = jnew(jcid_BasicAccelerationProperties, jsize_BasicAccelerationProperties);
+    BasicAccelerationProperties__init_2(this, p_forward, p_reverse);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BasicAccelerationProperties__m_setReverse_1__pI(this: s64, p_reverse: s64) s64 {
+    var l_reverse: s64 = p_reverse;
+    BasicAccelerationProperties__uset_reverse(this, l_reverse);
+    return 0s64;
+    return 0s64;
+}
+func BasicAccelerationProperties__m_getReverse_0(this: s64) s64 {
+    return BasicAccelerationProperties__uget_reverse(this);
+    return 0s64;
+    return 0s64;
+}
+func BasicAccelerationProperties__m_setForward_1__pI(this: s64, p_forward: s64) s64 {
+    var l_forward: s64 = p_forward;
+    BasicAccelerationProperties__uset_forward(this, l_forward);
+    return 0s64;
+    return 0s64;
+}
+func BasicAccelerationProperties__m_getForward_0(this: s64) s64 {
+    return BasicAccelerationProperties__uget_forward(this);
+    return 0s64;
+    return 0s64;
+}
+

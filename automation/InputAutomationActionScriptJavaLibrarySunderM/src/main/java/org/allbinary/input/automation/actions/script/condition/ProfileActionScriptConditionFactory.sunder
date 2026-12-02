@@ -1,0 +1,75 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition
+# jclass ProfileActionScriptConditionFactory extends Object
+var ProfileActionScriptConditionFactory__sinit: s64 = 0s64;
+func ProfileActionScriptConditionFactory__clinit() s64 {
+    if (ProfileActionScriptConditionFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    ProfileActionScriptConditionFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ProfileActionScriptConditionFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ProfileActionScriptConditionFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ProfileActionScriptConditionFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ProfileActionScriptConditionFactory__new_0() s64 {
+    ProfileActionScriptConditionFactory__clinit();
+    var this: s64 = jnew(jcid_ProfileActionScriptConditionFactory, jsize_ProfileActionScriptConditionFactory);
+    ProfileActionScriptConditionFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ProfileActionScriptConditionFactory__s_getInstance_1__pO(p_node: s64) s64 {
+    ProfileActionScriptConditionFactory__clinit();
+    var l_node: s64 = p_node;
+    var l_profileActionScriptConditionInterface: s64 = 0s64;
+    if jt(jb((DomSearchHelper__s_getNodeNoThrow_2__hSU(ColorAtActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) != 0s64))) {
+        l_profileActionScriptConditionInterface = ColorAtActionScriptCondition__new_1(l_node);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt(jb((DomSearchHelper__s_getNodeNoThrow_2__hSU(TimeIntervalActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) != 0s64))) {
+        l_profileActionScriptConditionInterface = TimeIntervalActionScriptCondition__new_1(l_node);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    } elif jt(jb((DomSearchHelper__s_getNodeNoThrow_2__hSU(AlwaysActionScriptConditionData__sget_NAME(), jm_getChildNodes_0(l_node)) != 0s64))) {
+        l_profileActionScriptConditionInterface = AlwaysActionScriptCondition__new_1(l_node);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return l_profileActionScriptConditionInterface;
+    return 0s64;
+    return 0s64;
+}
+

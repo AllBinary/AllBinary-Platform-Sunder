@@ -1,0 +1,113 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2022 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# * 
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.displayable.screen
+# jclass WebCommandProcessor extends Object
+# jfield WebCommandProcessor logUtil aboutCommandProcessor list
+var WebCommandProcessor__sinit: s64 = 0s64;
+var WebCommandProcessor__sv_instance: s64 = 0s64;
+func WebCommandProcessor__sget_instance() s64 {
+    WebCommandProcessor__clinit();
+    return WebCommandProcessor__sv_instance;
+    return 0s64;
+}
+func WebCommandProcessor__sset_instance(v: s64) s64 {
+    WebCommandProcessor__clinit();
+    WebCommandProcessor__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func WebCommandProcessor__clinit() s64 {
+    if (WebCommandProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    WebCommandProcessor__sinit = 1s64;
+    Object__clinit();
+    WebCommandProcessor__sv_instance = WebCommandProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func WebCommandProcessor__initFields(this: s64) s64 {
+    WebCommandProcessor__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WebCommandProcessor__uset_aboutCommandProcessor(this, AboutCommandProcessor__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WebCommandProcessor__uset_list(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WebCommandProcessor__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return WebCommandProcessor__initFields(this);
+    return 0s64;
+}
+func WebCommandProcessor__new_0() s64 {
+    WebCommandProcessor__clinit();
+    var this: s64 = jnew(jcid_WebCommandProcessor, jsize_WebCommandProcessor);
+    WebCommandProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WebCommandProcessor__s_getInstance_0() s64 {
+    WebCommandProcessor__clinit();
+    return WebCommandProcessor__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func WebCommandProcessor__m_process_3__pOOO(this: s64, p_midletCommandListener: s64, p_command: s64, p_canvas: s64) s64 {
+    var l_midletCommandListener: s64 = p_midletCommandListener;
+    var l_command: s64 = p_command;
+    var l_canvas: s64 = p_canvas;
+    for true {
+        if jt(jb((jt(Desktop__s_isDesktopSupported_0()) and jt(jm_isSupported_1__hU(Desktop__s_getDesktop_0(), jgetf_BROWSE(Desktop__sget_Action())))))) {
+            jm_browse_1__hO(Desktop__s_getDesktop_0(), URI__new_1(jm_removeAt_1__hI(WebCommandProcessor__uget_list(this), 0s64)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(WebCommandProcessor__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_PROCESS(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

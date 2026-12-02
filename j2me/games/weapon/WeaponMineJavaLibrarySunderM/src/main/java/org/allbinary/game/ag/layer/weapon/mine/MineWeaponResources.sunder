@@ -1,0 +1,105 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.weapon.mine
+# jclass MineWeaponResources extends BasicGameResources
+# jfield MineWeaponResources DROP_TEXT_RESOURCE DROP_RESOURCE DROP_ICON_RESOURCE
+var MineWeaponResources__sinit: s64 = 0s64;
+var MineWeaponResources__sv_instance: s64 = 0s64;
+func MineWeaponResources__sget_instance() s64 {
+    MineWeaponResources__clinit();
+    return MineWeaponResources__sv_instance;
+    return 0s64;
+}
+func MineWeaponResources__sset_instance(v: s64) s64 {
+    MineWeaponResources__clinit();
+    MineWeaponResources__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func MineWeaponResources__clinit() s64 {
+    if (MineWeaponResources__sinit != 0s64) {
+        return 0s64;
+    }
+    MineWeaponResources__sinit = 1s64;
+    BasicGameResources__clinit();
+    MineWeaponResources__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func MineWeaponResources__initFields(this: s64) s64 {
+    MineWeaponResources__uset_DROP_TEXT_RESOURCE(this, jr_literal(&jls_b0bc08637ec2, startof("/mine_drop_text_20_by_20.png\0"), 28s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MineWeaponResources__uset_DROP_RESOURCE(this, jr_literal(&jls_292409cab156, startof("/mine_drop_20_by_20.png\0"), 23s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MineWeaponResources__uset_DROP_ICON_RESOURCE(this, jr_literal(&jls_da1225b4c570, startof("/mine_drop_icon_20_by_20.png\0"), 28s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MineWeaponResources__s_getInstance_0() s64 {
+    MineWeaponResources__clinit();
+    if jt(jb((MineWeaponResources__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        MineWeaponResources__sset_instance(MineWeaponResources__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return MineWeaponResources__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func MineWeaponResources__init_0(this: s64) s64 {
+    BasicGameResources__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MineWeaponResources__initFields(this);
+    var l_ROOT: s64 = jr_literal(&jls_1f0e12dd8565, startof("/mine\0"), 5s64);
+    var l_SMALL: s64 = jr_literal(&jls_cedb840665ac, startof("_20_by_20.png\0"), 13s64);
+    var l_MEDIUM: s64 = l_SMALL;
+    var l_SIZE_FOUR: s64 = l_SMALL;
+    var l_SIZE_FIVE: s64 = l_SMALL;
+    var l_SIZE_SIX: s64 = l_SMALL;
+    var l_SIZE: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, l_SMALL), 1s64, l_MEDIUM), 2s64, l_SIZE_FOUR), 3s64, l_SIZE_FIVE), 4s64, l_SIZE_SIX);
+    BasicGameResources__m_init_2__hSA(this, l_ROOT, l_SIZE);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MineWeaponResources__new_0() s64 {
+    MineWeaponResources__clinit();
+    var this: s64 = jnew(jcid_MineWeaponResources, jsize_MineWeaponResources);
+    MineWeaponResources__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_b0bc08637ec2: s64 = 0s64;
+var jls_292409cab156: s64 = 0s64;
+var jls_da1225b4c570: s64 = 0s64;
+var jls_1f0e12dd8565: s64 = 0s64;
+var jls_cedb840665ac: s64 = 0s64;
+

@@ -1,0 +1,194 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views.admin.inventory.download
+# jclass DeleteFileValidationView extends DownloadableInventoryItemView implements ValidationComponentInterface
+# jfield DeleteFileValidationView downloadItemId
+var DeleteFileValidationView__sinit: s64 = 0s64;
+func DeleteFileValidationView__clinit() s64 {
+    if (DeleteFileValidationView__sinit != 0s64) {
+        return 0s64;
+    }
+    DeleteFileValidationView__sinit = 1s64;
+    DownloadableInventoryItemView__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DeleteFileValidationView__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DeleteFileValidationView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    DownloadableInventoryItemView__init_2(this, l_transformInfoInterface, jgetf_EMPTY_STRING(StringUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DeleteFileValidationView__initFields(this);
+    jm_getFormData_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DeleteFileValidationView__new_1(p_transformInfoInterface: s64) s64 {
+    DeleteFileValidationView__clinit();
+    var this: s64 = jnew(jcid_DeleteFileValidationView, jsize_DeleteFileValidationView);
+    DeleteFileValidationView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DeleteFileValidationView__m_getFormData_0(this: s64) s64 {
+    var l_hashMap: s64 = jm_toHashMap_0(RequestParams__new_1(DeleteFileValidationView__uget_request(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_hashMap == 0s64))) {
+        jthrow(Exception__new_1(jr_literal(&jls_32d2df21af34, startof("No Request Params Found\0"), 23s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    DeleteFileValidationView__uset_id(this, jm_get_1__hS(l_hashMap, jgetf_ID(DeleteFileValidationView__uget_basicItemData(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    DeleteFileValidationView__uset_downloadItemId(this, jm_get_1__hS(l_hashMap, DownloadItemData__sget_ID()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DeleteFileValidationView__m_isValid_0(this: s64) s64 {
+    for true {
+        if jt(jb((jt(jb((DeleteFileValidationView__uget_id(this) == 0s64))) or jt(jnot(jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this))))))) {
+            return 0s64;
+        }
+        var l_inventoryEntity: s64 = jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        DeleteFileValidationView__uset_itemInterface(this, jm_getItem_1__hU(l_inventoryEntity, DeleteFileValidationView__uget_id(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((DeleteFileValidationView__uget_itemInterface(this) == 0s64))) {
+            return 0s64;
+        }
+        var l_downloadItemsEntity: s64 = jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_vector: s64 = jm_getForItem_2__hUS(l_downloadItemsEntity, DeleteFileValidationView__uget_id(this), DeleteFileValidationView__uget_downloadItemId(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_size_0(l_vector) != 1s64))) {
+            return 0s64;
+        }
+        return 1s64;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DeleteFileValidationView__m_toValidationInfoDoc_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func DeleteFileValidationView__m_toValidationInfoNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func DeleteFileValidationView__m_validationInfo_0(this: s64) s64 {
+    for true {
+        var l_stringBuffer: s64 = StringMaker__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jt(jb((DeleteFileValidationView__uget_id(this) == 0s64))) or jt(jnot(jm_isNumber_1__hU(StringValidationUtil__s_getInstance_0(), DeleteFileValidationView__uget_id(this))))))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_19c96729b9b9, startof("Id is not valid.<br />\0"), 22s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jb((jm_getItem_1__hU(jm_getInventoryEntityInstance_0(InventoryEntityFactory__s_getInstance_0()), DeleteFileValidationView__uget_id(this)) == 0s64))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_e60c859c8e07, startof("Item does not exist.<br />\0"), 26s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_downloadItemsEntity: s64 = jm_getDownloadItemsEntityInstance_0(DownloadItemsEntityFactory__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_vector: s64 = jm_getForItem_2__hUS(l_downloadItemsEntity, DeleteFileValidationView__uget_id(this), DeleteFileValidationView__uget_downloadItemId(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jb((jm_size_0(l_vector) == 0s64))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_04e8f3a93cee, startof("DownloadItem does not exist.<br />\0"), 34s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if jt(jb((jm_size_0(l_vector) > 1s64))) {
+            jm_append_1__hS(l_stringBuffer, jr_literal(&jls_3e456c9cd320, startof("To Many DownloadItems exist.<br />\0"), 34s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        return jm_toString_0(l_stringBuffer);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        return jr_literal(&jls_0fe41525ec47, startof("Unkown Validation Error.<br />\0"), 30s64);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func DeleteFileValidationView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return DownloadableInventoryItemView__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_32d2df21af34: s64 = 0s64;
+var jls_19c96729b9b9: s64 = 0s64;
+var jls_e60c859c8e07: s64 = 0s64;
+var jls_04e8f3a93cee: s64 = 0s64;
+var jls_3e456c9cd320: s64 = 0s64;
+var jls_0fe41525ec47: s64 = 0s64;
+

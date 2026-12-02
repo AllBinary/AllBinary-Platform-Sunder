@@ -1,0 +1,230 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.configuration
+# jclass ApplicationConfiguration extends Object
+# jfield ApplicationConfiguration logUtil fullscreen showTitleBar progressBarView
+var ApplicationConfiguration__sinit: s64 = 0s64;
+var ApplicationConfiguration__sv_instance: s64 = 0s64;
+func ApplicationConfiguration__sget_instance() s64 {
+    ApplicationConfiguration__clinit();
+    return ApplicationConfiguration__sv_instance;
+    return 0s64;
+}
+func ApplicationConfiguration__sset_instance(v: s64) s64 {
+    ApplicationConfiguration__clinit();
+    ApplicationConfiguration__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ApplicationConfiguration__clinit() s64 {
+    if (ApplicationConfiguration__sinit != 0s64) {
+        return 0s64;
+    }
+    ApplicationConfiguration__sinit = 1s64;
+    Object__clinit();
+    ApplicationConfiguration__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__initFields(this: s64) s64 {
+    ApplicationConfiguration__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ApplicationConfiguration__uset_fullscreen(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ApplicationConfiguration__uset_showTitleBar(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ApplicationConfiguration__uset_progressBarView(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__s_getInstance_0() s64 {
+    ApplicationConfiguration__clinit();
+    if jt(jb((ApplicationConfiguration__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())))) {
+        ApplicationConfiguration__sset_instance(ApplicationConfiguration__new_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return ApplicationConfiguration__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ApplicationConfiguration__initFields(this);
+    for true {
+        jm_read_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(ApplicationConfiguration__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_CONSTRUCTOR(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__new_0() s64 {
+    ApplicationConfiguration__clinit();
+    var this: s64 = jnew(jcid_ApplicationConfiguration, jsize_ApplicationConfiguration);
+    ApplicationConfiguration__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ApplicationConfiguration__m_read_0(this: s64) s64 {
+    jm_setFullscreen_1__hZ(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setProgressBarView_1__hZ(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setShowTitleBar_1__hZ(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(ApplicationConfiguration__uget_logUtil(this), jr_concat(jr_literal(&jls_53ceb315d465, startof("Read Configuration: \0"), 20s64), jm_toString_0(this)), this, jr_literal(&jls_516fa7b388b4, startof("read\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_write_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_update_1__pO(this: s64, p_gameFeature: s64) s64 {
+    var l_gameFeature: s64 = p_gameFeature;
+    if jt(jb((l_gameFeature == jgetf_FULL_SCREEN(MainFeatureFactory__s_getInstance_0())))) {
+        var l_features: s64 = Features__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jm_isFeature_1__hO(l_features, l_gameFeature)) {
+            if jt(jnot(jm_isFullscreen_0(this))) {
+                jm_setFullscreen_1__hZ(this, 1s64);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_write_0(this);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+        } else {
+            if jt(jm_isFullscreen_0(this)) {
+                jm_setFullscreen_1__hZ(this, 0s64);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+                jm_write_0(this);
+                if (jexc != 0s64) {
+                    return 0s64;
+                }
+            }
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_setFullscreen_1__pZ(this: s64, p_fullscreen: s64) s64 {
+    var l_fullscreen: s64 = p_fullscreen;
+    ApplicationConfiguration__uset_fullscreen(this, l_fullscreen);
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_isFullscreen_0(this: s64) s64 {
+    return ApplicationConfiguration__uget_fullscreen(this);
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_setShowTitleBar_1__pZ(this: s64, p_showTitleBar: s64) s64 {
+    var l_showTitleBar: s64 = p_showTitleBar;
+    ApplicationConfiguration__uset_showTitleBar(this, l_showTitleBar);
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_isShowTitleBar_0(this: s64) s64 {
+    return ApplicationConfiguration__uget_showTitleBar(this);
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_setProgressBarView_1__pZ(this: s64, p_progressBarView: s64) s64 {
+    var l_progressBarView: s64 = p_progressBarView;
+    ApplicationConfiguration__uset_progressBarView(this, l_progressBarView);
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_isProgressBarView_0(this: s64) s64 {
+    return ApplicationConfiguration__uget_progressBarView(this);
+    return 0s64;
+    return 0s64;
+}
+func ApplicationConfiguration__m_toString_0(this: s64) s64 {
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_fd59a1c63257, startof("isFullscreen: \0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isFullscreen_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_63a9cdfb498e, startof(" isProgressBarView: \0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isProgressBarView_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_6851045a5057, startof(" isShowTitleBar: \0"), 17s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendboolean_1__hZ(l_stringBuffer, jm_isShowTitleBar_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_toString_0(l_stringBuffer);
+    return 0s64;
+    return 0s64;
+}
+var jls_53ceb315d465: s64 = 0s64;
+var jls_516fa7b388b4: s64 = 0s64;
+var jls_fd59a1c63257: s64 = 0s64;
+var jls_63a9cdfb498e: s64 = 0s64;
+var jls_6851045a5057: s64 = 0s64;
+

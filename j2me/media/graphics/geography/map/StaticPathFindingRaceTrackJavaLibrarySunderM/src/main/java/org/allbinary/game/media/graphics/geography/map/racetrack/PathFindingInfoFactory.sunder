@@ -1,0 +1,97 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.media.graphics.geography.map.racetrack
+# jclass PathFindingInfoFactory extends BasePathFindingInfoFactory
+var PathFindingInfoFactory__sinit: s64 = 0s64;
+var PathFindingInfoFactory__sv_instance: s64 = 0s64;
+func PathFindingInfoFactory__sget_instance() s64 {
+    PathFindingInfoFactory__clinit();
+    return PathFindingInfoFactory__sv_instance;
+    return 0s64;
+}
+func PathFindingInfoFactory__sset_instance(v: s64) s64 {
+    PathFindingInfoFactory__clinit();
+    PathFindingInfoFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func PathFindingInfoFactory__clinit() s64 {
+    if (PathFindingInfoFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PathFindingInfoFactory__sinit = 1s64;
+    BasePathFindingInfoFactory__clinit();
+    PathFindingInfoFactory__sv_instance = PathFindingInfoFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func PathFindingInfoFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PathFindingInfoFactory__s_getInstance_0() s64 {
+    PathFindingInfoFactory__clinit();
+    return PathFindingInfoFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func PathFindingInfoFactory__init_0(this: s64) s64 {
+    BasePathFindingInfoFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PathFindingInfoFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func PathFindingInfoFactory__new_0() s64 {
+    PathFindingInfoFactory__clinit();
+    var this: s64 = jnew(jcid_PathFindingInfoFactory, jsize_PathFindingInfoFactory);
+    PathFindingInfoFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PathFindingInfoFactory__m_getInstancePathFindingInfo_2__pOA(this: s64, p_geographicMapInterface: s64, p_graphArray: s64) s64 {
+    var l_geographicMapInterface: s64 = p_geographicMapInterface;
+    var l_graphArray: s64 = p_graphArray;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreLogUtil__s_put_3__hSOS(jgetf_START(l_commonStrings), this, jgetf_GET_INSTANCE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_pathFindingInfo: s64 = PathFindingInfo__new_3(PathFindingNodeCostInfoFactoryBase__new_0(), BasicArrayListS__new_1(1s64), BasicArrayListS__new_1(1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_0(RaceTrackRoadsGeographicMapCellHistoryFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_init_3__hOOA(this, l_geographicMapInterface, l_pathFindingInfo, l_graphArray);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_pathFindingInfo;
+    return 0s64;
+    return 0s64;
+}
+

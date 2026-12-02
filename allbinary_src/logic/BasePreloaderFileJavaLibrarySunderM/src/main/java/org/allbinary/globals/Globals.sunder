@@ -1,0 +1,183 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.globals
+# jclass Globals extends Object
+# jfield Globals logUtil
+var Globals__sinit: s64 = 0s64;
+var Globals__sv_instance: s64 = 0s64;
+func Globals__sget_instance() s64 {
+    Globals__clinit();
+    return Globals__sv_instance;
+    return 0s64;
+}
+func Globals__sset_instance(v: s64) s64 {
+    Globals__clinit();
+    Globals__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func Globals__clinit() s64 {
+    if (Globals__sinit != 0s64) {
+        return 0s64;
+    }
+    Globals__sinit = 1s64;
+    Object__clinit();
+    Globals__sv_instance = Globals__new_0();
+    return 0s64;
+    return 0s64;
+}
+func Globals__initFields(this: s64) s64 {
+    Globals__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func Globals__s_getInstance_0() s64 {
+    Globals__clinit();
+    return Globals__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func Globals__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Globals__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func Globals__new_0() s64 {
+    Globals__clinit();
+    var this: s64 = jnew(jcid_Globals, jsize_Globals);
+    Globals__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func Globals__m_init_2__pOS(this: s64, p_classLoader: s64, p_pathString: s64) s64 {
+    var l_classLoader: s64 = p_classLoader;
+    var l_pathString: s64 = p_pathString;
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_appUrlGlobals: s64 = AppUrlGlobals__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setWebappPath_1__hS(l_appUrlGlobals, l_pathString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    URLGLOBALS__s_init_1__hO(l_appUrlGlobals);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WebappClassLoaderInfo__s_setLoader_1__hO(l_classLoader);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_50924e4040c0, startof("Setting Up AllBinary System Configuration Args: \0"), 48s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, l_pathString);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_ddf47e525f03, startof(" ClassLoader: \0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringValidationUtil: s64 = StringValidationUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_pathString)) {
+        jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jr_literal(&jls_d36bc05d8894, startof("No Path Provided. Using Process Path: \0"), 38s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, l_pathString);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_EQUALS(CommonSeps__s_getInstance_0()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, jgetf_SPACE(CommonSeps__s_getInstance_0()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_delete_2__hII(l_stringBuffer, 0s64, jm_length_0(l_stringBuffer));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_ee5b39d34acf, startof("Webapp Path Set To: \0"), 20s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, URLGLOBALS__s_getWebappPath_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(Globals__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_INIT(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_50924e4040c0: s64 = 0s64;
+var jls_ddf47e525f03: s64 = 0s64;
+var jls_d36bc05d8894: s64 = 0s64;
+var jls_ee5b39d34acf: s64 = 0s64;
+

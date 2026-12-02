@@ -1,0 +1,118 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass LevelLayersFinder extends Object
+# jfield LevelLayersFinder enumerationUtil
+var LevelLayersFinder__sinit: s64 = 0s64;
+var LevelLayersFinder__sv_instance: s64 = 0s64;
+func LevelLayersFinder__sget_instance() s64 {
+    LevelLayersFinder__clinit();
+    return LevelLayersFinder__sv_instance;
+    return 0s64;
+}
+func LevelLayersFinder__sset_instance(v: s64) s64 {
+    LevelLayersFinder__clinit();
+    LevelLayersFinder__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func LevelLayersFinder__clinit() s64 {
+    if (LevelLayersFinder__sinit != 0s64) {
+        return 0s64;
+    }
+    LevelLayersFinder__sinit = 1s64;
+    Object__clinit();
+    LevelLayersFinder__sv_instance = LevelLayersFinder__new_0();
+    return 0s64;
+    return 0s64;
+}
+func LevelLayersFinder__initFields(this: s64) s64 {
+    LevelLayersFinder__uset_enumerationUtil(this, EnumerationUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LevelLayersFinder__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return LevelLayersFinder__initFields(this);
+    return 0s64;
+}
+func LevelLayersFinder__new_0() s64 {
+    LevelLayersFinder__clinit();
+    var this: s64 = jnew(jcid_LevelLayersFinder, jsize_LevelLayersFinder);
+    LevelLayersFinder__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LevelLayersFinder__s_getInstance_0() s64 {
+    LevelLayersFinder__clinit();
+    return LevelLayersFinder__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func LevelLayersFinder__m_get_1__pO(this: s64, p_hashtable: s64) s64 {
+    var l_hashtable: s64 = p_hashtable;
+    var l_smallIntegerSingletonFactory: s64 = SmallIntegerSingletonFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_list: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_enumeration: s64 = jm_keys_0(l_hashtable);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_layerHashtableCanBeNull: s64 = 0s64;
+    var l_integerCanBeNull: s64 = 0s64;
+    var l_cachedIntegerCanBeNull: s64 = 0s64;
+    for (jt(jm_hasMoreElements_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration))) {
+        l_layerHashtableCanBeNull = jm_get_1__hO(l_hashtable, jm_nextElement_1__hO(LevelLayersFinder__uget_enumerationUtil(this), l_enumeration));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_integerCanBeNull = jm_get_1__hO(l_layerHashtableCanBeNull, Layer__sget_ID());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_cachedIntegerCanBeNull = jm_getAt_1__hI(l_smallIntegerSingletonFactory, jm_intValue_0(l_integerCanBeNull));
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jnot(jm_contains_1__hO(l_list, l_cachedIntegerCanBeNull))) {
+            jm_add_1__hO(l_list, l_cachedIntegerCanBeNull);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_list;
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass OverlayPaintable extends InitUpdatePaintable
+# jfield OverlayPaintable logUtil
+var OverlayPaintable__sinit: s64 = 0s64;
+func OverlayPaintable__clinit() s64 {
+    if (OverlayPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    OverlayPaintable__sinit = 1s64;
+    InitUpdatePaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func OverlayPaintable__initFields(this: s64) s64 {
+    OverlayPaintable__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OverlayPaintable__init_0(this: s64) s64 {
+    InitUpdatePaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OverlayPaintable__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OverlayPaintable__new_0() s64 {
+    OverlayPaintable__clinit();
+    var this: s64 = jnew(jcid_OverlayPaintable, jsize_OverlayPaintable);
+    OverlayPaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OverlayPaintable__m_update_0(this: s64) s64 {
+    for true {
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_4__hSOSU(OverlayPaintable__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_UPDATE(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OverlayPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    return 0s64;
+    return 0s64;
+}
+

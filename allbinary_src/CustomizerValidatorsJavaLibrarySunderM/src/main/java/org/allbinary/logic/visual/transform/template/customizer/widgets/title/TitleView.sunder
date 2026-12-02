@@ -1,0 +1,197 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.template.customizer.widgets.title
+# jclass TitleView extends Object implements DomNodeInterface
+# jfield TitleView logUtil commonStrings title
+var TitleView__sinit: s64 = 0s64;
+var TitleView__sv_NAME: s64 = 0s64;
+func TitleView__sget_NAME() s64 {
+    TitleView__clinit();
+    return TitleView__sv_NAME;
+    return 0s64;
+}
+func TitleView__sset_NAME(v: s64) s64 {
+    TitleView__clinit();
+    TitleView__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func TitleView__clinit() s64 {
+    if (TitleView__sinit != 0s64) {
+        return 0s64;
+    }
+    TitleView__sinit = 1s64;
+    Object__clinit();
+    TitleView__sv_NAME = jr_literal(&jls_dc7c6664ddc4, startof("None\0"), 4s64);
+    return 0s64;
+    return 0s64;
+}
+func TitleView__initFields(this: s64) s64 {
+    TitleView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TitleView__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TitleView__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TitleView__initFields(this);
+    TitleView__uset_title(this, TitleView__sget_NAME());
+    return 0s64;
+    return 0s64;
+}
+func TitleView__new_0() s64 {
+    TitleView__clinit();
+    var this: s64 = jnew(jcid_TitleView, jsize_TitleView);
+    TitleView__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TitleView__init_1(this: s64, p_node: s64) s64 {
+    var l_node: s64 = p_node;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TitleView__initFields(this);
+    var l_titleTextNode: s64 = DomSearchHelper__s_getNode_2__hSU(jgetf_TEXT(TitleData__s_getInstance_0()), jm_getChildNodes_0(l_node));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_valueNode: s64 = DomSearchHelper__s_getNode_2__hSU(DomData__sget_VALUE(), jm_getChildNodes_0(l_titleTextNode));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TitleView__uset_title(this, DomNodeHelper__s_getTextNodeValue_1__hO(l_valueNode));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this))) {
+        TitleView__uset_title(this, TitleView__sget_NAME());
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_literal(&jls_be4aa38f9cfb, startof("Title: \0"), 7s64), jr_strOf(jm_getTitle_0(this))), this, jr_literal(&jls_cea8d2f4270a, startof("Consructor()\0"), 12s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func TitleView__new_1(p_node: s64) s64 {
+    TitleView__clinit();
+    var this: s64 = jnew(jcid_TitleView, jsize_TitleView);
+    TitleView__init_1(this, p_node);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TitleView__init_b_1(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TitleView__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_literal(&jls_67f6436140eb, startof("HashMap: \0"), 9s64), jm_toString_0(l_hashMap)), this, jgetf_CONSTRUCTOR(TitleView__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_getFormData_1__hO(this, l_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TitleView__new_b_1(p_hashMap: s64) s64 {
+    TitleView__clinit();
+    var this: s64 = jnew(jcid_TitleView, jsize_TitleView);
+    TitleView__init_b_1(this, p_hashMap);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TitleView__m_getTitle_0(this: s64) s64 {
+    return TitleView__uget_title(this);
+    return 0s64;
+    return 0s64;
+}
+func TitleView__m_getFormData_1__pO(this: s64, p_hashMap: s64) s64 {
+    var l_hashMap: s64 = p_hashMap;
+    TitleView__uset_title(this, jm_get_1__hS(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_isEmpty_1__hS(StringValidationUtil__s_getInstance_0(), TitleView__uget_title(this))) {
+        TitleView__uset_title(this, TitleView__sget_NAME());
+    }
+    return 0s64;
+    return 0s64;
+}
+func TitleView__m_toHashMap_0(this: s64) s64 {
+    var l_hashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSO(l_hashMap, jgetf_TEXT(TitleData__s_getInstance_0()), jm_getTitle_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_hashMap;
+    return 0s64;
+    return 0s64;
+}
+func TitleView__m_toXmlNode_1__pO(this: s64, p_document: s64) s64 {
+    var l_document: s64 = p_document;
+    var l_hashMap: s64 = jm_toHashMap_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(TitleView__uget_logUtil(this), jr_concat(jr_literal(&jls_7d9e4e5635a4, startof("TitleView HashMap: \0"), 19s64), jm_toString_0(l_hashMap)), this, jr_literal(&jls_e71bde6e0669, startof("toXmlNode()\0"), 11s64));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return ModDomHelper__s_createNameValueNodes_3__hOSO(l_document, jgetf_NAME(TitleData__s_getInstance_0()), l_hashMap);
+    return 0s64;
+    return 0s64;
+}
+var jls_dc7c6664ddc4: s64 = 0s64;
+var jls_be4aa38f9cfb: s64 = 0s64;
+var jls_cea8d2f4270a: s64 = 0s64;
+var jls_67f6436140eb: s64 = 0s64;
+var jls_7d9e4e5635a4: s64 = 0s64;
+var jls_e71bde6e0669: s64 = 0s64;
+

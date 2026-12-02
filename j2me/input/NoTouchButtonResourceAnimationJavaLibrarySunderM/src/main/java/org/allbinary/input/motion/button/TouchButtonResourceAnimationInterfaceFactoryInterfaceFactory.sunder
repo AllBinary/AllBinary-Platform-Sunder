@@ -1,0 +1,104 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory extends BaseResourceAnimationInterfaceFactoryInterfaceFactory
+var TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit: s64 = 0s64;
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit() s64 {
+    if (TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__sinit = 1s64;
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__s_createFactory_0() s64 {
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
+    return TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(jr_literal(&jls_018c51acbb6b, startof("TouchButton Animations\0"), 22s64));
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this: s64, p_name: s64) s64 {
+    var l_name: s64 = p_name;
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__init_4(this, l_name, jm_createHashtable_0(StdUtil__s_getInstance_0()), jm_createHashtable_0(StdUtil__s_getInstance_0()), jm_createHashtable_0(StdUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__new_1(p_name: s64) s64 {
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory, jsize_TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory);
+    TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__init_1(this, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    jm_initImageCache_2__hUI(this, ImageCacheFactory__s_getInstance_0(), l_level);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_initImageCache_2__pOI(this: s64, p_imageCache: s64, p_level: s64) s64 {
+    var l_imageCache: s64 = p_imageCache;
+    var l_level: s64 = p_level;
+    if jt(jm_isInitialized_0(this)) {
+        return 0s64;
+    }
+    BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_init_1__hI(this, l_level);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    var l_resourceLoadingLevelFactory: s64 = ResourceLoadingLevelFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_level == jm_getLevel_0(jgetf_LOAD_TOUCH(l_resourceLoadingLevelFactory))))) {
+        return 1s64;
+    } else {
+        return BaseResourceAnimationInterfaceFactoryInterfaceFactory__m_isLoadingLevel_1__hI(this, l_level);
+    }
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonResourceAnimationInterfaceFactoryInterfaceFactory__m_isFeature_0(this: s64) s64 {
+    if jt(jnot(jm_isDefault_1__hU(Features__s_getInstance_0(), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0())))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_018c51acbb6b: s64 = 0s64;
+

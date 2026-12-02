@@ -1,0 +1,62 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.tables.user.address.shipping
+# jclass ShippingAddressesEntity extends StreetAddressesEntity
+# jfield ShippingAddressesEntity TABLENAME
+var ShippingAddressesEntity__sinit: s64 = 0s64;
+func ShippingAddressesEntity__clinit() s64 {
+    if (ShippingAddressesEntity__sinit != 0s64) {
+        return 0s64;
+    }
+    ShippingAddressesEntity__sinit = 1s64;
+    StreetAddressesEntity__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ShippingAddressesEntity__initFields(this: s64) s64 {
+    ShippingAddressesEntity__uset_TABLENAME(this, jr_literal(&jls_f410b1842ba0, startof("shipping\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ShippingAddressesEntity__init_1(this: s64, p_userName: s64) s64 {
+    var l_userName: s64 = p_userName;
+    StreetAddressesEntity__init_1(this, l_userName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ShippingAddressesEntity__initFields(this);
+    ShippingAddressesEntity__u_setTableName_1__hS(this, ShippingAddressesEntity__uget_TABLENAME(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ShippingAddressesEntity__new_1(p_userName: s64) s64 {
+    ShippingAddressesEntity__clinit();
+    var this: s64 = jnew(jcid_ShippingAddressesEntity, jsize_ShippingAddressesEntity);
+    ShippingAddressesEntity__init_1(this, p_userName);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_f410b1842ba0: s64 = 0s64;
+

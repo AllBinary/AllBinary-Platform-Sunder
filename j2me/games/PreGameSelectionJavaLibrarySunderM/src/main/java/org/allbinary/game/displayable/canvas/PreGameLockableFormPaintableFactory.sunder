@@ -1,0 +1,60 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass PreGameLockableFormPaintableFactory extends ItemPaintableFactory
+# jfield PreGameLockableFormPaintableFactory lockedIndex
+var PreGameLockableFormPaintableFactory__sinit: s64 = 0s64;
+func PreGameLockableFormPaintableFactory__clinit() s64 {
+    if (PreGameLockableFormPaintableFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    PreGameLockableFormPaintableFactory__sinit = 1s64;
+    ItemPaintableFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PreGameLockableFormPaintableFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PreGameLockableFormPaintableFactory__init_1(this: s64, p_lockedIndex: s64) s64 {
+    var l_lockedIndex: s64 = p_lockedIndex;
+    ItemPaintableFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreGameLockableFormPaintableFactory__initFields(this);
+    PreGameLockableFormPaintableFactory__uset_lockedIndex(this, l_lockedIndex);
+    return 0s64;
+    return 0s64;
+}
+func PreGameLockableFormPaintableFactory__new_1(p_lockedIndex: s64) s64 {
+    PreGameLockableFormPaintableFactory__clinit();
+    var this: s64 = jnew(jcid_PreGameLockableFormPaintableFactory, jsize_PreGameLockableFormPaintableFactory);
+    PreGameLockableFormPaintableFactory__init_1(this, p_lockedIndex);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PreGameLockableFormPaintableFactory__m_getInstanceItemPaintable_1__pO(this: s64, p_paintableForm: s64) s64 {
+    var l_paintableForm: s64 = p_paintableForm;
+    return PreGameLockablePaintable__new_2(l_paintableForm, PreGameLockableFormPaintableFactory__uget_lockedIndex(this));
+    return 0s64;
+    return 0s64;
+}
+

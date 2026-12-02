@@ -1,0 +1,52 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.media
+# jclass ImageIOUtil extends Object
+var ImageIOUtil__sinit: s64 = 0s64;
+func ImageIOUtil__clinit() s64 {
+    if (ImageIOUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    ImageIOUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ImageIOUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ImageIOUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ImageIOUtil__initFields(this);
+    return 0s64;
+}
+func ImageIOUtil__new_0() s64 {
+    ImageIOUtil__clinit();
+    var this: s64 = jnew(jcid_ImageIOUtil, jsize_ImageIOUtil);
+    ImageIOUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ImageIOUtil__s_read_1__pO(p_file: s64) s64 {
+    ImageIOUtil__clinit();
+    var l_file: s64 = p_file;
+    return ImageIO__s_read_1__hU(AbFileNativeUtil__s_get_1__hO(l_file));
+    return 0s64;
+    return 0s64;
+}
+func ImageIOUtil__s_write_3__pOSO(p_renderedImage: s64, p_name: s64, p_file: s64) s64 {
+    ImageIOUtil__clinit();
+    var l_renderedImage: s64 = p_renderedImage;
+    var l_name: s64 = p_name;
+    var l_file: s64 = p_file;
+    return ImageIO__s_write_3__hOSU(l_renderedImage, l_name, AbFileNativeUtil__s_get_1__hO(l_file));
+    return 0s64;
+    return 0s64;
+}
+

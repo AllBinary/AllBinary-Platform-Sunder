@@ -1,0 +1,111 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.util.cache
+# jclass BaseCircularPool extends Object
+# jfield BaseCircularPool circularIndexUtil OBJECT_ARRAY
+var BaseCircularPool__sinit: s64 = 0s64;
+func BaseCircularPool__clinit() s64 {
+    if (BaseCircularPool__sinit != 0s64) {
+        return 0s64;
+    }
+    BaseCircularPool__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BaseCircularPool__initFields(this: s64) s64 {
+    BaseCircularPool__uset_circularIndexUtil(this, CircularIndexUtil__sget_NULL_CIRCULAR_INDEX_UTIL());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseCircularPool__uset_OBJECT_ARRAY(this, jgetf_NULL_OBJECT_ARRAY(NullUtil__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseCircularPool__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return BaseCircularPool__initFields(this);
+    return 0s64;
+}
+func BaseCircularPool__new_0() s64 {
+    BaseCircularPool__clinit();
+    var this: s64 = jnew(jcid_BaseCircularPool, jsize_BaseCircularPool);
+    BaseCircularPool__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BaseCircularPool__m_getNextInstance_0(this: s64) s64 {
+    var l_anyType: s64 = jr_aget(BaseCircularPool__uget_OBJECT_ARRAY(this), jm_getIndex_0(BaseCircularPool__uget_circularIndexUtil(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_next_0(BaseCircularPool__uget_circularIndexUtil(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_anyType;
+    return 0s64;
+    return 0s64;
+}
+func BaseCircularPool__m_init_1__pO(this: s64, p_allBinaryObjectFactoryInterface: s64) s64 {
+    var l_allBinaryObjectFactoryInterface: s64 = p_allBinaryObjectFactoryInterface;
+    jm_setIndex_1__hI(BaseCircularPool__uget_circularIndexUtil(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_getSize_0(BaseCircularPool__uget_circularIndexUtil(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N66710: bool = true;
+        for true {
+            if (not jfirst_N66710) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N66710 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jr_aset(BaseCircularPool__uget_OBJECT_ARRAY(this), l_index, jm_getInstance_0(l_allBinaryObjectFactoryInterface));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseCircularPool__m_getInstance_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    return jr_aget(BaseCircularPool__uget_OBJECT_ARRAY(this), l_index);
+    return 0s64;
+    return 0s64;
+}
+

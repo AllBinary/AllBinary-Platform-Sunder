@@ -1,0 +1,127 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.html.table
+# jclass HtmlTableData extends Object
+# jfield HtmlTableData LEFT RIGHT NONE TOP BOTTOM TOPBOT SIDES ALL BORDERED BASIC ROWS FRAMES
+var HtmlTableData__sinit: s64 = 0s64;
+var HtmlTableData__sv_instance: s64 = 0s64;
+func HtmlTableData__sget_instance() s64 {
+    HtmlTableData__clinit();
+    return HtmlTableData__sv_instance;
+    return 0s64;
+}
+func HtmlTableData__sset_instance(v: s64) s64 {
+    HtmlTableData__clinit();
+    HtmlTableData__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func HtmlTableData__clinit() s64 {
+    if (HtmlTableData__sinit != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__sinit = 1s64;
+    Object__clinit();
+    HtmlTableData__sv_instance = HtmlTableData__new_0();
+    return 0s64;
+    return 0s64;
+}
+func HtmlTableData__initFields(this: s64) s64 {
+    HtmlTableData__uset_LEFT(this, jgetf_LEFT(CommonStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_RIGHT(this, jgetf_RIGHT(CommonStrings__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_NONE(this, jr_literal(&jls_25d3533e98e5, startof("none\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_TOP(this, jr_literal(&jls_b64643a405c7, startof("top\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_BOTTOM(this, jr_literal(&jls_b07291b616af, startof("bottom\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_TOPBOT(this, jr_literal(&jls_e9ecdbd5cbb4, startof("topbot\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_SIDES(this, jr_literal(&jls_fdbec9072e1d, startof("sides\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_ALL(this, jr_literal(&jls_3927900312d9, startof("all\0"), 3s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_BORDERED(this, jr_literal(&jls_dfe525471f88, startof("border\0"), 6s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_BASIC(this, jr_literal(&jls_556c1d74b54f, startof("basic\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_ROWS(this, jr_literal(&jls_5d353291ddd6, startof("rows\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlTableData__uset_FRAMES(this, jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(7s64), 0s64, HtmlTableData__uget_NONE(this)), 1s64, HtmlTableData__uget_TOP(this)), 2s64, HtmlTableData__uget_BOTTOM(this)), 3s64, HtmlTableData__uget_TOPBOT(this)), 4s64, HtmlTableData__uget_SIDES(this)), 5s64, HtmlTableData__uget_ALL(this)), 6s64, HtmlTableData__uget_BORDERED(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlTableData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return HtmlTableData__initFields(this);
+    return 0s64;
+}
+func HtmlTableData__new_0() s64 {
+    HtmlTableData__clinit();
+    var this: s64 = jnew(jcid_HtmlTableData, jsize_HtmlTableData);
+    HtmlTableData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HtmlTableData__s_getInstance_0() s64 {
+    HtmlTableData__clinit();
+    return HtmlTableData__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_25d3533e98e5: s64 = 0s64;
+var jls_b64643a405c7: s64 = 0s64;
+var jls_b07291b616af: s64 = 0s64;
+var jls_e9ecdbd5cbb4: s64 = 0s64;
+var jls_fdbec9072e1d: s64 = 0s64;
+var jls_3927900312d9: s64 = 0s64;
+var jls_dfe525471f88: s64 = 0s64;
+var jls_556c1d74b54f: s64 = 0s64;
+var jls_5d353291ddd6: s64 = 0s64;
+

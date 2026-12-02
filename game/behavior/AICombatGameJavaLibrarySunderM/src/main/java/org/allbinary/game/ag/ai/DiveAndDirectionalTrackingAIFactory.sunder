@@ -1,0 +1,80 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass DiveAndDirectionalTrackingAIFactory extends Object implements ArtificialIntelligenceInterfaceFactoryInterface
+var DiveAndDirectionalTrackingAIFactory__sinit: s64 = 0s64;
+func DiveAndDirectionalTrackingAIFactory__clinit() s64 {
+    if (DiveAndDirectionalTrackingAIFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    DiveAndDirectionalTrackingAIFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func DiveAndDirectionalTrackingAIFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func DiveAndDirectionalTrackingAIFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return DiveAndDirectionalTrackingAIFactory__initFields(this);
+    return 0s64;
+}
+func DiveAndDirectionalTrackingAIFactory__new_0() s64 {
+    DiveAndDirectionalTrackingAIFactory__clinit();
+    var this: s64 = jnew(jcid_DiveAndDirectionalTrackingAIFactory, jsize_DiveAndDirectionalTrackingAIFactory);
+    DiveAndDirectionalTrackingAIFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func DiveAndDirectionalTrackingAIFactory__m_getInstance_3__pOOO(this: s64, p_hashtable: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    var l_hashtable: s64 = p_hashtable;
+    var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
+    var l_gameInput: s64 = p_gameInput;
+    var l_visitorCanBeNull: s64 = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_visitorCanBeNull == 0s64))) {
+        l_visitorCanBeNull = ThrustAIVisitorFactory__s_getInstance_0();
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_hashtable2: s64 = jm_getInstance_0(BasicProbabilityAIDataFactory__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hUU(l_hashtable2, BasicAI__sget_AI_VISITOR(), LastKeyAIVisitorFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_artificialIntelligenceInterface: s64 = jm_getInstance_3__hOOO(BasicRandomAIFactory__new_0(), l_hashtable2, l_ownerLayerInterface, l_gameInput);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return DiveAndDirectionalTrackingAI__new_4(l_ownerLayerInterface, l_artificialIntelligenceInterface, l_gameInput, l_visitorCanBeNull);
+    return 0s64;
+    return 0s64;
+}
+

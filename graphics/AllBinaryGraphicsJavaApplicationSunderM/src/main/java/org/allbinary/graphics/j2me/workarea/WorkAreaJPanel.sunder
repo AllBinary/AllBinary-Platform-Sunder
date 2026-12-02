@@ -1,0 +1,1050 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.j2me.workarea
+# jclass WorkAreaJPanel extends JPanel implements WorkAreaJPanelInterface MyCanvasEventListener EventListener Runnable
+# jfield WorkAreaJPanel logUtil canvasJPanelList canvasHolderJPanel name selectedFrame propertiesJPanel workAreaJTreeJPanel isPlaying innerJPanel
+var WorkAreaJPanel__sinit: s64 = 0s64;
+var WorkAreaJPanel__sv_document: s64 = 0s64;
+func WorkAreaJPanel__sget_document() s64 {
+    WorkAreaJPanel__clinit();
+    return WorkAreaJPanel__sv_document;
+    return 0s64;
+}
+func WorkAreaJPanel__sset_document(v: s64) s64 {
+    WorkAreaJPanel__clinit();
+    WorkAreaJPanel__sv_document = v;
+    return v;
+    return 0s64;
+}
+func WorkAreaJPanel__clinit() s64 {
+    if (WorkAreaJPanel__sinit != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel__sinit = 1s64;
+    JPanel__clinit();
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__initFields(this: s64) s64 {
+    WorkAreaJPanel__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel__uset_isPlaying(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__init_4(this: s64, p_name: s64, p_dimension: s64, p_x: s64, p_y: s64) s64 {
+    var l_name: s64 = p_name;
+    var l_dimension: s64 = p_dimension;
+    var l_x: s64 = p_x;
+    var l_y: s64 = p_y;
+    JPanel__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel__initFields(this);
+    for true {
+        jm_initComponents_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        WorkAreaJPanel__uset_name(this, l_name);
+        jm_initMyComponents_1__hO(this, l_dimension);
+        if (jexc != 0s64) {
+            break;
+        }
+        WorkAreaJPanel__uset_workAreaJTreeJPanel(this, WorkAreaJTreeJPanel__new_1(WorkAreaJPanel__uget_name(this)));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_canvasJPanel: s64 = CanvasJPanel__new_4(WorkAreaJPanel__uget_workAreaJTreeJPanel(this), jm_getSize_0(this), l_x, l_y);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        WorkAreaJPanel__uset_selectedFrame(this, 0s64);
+        jm_set_1__hO(WorkAreaJPanel__uget_propertiesJPanel(this), WorkAreaJPanel__uget_workAreaJTreeJPanel(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__new_4(p_name: s64, p_dimension: s64, p_x: s64, p_y: s64) s64 {
+    WorkAreaJPanel__clinit();
+    var this: s64 = jnew(jcid_WorkAreaJPanel, jsize_WorkAreaJPanel);
+    WorkAreaJPanel__init_4(this, p_name, p_dimension, p_x, p_y);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WorkAreaJPanel__init_2(this: s64, p_workAreaDom: s64, p_dimension: s64) s64 {
+    var l_workAreaDom: s64 = p_workAreaDom;
+    var l_dimension: s64 = p_dimension;
+    JPanel__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel__initFields(this);
+    for true {
+        jm_initComponents_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        WorkAreaJPanel__uset_name(this, jm_getName_0(l_workAreaDom));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_initMyComponents_1__hO(this, l_dimension);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_canvasNodeList: s64 = jm_getCanvasNodes_0(l_workAreaDom);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_numberOfFrames: s64 = jm_size_0(l_canvasNodeList);
+        if (jexc != 0s64) {
+            break;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N75398: bool = true;
+            for true {
+                if (not jfirst_N75398) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N75398 = false;
+                if (not jt(jb((l_index < l_numberOfFrames)))) {
+                    break;
+                }
+                var l_node: s64 = jm_get_1__hI(l_canvasNodeList, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                var l_canvasJPanel: s64 = CanvasJPanel__new_3(WorkAreaJPanel__uget_workAreaJTreeJPanel(this), jm_getSize_0(this), CanvasDom__new_1(l_node));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_canvasJPanel);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        WorkAreaJPanel__uset_selectedFrame(this, 0s64);
+        jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_set_1__hO(WorkAreaJPanel__uget_propertiesJPanel(this), WorkAreaJPanel__uget_workAreaJTreeJPanel(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(LOGGING__s_contains_1__hU(LOGGING__sget_LOADINGERROR())) {
+            jm_put_4__hSOSU(WorkAreaJPanel__uget_logUtil(this), jr_literal(&jls_ac910d4493a8, startof("Constructor Error\0"), 17s64), this, jr_literal(&jls_fe722aaec345, startof("WorkAreaJPanel\0"), 14s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__new_2(p_workAreaDom: s64, p_dimension: s64) s64 {
+    WorkAreaJPanel__clinit();
+    var this: s64 = jnew(jcid_WorkAreaJPanel, jsize_WorkAreaJPanel);
+    WorkAreaJPanel__init_2(this, p_workAreaDom, p_dimension);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WorkAreaJPanel__m_initMyComponents_1__pO(this: s64, p_dimension: s64) s64 {
+    var l_dimension: s64 = p_dimension;
+    WorkAreaJPanel__uset_workAreaJTreeJPanel(this, WorkAreaJTreeJPanel__new_1(WorkAreaJPanel__uget_name(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel__uset_canvasHolderJPanel(this, JPanel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setSize_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_dimension);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), GridLayout__new_2(1s64, 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setSize_1__hO(this, l_dimension);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel__uset_canvasJPanelList(this, LinkedList__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_gridBagLayout: s64 = GridBagLayout__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_gridBagConstraints: s64 = GridBagConstraints__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setLayout_1__hO(WorkAreaJPanel__uget_innerJPanel(this), l_gridBagLayout);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jsetf_gridx(l_gridBagConstraints, 0s64);
+    jsetf_gridy(l_gridBagConstraints, 0s64);
+    jsetf_gridwidth(l_gridBagConstraints, 1s64);
+    jsetf_fill(l_gridBagConstraints, GridBagConstraints__sget_BOTH());
+    jsetf_weightx(l_gridBagConstraints, jd(0.05f64));
+    jsetf_weighty(l_gridBagConstraints, jd(0.05f64));
+    var l_toolJPanel: s64 = ToolJPanel__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setConstraints_2__hOO(l_gridBagLayout, l_toolJPanel, l_gridBagConstraints);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(WorkAreaJPanel__uget_innerJPanel(this), l_toolJPanel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_gridBagConstraints = GridBagConstraints__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jsetf_gridx(l_gridBagConstraints, 1s64);
+    jsetf_gridy(l_gridBagConstraints, 0s64);
+    jsetf_gridwidth(l_gridBagConstraints, 6s64);
+    jsetf_fill(l_gridBagConstraints, GridBagConstraints__sget_BOTH());
+    jsetf_weightx(l_gridBagConstraints, 1s64);
+    jsetf_weighty(l_gridBagConstraints, 1s64);
+    jm_setConstraints_2__hOO(l_gridBagLayout, WorkAreaJPanel__uget_canvasHolderJPanel(this), l_gridBagConstraints);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel__uget_canvasHolderJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    l_gridBagConstraints = GridBagConstraints__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jsetf_gridx(l_gridBagConstraints, 8s64);
+    jsetf_gridy(l_gridBagConstraints, 0s64);
+    jsetf_gridwidth(l_gridBagConstraints, GridBagConstraints__sget_REMAINDER());
+    jsetf_fill(l_gridBagConstraints, GridBagConstraints__sget_BOTH());
+    jsetf_weightx(l_gridBagConstraints, jd(0.1f64));
+    jsetf_weighty(l_gridBagConstraints, jd(0.1f64));
+    WorkAreaJPanel__uset_propertiesJPanel(this, PropertiesJPanel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setConstraints_2__hOO(l_gridBagLayout, WorkAreaJPanel__uget_propertiesJPanel(this), l_gridBagConstraints);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hO(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel__uget_propertiesJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    MyCanvasEventService__s_addListener_1__hO(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_getCanvasHashMap_0(this: s64) s64 {
+    var l_canvasJPanelHashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N77447: bool = true;
+        for true {
+            if (not jfirst_N77447) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N77447 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_canvasJPanel: s64 = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_put_2__hUO(l_canvasJPanelHashMap, jm_getTreeNode_0(l_canvasJPanel), Integer__new_1(l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_canvasJPanelHashMap;
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_play_0(this: s64) s64 {
+    WorkAreaJPanel__uset_isPlaying(this, 1s64);
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_stop_0(this: s64) s64 {
+    WorkAreaJPanel__uset_isPlaying(this, 0s64);
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_isPlaying_0(this: s64) s64 {
+    return WorkAreaJPanel__uget_isPlaying(this);
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_getName_0(this: s64) s64 {
+    return WorkAreaJPanel__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_setName_1__pS(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    WorkAreaJPanel__uset_name(this, l_value);
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_disableCanvas_0(this: s64) s64 {
+    jm_removeAll_0(WorkAreaJPanel__uget_canvasHolderJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_enableCanvas_0(this: s64) s64 {
+    jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), jm_getCurrentFrame_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_deselect_0(this: s64) s64 {
+    JPanel__m_setVisible_1__hZ(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_select_0(this: s64) s64 {
+    JPanel__m_setVisible_1__hZ(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((jm_getComponentCount_0(WorkAreaJPanel__uget_canvasHolderJPanel(this)) == 1s64))) {
+        var l_component: s64 = jm_getComponent_1__hI(WorkAreaJPanel__uget_canvasHolderJPanel(this), 0s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((l_component != 0s64))) {
+            jm_repaint_0(l_component);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_changeZoom_1__pI(this: s64, p_factor: s64) s64 {
+    var l_factor: s64 = p_factor;
+    var l_size: s64 = jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N78385: bool = true;
+        for true {
+            if (not jfirst_N78385) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N78385 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_canvasJPanel: s64 = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setZoom_1__hI(jm_getGrid_0(l_canvasJPanel), ji((jm_getZoom_0(jm_getGrid_0(l_canvasJPanel)) +% l_factor)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_getCurrentFrame_0(this: s64) s64 {
+    return jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), WorkAreaJPanel__uget_selectedFrame(this));
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_initDuplicate_1__pO(this: s64, p_newCanvasJPanel: s64) s64 {
+    var l_newCanvasJPanel: s64 = p_newCanvasJPanel;
+    if jt(jb((l_newCanvasJPanel != 0s64))) {
+        jm_add_1__hO(WorkAreaJPanel__uget_canvasJPanelList(this), l_newCanvasJPanel);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_select_1__hI(this, ji((jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this)) -% 1s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_duplicate_1__pO(this: s64, p_treeNode: s64) s64 {
+    var l_treeNode: s64 = p_treeNode;
+    var l_canvasJPanelHashMap: s64 = jm_getCanvasHashMap_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_containsKey_1__hO(l_canvasJPanelHashMap, l_treeNode)) {
+        var l_frameInteger: s64 = jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_canvasJPanel: s64 = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), jm_intValue_0(l_frameInteger));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_initDuplicate_1__hU(this, jm_duplicate_0(l_canvasJPanel));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_autoRotate_2__pII(this: s64, p_increments: s64, p_totalAngle: s64) s64 {
+    var l_increments: s64 = p_increments;
+    var l_totalAngle: s64 = p_totalAngle;
+    var l_incrementAngle: s64 = (jidiv(l_totalAngle, l_increments));
+    if true {
+        var l_index: s64 = 1s64;
+        var jfirst_N79237: bool = true;
+        for true {
+            if (not jfirst_N79237) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N79237 = false;
+            if (not jt(jb((l_index < l_increments)))) {
+                break;
+            }
+            var l_canvasJPanel: s64 = jm_getCurrentFrame_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_newCanvasJPanel: s64 = jm_duplicate_0(l_canvasJPanel);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_setAngle_1__hI(l_newCanvasJPanel, ji((l_incrementAngle *% l_index)));
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_initDuplicate_1__hO(this, l_newCanvasJPanel);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_explodeAll_0(this: s64) s64 {
+    var l_canvasJPanel: s64 = jm_getCurrentFrame_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_explodeAll_0(l_canvasJPanel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_autoExplode_2__pII(this: s64, p_numberOfFrames: s64, p_explodeType: s64) s64 {
+    var l_numberOfFrames: s64 = p_numberOfFrames;
+    var l_explodeType: s64 = p_explodeType;
+    if true {
+        var l_index: s64 = 1s64;
+        var jfirst_N79638: bool = true;
+        for true {
+            if (not jfirst_N79638) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N79638 = false;
+            if (not jt(jb((l_index < l_numberOfFrames)))) {
+                break;
+            }
+            var l_canvasJPanel: s64 = jm_getCurrentFrame_0(this);
+            if (jexc != 0s64) {
+                break;
+            }
+            var l_newCanvasJPanel: s64 = jm_duplicate_0(l_canvasJPanel);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_explode_2__hII(l_newCanvasJPanel, ji((l_index +% 1s64)), l_explodeType);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_initDuplicate_1__hO(this, l_newCanvasJPanel);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_autoMirror_0(this: s64) s64 {
+    var l_canvasJPanel: s64 = jm_getCurrentFrame_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_newCanvasJPanel: s64 = jm_duplicate_0(l_canvasJPanel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_mirror_0(l_newCanvasJPanel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_initDuplicate_1__hO(this, l_newCanvasJPanel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_select_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    if jt(jb((l_index < jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this))))) {
+        var l_canvasJPanel: s64 = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((l_canvasJPanel != 0s64))) {
+            jm_removeAll_0(WorkAreaJPanel__uget_canvasHolderJPanel(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_add_1__hO(WorkAreaJPanel__uget_canvasHolderJPanel(this), l_canvasJPanel);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            WorkAreaJPanel__uset_selectedFrame(this, l_index);
+            jm_changed_0(l_canvasJPanel);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_repaint_0(WorkAreaJPanel__uget_canvasHolderJPanel(this));
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_repaint_0(l_canvasJPanel);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_select_1__pO(this: s64, p_treeNode: s64) s64 {
+    var l_treeNode: s64 = p_treeNode;
+    var l_canvasJPanelHashMap: s64 = jm_getCanvasHashMap_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_frameInteger: s64 = jm_get_1__hO(l_canvasJPanelHashMap, l_treeNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_frameInteger != 0s64))) {
+        jm_select_1__hI(this, jm_intValue_0(l_frameInteger));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__s_getDocument_0() s64 {
+    WorkAreaJPanel__clinit();
+    return WorkAreaJPanel__sget_document();
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_toDocument_0(this: s64) s64 {
+    WorkAreaJPanel__sset_document(jm_createDocument_0(DomHelper__s_getInstance_0()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_workAreaNode: s64 = jm_createElement_1__hS(WorkAreaJPanel__sget_document(), WorkAreaDom__sget_WORKAREA());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nameNode: s64 = jm_createElement_1__hS(WorkAreaJPanel__sget_document(), WorkAreaDom__sget_NAME());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nameTextNode: s64 = jm_createTextNode_1__hS(WorkAreaJPanel__sget_document(), WorkAreaJPanel__uget_name(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hO(l_nameNode, l_nameTextNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_framesNode: s64 = jm_createElement_1__hS(WorkAreaJPanel__sget_document(), WorkAreaDom__sget_FRAMES());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N81123: bool = true;
+        for true {
+            if (not jfirst_N81123) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N81123 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            var l_canvasJPanel: s64 = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+            jm_appendChild_1__hU(l_framesNode, jm_toDom_0(l_canvasJPanel));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hO(l_workAreaNode, l_nameNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hO(l_workAreaNode, l_framesNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendChild_1__hO(WorkAreaJPanel__sget_document(), l_workAreaNode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return WorkAreaJPanel__uget_document(this);
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_initComponents_0(this: s64) s64 {
+    WorkAreaJPanel__uset_innerJPanel(this, JPanel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel__u_setLayout_1__hO(this, GridLayout__new_2(1s64, 1s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_addKeyListener_1__hO(WorkAreaJPanel__uget_innerJPanel(this), WorkAreaJPanel_1__new_1(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel__u_add_1__hO(this, WorkAreaJPanel__uget_innerJPanel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_innerJPanelKeyReleased_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_literal(&jls_9437012fef4f, startof("Key Pressed1\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_innerJPanelKeyPressed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_literal(&jls_3867e60b8022, startof("Key Pressed2\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_innerJPanelKeyTyped_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_literal(&jls_abe653a8ad6e, startof("Key Pressed3\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_keyPressed_1__pO(this: s64, p_keyEvent: s64) s64 {
+    var l_keyEvent: s64 = p_keyEvent;
+    jm_keyPressed_1__hO(jm_getCurrentFrame_0(this), l_keyEvent);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_keyReleased_1__pO(this: s64, p_keyEvent: s64) s64 {
+    var l_keyEvent: s64 = p_keyEvent;
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_keyTyped_1__pO(this: s64, p_keyEvent: s64) s64 {
+    var l_keyEvent: s64 = p_keyEvent;
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_delete_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    var l_canvasJPanelHashMap: s64 = jm_getCanvasHashMap_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jm_containsKey_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt))) {
+        jm_removeAll_0(WorkAreaJPanel__uget_canvasHolderJPanel(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_frameInt: s64 = jm_get_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_removeAt_1(WorkAreaJPanel__uget_canvasJPanelList(this), jm_intValue_0(l_frameInt));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_select_1__hI(this, jm_intValue_0(l_frameInt));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_duplicate_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_duplicate_1__hU(this, jm_getTreeNode_0(l_evt));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_select_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_select_1__hU(this, jm_getTreeNode_0(l_evt));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_literal(&jls_27a20ae8eb99, startof("Frame Selected\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_rotate_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    var l_canvasJPanelHashMap: s64 = jm_getCanvasHashMap_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_treeNode: s64 = jm_getTreeNode_0(l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_frameInt: s64 = jm_get_1__hU(l_canvasJPanelHashMap, jm_getTreeNode_0(l_evt));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_canvasJPanel: s64 = jm_get_1__hI(WorkAreaJPanel__uget_canvasJPanelList(this), jm_intValue_0(l_frameInt));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_canvasJPanel != 0s64))) {
+        jm_addAngle_1__hD(l_canvasJPanel, jm_getAngle_0(l_evt));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_select_1__hI(this, jm_intValue_0(l_frameInt));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    jm_setStatus_1__hS(StatusFactory__s_getInstance_0(), jr_literal(&jls_8879ab8ab836, startof("Canvas Rotated\0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_explode_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_explodeAll_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_autoExplode_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_autoExplode_2__hII(this, 10s64, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_center_0(this: s64) s64 {
+    var l_canvasJPanel: s64 = jm_getCurrentFrame_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_center_0(l_canvasJPanel);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_center_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    jm_center_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel__m_run_0(this: s64) s64 {
+    for true {
+        for (jt(1s64)) {
+            if jt(jm_isPlaying_0(this)) {
+                var l_size: s64 = jm_size_0(WorkAreaJPanel__uget_canvasJPanelList(this));
+                if (jexc != 0s64) {
+                    break;
+                }
+                if true {
+                    var l_index: s64 = 0s64;
+                    var jfirst_N83661: bool = true;
+                    for true {
+                        if (not jfirst_N83661) {
+                            l_index = ji((l_index +% 1s64));
+                        }
+                        jfirst_N83661 = false;
+                        if (not jt(jb((l_index < l_size)))) {
+                            break;
+                        }
+                        if jt(jnot(jm_isPlaying_0(this))) {
+                            break;
+                        }
+                        jm_select_1__hI(this, l_index);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                        Thread__s_sleep_1__hI(100s64);
+                        if (jexc != 0s64) {
+                            break;
+                        }
+                    }
+                }
+                if (jexc != 0s64) {
+                    break;
+                }
+            } else {
+                Thread__s_sleep_1__hI(500s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            Thread__s_sleep_1__hI(250s64);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass WorkAreaJPanel_1 extends KeyAdapter
+# jfield WorkAreaJPanel_1 jouter
+# jouter WorkAreaJPanel_1 WorkAreaJPanel
+func WorkAreaJPanel_1__clinit() s64 {
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel_1__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel_1__new_1(p_jouter: s64) s64 {
+    var this: s64 = jnew(jcid_WorkAreaJPanel_1, jsize_WorkAreaJPanel_1);
+    WorkAreaJPanel_1__uset_jouter(this, p_jouter);
+    KeyAdapter__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    WorkAreaJPanel_1__initFields(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WorkAreaJPanel_1__m_keyTyped_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    WorkAreaJPanel_1__u_innerJPanelKeyTyped_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel_1__m_keyPressed_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    WorkAreaJPanel_1__u_innerJPanelKeyPressed_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func WorkAreaJPanel_1__m_keyReleased_1__pO(this: s64, p_evt: s64) s64 {
+    var l_evt: s64 = p_evt;
+    WorkAreaJPanel_1__u_innerJPanelKeyReleased_1__hU(this, l_evt);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_ac910d4493a8: s64 = 0s64;
+var jls_fe722aaec345: s64 = 0s64;
+var jls_9437012fef4f: s64 = 0s64;
+var jls_3867e60b8022: s64 = 0s64;
+var jls_abe653a8ad6e: s64 = 0s64;
+var jls_27a20ae8eb99: s64 = 0s64;
+var jls_8879ab8ab836: s64 = 0s64;
+

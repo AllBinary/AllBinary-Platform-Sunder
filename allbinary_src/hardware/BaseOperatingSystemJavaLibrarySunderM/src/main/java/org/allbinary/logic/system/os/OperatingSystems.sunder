@@ -1,0 +1,140 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.os
+# jclass OperatingSystems extends Object
+# jfield OperatingSystems LINUX WINDOWS SOLARIS WINDOWS2000 WINDOWS_NT WINDOWS_10 WINDOWS_11 WINDOWS_VISTA WINDOWS_XP ANDROID HARMONY unknownSpecificOSAllowed
+var OperatingSystems__sinit: s64 = 0s64;
+var OperatingSystems__sv_instance: s64 = 0s64;
+func OperatingSystems__sget_instance() s64 {
+    OperatingSystems__clinit();
+    return OperatingSystems__sv_instance;
+    return 0s64;
+}
+func OperatingSystems__sset_instance(v: s64) s64 {
+    OperatingSystems__clinit();
+    OperatingSystems__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OperatingSystems__clinit() s64 {
+    if (OperatingSystems__sinit != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__sinit = 1s64;
+    Object__clinit();
+    OperatingSystems__sv_instance = OperatingSystems__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystems__initFields(this: s64) s64 {
+    OperatingSystems__uset_LINUX(this, jr_literal(&jls_6cf44723a860, startof("Linux\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_WINDOWS(this, jr_literal(&jls_0cb854a378eb, startof("Windows\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_SOLARIS(this, jr_literal(&jls_be5dd2e1f2e5, startof("Solaris\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_WINDOWS2000(this, jr_literal(&jls_9b02060b0074, startof("Windows 2000\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_WINDOWS_NT(this, jr_literal(&jls_65393b54ef3f, startof("Windows NT\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_WINDOWS_10(this, jr_literal(&jls_2ea7bb786244, startof("Windows 10\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_WINDOWS_11(this, jr_literal(&jls_990cd8a740ca, startof("Windows 11\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_WINDOWS_VISTA(this, jr_literal(&jls_bc1a6411327d, startof("Windows Vista\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_WINDOWS_XP(this, jr_literal(&jls_87cefda1a682, startof("Windows XP\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_ANDROID(this, OperatingSystems__uget_LINUX(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_HARMONY(this, jr_literal(&jls_2bc041fba86d, startof("HarmonyOS\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__uset_unknownSpecificOSAllowed(this, 1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystems__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    OperatingSystems__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystems__new_0() s64 {
+    OperatingSystems__clinit();
+    var this: s64 = jnew(jcid_OperatingSystems, jsize_OperatingSystems);
+    OperatingSystems__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OperatingSystems__m_isUnknownSpecificOSAllowed_0(this: s64) s64 {
+    return OperatingSystems__uget_unknownSpecificOSAllowed(this);
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystems__m_setUnknownSpecificOSAllowed_1__pZ(this: s64, p_aUnknownSpecificOSAllowed: s64) s64 {
+    var l_aUnknownSpecificOSAllowed: s64 = p_aUnknownSpecificOSAllowed;
+    OperatingSystems__uset_unknownSpecificOSAllowed(this, l_aUnknownSpecificOSAllowed);
+    return 0s64;
+    return 0s64;
+}
+func OperatingSystems__s_getInstance_0() s64 {
+    OperatingSystems__clinit();
+    return OperatingSystems__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+var jls_6cf44723a860: s64 = 0s64;
+var jls_0cb854a378eb: s64 = 0s64;
+var jls_be5dd2e1f2e5: s64 = 0s64;
+var jls_9b02060b0074: s64 = 0s64;
+var jls_65393b54ef3f: s64 = 0s64;
+var jls_2ea7bb786244: s64 = 0s64;
+var jls_990cd8a740ca: s64 = 0s64;
+var jls_bc1a6411327d: s64 = 0s64;
+var jls_87cefda1a682: s64 = 0s64;
+var jls_2bc041fba86d: s64 = 0s64;
+

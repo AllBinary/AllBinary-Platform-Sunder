@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.module.generic
+# jclass GenericModuleFactory extends AbstractInputAutomationFactory
+var GenericModuleFactory__sinit: s64 = 0s64;
+var GenericModuleFactory__sv_NAME: s64 = 0s64;
+func GenericModuleFactory__sget_NAME() s64 {
+    GenericModuleFactory__clinit();
+    return GenericModuleFactory__sv_NAME;
+    return 0s64;
+}
+func GenericModuleFactory__sset_NAME(v: s64) s64 {
+    GenericModuleFactory__clinit();
+    GenericModuleFactory__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func GenericModuleFactory__clinit() s64 {
+    if (GenericModuleFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    GenericModuleFactory__sinit = 1s64;
+    AbstractInputAutomationFactory__clinit();
+    GenericModuleFactory__sv_NAME = jr_concat(jr_literal(&jls_f562fb0f5a7b, startof("Generic\0"), 7s64), InputAutomationModuleData__sget_MODULE_NAME_END());
+    return 0s64;
+    return 0s64;
+}
+func GenericModuleFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericModuleFactory__init_0(this: s64) s64 {
+    AbstractInputAutomationFactory__init_2(this, GenericModuleFactory__uget_NAME(this), GenericModuleConfigurationJPanel__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericModuleFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericModuleFactory__new_0() s64 {
+    GenericModuleFactory__clinit();
+    var this: s64 = jnew(jcid_GenericModuleFactory, jsize_GenericModuleFactory);
+    GenericModuleFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GenericModuleFactory__m_getInstance_0(this: s64) s64 {
+    var l_genericProfile: s64 = jm_getSelectedGenericProfile_0((jm_getConfigurationJPanel_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_inputAutomationActionInterface: s64 = GenericInputAutomationAction__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GenericInputAutomationWorker__new_4(l_inputAutomationActionInterface, l_genericProfile, NoMotionRectangleConstraints__new_0(), NoImageComparatorConstraints__new_0());
+    return 0s64;
+    return 0s64;
+}
+var jls_f562fb0f5a7b: s64 = 0s64;
+

@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user.commerce.money.payment.types
+# jclass CreditCardType extends Object
+# jfield CreditCardType name
+var CreditCardType__sinit: s64 = 0s64;
+var CreditCardType__sv_MAXLEN: s64 = 0s64;
+func CreditCardType__sget_MAXLEN() s64 {
+    CreditCardType__clinit();
+    return CreditCardType__sv_MAXLEN;
+    return 0s64;
+}
+func CreditCardType__sset_MAXLEN(v: s64) s64 {
+    CreditCardType__clinit();
+    CreditCardType__sv_MAXLEN = v;
+    return v;
+    return 0s64;
+}
+func CreditCardType__clinit() s64 {
+    if (CreditCardType__sinit != 0s64) {
+        return 0s64;
+    }
+    CreditCardType__sinit = 1s64;
+    Object__clinit();
+    CreditCardType__sv_MAXLEN = 19s64;
+    return 0s64;
+    return 0s64;
+}
+func CreditCardType__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CreditCardType__init_1(this: s64, p_cardType: s64) s64 {
+    var l_cardType: s64 = p_cardType;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CreditCardType__initFields(this);
+    CreditCardType__uset_name(this, l_cardType);
+    return 0s64;
+    return 0s64;
+}
+func CreditCardType__new_1(p_cardType: s64) s64 {
+    CreditCardType__clinit();
+    var this: s64 = jnew(jcid_CreditCardType, jsize_CreditCardType);
+    CreditCardType__init_1(this, p_cardType);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CreditCardType__m_toString_0(this: s64) s64 {
+    return CreditCardType__uget_name(this);
+    return 0s64;
+    return 0s64;
+}
+

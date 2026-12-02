@@ -1,0 +1,116 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.layer
+# jclass LayerProcessor extends Object implements LayerProcessorInterface
+# jfield LayerProcessor commonStrings layerManager
+var LayerProcessor__sinit: s64 = 0s64;
+func LayerProcessor__clinit() s64 {
+    if (LayerProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    LayerProcessor__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func LayerProcessor__initFields(this: s64) s64 {
+    LayerProcessor__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerProcessor__init_1(this: s64, p_layerManager: s64) s64 {
+    var l_layerManager: s64 = p_layerManager;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    LayerProcessor__initFields(this);
+    LayerProcessor__uset_layerManager(this, l_layerManager);
+    return 0s64;
+    return 0s64;
+}
+func LayerProcessor__new_1(p_layerManager: s64) s64 {
+    LayerProcessor__clinit();
+    var this: s64 = jnew(jcid_LayerProcessor, jsize_LayerProcessor);
+    LayerProcessor__init_1(this, p_layerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func LayerProcessor__m_processAt_3__pOOI(this: s64, p_allBinaryLayerManager: s64, p_layerInterface: s64, p_index: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_index: s64 = p_index;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerProcessor__m_isProcessorLayer_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    jthrow(Exception__new_1(jgetf_NOT_IMPLEMENTED(LayerProcessor__uget_commonStrings(this))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func LayerProcessor__m_getLayerManager_0(this: s64) s64 {
+    return LayerProcessor__uget_layerManager(this);
+    return 0s64;
+    return 0s64;
+}
+func LayerProcessor__m_process_1__pO(this: s64, p_allBinaryLayerManager: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    var l_layerManager: s64 = jm_getLayerManager_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_size: s64 = jm_getSize_0(l_layerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N69925: bool = true;
+        for true {
+            if (not jfirst_N69925) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69925 = false;
+            if (not jt(jb((l_index < l_size)))) {
+                break;
+            }
+            jm_processAt_3__hOOI(this, l_allBinaryLayerManager, jm_getLayerAt_1__hI(l_layerManager, l_index), l_index);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

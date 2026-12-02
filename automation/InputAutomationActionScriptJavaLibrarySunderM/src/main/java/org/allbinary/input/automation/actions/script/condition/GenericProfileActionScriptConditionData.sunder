@@ -1,0 +1,65 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition
+# jclass GenericProfileActionScriptConditionData extends Object
+var GenericProfileActionScriptConditionData__sinit: s64 = 0s64;
+var GenericProfileActionScriptConditionData__sv_NAME: s64 = 0s64;
+func GenericProfileActionScriptConditionData__sget_NAME() s64 {
+    GenericProfileActionScriptConditionData__clinit();
+    return GenericProfileActionScriptConditionData__sv_NAME;
+    return 0s64;
+}
+func GenericProfileActionScriptConditionData__sset_NAME(v: s64) s64 {
+    GenericProfileActionScriptConditionData__clinit();
+    GenericProfileActionScriptConditionData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+func GenericProfileActionScriptConditionData__clinit() s64 {
+    if (GenericProfileActionScriptConditionData__sinit != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionScriptConditionData__sinit = 1s64;
+    Object__clinit();
+    GenericProfileActionScriptConditionData__sv_NAME = jr_literal(&jls_c6c247c27615, startof("GENERIC_CONFIGURATION_PROFILE_ACTION_IF_NAME\0"), 44s64);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionScriptConditionData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionScriptConditionData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    GenericProfileActionScriptConditionData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func GenericProfileActionScriptConditionData__new_0() s64 {
+    GenericProfileActionScriptConditionData__clinit();
+    var this: s64 = jnew(jcid_GenericProfileActionScriptConditionData, jsize_GenericProfileActionScriptConditionData);
+    GenericProfileActionScriptConditionData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_c6c247c27615: s64 = 0s64;
+

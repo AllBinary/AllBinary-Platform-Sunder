@@ -1,0 +1,224 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.math
+# jclass SmallLongFactory extends Object
+# jfield SmallLongFactory NEGATIVE_MAX POSITIVE_MAX INTEGER_ARRAY STRING_ARRAY MIN lastMin lastNegativeMin
+var SmallLongFactory__sinit: s64 = 0s64;
+var SmallLongFactory__sv_instance: s64 = 0s64;
+func SmallLongFactory__sget_instance() s64 {
+    SmallLongFactory__clinit();
+    return SmallLongFactory__sv_instance;
+    return 0s64;
+}
+func SmallLongFactory__sset_instance(v: s64) s64 {
+    SmallLongFactory__clinit();
+    SmallLongFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func SmallLongFactory__clinit() s64 {
+    if (SmallLongFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    SmallLongFactory__sinit = 1s64;
+    Object__clinit();
+    SmallLongFactory__sv_instance = SmallLongFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func SmallLongFactory__initFields(this: s64) s64 {
+    SmallLongFactory__uset_NEGATIVE_MAX(this, 500s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallLongFactory__uset_POSITIVE_MAX(this, 721s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallLongFactory__uset_INTEGER_ARRAY(this, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(this) +% SmallLongFactory__uget_POSITIVE_MAX(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallLongFactory__uset_STRING_ARRAY(this, jr_newArray(ji((SmallLongFactory__uget_NEGATIVE_MAX(this) +% SmallLongFactory__uget_POSITIVE_MAX(this)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallLongFactory__uset_MIN(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallLongFactory__uset_lastMin(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallLongFactory__uset_lastNegativeMin(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SmallLongFactory__s_getInstance_0() s64 {
+    SmallLongFactory__clinit();
+    return SmallLongFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func SmallLongFactory__m_initWithRange_2__pII(this: s64, p_value: s64, p_negativeValue: s64) s64 {
+    var l_value: s64 = p_value;
+    var l_negativeValue: s64 = p_negativeValue;
+    if true {
+        var l_index: s64 = ji((l_value -% 1s64));
+        var jfirst_N66454: bool = true;
+        for true {
+            if (not jfirst_N66454) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N66454 = false;
+            if (not jt(jb((l_index >= SmallLongFactory__uget_lastMin(this))))) {
+                break;
+            }
+            jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((l_index +% SmallLongFactory__uget_NEGATIVE_MAX(this))), Long__new_1(l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = ji((l_negativeValue -% 1s64));
+        var jfirst_N66615: bool = true;
+        for true {
+            if (not jfirst_N66615) {
+                l_index = ji((l_index -% 1s64));
+            }
+            jfirst_N66615 = false;
+            if (not jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))) {
+                break;
+            }
+            jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji((0s64 -% l_index))));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((SmallLongFactory__uget_lastMin(this) < l_value))) {
+        SmallLongFactory__uset_lastMin(this, l_value);
+        SmallLongFactory__uset_MIN(this, l_value);
+    }
+    if jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < l_negativeValue))) {
+        SmallLongFactory__uset_lastNegativeMin(this, l_negativeValue);
+    }
+    return 0s64;
+    return 0s64;
+}
+func SmallLongFactory__m_init_0(this: s64) s64 {
+    if jt(jb((jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), 0s64) == 0s64))) {
+        if jt(jb((jt(jb((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)))) or jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))))))) {
+            if true {
+                var l_index: s64 = ji((SmallLongFactory__uget_POSITIVE_MAX(this) -% 1s64));
+                var jfirst_N67075: bool = true;
+                for true {
+                    if (not jfirst_N67075) {
+                        l_index = ji((l_index -% 1s64));
+                    }
+                    jfirst_N67075 = false;
+                    if (not jt(jb((l_index >= SmallLongFactory__uget_lastMin(this))))) {
+                        break;
+                    }
+                    jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((l_index +% SmallLongFactory__uget_NEGATIVE_MAX(this))), Long__new_1(l_index));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            if true {
+                var l_index: s64 = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) -% 1s64));
+                var jfirst_N67239: bool = true;
+                for true {
+                    if (not jfirst_N67239) {
+                        l_index = ji((l_index -% 1s64));
+                    }
+                    jfirst_N67239 = false;
+                    if (not jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))) {
+                        break;
+                    }
+                    jr_aset(SmallLongFactory__uget_INTEGER_ARRAY(this), l_index, Long__new_1(ji((0s64 -% l_index))));
+                    if (jexc != 0s64) {
+                        break;
+                    }
+                }
+            }
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            SmallLongFactory__uset_lastMin(this, SmallLongFactory__uget_POSITIVE_MAX(this));
+            SmallLongFactory__uset_lastNegativeMin(this, SmallLongFactory__uget_NEGATIVE_MAX(this));
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func SmallLongFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SmallLongFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SmallLongFactory__new_0() s64 {
+    SmallLongFactory__clinit();
+    var this: s64 = jnew(jcid_SmallLongFactory, jsize_SmallLongFactory);
+    SmallLongFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SmallLongFactory__m_getInstanceNoThrow_1__pL(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    if jt(jb((jladd(l_index, SmallLongFactory__uget_NEGATIVE_MAX(this)) > ji((jr_alen(SmallLongFactory__uget_INTEGER_ARRAY(this)) -% 1s64))))) {
+        return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji((((-1s64)) +% SmallLongFactory__uget_NEGATIVE_MAX(this))));
+    }
+    return jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), ji(((ji(l_index)) +% SmallLongFactory__uget_NEGATIVE_MAX(this))));
+    return 0s64;
+    return 0s64;
+}
+func SmallLongFactory__m_getString_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    var l_i: s64 = ji((l_index +% SmallLongFactory__uget_NEGATIVE_MAX(this)));
+    if jt(jb((jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i) == 0s64))) {
+        jr_aset(SmallLongFactory__uget_STRING_ARRAY(this), l_i, jm_toString_0(jr_aget(SmallLongFactory__uget_INTEGER_ARRAY(this), l_i)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return jr_aget(SmallLongFactory__uget_STRING_ARRAY(this), l_i);
+    return 0s64;
+    return 0s64;
+}
+

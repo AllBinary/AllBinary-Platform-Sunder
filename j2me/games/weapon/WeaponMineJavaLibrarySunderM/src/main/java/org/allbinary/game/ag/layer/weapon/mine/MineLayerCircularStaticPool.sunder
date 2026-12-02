@@ -1,0 +1,83 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.layer.weapon.mine
+# jclass MineLayerCircularStaticPool extends Object
+var MineLayerCircularStaticPool__sinit: s64 = 0s64;
+var MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL: s64 = 0s64;
+func MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL() s64 {
+    MineLayerCircularStaticPool__clinit();
+    return MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL;
+    return 0s64;
+}
+func MineLayerCircularStaticPool__sset_WEAPON_LAYER_CIRCULAR_STATIC_POOL(v: s64) s64 {
+    MineLayerCircularStaticPool__clinit();
+    MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = v;
+    return v;
+    return 0s64;
+}
+func MineLayerCircularStaticPool__clinit() s64 {
+    if (MineLayerCircularStaticPool__sinit != 0s64) {
+        return 0s64;
+    }
+    MineLayerCircularStaticPool__sinit = 1s64;
+    Object__clinit();
+    MineLayerCircularStaticPool__sv_WEAPON_LAYER_CIRCULAR_STATIC_POOL = WeaponLayerCircularPool__new_0();
+    return 0s64;
+    return 0s64;
+}
+func MineLayerCircularStaticPool__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func MineLayerCircularStaticPool__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return MineLayerCircularStaticPool__initFields(this);
+    return 0s64;
+}
+func MineLayerCircularStaticPool__new_0() s64 {
+    MineLayerCircularStaticPool__clinit();
+    var this: s64 = jnew(jcid_MineLayerCircularStaticPool, jsize_MineLayerCircularStaticPool);
+    MineLayerCircularStaticPool__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func MineLayerCircularStaticPool__s_init_1__pO(p_viewPositionFactoryInterface: s64) s64 {
+    MineLayerCircularStaticPool__clinit();
+    var l_viewPositionFactoryInterface: s64 = p_viewPositionFactoryInterface;
+    MineCountedPickedUpLayerInterfaceFactory__s_init_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_initAllBinaryLayerCircularPool_2__hOI(MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL(), MineLayerFactory__new_1(l_viewPositionFactoryInterface), 20s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func MineLayerCircularStaticPool__s_getInstance_0() s64 {
+    MineLayerCircularStaticPool__clinit();
+    return MineLayerCircularStaticPool__sget_WEAPON_LAYER_CIRCULAR_STATIC_POOL();
+    return 0s64;
+    return 0s64;
+}
+

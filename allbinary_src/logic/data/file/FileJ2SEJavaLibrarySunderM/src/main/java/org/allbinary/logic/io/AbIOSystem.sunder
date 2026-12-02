@@ -1,0 +1,90 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io
+# jclass AbIOSystem extends Object
+# jfield AbIOSystem type
+var AbIOSystem__sinit: s64 = 0s64;
+var AbIOSystem__sv_instance: s64 = 0s64;
+func AbIOSystem__sget_instance() s64 {
+    AbIOSystem__clinit();
+    return AbIOSystem__sv_instance;
+    return 0s64;
+}
+func AbIOSystem__sset_instance(v: s64) s64 {
+    AbIOSystem__clinit();
+    AbIOSystem__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AbIOSystem__clinit() s64 {
+    if (AbIOSystem__sinit != 0s64) {
+        return 0s64;
+    }
+    AbIOSystem__sinit = 1s64;
+    Object__clinit();
+    AbIOSystem__sv_instance = AbIOSystem__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AbIOSystem__initFields(this: s64) s64 {
+    AbIOSystem__uset_type(this, jr_literal(&jls_a8ba771451db, startof("java.io\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AbIOSystem__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return AbIOSystem__initFields(this);
+    return 0s64;
+}
+func AbIOSystem__new_0() s64 {
+    AbIOSystem__clinit();
+    var this: s64 = jnew(jcid_AbIOSystem, jsize_AbIOSystem);
+    AbIOSystem__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AbIOSystem__s_getInstance_0() s64 {
+    AbIOSystem__clinit();
+    return AbIOSystem__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AbIOSystem__m_getType_0(this: s64) s64 {
+    return AbIOSystem__uget_type(this);
+    return 0s64;
+    return 0s64;
+}
+func AbIOSystem__m_isType_1__pS(this: s64, p_type: s64) s64 {
+    var l_type: s64 = p_type;
+    if jt(jb((jm_compareTo_1__hS(AbIOSystem__uget_type(this), l_type) == 0s64))) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_a8ba771451db: s64 = 0s64;
+

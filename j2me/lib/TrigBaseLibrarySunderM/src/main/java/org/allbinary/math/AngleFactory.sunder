@@ -1,0 +1,288 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.math
+# jclass AngleFactory extends Object
+# jfield AngleFactory logUtil TOTAL_ANGLE QUARTER_TOTAL_ANGLE angleArray NEGATIVE_ONE NOT_ANGLE DOWN UP LEFT RIGHT frameUtil
+var AngleFactory__sinit: s64 = 0s64;
+var AngleFactory__sv_instance: s64 = 0s64;
+func AngleFactory__sget_instance() s64 {
+    AngleFactory__clinit();
+    return AngleFactory__sv_instance;
+    return 0s64;
+}
+func AngleFactory__sset_instance(v: s64) s64 {
+    AngleFactory__clinit();
+    AngleFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func AngleFactory__clinit() s64 {
+    if (AngleFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__sinit = 1s64;
+    Object__clinit();
+    AngleFactory__sv_instance = AngleFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func AngleFactory__initFields(this: s64) s64 {
+    AngleFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_TOTAL_ANGLE(this, 360s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_QUARTER_TOTAL_ANGLE(this, 90s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_angleArray(this, jr_newArray(AngleFactory__uget_TOTAL_ANGLE(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_NEGATIVE_ONE(this, jr_i16(((-1s64))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_NOT_ANGLE(this, NamedAngle__new_2(AngleFactory__uget_NEGATIVE_ONE(this), jgetf_EMPTY(CommonStrings__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_frameUtil(this, FrameUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AngleFactory__s_getInstance_0() s64 {
+    AngleFactory__clinit();
+    return AngleFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func AngleFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__initFields(this);
+    var l_commonPhoneStrings: s64 = CommonPhoneStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_total: s64 = jr_i16(jr_alen(AngleFactory__uget_angleArray(this)));
+    AngleFactory__uset_UP(this, NamedAngle__new_2(jr_i16(0s64), jgetf_UP(l_commonPhoneStrings)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(AngleFactory__uget_angleArray(this), 0s64, AngleFactory__uget_UP(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 1s64;
+        var jfirst_N68543: bool = true;
+        for true {
+            if (not jfirst_N68543) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68543 = false;
+            if (not jt(jb((l_index < 90s64)))) {
+                break;
+            }
+            jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_RIGHT(this, NamedAngle__new_2(jr_i16(90s64), jgetf_RIGHT(l_commonPhoneStrings)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(AngleFactory__uget_angleArray(this), 90s64, AngleFactory__uget_RIGHT(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 91s64;
+        var jfirst_N68778: bool = true;
+        for true {
+            if (not jfirst_N68778) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N68778 = false;
+            if (not jt(jb((l_index < 180s64)))) {
+                break;
+            }
+            jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_DOWN(this, NamedAngle__new_2(jr_i16(180s64), jgetf_DOWN(l_commonPhoneStrings)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(AngleFactory__uget_angleArray(this), 180s64, AngleFactory__uget_DOWN(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 181s64;
+        var jfirst_N69013: bool = true;
+        for true {
+            if (not jfirst_N69013) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69013 = false;
+            if (not jt(jb((l_index < 270s64)))) {
+                break;
+            }
+            jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    AngleFactory__uset_LEFT(this, NamedAngle__new_2(jr_i16(270s64), jgetf_LEFT(l_commonPhoneStrings)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(AngleFactory__uget_angleArray(this), 270s64, AngleFactory__uget_LEFT(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 271s64;
+        var jfirst_N69248: bool = true;
+        for true {
+            if (not jfirst_N69248) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N69248 = false;
+            if (not jt(jb((l_index < l_total)))) {
+                break;
+            }
+            jr_aset(AngleFactory__uget_angleArray(this), l_index, Angle__new_1(jr_i16(l_index)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AngleFactory__new_0() s64 {
+    AngleFactory__clinit();
+    var this: s64 = jnew(jcid_AngleFactory, jsize_AngleFactory);
+    AngleFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func AngleFactory__m_getAt_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    var l_adjustedIndex: s64 = jm_adjustAngleToFrameAngle_1__hI(AngleFactory__uget_frameUtil(this), l_index);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jr_aget(AngleFactory__uget_angleArray(this), l_adjustedIndex);
+    return 0s64;
+    return 0s64;
+}
+func AngleFactory__m_getClosestDirection_1__pI(this: s64, p_angle: s64) s64 {
+    var l_angle: s64 = p_angle;
+    if jt(jb((jt((jb((jt(jb((l_angle >= 315s64))) and jt(jb((l_angle < 360s64))))))) or jt((jb((jt(jb((l_angle >= 0s64))) and jt(jb((l_angle < 45s64)))))))))) {
+        return AngleFactory__uget_UP(this);
+    } elif jt(jb((jt(jb((l_angle >= 45s64))) and jt(jb((l_angle < 135s64)))))) {
+        return AngleFactory__uget_RIGHT(this);
+    } elif jt(jb((jt(jb((l_angle >= 135s64))) and jt(jb((l_angle < 225s64)))))) {
+        return AngleFactory__uget_DOWN(this);
+    } elif jt(jb((jt(jb((l_angle >= 225s64))) and jt(jb((l_angle < 315s64)))))) {
+        return AngleFactory__uget_LEFT(this);
+    }
+    jthrow(RuntimeException__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func AngleFactory__m_getGeneralDirection_0(this: s64) s64 {
+    return AngleFactory__uget_NOT_ANGLE(this);
+    return 0s64;
+    return 0s64;
+}
+func AngleFactory__s_main_1__pA(p_args: s64) s64 {
+    AngleFactory__clinit();
+    var l_args: s64 = p_args;
+    var l_stringMaker: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_angleFactory: s64 = AngleFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N70164: bool = true;
+        for true {
+            if (not jfirst_N70164) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N70164 = false;
+            if (not jt(jb((l_index < 360s64)))) {
+                break;
+            }
+            jm_append_1__hS(jm_appendshort_1__hI(jm_append_1__hS(jm_appendint_1__hI(l_stringMaker, l_index), jgetf_FORWARD_SLASH(CommonSeps__s_getInstance_0())), jm_getValue_0(jm_getClosestDirection_1__hI(l_angleFactory, l_index))), jgetf_NEW_LINE(CommonSeps__s_getInstance_0()));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSSS(LogUtil__s_getInstance_0(), jm_toString_0(l_stringMaker), jr_literal(&jls_3a51c4c7732e, startof("main\0"), 4s64), jr_literal(&jls_3a51c4c7732e, startof("main\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_3a51c4c7732e: s64 = 0s64;
+

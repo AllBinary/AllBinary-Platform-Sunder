@@ -1,0 +1,81 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.image
+# jclass ScaleBaseProcessor extends Object
+var ScaleBaseProcessor__sinit: s64 = 0s64;
+var ScaleBaseProcessor__sv_instance: s64 = 0s64;
+func ScaleBaseProcessor__sget_instance() s64 {
+    ScaleBaseProcessor__clinit();
+    return ScaleBaseProcessor__sv_instance;
+    return 0s64;
+}
+func ScaleBaseProcessor__sset_instance(v: s64) s64 {
+    ScaleBaseProcessor__clinit();
+    ScaleBaseProcessor__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ScaleBaseProcessor__clinit() s64 {
+    if (ScaleBaseProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    ScaleBaseProcessor__sinit = 1s64;
+    Object__clinit();
+    ScaleBaseProcessor__sv_instance = ScaleBaseProcessor__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ScaleBaseProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ScaleBaseProcessor__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return ScaleBaseProcessor__initFields(this);
+    return 0s64;
+}
+func ScaleBaseProcessor__new_0() s64 {
+    ScaleBaseProcessor__clinit();
+    var this: s64 = jnew(jcid_ScaleBaseProcessor, jsize_ScaleBaseProcessor);
+    ScaleBaseProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ScaleBaseProcessor__s_getInstance_0() s64 {
+    ScaleBaseProcessor__clinit();
+    return ScaleBaseProcessor__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ScaleBaseProcessor__m_update_8__pOAAIDDDD(this: s64, p_originalImage: s64, p_originalImageArray: s64, p_imageToShowArray: s64, p_index: s64, p_scaleX: s64, p_scaleY: s64, p_maxScaleX: s64, p_maxScaleY: s64) s64 {
+    var l_originalImage: s64 = p_originalImage;
+    var l_originalImageArray: s64 = p_originalImageArray;
+    var l_imageToShowArray: s64 = p_imageToShowArray;
+    var l_index: s64 = p_index;
+    var l_scaleX: s64 = p_scaleX;
+    var l_scaleY: s64 = p_scaleY;
+    var l_maxScaleX: s64 = p_maxScaleX;
+    var l_maxScaleY: s64 = p_maxScaleY;
+    return 0s64;
+    return 0s64;
+}
+

@@ -1,0 +1,354 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.time
+# jclass TimeTypeTest extends Object
+var TimeTypeTest__sinit: s64 = 0s64;
+func TimeTypeTest__clinit() s64 {
+    if (TimeTypeTest__sinit != 0s64) {
+        return 0s64;
+    }
+    TimeTypeTest__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TimeTypeTest__initFields(this);
+    return 0s64;
+}
+func TimeTypeTest__new_0() s64 {
+    TimeTypeTest__clinit();
+    var this: s64 = jnew(jcid_TimeTypeTest, jsize_TimeTypeTest);
+    TimeTypeTest__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TimeTypeTest__s_millisForHourLocal_1__pI(p_hour: s64) s64 {
+    TimeTypeTest__clinit();
+    var l_hour: s64 = p_hour;
+    var l_cal: s64 = Calendar__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_set_2__hII(l_cal, Calendar__sget_HOUR_OF_DAY(), l_hour);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_set_2__hII(l_cal, Calendar__sget_MINUTE(), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_set_2__hII(l_cal, Calendar__sget_SECOND(), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_set_2__hII(l_cal, Calendar__sget_MILLISECOND(), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jm_getTimeInMillis_0(l_cal);
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this: s64) s64 {
+    if true {
+        var jiterable_N67060: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(6s64), 0s64, 0s64), 1s64, 1s64), 2s64, 2s64), 3s64, 3s64), 4s64, 4s64), 5s64, 5s64);
+        var jiterator_N67060: s64 = jm_iterator_0(jiterable_N67060);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67060) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N67060);
+            var l_util: s64 = TestableTimeTypeUtil__new_1(l_h);
+            if (jexc != 0s64) {
+                break;
+            }
+            Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_concat(jr_literal(&jls_23ce33308712, startof("Expected night for hour=\0"), 24s64), jr_strOfLong(l_h)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(this: s64) s64 {
+    if true {
+        var jiterable_N67282: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, 19s64), 1s64, 20s64), 2s64, 21s64), 3s64, 22s64), 4s64, 23s64);
+        var jiterator_N67282: s64 = jm_iterator_0(jiterable_N67282);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67282) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N67282);
+            var l_util: s64 = TestableTimeTypeUtil__new_1(l_h);
+            if (jexc != 0s64) {
+                break;
+            }
+            Assertions__s_assertTrue_2__hZS(jm_isNight_0(l_util), jr_concat(jr_literal(&jls_23ce33308712, startof("Expected night for hour=\0"), 24s64), jr_strOfLong(l_h)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(this: s64) s64 {
+    if true {
+        var jiterable_N67500: s64 = jr_aput(jr_aput(jr_newArray(2s64), 0s64, 6s64), 1s64, 18s64);
+        var jiterator_N67500: s64 = jm_iterator_0(jiterable_N67500);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67500) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N67500);
+            var l_util: s64 = TestableTimeTypeUtil__new_1(l_h);
+            if (jexc != 0s64) {
+                break;
+            }
+            Assertions__s_assertFalse_2__hZS(jm_isNight_0(l_util), jr_concat(jr_literal(&jls_afe4de1ee98a, startof("Expected day for boundary hour=\0"), 31s64), jr_strOfLong(l_h)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_getNightOrDay_returns_expected_label_0(this: s64) s64 {
+    var l_nightUtil: s64 = TestableTimeTypeUtil__new_1(0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Assertions__s_assertEquals_2__hSS(jgetf_NIGHT(l_nightUtil), jm_getNightOrDay_0(l_nightUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_dayUtil: s64 = TestableTimeTypeUtil__new_1(12s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Assertions__s_assertEquals_2__hSS(jgetf_DAY(l_dayUtil), jm_getNightOrDay_0(l_dayUtil));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(this: s64) s64 {
+    var l_util: s64 = TimeTypeUtil__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var jiterable_N67988: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, 0s64), 1s64, 6s64), 2s64, 12s64), 3s64, 18s64), 4s64, 23s64);
+        var jiterator_N67988: s64 = jm_iterator_0(jiterable_N67988);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67988) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N67988);
+            var l_millis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
+            if (jexc != 0s64) {
+                break;
+            }
+            Assertions__s_assertEquals_3__hIUS(l_h, jm_getHourOfDay_1__hL(l_util, l_millis), jr_concat(jr_literal(&jls_00d52f6a4908, startof("Hour mismatch for h=\0"), 20s64), jr_strOfLong(l_h)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_isNight_long_expected_ranges_0(this: s64) s64 {
+    var l_util: s64 = TimeTypeUtil__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var jiterable_N68264: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(11s64), 0s64, 0s64), 1s64, 1s64), 2s64, 2s64), 3s64, 3s64), 4s64, 4s64), 5s64, 5s64), 6s64, 19s64), 7s64, 20s64), 8s64, 21s64), 9s64, 22s64), 10s64, 23s64);
+        var jiterator_N68264: s64 = jm_iterator_0(jiterable_N68264);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N68264) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N68264);
+            var l_millis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
+            if (jexc != 0s64) {
+                break;
+            }
+            Assertions__s_assertTrue_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_literal(&jls_23ce33308712, startof("Expected night for hour=\0"), 24s64), jr_strOfLong(l_h)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var jiterable_N68480: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(4s64), 0s64, 6s64), 1s64, 7s64), 2s64, 12s64), 3s64, 18s64);
+        var jiterator_N68480: s64 = jm_iterator_0(jiterable_N68480);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N68480) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N68480);
+            var l_millis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
+            if (jexc != 0s64) {
+                break;
+            }
+            Assertions__s_assertFalse_2__hZS(jm_isNight_1__hL(l_util, l_millis), jr_concat(jr_literal(&jls_cd20bd72f14c, startof("Expected day for hour=\0"), 22s64), jr_strOfLong(l_h)));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_getNightOrDay_long_consistency_0(this: s64) s64 {
+    var l_util: s64 = TimeTypeUtil__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_nightMillis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_dayMillis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(12s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Assertions__s_assertEquals_2__hSS(jgetf_NIGHT(l_util), jm_getNightOrDay_1__hL(l_util, l_nightMillis));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Assertions__s_assertEquals_2__hSS(jgetf_DAY(l_util), jm_getNightOrDay_1__hL(l_util, l_dayMillis));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_boundaries_day_for_long_based_api_0(this: s64) s64 {
+    var l_util: s64 = TimeTypeUtil__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var jiterable_N69052: s64 = jr_aput(jr_aput(jr_newArray(2s64), 0s64, 6s64), 1s64, 18s64);
+        var jiterator_N69052: s64 = jm_iterator_0(jiterable_N69052);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N69052) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N69052);
+            var l_millis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
+            if (jexc != 0s64) {
+                break;
+            }
+            Assertions__s_assertFalse_1__hZ(jm_isNight_1__hL(l_util, l_millis));
+            if (jexc != 0s64) {
+                break;
+            }
+            Assertions__s_assertEquals_2__hSS(jgetf_DAY(l_util), jm_getNightOrDay_1__hL(l_util, l_millis));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_constants_accessible_and_stable_0(this: s64) s64 {
+    var l_util: s64 = TimeTypeUtil__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Assertions__s_assertEquals_2__hSS(jr_literal(&jls_996478f1f7e4, startof("Night\0"), 5s64), jgetf_NIGHT(l_util));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Assertions__s_assertEquals_2__hSS(jr_literal(&jls_8b6e6573127d, startof("Day\0"), 3s64), jgetf_DAY(l_util));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__m_getInstance_returns_same_singleton_0(this: s64) s64 {
+    var l_a: s64 = TimeTypeUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_b: s64 = TimeTypeUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    Assertions__s_assertSame_2__hOO(l_a, l_b);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+# jclass TestableTimeTypeUtil extends Object
+# jfield TestableTimeTypeUtil hour
+# jouter TestableTimeTypeUtil TimeTypeTest
+var TestableTimeTypeUtil__sinit: s64 = 0s64;
+func TestableTimeTypeUtil__clinit() s64 {
+    if (TestableTimeTypeUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    TestableTimeTypeUtil__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TestableTimeTypeUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__init_1(this: s64, p_hour: s64) s64 {
+    var l_hour: s64 = p_hour;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TimeTypeTest__initFields(this);
+    TimeTypeTest__uset_hour(this, l_hour);
+    return 0s64;
+    return 0s64;
+}
+func TimeTypeTest__new_1(p_hour: s64) s64 {
+    TimeTypeTest__clinit();
+    var this: s64 = jnew(jcid_TimeTypeTest, jsize_TimeTypeTest);
+    TimeTypeTest__init_1(this, p_hour);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TimeTypeTest__m_getHourOfDay_0(this: s64) s64 {
+    return TimeTypeTest__uget_hour(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_23ce33308712: s64 = 0s64;
+var jls_afe4de1ee98a: s64 = 0s64;
+var jls_00d52f6a4908: s64 = 0s64;
+var jls_cd20bd72f14c: s64 = 0s64;
+var jls_996478f1f7e4: s64 = 0s64;
+var jls_8b6e6573127d: s64 = 0s64;
+

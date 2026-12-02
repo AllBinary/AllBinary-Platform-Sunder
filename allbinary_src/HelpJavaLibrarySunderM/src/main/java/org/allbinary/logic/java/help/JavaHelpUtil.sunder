@@ -1,0 +1,208 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.java.help
+# jclass JavaHelpUtil extends Object
+# jfield JavaHelpUtil logUtil point dimension contextSensitiveHelpActionEvent commonStrings
+var JavaHelpUtil__sinit: s64 = 0s64;
+var JavaHelpUtil__sv_instance: s64 = 0s64;
+func JavaHelpUtil__sget_instance() s64 {
+    JavaHelpUtil__clinit();
+    return JavaHelpUtil__sv_instance;
+    return 0s64;
+}
+func JavaHelpUtil__sset_instance(v: s64) s64 {
+    JavaHelpUtil__clinit();
+    JavaHelpUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func JavaHelpUtil__clinit() s64 {
+    if (JavaHelpUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    JavaHelpUtil__sinit = 1s64;
+    Object__clinit();
+    JavaHelpUtil__sv_instance = JavaHelpUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func JavaHelpUtil__initFields(this: s64) s64 {
+    JavaHelpUtil__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    JavaHelpUtil__uset_point(this, Point__new_2(0s64, 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    JavaHelpUtil__uset_dimension(this, Dimension__new_2(640s64, 480s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    JavaHelpUtil__uset_contextSensitiveHelpActionEvent(this, ActionEvent__new_3(JLabel__new_0(), ActionEvent__sget_ACTION_FIRST(), 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    JavaHelpUtil__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func JavaHelpUtil__s_getInstance_0() s64 {
+    JavaHelpUtil__clinit();
+    return JavaHelpUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func JavaHelpUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    JavaHelpUtil__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func JavaHelpUtil__new_0() s64 {
+    JavaHelpUtil__clinit();
+    var this: s64 = jnew(jcid_JavaHelpUtil, jsize_JavaHelpUtil);
+    JavaHelpUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func JavaHelpUtil__m_getHelpSet_1__pS(this: s64, p_filePath: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    for true {
+        var l_helpSetURI: s64 = jm_toURI_0(File__new_1(l_filePath));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_helpSetURL: s64 = jm_toURL_0(l_helpSetURI);
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_getHelpSet_1__hO(this, l_helpSetURL);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_literal(&jls_0f4e43bae3f5, startof("set\0"), 3s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func JavaHelpUtil__m_getHelpSet_1__pO(this: s64, p_url: s64) s64 {
+    var l_url: s64 = p_url;
+    for true {
+        return HelpSet__new_2(0s64, l_url);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_literal(&jls_0f4e43bae3f5, startof("set\0"), 3s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func JavaHelpUtil__m_show_1__pO(this: s64, p_helpSet: s64) s64 {
+    var l_helpSet: s64 = p_helpSet;
+    for true {
+        var l_helpBroker: s64 = jm_createHelpBroker_0(l_helpSet);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setLocation_1__hO(l_helpBroker, JavaHelpUtil__uget_point(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_setSize_1__hO(l_helpBroker, JavaHelpUtil__uget_dimension(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_actionPerformed_1__hO(DisplayHelpFromSource__new_1(l_helpBroker), JavaHelpUtil__uget_contextSensitiveHelpActionEvent(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSOS(JavaHelpUtil__uget_logUtil(this), jr_literal(&jls_584b02c00c69, startof("CSH Action\0"), 10s64), JavaHelpUtil__s_getInstance_0(), jr_literal(&jls_50997e3d0fb2, startof("show\0"), 4s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(JavaHelpUtil__uget_logUtil(this), jgetf_EXCEPTION(JavaHelpUtil__uget_commonStrings(this)), JavaHelpUtil__s_getInstance_0(), jr_literal(&jls_50997e3d0fb2, startof("show\0"), 4s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func JavaHelpUtil__s_main_1__pA(p_args: s64) s64 {
+    JavaHelpUtil__clinit();
+    var l_args: s64 = p_args;
+    for true {
+        var l_javaHelpUtil: s64 = JavaHelpUtil__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_show_1__hO(l_javaHelpUtil, jm_getHelpSet_1__hS(l_javaHelpUtil, jr_literal(&jls_a1c9e92234c2, startof("G:/mnt/bc/mydev/working/automation/InputAutomationJavaApplication/AllBinaryInputAutomationHelp/AllBinaryInputAutomation.hs\0"), 122s64)));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_0f4e43bae3f5: s64 = 0s64;
+var jls_584b02c00c69: s64 = 0s64;
+var jls_50997e3d0fb2: s64 = 0s64;
+var jls_a1c9e92234c2: s64 = 0s64;
+

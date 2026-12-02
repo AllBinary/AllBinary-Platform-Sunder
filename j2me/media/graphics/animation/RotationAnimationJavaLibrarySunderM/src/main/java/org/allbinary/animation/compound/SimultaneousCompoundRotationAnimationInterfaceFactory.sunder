@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.animation.compound
+# jclass SimultaneousCompoundRotationAnimationInterfaceFactory extends CompoundAnimationInterfaceFactory
+var SimultaneousCompoundRotationAnimationInterfaceFactory__sinit: s64 = 0s64;
+func SimultaneousCompoundRotationAnimationInterfaceFactory__clinit() s64 {
+    if (SimultaneousCompoundRotationAnimationInterfaceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    SimultaneousCompoundRotationAnimationInterfaceFactory__sinit = 1s64;
+    CompoundAnimationInterfaceFactory__clinit();
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundRotationAnimationInterfaceFactory__init_2(this: s64, p_basicAnimationInterfaceFactoryInterfaceArray: s64, p_animationBehaviorFactory: s64) s64 {
+    var l_basicAnimationInterfaceFactoryInterfaceArray: s64 = p_basicAnimationInterfaceFactoryInterfaceArray;
+    var l_animationBehaviorFactory: s64 = p_animationBehaviorFactory;
+    CompoundAnimationInterfaceFactory__init_2(this, l_basicAnimationInterfaceFactoryInterfaceArray, l_animationBehaviorFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SimultaneousCompoundRotationAnimationInterfaceFactory__initFields(this);
+    if jt(jb((l_animationBehaviorFactory == AnimationBehaviorFactory__s_getInstance_0()))) {
+        ForcedLogUtil__s_log_2__hSO(jr_literal(&jls_6367832453fe, startof("Using default AnimationBehaviorFactory with IndexedAnimationFactory\0"), 67s64), this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundRotationAnimationInterfaceFactory__new_2(p_basicAnimationInterfaceFactoryInterfaceArray: s64, p_animationBehaviorFactory: s64) s64 {
+    SimultaneousCompoundRotationAnimationInterfaceFactory__clinit();
+    var this: s64 = jnew(jcid_SimultaneousCompoundRotationAnimationInterfaceFactory, jsize_SimultaneousCompoundRotationAnimationInterfaceFactory);
+    SimultaneousCompoundRotationAnimationInterfaceFactory__init_2(this, p_basicAnimationInterfaceFactoryInterfaceArray, p_animationBehaviorFactory);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func SimultaneousCompoundRotationAnimationInterfaceFactory__m_createArray_1__pI(this: s64, p_size: s64) s64 {
+    var l_size: s64 = p_size;
+    return jr_newArray(l_size);
+    return 0s64;
+    return 0s64;
+}
+func SimultaneousCompoundRotationAnimationInterfaceFactory__m_createAnimation_1__pA(this: s64, p_animationInterfaceArray: s64) s64 {
+    var l_animationInterfaceArray: s64 = p_animationInterfaceArray;
+    return SimultaneousCompoundRotationAnimation__new_2(l_animationInterfaceArray, jm_getOrCreateInstance_0(SimultaneousCompoundRotationAnimationInterfaceFactory__uget_animationBehaviorFactory(this)));
+    return 0s64;
+    return 0s64;
+}
+var jls_6367832453fe: s64 = 0s64;
+

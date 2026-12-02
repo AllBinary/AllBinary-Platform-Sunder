@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.dhtml.html.input
+# jclass HtmlLengthInput extends HtmlValueInput
+# jfield HtmlLengthInput MAXLENGTH SIZE length size
+var HtmlLengthInput__sinit: s64 = 0s64;
+func HtmlLengthInput__clinit() s64 {
+    if (HtmlLengthInput__sinit != 0s64) {
+        return 0s64;
+    }
+    HtmlLengthInput__sinit = 1s64;
+    HtmlValueInput__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HtmlLengthInput__initFields(this: s64) s64 {
+    HtmlLengthInput__uset_MAXLENGTH(this, jr_literal(&jls_0529459e4ce1, startof("MAXLENGTH\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlLengthInput__uset_SIZE(this, jr_literal(&jls_0b2a3f13cb83, startof("SIZE\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlLengthInput__init_5(this: s64, p_before: s64, p_type: s64, p_name: s64, p_value: s64, p_after: s64) s64 {
+    var l_before: s64 = p_before;
+    var l_type: s64 = p_type;
+    var l_name: s64 = p_name;
+    var l_value: s64 = p_value;
+    var l_after: s64 = p_after;
+    HtmlValueInput__init_5(this, l_before, l_type, l_name, l_value, l_after);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlLengthInput__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func HtmlLengthInput__new_5(p_before: s64, p_type: s64, p_name: s64, p_value: s64, p_after: s64) s64 {
+    HtmlLengthInput__clinit();
+    var this: s64 = jnew(jcid_HtmlLengthInput, jsize_HtmlLengthInput);
+    HtmlLengthInput__init_5(this, p_before, p_type, p_name, p_value, p_after);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HtmlLengthInput__m_setMaxLength_1__pO(this: s64, p_length: s64) s64 {
+    var l_length: s64 = p_length;
+    HtmlLengthInput__uset_length(this, jr_newString1(jm_toString_0(l_length)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlLengthInput__u_addAttribute_2__hSI(this, HtmlLengthInput__uget_MAXLENGTH(this), jr_alen(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HtmlLengthInput__m_setSize_1__pO(this: s64, p_size: s64) s64 {
+    var l_size: s64 = p_size;
+    HtmlLengthInput__uset_size(this, jr_newString1(jm_toString_0(l_size)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HtmlLengthInput__u_addAttribute_2__hSO(this, HtmlLengthInput__uget_MAXLENGTH(this), HtmlLengthInput__uget_size(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_0529459e4ce1: s64 = 0s64;
+var jls_0b2a3f13cb83: s64 = 0s64;
+

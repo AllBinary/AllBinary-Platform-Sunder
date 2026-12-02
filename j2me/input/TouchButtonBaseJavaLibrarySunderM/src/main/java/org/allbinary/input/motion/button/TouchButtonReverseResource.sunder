@@ -1,0 +1,72 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion.button
+# jclass TouchButtonReverseResource extends TouchButtonResource
+var TouchButtonReverseResource__sinit: s64 = 0s64;
+var TouchButtonReverseResource__sv_instance: s64 = 0s64;
+func TouchButtonReverseResource__sget_instance() s64 {
+    TouchButtonReverseResource__clinit();
+    return TouchButtonReverseResource__sv_instance;
+    return 0s64;
+}
+func TouchButtonReverseResource__sset_instance(v: s64) s64 {
+    TouchButtonReverseResource__clinit();
+    TouchButtonReverseResource__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TouchButtonReverseResource__clinit() s64 {
+    if (TouchButtonReverseResource__sinit != 0s64) {
+        return 0s64;
+    }
+    TouchButtonReverseResource__sinit = 1s64;
+    TouchButtonResource__clinit();
+    TouchButtonReverseResource__sv_instance = TouchButtonReverseResource__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonReverseResource__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonReverseResource__s_getInstance_0() s64 {
+    TouchButtonReverseResource__clinit();
+    return TouchButtonReverseResource__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonReverseResource__init_0(this: s64) s64 {
+    TouchButtonResource__init_2(this, jr_literal(&jls_83855f75b32b, startof("/touch_button_reverse_64_by_64.png\0"), 34s64), jr_literal(&jls_fba4e6a91f7e, startof("/touch_button_reverse_hint_64_by_64.png\0"), 39s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TouchButtonReverseResource__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func TouchButtonReverseResource__new_0() s64 {
+    TouchButtonReverseResource__clinit();
+    var this: s64 = jnew(jcid_TouchButtonReverseResource, jsize_TouchButtonReverseResource);
+    TouchButtonReverseResource__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_83855f75b32b: s64 = 0s64;
+var jls_fba4e6a91f7e: s64 = 0s64;
+

@@ -1,0 +1,217 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.motion
+# jclass CompleteMotionGestureInputToGameMotionGestureInput extends Object
+# jfield CompleteMotionGestureInputToGameMotionGestureInput logUtil
+var CompleteMotionGestureInputToGameMotionGestureInput__sinit: s64 = 0s64;
+var CompleteMotionGestureInputToGameMotionGestureInput__sv_instance: s64 = 0s64;
+func CompleteMotionGestureInputToGameMotionGestureInput__sget_instance() s64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    return CompleteMotionGestureInputToGameMotionGestureInput__sv_instance;
+    return 0s64;
+}
+func CompleteMotionGestureInputToGameMotionGestureInput__sset_instance(v: s64) s64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func CompleteMotionGestureInputToGameMotionGestureInput__clinit() s64 {
+    if (CompleteMotionGestureInputToGameMotionGestureInput__sinit != 0s64) {
+        return 0s64;
+    }
+    CompleteMotionGestureInputToGameMotionGestureInput__sinit = 1s64;
+    Object__clinit();
+    CompleteMotionGestureInputToGameMotionGestureInput__sv_instance = CompleteMotionGestureInputToGameMotionGestureInput__new_0();
+    return 0s64;
+    return 0s64;
+}
+func CompleteMotionGestureInputToGameMotionGestureInput__initFields(this: s64) s64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func CompleteMotionGestureInputToGameMotionGestureInput__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return CompleteMotionGestureInputToGameMotionGestureInput__initFields(this);
+    return 0s64;
+}
+func CompleteMotionGestureInputToGameMotionGestureInput__new_0() s64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    var this: s64 = jnew(jcid_CompleteMotionGestureInputToGameMotionGestureInput, jsize_CompleteMotionGestureInputToGameMotionGestureInput);
+    CompleteMotionGestureInputToGameMotionGestureInput__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CompleteMotionGestureInputToGameMotionGestureInput__s_getInstance_0() s64 {
+    CompleteMotionGestureInputToGameMotionGestureInput__clinit();
+    return CompleteMotionGestureInputToGameMotionGestureInput__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func CompleteMotionGestureInputToGameMotionGestureInput__m_init_0(this: s64) s64 {
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    for true {
+        PreLogUtil__s_put_3__hSOS(jr_literal(&jls_8fcfed60cf44, startof("Compound Motion Gestures\0"), 24s64), this, jgetf_INIT(l_commonStrings));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_motionGestureConfiguration: s64 = MotionGestureConfigurationFactory__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_touchMotionGestureFactory: s64 = TouchMotionGestureFactory__s_getInstance_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_list: s64 = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_LEFT(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownLeftTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_DIAGONAL_DOWN_RIGHT(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalDownRightTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_LEFT(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpLeftTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_DIAGONAL_UP_RIGHT(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DiagonalUpRightTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_LEFT(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, LeftTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_RIGHT(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, RightTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_DOWN(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, DownTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_UP(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, UpTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        l_list = BasicArrayListD__new_0();
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_add_1__hU(l_list, jgetf_RELEASED(l_touchMotionGestureFactory));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_addMotionGestureAction_2__hOU(l_motionGestureConfiguration, l_list, ReleaseTouchInputToGameKeyEventAction__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSOSU(CompleteMotionGestureInputToGameMotionGestureInput__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jgetf_INIT(l_commonStrings), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_8fcfed60cf44: s64 = 0s64;
+

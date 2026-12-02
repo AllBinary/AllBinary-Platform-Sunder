@@ -1,0 +1,64 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2009 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.android.input.motion
+# jclass GameInputMotionEventProcessorFactory extends Object
+var GameInputMotionEventProcessorFactory__sinit: s64 = 0s64;
+func GameInputMotionEventProcessorFactory__clinit() s64 {
+    if (GameInputMotionEventProcessorFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    GameInputMotionEventProcessorFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func GameInputMotionEventProcessorFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func GameInputMotionEventProcessorFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return GameInputMotionEventProcessorFactory__initFields(this);
+    return 0s64;
+}
+func GameInputMotionEventProcessorFactory__new_0() s64 {
+    GameInputMotionEventProcessorFactory__clinit();
+    var this: s64 = jnew(jcid_GameInputMotionEventProcessorFactory, jsize_GameInputMotionEventProcessorFactory);
+    GameInputMotionEventProcessorFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func GameInputMotionEventProcessorFactory__s_getInstance_0() s64 {
+    GameInputMotionEventProcessorFactory__clinit();
+    var l_SDK_VERSION: s64 = jm_getVersion_0(AndroidInfoFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_SDK_VERSION <= 4s64))) {
+        return GameInputMotionEventProcessorAPI1__s_getInstance_0();
+    } else {
+        return GameInputMotionEventProcessorAPI5__s_getInstance_0();
+    }
+    return 0s64;
+    return 0s64;
+}
+

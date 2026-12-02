@@ -1,0 +1,85 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2002 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.capital
+# jclass HudCapital extends Capital
+# jfield HudCapital capitalGraphic
+var HudCapital__sinit: s64 = 0s64;
+func HudCapital__clinit() s64 {
+    if (HudCapital__sinit != 0s64) {
+        return 0s64;
+    }
+    HudCapital__sinit = 1s64;
+    Capital__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HudCapital__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func HudCapital__init_1(this: s64, p_moneyGraphic: s64) s64 {
+    var l_moneyGraphic: s64 = p_moneyGraphic;
+    Capital__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HudCapital__initFields(this);
+    HudCapital__uset_capitalGraphic(this, l_moneyGraphic);
+    return 0s64;
+    return 0s64;
+}
+func HudCapital__new_1(p_moneyGraphic: s64) s64 {
+    HudCapital__clinit();
+    var this: s64 = jnew(jcid_HudCapital, jsize_HudCapital);
+    HudCapital__init_1(this, p_moneyGraphic);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HudCapital__m_removeMoney_1__pI(this: s64, p_points: s64) s64 {
+    var l_points: s64 = p_points;
+    Capital__m_removeMoney_1__hI(this, l_points);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_reduce_1__hI(HudCapital__uget_capitalGraphic(this), l_points);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HudCapital__m_getTotalMoney_0(this: s64) s64 {
+    return jm_get_0(HudCapital__uget_capitalGraphic(this));
+    return 0s64;
+    return 0s64;
+}
+func HudCapital__m_addMoney_1__pI(this: s64, p_points: s64) s64 {
+    var l_points: s64 = p_points;
+    Capital__m_addMoney_1__hI(this, l_points);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_add_1__hI(HudCapital__uget_capitalGraphic(this), l_points);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

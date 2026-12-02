@@ -1,0 +1,70 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass OpenGLUtil extends Object
+var OpenGLUtil__sinit: s64 = 0s64;
+var OpenGLUtil__sv_instance: s64 = 0s64;
+func OpenGLUtil__sget_instance() s64 {
+    OpenGLUtil__clinit();
+    return OpenGLUtil__sv_instance;
+    return 0s64;
+}
+func OpenGLUtil__sset_instance(v: s64) s64 {
+    OpenGLUtil__clinit();
+    OpenGLUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func OpenGLUtil__clinit() s64 {
+    if (OpenGLUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    OpenGLUtil__sinit = 1s64;
+    Object__clinit();
+    OpenGLUtil__sv_instance = OpenGLUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return OpenGLUtil__initFields(this);
+    return 0s64;
+}
+func OpenGLUtil__new_0() s64 {
+    OpenGLUtil__clinit();
+    var this: s64 = jnew(jcid_OpenGLUtil, jsize_OpenGLUtil);
+    OpenGLUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func OpenGLUtil__s_getInstance_0() s64 {
+    OpenGLUtil__clinit();
+    return OpenGLUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func OpenGLUtil__m_addImage_1__pO(this: s64, p_image: s64) s64 {
+    var l_image: s64 = p_image;
+    return l_image;
+    return 0s64;
+    return 0s64;
+}
+func OpenGLUtil__m_clear_0(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func OpenGLUtil__m_addRunnable_1__pO(this: s64, p_runnable: s64) s64 {
+    var l_runnable: s64 = p_runnable;
+    return 0s64;
+    return 0s64;
+}
+

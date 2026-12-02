@@ -1,0 +1,172 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.ag.ai
+# jclass NumberOnOwnGroupSequenceAIFactory extends Object
+# jfield NumberOnOwnGroupSequenceAIFactory logUtil
+var NumberOnOwnGroupSequenceAIFactory__sinit: s64 = 0s64;
+func NumberOnOwnGroupSequenceAIFactory__clinit() s64 {
+    if (NumberOnOwnGroupSequenceAIFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    NumberOnOwnGroupSequenceAIFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func NumberOnOwnGroupSequenceAIFactory__initFields(this: s64) s64 {
+    NumberOnOwnGroupSequenceAIFactory__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NumberOnOwnGroupSequenceAIFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NumberOnOwnGroupSequenceAIFactory__initFields(this);
+    return 0s64;
+}
+func NumberOnOwnGroupSequenceAIFactory__new_0() s64 {
+    NumberOnOwnGroupSequenceAIFactory__clinit();
+    var this: s64 = jnew(jcid_NumberOnOwnGroupSequenceAIFactory, jsize_NumberOnOwnGroupSequenceAIFactory);
+    NumberOnOwnGroupSequenceAIFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NumberOnOwnGroupSequenceAIFactory__m_getInstance_4__pOAOO(this: s64, p_hashtable: s64, p_artificialIntelligenceInterface: s64, p_ownerLayerInterface: s64, p_gameInput: s64) s64 {
+    var l_hashtable: s64 = p_hashtable;
+    var l_artificialIntelligenceInterface: s64 = p_artificialIntelligenceInterface;
+    var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
+    var l_gameInput: s64 = p_gameInput;
+    var l_integerArray: s64 = jgetf_NUMBER_ON_SAME_TEAM_SEQUENCE(NumberInSameGroupSequence__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_list: s64 = BasicArrayListD__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N71220: bool = true;
+        for true {
+            if (not jfirst_N71220) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N71220 = false;
+            if (not jt(jb((l_index < jr_alen(l_integerArray))))) {
+                break;
+            }
+            var l_integerCanBeNull: s64 = jm_get_1__hO(l_hashtable, jr_aget(l_integerArray, l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+            if jt(jb((l_integerCanBeNull == 0s64))) {
+                break;
+            }
+            jm_add_1__hO(l_list, l_integerCanBeNull);
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_stringBuffer: s64 = StringMaker__new_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_96e38f22431c, startof("Total AI Properties: \0"), 21s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jm_size_0(l_list));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_5cb2e351c553, startof(" == Total AI: \0"), 14s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_appendint_1__hI(l_stringBuffer, jr_alen(l_artificialIntelligenceInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_append_1__hS(l_stringBuffer, jr_literal(&jls_09b8291dfaee, startof(" + 1\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(NumberOnOwnGroupSequenceAIFactory__uget_logUtil(this), jm_toString_0(l_stringBuffer), this, jgetf_GET_INSTANCE(l_commonStrings));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((ji((jr_alen(l_artificialIntelligenceInterface) -% 1s64)) > jm_size_0(l_list)))) {
+        jthrow(Exception__new_1(jr_literal(&jls_6892adae3dcc, startof("Not enough AI properties.\0"), 25s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((ji((jr_alen(l_artificialIntelligenceInterface) -% 1s64)) < jm_size_0(l_list)))) {
+        jthrow(Exception__new_1(jr_literal(&jls_8893b47e4773, startof("Too Many AI properties.\0"), 23s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    var l_numberOnSameTeam: s64 = jr_newArray(jm_size_0(l_list));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if true {
+        var l_index: s64 = 0s64;
+        var jfirst_N71984: bool = true;
+        for true {
+            if (not jfirst_N71984) {
+                l_index = ji((l_index +% 1s64));
+            }
+            jfirst_N71984 = false;
+            if (not jt(jb((l_index < jr_alen(l_numberOnSameTeam))))) {
+                break;
+            }
+            jr_aset(l_numberOnSameTeam, l_index, jr_aget(jgetf_objectArray(l_list), l_index));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NumberOnOwnGroupSequenceAI__new_4(l_numberOnSameTeam, l_artificialIntelligenceInterface, l_ownerLayerInterface, l_gameInput);
+    return 0s64;
+    return 0s64;
+}
+var jls_96e38f22431c: s64 = 0s64;
+var jls_5cb2e351c553: s64 = 0s64;
+var jls_09b8291dfaee: s64 = 0s64;
+var jls_6892adae3dcc: s64 = 0s64;
+var jls_8893b47e4773: s64 = 0s64;
+

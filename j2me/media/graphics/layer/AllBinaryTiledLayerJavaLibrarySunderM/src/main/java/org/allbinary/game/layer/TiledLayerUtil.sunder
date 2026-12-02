@@ -1,0 +1,147 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2006 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer
+# jclass TiledLayerUtil extends Object
+var TiledLayerUtil__sinit: s64 = 0s64;
+var TiledLayerUtil__sv_instance: s64 = 0s64;
+func TiledLayerUtil__sget_instance() s64 {
+    TiledLayerUtil__clinit();
+    return TiledLayerUtil__sv_instance;
+    return 0s64;
+}
+func TiledLayerUtil__sset_instance(v: s64) s64 {
+    TiledLayerUtil__clinit();
+    TiledLayerUtil__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func TiledLayerUtil__clinit() s64 {
+    if (TiledLayerUtil__sinit != 0s64) {
+        return 0s64;
+    }
+    TiledLayerUtil__sinit = 1s64;
+    Object__clinit();
+    TiledLayerUtil__sv_instance = TiledLayerUtil__new_0();
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerUtil__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerUtil__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return TiledLayerUtil__initFields(this);
+    return 0s64;
+}
+func TiledLayerUtil__new_0() s64 {
+    TiledLayerUtil__clinit();
+    var this: s64 = jnew(jcid_TiledLayerUtil, jsize_TiledLayerUtil);
+    TiledLayerUtil__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TiledLayerUtil__s_getInstance_0() s64 {
+    TiledLayerUtil__clinit();
+    return TiledLayerUtil__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerUtil__m_keepOnBorderdMapX_4__pOIII(this: s64, p_terrainTiledLayer: s64, p_x: s64, p_width: s64, p_mapBorderBufferWidth: s64) s64 {
+    var l_terrainTiledLayer: s64 = p_terrainTiledLayer;
+    var l_x: s64 = p_x;
+    var l_width: s64 = p_width;
+    var l_mapBorderBufferWidth: s64 = p_mapBorderBufferWidth;
+    var l_newX: s64 = l_x;
+    var l_maxRight: s64 = ji((ji((jm_getWidth_0(l_terrainTiledLayer) -% l_width)) -% l_mapBorderBufferWidth));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((ji((l_x +% l_width)) > l_maxRight))) {
+        l_newX = l_maxRight;
+    }
+    if jt(jb((l_x < l_mapBorderBufferWidth))) {
+        l_newX = l_mapBorderBufferWidth;
+    }
+    return l_newX;
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerUtil__m_keepOnBorderdMapY_4__pOIII(this: s64, p_terrainTiledLayer: s64, p_y: s64, p_height: s64, p_mapBorderBufferHeight: s64) s64 {
+    var l_terrainTiledLayer: s64 = p_terrainTiledLayer;
+    var l_y: s64 = p_y;
+    var l_height: s64 = p_height;
+    var l_mapBorderBufferHeight: s64 = p_mapBorderBufferHeight;
+    var l_newY: s64 = l_y;
+    var l_maxBottom: s64 = ji((ji((jm_getHeight_0(l_terrainTiledLayer) -% l_height)) -% l_mapBorderBufferHeight));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((ji((l_y +% l_height)) > l_maxBottom))) {
+        l_newY = l_maxBottom;
+    }
+    if jt(jb((l_y < l_mapBorderBufferHeight))) {
+        l_newY = l_mapBorderBufferHeight;
+    }
+    return l_newY;
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerUtil__m_keepOnMapX_3__pOII(this: s64, p_terrainTiledLayer: s64, p_x: s64, p_width: s64) s64 {
+    var l_terrainTiledLayer: s64 = p_terrainTiledLayer;
+    var l_x: s64 = p_x;
+    var l_width: s64 = p_width;
+    var l_newX: s64 = l_x;
+    var l_maxRight: s64 = ji((jm_getWidth_0(l_terrainTiledLayer) -% l_width));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_x >= l_maxRight))) {
+        l_newX = l_maxRight;
+    }
+    if jt(jb((l_x < 0s64))) {
+        l_newX = 0s64;
+    }
+    return l_newX;
+    return 0s64;
+    return 0s64;
+}
+func TiledLayerUtil__m_keepOnMapY_3__pOII(this: s64, p_terrainTiledLayer: s64, p_y: s64, p_height: s64) s64 {
+    var l_terrainTiledLayer: s64 = p_terrainTiledLayer;
+    var l_y: s64 = p_y;
+    var l_height: s64 = p_height;
+    var l_newY: s64 = l_y;
+    var l_maxBottom: s64 = ji((jm_getHeight_0(l_terrainTiledLayer) -% l_height));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_y >= l_maxBottom))) {
+        l_newY = l_maxBottom;
+    }
+    if jt(jb((l_y < 0s64))) {
+        l_newY = 0s64;
+    }
+    return l_newY;
+    return 0s64;
+    return 0s64;
+}
+

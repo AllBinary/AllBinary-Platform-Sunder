@@ -1,0 +1,109 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.business.user
+# jclass NewUserFactory extends Object
+var NewUserFactory__sinit: s64 = 0s64;
+func NewUserFactory__clinit() s64 {
+    if (NewUserFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    NewUserFactory__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func NewUserFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NewUserFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    NewUserFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func NewUserFactory__new_0() s64 {
+    NewUserFactory__clinit();
+    var this: s64 = jnew(jcid_NewUserFactory, jsize_NewUserFactory);
+    NewUserFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NewUserFactory__s_getInstance_0() s64 {
+    NewUserFactory__clinit();
+    return User__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NewUserFactory__s_getInstance_1__pO(p_transformInfoInterface: s64) s64 {
+    NewUserFactory__clinit();
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    var l_httpTransformInfoInterface: s64 = l_transformInfoInterface;
+    var l_httpServletRequest: s64 = jm_getRequest_0(jm_getPageContext_0(l_httpTransformInfoInterface));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_hashMap: s64 = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_role: s64 = jm_get_1__hS(jm_getPropertiesHashMap_0(l_httpTransformInfoInterface), jm_toString_0(UserRoleData__sget_NAME()));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_put_2__hSS(l_hashMap, jm_toString_0(UserRoleData__sget_NAME()), l_role);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return CreateUserFactory__s_getInstance_1__hO(l_hashMap);
+    return 0s64;
+    return 0s64;
+}
+func NewUserFactory__s_getInstance_2__pOO(p_httpServletRequest: s64, p_propertiesHashMap: s64) s64 {
+    NewUserFactory__clinit();
+    var l_httpServletRequest: s64 = p_httpServletRequest;
+    var l_propertiesHashMap: s64 = p_propertiesHashMap;
+    if jt(jb((l_propertiesHashMap != 0s64))) {
+        var l_requestHashMap: s64 = jm_toHashMap_0(RequestParams__new_1(l_httpServletRequest));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        var l_roleString: s64 = jm_get_1__hS(l_propertiesHashMap, jm_toString_0(UserRoleData__sget_NAME()));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_put_2__hSS(l_requestHashMap, jm_toString_0(UserRoleData__sget_NAME()), l_roleString);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return CreateUserFactory__s_getInstance_1__hO(l_requestHashMap);
+    } else {
+        jthrow(Exception__new_1(jr_literal(&jls_2e215b470716, startof("Null HashMap\0"), 12s64)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_2e215b470716: s64 = 0s64;
+

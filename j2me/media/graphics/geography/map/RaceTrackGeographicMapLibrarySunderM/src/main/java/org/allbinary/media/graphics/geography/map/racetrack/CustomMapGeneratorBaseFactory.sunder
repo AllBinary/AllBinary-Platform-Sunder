@@ -1,0 +1,76 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.graphics.geography.map.racetrack
+# jclass CustomMapGeneratorBaseFactory extends Object
+var CustomMapGeneratorBaseFactory__sinit: s64 = 0s64;
+var CustomMapGeneratorBaseFactory__sv_instance: s64 = 0s64;
+func CustomMapGeneratorBaseFactory__sget_instance() s64 {
+    CustomMapGeneratorBaseFactory__clinit();
+    return CustomMapGeneratorBaseFactory__sv_instance;
+    return 0s64;
+}
+func CustomMapGeneratorBaseFactory__sset_instance(v: s64) s64 {
+    CustomMapGeneratorBaseFactory__clinit();
+    CustomMapGeneratorBaseFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func CustomMapGeneratorBaseFactory__clinit() s64 {
+    if (CustomMapGeneratorBaseFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    CustomMapGeneratorBaseFactory__sinit = 1s64;
+    Object__clinit();
+    CustomMapGeneratorBaseFactory__sv_instance = CustomMapGeneratorBaseFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func CustomMapGeneratorBaseFactory__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func CustomMapGeneratorBaseFactory__s_getInstance_0() s64 {
+    CustomMapGeneratorBaseFactory__clinit();
+    return CustomMapGeneratorBaseFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func CustomMapGeneratorBaseFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    CustomMapGeneratorBaseFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func CustomMapGeneratorBaseFactory__new_0() s64 {
+    CustomMapGeneratorBaseFactory__clinit();
+    var this: s64 = jnew(jcid_CustomMapGeneratorBaseFactory, jsize_CustomMapGeneratorBaseFactory);
+    CustomMapGeneratorBaseFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func CustomMapGeneratorBaseFactory__m_create_1__pO(this: s64, p_raceTrackGeographicMap: s64) s64 {
+    var l_raceTrackGeographicMap: s64 = p_raceTrackGeographicMap;
+    return CustomMapGeneratorBase__new_0();
+    return 0s64;
+    return 0s64;
+}
+

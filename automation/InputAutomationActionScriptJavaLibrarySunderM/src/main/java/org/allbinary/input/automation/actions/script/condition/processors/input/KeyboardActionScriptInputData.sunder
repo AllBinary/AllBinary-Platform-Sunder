@@ -1,0 +1,121 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation.actions.script.condition.processors.input
+# jclass KeyboardActionScriptInputData extends Object
+var KeyboardActionScriptInputData__sinit: s64 = 0s64;
+var KeyboardActionScriptInputData__sv_NAME: s64 = 0s64;
+func KeyboardActionScriptInputData__sget_NAME() s64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_NAME;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__sset_NAME(v: s64) s64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var KeyboardActionScriptInputData__sv_KEY: s64 = 0s64;
+func KeyboardActionScriptInputData__sget_KEY() s64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_KEY;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__sset_KEY(v: s64) s64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_KEY = v;
+    return v;
+    return 0s64;
+}
+var KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS: s64 = 0s64;
+func KeyboardActionScriptInputData__sget_DELAY_BETWEEN_KEYS() s64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__sset_DELAY_BETWEEN_KEYS(v: s64) s64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS = v;
+    return v;
+    return 0s64;
+}
+var KeyboardActionScriptInputData__sv_PRESS: s64 = 0s64;
+func KeyboardActionScriptInputData__sget_PRESS() s64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_PRESS;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__sset_PRESS(v: s64) s64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_PRESS = v;
+    return v;
+    return 0s64;
+}
+var KeyboardActionScriptInputData__sv_RELEASE: s64 = 0s64;
+func KeyboardActionScriptInputData__sget_RELEASE() s64 {
+    KeyboardActionScriptInputData__clinit();
+    return KeyboardActionScriptInputData__sv_RELEASE;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__sset_RELEASE(v: s64) s64 {
+    KeyboardActionScriptInputData__clinit();
+    KeyboardActionScriptInputData__sv_RELEASE = v;
+    return v;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__clinit() s64 {
+    if (KeyboardActionScriptInputData__sinit != 0s64) {
+        return 0s64;
+    }
+    KeyboardActionScriptInputData__sinit = 1s64;
+    Object__clinit();
+    KeyboardActionScriptInputData__sv_NAME = jr_literal(&jls_984c2787027c, startof("KEY_ACTION_INPUT_NAME\0"), 21s64);
+    KeyboardActionScriptInputData__sv_KEY = jr_literal(&jls_dc8d345ea432, startof("KEY_ACTION_INPUT_KEY\0"), 20s64);
+    KeyboardActionScriptInputData__sv_DELAY_BETWEEN_KEYS = jr_literal(&jls_88fc84de935b, startof("KEY_ACTION_INPUT_DELAY_BETWEEN_KEYS\0"), 35s64);
+    KeyboardActionScriptInputData__sv_PRESS = jr_literal(&jls_2ae4c234376f, startof("KEY_ACTION_INPUT_PRESS\0"), 22s64);
+    KeyboardActionScriptInputData__sv_RELEASE = jr_literal(&jls_5f07b5d46839, startof("KEY_ACTION_INPUT_RELEASE\0"), 24s64);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    KeyboardActionScriptInputData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func KeyboardActionScriptInputData__new_0() s64 {
+    KeyboardActionScriptInputData__clinit();
+    var this: s64 = jnew(jcid_KeyboardActionScriptInputData, jsize_KeyboardActionScriptInputData);
+    KeyboardActionScriptInputData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_984c2787027c: s64 = 0s64;
+var jls_dc8d345ea432: s64 = 0s64;
+var jls_88fc84de935b: s64 = 0s64;
+var jls_2ae4c234376f: s64 = 0s64;
+var jls_5f07b5d46839: s64 = 0s64;
+

@@ -1,0 +1,74 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.osgi.framework
+# jclass NullServiceReferenceFactory extends Object
+# jfield NullServiceReferenceFactory NULL_SERVICE_REFERENCE
+var NullServiceReferenceFactory__sinit: s64 = 0s64;
+var NullServiceReferenceFactory__sv_instance: s64 = 0s64;
+func NullServiceReferenceFactory__sget_instance() s64 {
+    NullServiceReferenceFactory__clinit();
+    return NullServiceReferenceFactory__sv_instance;
+    return 0s64;
+}
+func NullServiceReferenceFactory__sset_instance(v: s64) s64 {
+    NullServiceReferenceFactory__clinit();
+    NullServiceReferenceFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func NullServiceReferenceFactory__clinit() s64 {
+    if (NullServiceReferenceFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    NullServiceReferenceFactory__sinit = 1s64;
+    Object__clinit();
+    NullServiceReferenceFactory__sv_instance = NullServiceReferenceFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NullServiceReferenceFactory__initFields(this: s64) s64 {
+    NullServiceReferenceFactory__uset_NULL_SERVICE_REFERENCE(this, NullServiceReference__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func NullServiceReferenceFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NullServiceReferenceFactory__initFields(this);
+    return 0s64;
+}
+func NullServiceReferenceFactory__new_0() s64 {
+    NullServiceReferenceFactory__clinit();
+    var this: s64 = jnew(jcid_NullServiceReferenceFactory, jsize_NullServiceReferenceFactory);
+    NullServiceReferenceFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NullServiceReferenceFactory__s_getInstance_0() s64 {
+    NullServiceReferenceFactory__clinit();
+    return NullServiceReferenceFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+

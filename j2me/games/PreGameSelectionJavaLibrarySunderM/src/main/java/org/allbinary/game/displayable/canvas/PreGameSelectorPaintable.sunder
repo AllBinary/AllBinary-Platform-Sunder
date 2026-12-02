@@ -1,0 +1,98 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.displayable.canvas
+# jclass PreGameSelectorPaintable extends InitUpdatePaintable
+# jfield PreGameSelectorPaintable title canvasDrawLineString preGameScrollSelectionForm
+var PreGameSelectorPaintable__sinit: s64 = 0s64;
+func PreGameSelectorPaintable__clinit() s64 {
+    if (PreGameSelectorPaintable__sinit != 0s64) {
+        return 0s64;
+    }
+    PreGameSelectorPaintable__sinit = 1s64;
+    InitUpdatePaintable__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PreGameSelectorPaintable__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PreGameSelectorPaintable__init_2(this: s64, p_title: s64, p_preGameScrollSelectionForm: s64) s64 {
+    var l_title: s64 = p_title;
+    var l_preGameScrollSelectionForm: s64 = p_preGameScrollSelectionForm;
+    InitUpdatePaintable__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreGameSelectorPaintable__initFields(this);
+    PreGameSelectorPaintable__uset_title(this, l_title);
+    var l_displayInfo: s64 = DisplayInfoSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreGameSelectorPaintable__uset_canvasDrawLineString(this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreGameSelectorPaintable__uset_preGameScrollSelectionForm(this, l_preGameScrollSelectionForm);
+    return 0s64;
+    return 0s64;
+}
+func PreGameSelectorPaintable__new_2(p_title: s64, p_preGameScrollSelectionForm: s64) s64 {
+    PreGameSelectorPaintable__clinit();
+    var this: s64 = jnew(jcid_PreGameSelectorPaintable, jsize_PreGameSelectorPaintable);
+    PreGameSelectorPaintable__init_2(this, p_title, p_preGameScrollSelectionForm);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PreGameSelectorPaintable__m_update_0(this: s64) s64 {
+    var l_displayInfo: s64 = DisplayInfoSingleton__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PreGameSelectorPaintable__uset_canvasDrawLineString(this, CanvasDrawLineString__new_2(jm_getLastHalfWidth_0(l_displayInfo), 0s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PreGameSelectorPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+    var l_graphics: s64 = p_graphics;
+    jm_setColor_1__hI(l_graphics, jm_intValue_0(jgetf_WHITE(BasicColorFactory__s_getInstance_0())));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paint_3__hOSI(PreGameSelectorPaintable__uget_canvasDrawLineString(this), l_graphics, PreGameSelectorPaintable__uget_title(this), 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_paint_1__hO(jm_getPreGameSelectionForm_0(this), l_graphics);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func PreGameSelectorPaintable__m_getPreGameSelectionForm_0(this: s64) s64 {
+    return PreGameSelectorPaintable__uget_preGameScrollSelectionForm(this);
+    return 0s64;
+    return 0s64;
+}
+

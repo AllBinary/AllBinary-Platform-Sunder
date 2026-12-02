@@ -1,0 +1,79 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.automation
+# jclass InputAutomationData extends Object
+var InputAutomationData__sinit: s64 = 0s64;
+var InputAutomationData__sv_NAME: s64 = 0s64;
+func InputAutomationData__sget_NAME() s64 {
+    InputAutomationData__clinit();
+    return InputAutomationData__sv_NAME;
+    return 0s64;
+}
+func InputAutomationData__sset_NAME(v: s64) s64 {
+    InputAutomationData__clinit();
+    InputAutomationData__sv_NAME = v;
+    return v;
+    return 0s64;
+}
+var InputAutomationData__sv_INSTALLATION: s64 = 0s64;
+func InputAutomationData__sget_INSTALLATION() s64 {
+    InputAutomationData__clinit();
+    return InputAutomationData__sv_INSTALLATION;
+    return 0s64;
+}
+func InputAutomationData__sset_INSTALLATION(v: s64) s64 {
+    InputAutomationData__clinit();
+    InputAutomationData__sv_INSTALLATION = v;
+    return v;
+    return 0s64;
+}
+func InputAutomationData__clinit() s64 {
+    if (InputAutomationData__sinit != 0s64) {
+        return 0s64;
+    }
+    InputAutomationData__sinit = 1s64;
+    Object__clinit();
+    InputAutomationData__sv_NAME = jr_literal(&jls_1330fa0f61d5, startof("INPUT_AUTOMATION\0"), 16s64);
+    InputAutomationData__sv_INSTALLATION = jr_literal(&jls_9bf0d1440a5f, startof("INPUT_AUTOMATION_INSTALLATION\0"), 29s64);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationData__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationData__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    InputAutomationData__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func InputAutomationData__new_0() s64 {
+    InputAutomationData__clinit();
+    var this: s64 = jnew(jcid_InputAutomationData, jsize_InputAutomationData);
+    InputAutomationData__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_1330fa0f61d5: s64 = 0s64;
+var jls_9bf0d1440a5f: s64 = 0s64;
+

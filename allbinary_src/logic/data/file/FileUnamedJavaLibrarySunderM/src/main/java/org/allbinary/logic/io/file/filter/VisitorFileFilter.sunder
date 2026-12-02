@@ -1,0 +1,78 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.io.file.filter
+# jclass VisitorFileFilter extends Object implements FileFilter
+# jfield VisitorFileFilter booleanVisitorInterface
+var VisitorFileFilter__sinit: s64 = 0s64;
+func VisitorFileFilter__clinit() s64 {
+    if (VisitorFileFilter__sinit != 0s64) {
+        return 0s64;
+    }
+    VisitorFileFilter__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func VisitorFileFilter__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func VisitorFileFilter__init_1(this: s64, p_booleanVisitorInterface: s64) s64 {
+    var l_booleanVisitorInterface: s64 = p_booleanVisitorInterface;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    VisitorFileFilter__initFields(this);
+    VisitorFileFilter__uset_booleanVisitorInterface(this, l_booleanVisitorInterface);
+    return 0s64;
+    return 0s64;
+}
+func VisitorFileFilter__new_1(p_booleanVisitorInterface: s64) s64 {
+    VisitorFileFilter__clinit();
+    var this: s64 = jnew(jcid_VisitorFileFilter, jsize_VisitorFileFilter);
+    VisitorFileFilter__init_1(this, p_booleanVisitorInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func VisitorFileFilter__m_accept_1__pO(this: s64, p_file: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_abFile: s64 = FileWrapperUtil__s_wrapFile_1__hO(l_file);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_isFileAcceptable: s64 = jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this), l_abFile)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jb((jt(l_isFileAcceptable) or jt(jm_isDirectory_0(l_file))));
+    return 0s64;
+    return 0s64;
+}
+func VisitorFileFilter__m_accept_1__pO(this: s64, p_file: s64) s64 {
+    var l_file: s64 = p_file;
+    var l_isFileAcceptable: s64 = jm_booleanValue_0((jm_visit_1__hO(VisitorFileFilter__uget_booleanVisitorInterface(this), l_file)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return jb((jt(l_isFileAcceptable) or jt(jm_isDirectory_0(l_file))));
+    return 0s64;
+    return 0s64;
+}
+

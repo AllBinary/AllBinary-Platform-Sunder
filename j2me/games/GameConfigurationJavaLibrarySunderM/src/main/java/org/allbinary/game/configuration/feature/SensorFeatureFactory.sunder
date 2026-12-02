@@ -1,0 +1,111 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.configuration.feature
+# jclass SensorFeatureFactory extends Object
+# jfield SensorFeatureFactory NO_ORIENTATION ORIENTATION_SENSORS SIMULATED_ORIENTATION_SENSORS YAW YAW_MINUS_RIGHT_PLUS_LEFT YAW_MINUS_LEFT_PLUS_RIGHT PITCH ROLL
+var SensorFeatureFactory__sinit: s64 = 0s64;
+var SensorFeatureFactory__sv_instance: s64 = 0s64;
+func SensorFeatureFactory__sget_instance() s64 {
+    SensorFeatureFactory__clinit();
+    return SensorFeatureFactory__sv_instance;
+    return 0s64;
+}
+func SensorFeatureFactory__sset_instance(v: s64) s64 {
+    SensorFeatureFactory__clinit();
+    SensorFeatureFactory__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func SensorFeatureFactory__clinit() s64 {
+    if (SensorFeatureFactory__sinit != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__sinit = 1s64;
+    Object__clinit();
+    SensorFeatureFactory__sv_instance = SensorFeatureFactory__new_0();
+    return 0s64;
+    return 0s64;
+}
+func SensorFeatureFactory__initFields(this: s64) s64 {
+    SensorFeatureFactory__uset_NO_ORIENTATION(this, SensorFeature__new_1(jr_literal(&jls_f1fcc2539179, startof("No Orientation\0"), 14s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__uset_ORIENTATION_SENSORS(this, SensorFeature__new_1(jr_literal(&jls_1f1cb961a7af, startof("Orientation Sensors\0"), 19s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__uset_SIMULATED_ORIENTATION_SENSORS(this, SensorFeature__new_1(jr_literal(&jls_38813eca41e6, startof("Simulated Orientation Sensors\0"), 29s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__uset_YAW(this, SensorFeature__new_1(jr_literal(&jls_9e47d7c1bfc3, startof("Yaw\0"), 3s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__uset_YAW_MINUS_RIGHT_PLUS_LEFT(this, SensorFeature__new_1(jr_literal(&jls_9df6d9a88c8a, startof("Yaw -Right +Left\0"), 16s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__uset_YAW_MINUS_LEFT_PLUS_RIGHT(this, SensorFeature__new_1(jr_literal(&jls_739f92a803a2, startof("Yaw -Left +Right \0"), 17s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__uset_PITCH(this, SensorFeature__new_1(jr_literal(&jls_020c21a7bf70, startof("Pitch\0"), 5s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__uset_ROLL(this, SensorFeature__new_1(jr_literal(&jls_557aa073c73b, startof("Roll\0"), 4s64)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SensorFeatureFactory__s_getInstance_0() s64 {
+    SensorFeatureFactory__clinit();
+    return SensorFeatureFactory__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func SensorFeatureFactory__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    SensorFeatureFactory__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func SensorFeatureFactory__new_0() s64 {
+    SensorFeatureFactory__clinit();
+    var this: s64 = jnew(jcid_SensorFeatureFactory, jsize_SensorFeatureFactory);
+    SensorFeatureFactory__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_f1fcc2539179: s64 = 0s64;
+var jls_1f1cb961a7af: s64 = 0s64;
+var jls_38813eca41e6: s64 = 0s64;
+var jls_9e47d7c1bfc3: s64 = 0s64;
+var jls_9df6d9a88c8a: s64 = 0s64;
+var jls_739f92a803a2: s64 = 0s64;
+var jls_020c21a7bf70: s64 = 0s64;
+var jls_557aa073c73b: s64 = 0s64;
+

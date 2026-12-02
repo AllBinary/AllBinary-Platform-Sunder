@@ -1,0 +1,91 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.combat.damage
+# jclass ExplosionResources extends Object
+# jfield ExplosionResources EXPLOSION_90_RESOURCE EXPLOSION_60_RESOURCE HALF_EXPLOSION_RESOURCE THIRD_EXPLOSION_RESOURCE
+var ExplosionResources__sinit: s64 = 0s64;
+var ExplosionResources__sv_instance: s64 = 0s64;
+func ExplosionResources__sget_instance() s64 {
+    ExplosionResources__clinit();
+    return ExplosionResources__sv_instance;
+    return 0s64;
+}
+func ExplosionResources__sset_instance(v: s64) s64 {
+    ExplosionResources__clinit();
+    ExplosionResources__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func ExplosionResources__clinit() s64 {
+    if (ExplosionResources__sinit != 0s64) {
+        return 0s64;
+    }
+    ExplosionResources__sinit = 1s64;
+    Object__clinit();
+    ExplosionResources__sv_instance = ExplosionResources__new_0();
+    return 0s64;
+    return 0s64;
+}
+func ExplosionResources__initFields(this: s64) s64 {
+    ExplosionResources__uset_EXPLOSION_90_RESOURCE(this, jr_literal(&jls_d550364c28a9, startof("/explosion_sprite_90_by_90.png\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ExplosionResources__uset_EXPLOSION_60_RESOURCE(this, jr_literal(&jls_0e3202568228, startof("/explosion_sprite_60_by_60.png\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ExplosionResources__uset_HALF_EXPLOSION_RESOURCE(this, jr_literal(&jls_82136d4ce1e9, startof("/explosion_sprite_30_by_30.png\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ExplosionResources__uset_THIRD_EXPLOSION_RESOURCE(this, jr_literal(&jls_a87b88dc88ed, startof("/explosion_sprite_15_by_15.png\0"), 30s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ExplosionResources__s_getInstance_0() s64 {
+    ExplosionResources__clinit();
+    return ExplosionResources__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func ExplosionResources__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ExplosionResources__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ExplosionResources__new_0() s64 {
+    ExplosionResources__clinit();
+    var this: s64 = jnew(jcid_ExplosionResources, jsize_ExplosionResources);
+    ExplosionResources__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+var jls_d550364c28a9: s64 = 0s64;
+var jls_0e3202568228: s64 = 0s64;
+var jls_82136d4ce1e9: s64 = 0s64;
+var jls_a87b88dc88ed: s64 = 0s64;
+

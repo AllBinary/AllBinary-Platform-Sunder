@@ -1,0 +1,96 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage tags.admin.payment.gateways
+# jclass ViewUnusedTag extends StoreValidationTransformTag
+var ViewUnusedTag__sinit: s64 = 0s64;
+func ViewUnusedTag__clinit() s64 {
+    if (ViewUnusedTag__sinit != 0s64) {
+        return 0s64;
+    }
+    ViewUnusedTag__sinit = 1s64;
+    StoreValidationTransformTag__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ViewUnusedTag__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ViewUnusedTag__init_0(this: s64) s64 {
+    StoreValidationTransformTag__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ViewUnusedTag__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ViewUnusedTag__new_0() s64 {
+    ViewUnusedTag__clinit();
+    var this: s64 = jnew(jcid_ViewUnusedTag, jsize_ViewUnusedTag);
+    ViewUnusedTag__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ViewUnusedTag__m_doStartTag_0(this: s64) s64 {
+    for true {
+        if jt(jb((jm_getCommand_0(this) != 0s64))) {
+            if jt(jb((jm_compareTo_1__hS(jm_getCommand_0(this), GLOBALS2__sget_VIEW()) == 0s64))) {
+                jm_setName_1__hS(this, jr_literal(&jls_143be1b6df5a, startof("Validation User View\0"), 20s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_setObjectFile_1__hS(this, jr_literal(&jls_c6301bec81d3, startof("views.admin.payment.gateways.SelectNewValidationView\0"), 52s64));
+                if (jexc != 0s64) {
+                    break;
+                }
+            } else {
+                jthrow(Exception__new_1(jr_concat(jr_literal(&jls_ddb84e3d880f, startof("No Such View Command: \0"), 22s64), jr_strOf(jm_getCommand_0(this)))));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            return StoreValidationTransformTag__m_doStartTag_0(this);
+        }
+        jthrow(Exception__new_1(jr_literal(&jls_6b7f1a38fc1f, startof("Command Null\0"), 12s64)));
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(ViewUnusedTag__uget_pageContext(this), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return ViewUnusedTag__uget_SKIP_BODY(this);
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_143be1b6df5a: s64 = 0s64;
+var jls_c6301bec81d3: s64 = 0s64;
+var jls_ddb84e3d880f: s64 = 0s64;
+var jls_6b7f1a38fc1f: s64 = 0s64;
+

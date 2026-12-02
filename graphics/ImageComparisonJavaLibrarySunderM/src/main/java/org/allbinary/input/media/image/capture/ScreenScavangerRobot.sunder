@@ -1,0 +1,101 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.input.media.image.capture
+# jclass ScreenScavangerRobot extends Object
+# jfield ScreenScavangerRobot logUtil commonStrings
+var ScreenScavangerRobot__sinit: s64 = 0s64;
+func ScreenScavangerRobot__clinit() s64 {
+    if (ScreenScavangerRobot__sinit != 0s64) {
+        return 0s64;
+    }
+    ScreenScavangerRobot__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ScreenScavangerRobot__initFields(this: s64) s64 {
+    ScreenScavangerRobot__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ScreenScavangerRobot__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ScreenScavangerRobot__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ScreenScavangerRobot__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ScreenScavangerRobot__new_0() s64 {
+    ScreenScavangerRobot__clinit();
+    var this: s64 = jnew(jcid_ScreenScavangerRobot, jsize_ScreenScavangerRobot);
+    ScreenScavangerRobot__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ScreenScavangerRobot__m_getScreenAsBufferedImages_0(this: s64) s64 {
+    jm_putF_3__hSOS(ScreenScavangerRobot__uget_logUtil(this), jgetf_START(ScreenScavangerRobot__uget_commonStrings(this)), this, jr_literal(&jls_21f9e66109e2, startof("getScreenAsBufferedImages\0"), 25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_dimScreenSize: s64 = jm_getScreenSize_0(Toolkit__s_getDefaultToolkit_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_rectScreenSize: s64 = Rectangle__new_1(l_dimScreenSize);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_robotHashtable: s64 = jm_get_0(InputRobotFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_bufferedImageArray: s64 = jr_newArray(1s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_index: s64 = 0s64;
+    var l_inputRobotInterface: s64 = jm_get_1__hS(l_robotHashtable, jr_literal(&jls_09f638611210, startof("Java Robot\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jr_aset(l_bufferedImageArray, l_index, jm_createScreenCapture_1__hO(l_inputRobotInterface, l_rectScreenSize));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_putF_3__hSOS(ScreenScavangerRobot__uget_logUtil(this), jr_literal(&jls_3da1901cc66b, startof("Finish\0"), 6s64), this, jr_literal(&jls_21f9e66109e2, startof("getScreenAsBufferedImages\0"), 25s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return l_bufferedImageArray;
+    return 0s64;
+    return 0s64;
+}
+var jls_21f9e66109e2: s64 = 0s64;
+var jls_09f638611210: s64 = 0s64;
+var jls_3da1901cc66b: s64 = 0s64;
+

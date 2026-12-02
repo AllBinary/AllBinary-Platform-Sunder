@@ -1,0 +1,108 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles.renderer
+# jclass EmulatorCustomRenderer extends Object
+# jfield EmulatorCustomRenderer logUtil commonStrings renderStrings
+var EmulatorCustomRenderer__sinit: s64 = 0s64;
+func EmulatorCustomRenderer__clinit() s64 {
+    if (EmulatorCustomRenderer__sinit != 0s64) {
+        return 0s64;
+    }
+    EmulatorCustomRenderer__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func EmulatorCustomRenderer__initFields(this: s64) s64 {
+    EmulatorCustomRenderer__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmulatorCustomRenderer__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    EmulatorCustomRenderer__uset_renderStrings(this, RendererStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func EmulatorCustomRenderer__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return EmulatorCustomRenderer__initFields(this);
+    return 0s64;
+}
+func EmulatorCustomRenderer__new_0() s64 {
+    EmulatorCustomRenderer__clinit();
+    var this: s64 = jnew(jcid_EmulatorCustomRenderer, jsize_EmulatorCustomRenderer);
+    EmulatorCustomRenderer__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func EmulatorCustomRenderer__m_onSurfaceCreated_2__pOO(this: s64, p_gl: s64, p_eglConfig: s64) s64 {
+    var l_gl: s64 = p_gl;
+    var l_eglConfig: s64 = p_eglConfig;
+    jm_putF_3__hSOS(EmulatorCustomRenderer__uget_logUtil(this), jgetf_START(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_initEmulatorFactory: s64 = InitEmulatorFactory__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory))) {
+        for true {
+            var l_WAIT_FOR_EMULATOR: s64 = jr_literal(&jls_6b0d10285566, startof("Waiting on Emulator Initialization\0"), 34s64);
+            for (jt(jnot(jm_isInitEmulator_0(l_initEmulatorFactory)))) {
+                PreLogUtil__s_put_3__hSOS(l_WAIT_FOR_EMULATOR, this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)));
+                if (jexc != 0s64) {
+                    break;
+                }
+                Thread__s_sleep_1__hI(180s64);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+            if (jexc != 0s64) {
+                break;
+            }
+            break;
+        }
+        if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+            var l_e: s64 = jexc;
+            jexc = 0s64;
+            jm_put_4__hSOSU(EmulatorCustomRenderer__uget_logUtil(this), jgetf_EXCEPTION(EmulatorCustomRenderer__uget_commonStrings(this)), this, jgetf_ON_SURFACE_CREATED(EmulatorCustomRenderer__uget_renderStrings(this)), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_6b0d10285566: s64 = 0s64;
+

@@ -1,0 +1,108 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.media.image.cache
+# jclass BufferedImagePoolSingleton extends Object
+var BufferedImagePoolSingleton__sinit: s64 = 0s64;
+var BufferedImagePoolSingleton__sv_poolInterface: s64 = 0s64;
+func BufferedImagePoolSingleton__sget_poolInterface() s64 {
+    BufferedImagePoolSingleton__clinit();
+    return BufferedImagePoolSingleton__sv_poolInterface;
+    return 0s64;
+}
+func BufferedImagePoolSingleton__sset_poolInterface(v: s64) s64 {
+    BufferedImagePoolSingleton__clinit();
+    BufferedImagePoolSingleton__sv_poolInterface = v;
+    return v;
+    return 0s64;
+}
+func BufferedImagePoolSingleton__clinit() s64 {
+    if (BufferedImagePoolSingleton__sinit != 0s64) {
+        return 0s64;
+    }
+    BufferedImagePoolSingleton__sinit = 1s64;
+    Object__clinit();
+    BufferedImagePoolSingleton__sv_poolInterface = 0s64;
+    var l_logUtil: s64 = LogUtil__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_STATIC_BLOCK: s64 = jr_literal(&jls_4e994bf9df16, startof("Static Block\0"), 12s64);
+    var l_instance: s64 = jr_literal(&jls_ad1f9130a867, startof("BufferedImagePoolSingleton\0"), 26s64);
+    for true {
+        jm_putF_3__hSSS(l_logUtil, jgetf_START(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if (jexc != 0s64) {
+            break;
+        }
+        BufferedImagePoolSingleton__sset_poolInterface(PoolInterfaceFactory__s_getInstance_3__hOUU(BufferedImageCacheableFactory__new_0(), jgetf_VECTOR_POOL(PoolTypeFactory__s_getInstance_0()), jgetf_MAX_TIME_THOUSAND_MAX(CachePolicyFactory__s_getInstance_0())));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_putF_3__hSSS(l_logUtil, jgetf_END(l_commonStrings), l_instance, l_STATIC_BLOCK);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        jm_put_4__hSSSU(l_logUtil, jgetf_EXCEPTION(l_commonStrings), l_instance, l_STATIC_BLOCK, l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BufferedImagePoolSingleton__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func BufferedImagePoolSingleton__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BufferedImagePoolSingleton__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func BufferedImagePoolSingleton__new_0() s64 {
+    BufferedImagePoolSingleton__clinit();
+    var this: s64 = jnew(jcid_BufferedImagePoolSingleton, jsize_BufferedImagePoolSingleton);
+    BufferedImagePoolSingleton__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BufferedImagePoolSingleton__s_getInstance_0() s64 {
+    BufferedImagePoolSingleton__clinit();
+    return BufferedImagePoolSingleton__sget_poolInterface();
+    return 0s64;
+    return 0s64;
+}
+var jls_4e994bf9df16: s64 = 0s64;
+var jls_ad1f9130a867: s64 = 0s64;
+

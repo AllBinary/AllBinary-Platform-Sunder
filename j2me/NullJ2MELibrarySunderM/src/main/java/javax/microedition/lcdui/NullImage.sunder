@@ -1,0 +1,76 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2025 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage javax.microedition.lcdui
+# jclass NullImage extends Object
+var NullImage__sinit: s64 = 0s64;
+var NullImage__sv_NULL_IMAGE_ARRAY: s64 = 0s64;
+func NullImage__sget_NULL_IMAGE_ARRAY() s64 {
+    NullImage__clinit();
+    return NullImage__sv_NULL_IMAGE_ARRAY;
+    return 0s64;
+}
+func NullImage__sset_NULL_IMAGE_ARRAY(v: s64) s64 {
+    NullImage__clinit();
+    NullImage__sv_NULL_IMAGE_ARRAY = v;
+    return v;
+    return 0s64;
+}
+var NullImage__sv_NULL_IMAGE: s64 = 0s64;
+func NullImage__sget_NULL_IMAGE() s64 {
+    NullImage__clinit();
+    return NullImage__sv_NULL_IMAGE;
+    return 0s64;
+}
+func NullImage__sset_NULL_IMAGE(v: s64) s64 {
+    NullImage__clinit();
+    NullImage__sv_NULL_IMAGE = v;
+    return v;
+    return 0s64;
+}
+func NullImage__clinit() s64 {
+    if (NullImage__sinit != 0s64) {
+        return 0s64;
+    }
+    NullImage__sinit = 1s64;
+    Object__clinit();
+    NullImage__sv_NULL_IMAGE_ARRAY = jr_newArray(0s64);
+    NullImage__sv_NULL_IMAGE = Image__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NullImage__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NullImage__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NullImage__initFields(this);
+    return 0s64;
+}
+func NullImage__new_0() s64 {
+    NullImage__clinit();
+    var this: s64 = jnew(jcid_NullImage, jsize_NullImage);
+    NullImage__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+

@@ -1,0 +1,93 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.system.hardware
+# jclass NoHardware extends Object implements HardwareInterface
+var NoHardware__sinit: s64 = 0s64;
+var NoHardware__sv_instance: s64 = 0s64;
+func NoHardware__sget_instance() s64 {
+    NoHardware__clinit();
+    return NoHardware__sv_instance;
+    return 0s64;
+}
+func NoHardware__sset_instance(v: s64) s64 {
+    NoHardware__clinit();
+    NoHardware__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func NoHardware__clinit() s64 {
+    if (NoHardware__sinit != 0s64) {
+        return 0s64;
+    }
+    NoHardware__sinit = 1s64;
+    Object__clinit();
+    NoHardware__sv_instance = NoHardware__new_0();
+    return 0s64;
+    return 0s64;
+}
+func NoHardware__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func NoHardware__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return NoHardware__initFields(this);
+    return 0s64;
+}
+func NoHardware__new_0() s64 {
+    NoHardware__clinit();
+    var this: s64 = jnew(jcid_NoHardware, jsize_NoHardware);
+    NoHardware__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func NoHardware__s_getInstance_0() s64 {
+    NoHardware__clinit();
+    return NoHardware__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func NoHardware__m_getComponent_1__pI(this: s64, p_index: s64) s64 {
+    var l_index: s64 = p_index;
+    return NoHardwareComponent__s_getInstance_0();
+    return 0s64;
+    return 0s64;
+}
+func NoHardware__m_toString_0(this: s64) s64 {
+    return jr_literal(&jls_a5317c3b7c3d, startof("No Hardware\0"), 11s64);
+    return 0s64;
+    return 0s64;
+}
+func NoHardware__m_compareTo_1__pO(this: s64, p_hardwareInterface: s64) s64 {
+    var l_hardwareInterface: s64 = p_hardwareInterface;
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func NoHardware__m_difference_1__pO(this: s64, p_hardwareInterface: s64) s64 {
+    var l_hardwareInterface: s64 = p_hardwareInterface;
+    return jgetf_NULL_TABLE(StdUtil__s_getInstance_0());
+    return 0s64;
+    return 0s64;
+}
+var jls_a5317c3b7c3d: s64 = 0s64;
+

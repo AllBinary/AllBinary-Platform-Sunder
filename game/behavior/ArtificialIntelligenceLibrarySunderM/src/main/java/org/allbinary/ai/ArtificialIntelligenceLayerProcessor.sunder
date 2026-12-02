@@ -1,0 +1,73 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.ai
+# jclass ArtificialIntelligenceLayerProcessor extends LayerProcessor
+var ArtificialIntelligenceLayerProcessor__sinit: s64 = 0s64;
+func ArtificialIntelligenceLayerProcessor__clinit() s64 {
+    if (ArtificialIntelligenceLayerProcessor__sinit != 0s64) {
+        return 0s64;
+    }
+    ArtificialIntelligenceLayerProcessor__sinit = 1s64;
+    LayerProcessor__clinit();
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceLayerProcessor__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceLayerProcessor__init_0(this: s64) s64 {
+    LayerProcessor__init_1(this, ArtificialIntelligenceLayerManager__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    ArtificialIntelligenceLayerProcessor__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceLayerProcessor__new_0() s64 {
+    ArtificialIntelligenceLayerProcessor__clinit();
+    var this: s64 = jnew(jcid_ArtificialIntelligenceLayerProcessor, jsize_ArtificialIntelligenceLayerProcessor);
+    ArtificialIntelligenceLayerProcessor__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func ArtificialIntelligenceLayerProcessor__m_processAt_3__pOOI(this: s64, p_allBinaryLayerManager: s64, p_layerInterface: s64, p_index: s64) s64 {
+    var l_allBinaryLayerManager: s64 = p_allBinaryLayerManager;
+    var l_layerInterface: s64 = p_layerInterface;
+    var l_index: s64 = p_index;
+    var l_artificialIntelligenceCompositeInterface: s64 = l_layerInterface;
+    jm_processAI_1__hO(jm_getArtificialIntelligenceInterface_0(l_artificialIntelligenceCompositeInterface), l_allBinaryLayerManager);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func ArtificialIntelligenceLayerProcessor__m_isProcessorLayer_1__pO(this: s64, p_layerInterface: s64) s64 {
+    var l_layerInterface: s64 = p_layerInterface;
+    if jt(jm_implmentsArtificialIntelligenceCompositeInterface_0(l_layerInterface)) {
+        return 1s64;
+    } else {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+

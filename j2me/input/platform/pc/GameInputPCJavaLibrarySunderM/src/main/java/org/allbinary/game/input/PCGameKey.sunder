@@ -1,0 +1,84 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.input
+# jclass PCGameKey extends Input
+var PCGameKey__sinit: s64 = 0s64;
+func PCGameKey__clinit() s64 {
+    if (PCGameKey__sinit != 0s64) {
+        return 0s64;
+    }
+    PCGameKey__sinit = 1s64;
+    Input__clinit();
+    return 0s64;
+    return 0s64;
+}
+func PCGameKey__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func PCGameKey__init_2(this: s64, p_keyCode: s64, p_name: s64) s64 {
+    var l_keyCode: s64 = p_keyCode;
+    var l_name: s64 = p_name;
+    Input__init_2(this, l_keyCode, l_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    PCGameKey__initFields(this);
+    var l_id: s64 = jm_getId_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_id >= 0s64))) {
+        jm_add_2__hIO(InputFactory__s_getInstance_0(), l_id, this);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    return 0s64;
+    return 0s64;
+}
+func PCGameKey__new_2(p_keyCode: s64, p_name: s64) s64 {
+    PCGameKey__clinit();
+    var this: s64 = jnew(jcid_PCGameKey, jsize_PCGameKey);
+    PCGameKey__init_2(this, p_keyCode, p_name);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func PCGameKey__m_toString_0(this: s64) s64 {
+    return jr_concat(jr_literal(&jls_1e7d8dd47815, startof("PCGameKey: \0"), 11s64), Input__m_toString_0(this));
+    return 0s64;
+    return 0s64;
+}
+func PCGameKey__s_getString_1__pI(p_keyCode: s64) s64 {
+    PCGameKey__clinit();
+    var l_keyCode: s64 = p_keyCode;
+    var l_input: s64 = jm_getInstanceById_1__hI(InputFactory__s_getInstance_0(), l_keyCode);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_input != 0s64))) {
+        return jm_getName_0(l_input);
+    } else {
+        return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_1e7d8dd47815: s64 = 0s64;
+

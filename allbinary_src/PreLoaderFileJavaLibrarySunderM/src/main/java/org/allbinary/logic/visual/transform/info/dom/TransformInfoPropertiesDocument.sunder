@@ -1,0 +1,149 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.logic.visual.transform.info.dom
+# jclass TransformInfoPropertiesDocument extends Object
+# jfield TransformInfoPropertiesDocument logUtil document
+var TransformInfoPropertiesDocument__sinit: s64 = 0s64;
+func TransformInfoPropertiesDocument__clinit() s64 {
+    if (TransformInfoPropertiesDocument__sinit != 0s64) {
+        return 0s64;
+    }
+    TransformInfoPropertiesDocument__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoPropertiesDocument__initFields(this: s64) s64 {
+    TransformInfoPropertiesDocument__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoPropertiesDocument__init_1(this: s64, p_filePath: s64) s64 {
+    var l_filePath: s64 = p_filePath;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoPropertiesDocument__initFields(this);
+    var l_xmlFile: s64 = AbFile__s_createAbFile_1__hS(l_filePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    TransformInfoPropertiesDocument__uset_document(this, DomDocumentFileHelper__s_createDocument_1__hO(l_xmlFile));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func TransformInfoPropertiesDocument__new_1(p_filePath: s64) s64 {
+    TransformInfoPropertiesDocument__clinit();
+    var this: s64 = jnew(jcid_TransformInfoPropertiesDocument, jsize_TransformInfoPropertiesDocument);
+    TransformInfoPropertiesDocument__init_1(this, p_filePath);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func TransformInfoPropertiesDocument__m_toTransformInfoPropertiesHashMap_0(this: s64) s64 {
+    for true {
+        var l_transformInfoPropertiesHashMap: s64 = jm_createHashMap_0(StdUtil__s_getInstance_0());
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_transformInfosNode: s64 = jm_item_1__hI(jm_getElementsByTagName_1__hS(TransformInfoPropertiesDocument__uget_document(this), jgetf_NAME(TransformInfosData__s_getInstance_0())), 0s64);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_transformInfosChildNodeList: s64 = jm_getChildNodes_0(l_transformInfosNode);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_transformInfoNodeVector: s64 = DomSearchHelper__s_getAllNodes_2__hSO(jgetf_NAME(TransformInfoData__s_getInstance_0()), l_transformInfosChildNodeList);
+        if (jexc != 0s64) {
+            break;
+        }
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_putF_3__hSOS(TransformInfoPropertiesDocument__uget_logUtil(this), jr_concat(jr_literal(&jls_715fb6efd7f0, startof("Size: \0"), 6s64), jr_strOfLong(jm_size_0(l_transformInfoNodeVector))), this, jr_literal(&jls_a9bc24aa595c, startof("toTransformInfoPropertiesHashMap()\0"), 34s64));
+            if (jexc != 0s64) {
+                break;
+            }
+        }
+        var l_size: s64 = jm_size_0(l_transformInfoNodeVector);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_node: s64 = 0s64;
+        var l_transformInfoProperties: s64 = 0s64;
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N71845: bool = true;
+            for true {
+                if (not jfirst_N71845) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N71845 = false;
+                if (not jt(jb((l_index < l_size)))) {
+                    break;
+                }
+                l_node = jm_get_1__hI(l_transformInfoNodeVector, l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                l_transformInfoProperties = jm_getInstance_1__hO(TransformInfoPropertiesFactory__s_getInstance_0(), l_node);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_put_2__hSO(l_transformInfoPropertiesHashMap, jm_getName_0(l_transformInfoProperties), l_transformInfoProperties);
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        return l_transformInfoPropertiesHashMap;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(TransformInfoPropertiesDocument__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_a9bc24aa595c, startof("toTransformInfoPropertiesHashMap()\0"), 34s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return 0s64;
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_715fb6efd7f0: s64 = 0s64;
+var jls_a9bc24aa595c: s64 = 0s64;
+

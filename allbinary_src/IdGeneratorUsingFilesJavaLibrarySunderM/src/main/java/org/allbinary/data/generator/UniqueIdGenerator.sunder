@@ -1,0 +1,195 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.data.generator
+# jclass UniqueIdGenerator extends Object implements IdGeneratorInterface
+# jfield UniqueIdGenerator logUtil newFile id
+var UniqueIdGenerator__sinit: s64 = 0s64;
+var UniqueIdGenerator__sv_EXT: s64 = 0s64;
+func UniqueIdGenerator__sget_EXT() s64 {
+    UniqueIdGenerator__clinit();
+    return UniqueIdGenerator__sv_EXT;
+    return 0s64;
+}
+func UniqueIdGenerator__sset_EXT(v: s64) s64 {
+    UniqueIdGenerator__clinit();
+    UniqueIdGenerator__sv_EXT = v;
+    return v;
+    return 0s64;
+}
+func UniqueIdGenerator__clinit() s64 {
+    if (UniqueIdGenerator__sinit != 0s64) {
+        return 0s64;
+    }
+    UniqueIdGenerator__sinit = 1s64;
+    Object__clinit();
+    UniqueIdGenerator__sv_EXT = jr_literal(&jls_47427403c370, startof(".unq\0"), 4s64);
+    return 0s64;
+    return 0s64;
+}
+func UniqueIdGenerator__initFields(this: s64) s64 {
+    UniqueIdGenerator__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UniqueIdGenerator__uset_id(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UniqueIdGenerator__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    UniqueIdGenerator__initFields(this);
+    return 0s64;
+    return 0s64;
+}
+func UniqueIdGenerator__new_0() s64 {
+    UniqueIdGenerator__clinit();
+    var this: s64 = jnew(jcid_UniqueIdGenerator, jsize_UniqueIdGenerator);
+    UniqueIdGenerator__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func UniqueIdGenerator__m_initialize_1__pI(this: s64, p_value: s64) s64 {
+    var l_value: s64 = p_value;
+    for true {
+        jm_createNewFile_0(UniqueIdGenerator__uget_newFile(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_idData: s64 = jm_getInstanceForAbFile_1__hO(DataOutputStreamFactory__s_getInstance_0(), UniqueIdGenerator__uget_newFile(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_writeLong_1__hI(l_idData, l_value);
+        if (jexc != 0s64) {
+            break;
+        }
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_ca267aef1425, startof("initialize\0"), 10s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UniqueIdGenerator__m_setFile_2__pSS(this: s64, p_filePathName: s64, p_name: s64) s64 {
+    var l_filePathName: s64 = p_filePathName;
+    var l_name: s64 = p_name;
+    UniqueIdGenerator__uset_newFile(this, AbFile__s_createAbFile_1__hS(l_filePathName));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func UniqueIdGenerator__m_getNext_0(this: s64) s64 {
+    var l_idData: s64 = 0s64;
+    var l_idOutData: s64 = 0s64;
+    for true {
+        var l_idFile: s64 = AbFileInputStream__s_createFromAbFile_1__hO(UniqueIdGenerator__uget_newFile(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_idData = AbDataInputStream__new_1(l_idFile);
+        if (jexc != 0s64) {
+            break;
+        }
+        UniqueIdGenerator__uset_id(this, jm_readLong_0(l_idData));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_idOutFile: s64 = AbFileOutputStream__s_createFromAbFile_1__hO(UniqueIdGenerator__uget_newFile(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        l_idOutData = AbDataOutputStream__new_1(l_idOutFile);
+        if (jexc != 0s64) {
+            break;
+        }
+        jm_writeLong_1__hL(l_idOutData, jladd(UniqueIdGenerator__uget_id(this), 1s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_idLong: s64 = Long__new_1(UniqueIdGenerator__uget_id(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_toString_0(l_idLong);
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_IDLOGGING(LogConfigTypeFactory__s_getInstance_0()))) {
+            var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+            jm_put_4__hSOSU(UniqueIdGenerator__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, jr_literal(&jls_fec157c1adc7, startof("getNext\0"), 7s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        return jr_literal(&jls_f9a75ba5537d, startof("Error\0"), 5s64);
+    }
+    if true {
+        var jsave_N73346: s64 = jexc;
+        jexc = 0s64;
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idData);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        jm_close_1__hO(StreamUtil__s_getInstance_0(), l_idOutData);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if (jexc == 0s64) {
+            jexc = jsave_N73346;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+var jls_47427403c370: s64 = 0s64;
+var jls_ca267aef1425: s64 = 0s64;
+var jls_fec157c1adc7: s64 = 0s64;
+var jls_f9a75ba5537d: s64 = 0s64;
+

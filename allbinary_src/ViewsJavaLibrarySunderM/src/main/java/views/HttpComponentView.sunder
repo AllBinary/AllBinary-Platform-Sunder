@@ -1,0 +1,227 @@
+#
+# *
+# * AllBinary Open License Version 1
+# * Copyright (c) 2011 AllBinary
+# * 
+# * By agreeing to this license you and any business entity you represent are
+# * legally bound to the AllBinary Open License Version 1 legal agreement.
+# * 
+# * You may obtain the AllBinary Open License Version 1 legal agreement from
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+# * 
+# * Created By: Travis Berthelot
+# *  
+# 
+# Generated Code Do Not Modify
+# jpackage views
+# jclass HttpComponentView extends TransformInfoHttpComposite implements TransformInterface
+# jfield HttpComponentView logUtil abeClientInformation domNodeInterfaceVector transformDocumentInterface NO_TYPE
+var HttpComponentView__sinit: s64 = 0s64;
+func HttpComponentView__clinit() s64 {
+    if (HttpComponentView__sinit != 0s64) {
+        return 0s64;
+    }
+    HttpComponentView__sinit = 1s64;
+    TransformInfoHttpComposite__clinit();
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__initFields(this: s64) s64 {
+    HttpComponentView__uset_logUtil(this, LogUtil__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HttpComponentView__uset_abeClientInformation(this, ServiceClientInformationInterfaceFactory__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HttpComponentView__uset_NO_TYPE(this, 0s64);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__init_1(this: s64, p_transformInfoInterface: s64) s64 {
+    var l_transformInfoInterface: s64 = p_transformInfoInterface;
+    TransformInfoHttpComposite__init_1(this, l_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    HttpComponentView__initFields(this);
+    if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0()))) {
+        jm_putF_3__hSOS(HttpComponentView__uget_logUtil(this), jr_concat(jr_literal(&jls_446491775ae2, startof("View Name: \0"), 11s64), jm_getName_0(l_transformInfoInterface)), this, jgetf_CONSTRUCTOR(HttpComponentView__uget_commonStrings(this)));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    HttpComponentView__uset_domNodeInterfaceVector(this, BasicArrayListD__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_setTransformDocumentInterface_1__hU(this, TransformHttpRequestDocumentFactory__s_getInstance_2__hUU(jm_getPageContext_0(this), jm_getWeblisketSession_0(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__new_1(p_transformInfoInterface: s64) s64 {
+    HttpComponentView__clinit();
+    var this: s64 = jnew(jcid_HttpComponentView, jsize_HttpComponentView);
+    HttpComponentView__init_1(this, p_transformInfoInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func HttpComponentView__m_getTypeId_0(this: s64) s64 {
+    return HttpComponentView__uget_NO_TYPE(this);
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__m_getTransformDocumentInterface_0(this: s64) s64 {
+    return HttpComponentView__uget_transformDocumentInterface(this);
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__m_setTransformDocumentInterface_1__pO(this: s64, p_transformDocumentInterface: s64) s64 {
+    var l_transformDocumentInterface: s64 = p_transformDocumentInterface;
+    HttpComponentView__uset_transformDocumentInterface(this, l_transformDocumentInterface);
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__m_addDomNodeInterface_1__pO(this: s64, p_domNodeInterface: s64) s64 {
+    var l_domNodeInterface: s64 = p_domNodeInterface;
+    jm_add_1__hO(HttpComponentView__uget_domNodeInterfaceVector(this), l_domNodeInterface);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__m_toXmlDoc_0(this: s64) s64 {
+    for true {
+        var l_size: s64 = jm_size_0(HttpComponentView__uget_domNodeInterfaceVector(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        if true {
+            var l_index: s64 = 0s64;
+            var jfirst_N72441: bool = true;
+            for true {
+                if (not jfirst_N72441) {
+                    l_index = ji((l_index +% 1s64));
+                }
+                jfirst_N72441 = false;
+                if (not jt(jb((l_index < l_size)))) {
+                    break;
+                }
+                var l_domNodeInterface: s64 = jm_get_1__hI(HttpComponentView__uget_domNodeInterfaceVector(this), l_index);
+                if (jexc != 0s64) {
+                    break;
+                }
+                jm_appendChild_1__hU(jm_getBaseNode_0(HttpComponentView__uget_transformDocumentInterface(this)), jm_toXmlNode_1__hU(l_domNodeInterface, jm_getDoc_0(HttpComponentView__uget_transformDocumentInterface(this))));
+                if (jexc != 0s64) {
+                    break;
+                }
+            }
+        }
+        if (jexc != 0s64) {
+            break;
+        }
+        return jm_getDoc_0(jm_getTransformDocumentInterface_0(this));
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_literal(&jls_12e162687e11, startof("toXmlDoc()\0"), 10s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__m_getDoc_0(this: s64) s64 {
+    var l_document: s64 = jm_getDataDocument_0(jm_getTransformInfoInterface_0(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_node: s64 = DomNodeHelper__s_getFirstChildElement_1__hO(l_document);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_node != 0s64))) {
+        var l_dataNode: s64 = jm_importNode_2__hOZ(jm_getDoc_0(jm_getTransformDocumentInterface_0(this)), l_node, 1s64);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        if jt(jb((l_dataNode != 0s64))) {
+            jm_appendChild_1__hO(jm_getBaseNode_0(jm_getTransformDocumentInterface_0(this)), l_dataNode);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+    }
+    return jm_getDoc_0(jm_getTransformDocumentInterface_0(this));
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__m_view_0(this: s64) s64 {
+    for true {
+        jm_toXmlDoc_0(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_success: s64 = XmlDocumentHelper__s_toString_1__hO(jm_getDoc_0(this));
+        if (jexc != 0s64) {
+            break;
+        }
+        var l_result: s64 = jm_translate_1__hS(BasicTransformer__new_2(HttpComponentView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this)), l_success);
+        if (jexc != 0s64) {
+            break;
+        }
+        return l_result;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        if jt(jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0()))) {
+            jm_put_4__hSOSU(HttpComponentView__uget_logUtil(this), jgetf_EXCEPTION(HttpComponentView__uget_commonStrings(this)), this, jr_literal(&jls_e6953765f488, startof("view()\0"), 6s64), l_e);
+            if (jexc != 0s64) {
+                return 0s64;
+            }
+        }
+        jthrow(l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func HttpComponentView__m_getTransformInfoInterface_0(this: s64) s64 {
+    return TransformInfoHttpComposite__m_getTransformInfoInterface_0(this);
+    return 0s64;
+    return 0s64;
+}
+var jls_446491775ae2: s64 = 0s64;
+var jls_12e162687e11: s64 = 0s64;
+var jls_e6953765f488: s64 = 0s64;
+

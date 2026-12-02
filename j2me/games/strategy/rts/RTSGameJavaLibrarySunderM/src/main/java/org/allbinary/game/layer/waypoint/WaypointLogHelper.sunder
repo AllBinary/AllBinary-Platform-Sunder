@@ -1,0 +1,141 @@
+#
+# * 
+# * AllBinary Open License Version 1 
+# * Copyright (c) 2022 AllBinary 
+# *  
+# * By agreeing to this license you and any business entity you represent are 
+# * legally bound to the AllBinary Open License Version 1 legal agreement. 
+# *  
+# * You may obtain the AllBinary Open License Version 1 legal agreement from 
+# * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+# *  
+# * Created By: Travis Berthelot 
+# *   
+# 
+# Generated Code Do Not Modify
+# jpackage org.allbinary.game.layer.waypoint
+# jclass WaypointLogHelper extends Object
+var WaypointLogHelper__sinit: s64 = 0s64;
+var WaypointLogHelper__sv_instance: s64 = 0s64;
+func WaypointLogHelper__sget_instance() s64 {
+    WaypointLogHelper__clinit();
+    return WaypointLogHelper__sv_instance;
+    return 0s64;
+}
+func WaypointLogHelper__sset_instance(v: s64) s64 {
+    WaypointLogHelper__clinit();
+    WaypointLogHelper__sv_instance = v;
+    return v;
+    return 0s64;
+}
+func WaypointLogHelper__clinit() s64 {
+    if (WaypointLogHelper__sinit != 0s64) {
+        return 0s64;
+    }
+    WaypointLogHelper__sinit = 1s64;
+    Object__clinit();
+    WaypointLogHelper__sv_instance = WaypointLogHelper__new_0();
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__initFields(this: s64) s64 {
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__init_0(this: s64) s64 {
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return WaypointLogHelper__initFields(this);
+    return 0s64;
+}
+func WaypointLogHelper__new_0() s64 {
+    WaypointLogHelper__clinit();
+    var this: s64 = jnew(jcid_WaypointLogHelper, jsize_WaypointLogHelper);
+    WaypointLogHelper__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func WaypointLogHelper__s_getInstance_0() s64 {
+    WaypointLogHelper__clinit();
+    return WaypointLogHelper__sget_instance();
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_onWaypointEvent_2__pOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_advancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_advancedRTSGameLayer: s64 = p_advancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_addWaypointFromBuilding_2__pOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_advancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_advancedRTSGameLayer: s64 = p_advancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_addWaypointFromBuildingList_3__pOOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_advancedRTSGameLayer: s64, p_list: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_advancedRTSGameLayer: s64 = p_advancedRTSGameLayer;
+    var l_list: s64 = p_list;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_insertWaypoint_4__pOIOS(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_index: s64, p_rtsLayer: s64, p_waypointName: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_index: s64 = p_index;
+    var l_rtsLayer: s64 = p_rtsLayer;
+    var l_waypointName: s64 = p_waypointName;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_insertWaypointList_5__pOIOSO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_index: s64, p_rtsLayer: s64, p_waypointName: s64, p_list: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_index: s64 = p_index;
+    var l_rtsLayer: s64 = p_rtsLayer;
+    var l_waypointName: s64 = p_waypointName;
+    var l_list: s64 = p_list;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_pathsList: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_pathsList: s64 = p_pathsList;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_moveAwayFromBuilding_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_needToMove_2__pOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_unitWaypointBehavior: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_unitWaypointBehavior: s64 = p_unitWaypointBehavior;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_setRandomGeographicMapCellHistory_1__pO(this: s64, p_associatedAdvancedRTSGameLayer: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_existingCurrentPathGeographicMapCellPosition: s64, p_currentPathGeographicMapCellPosition: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_existingCurrentPathGeographicMapCellPosition: s64 = p_existingCurrentPathGeographicMapCellPosition;
+    var l_currentPathGeographicMapCellPosition: s64 = p_currentPathGeographicMapCellPosition;
+    return 0s64;
+    return 0s64;
+}
+func WaypointLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_3__pOOO(this: s64, p_associatedAdvancedRTSGameLayer: s64, p_existingNextUnvisitedPathGeographicMapCellPosition: s64, p_nextUnvisitedPathGeographicMapCellPosition: s64) s64 {
+    var l_associatedAdvancedRTSGameLayer: s64 = p_associatedAdvancedRTSGameLayer;
+    var l_existingNextUnvisitedPathGeographicMapCellPosition: s64 = p_existingNextUnvisitedPathGeographicMapCellPosition;
+    var l_nextUnvisitedPathGeographicMapCellPosition: s64 = p_nextUnvisitedPathGeographicMapCellPosition;
+    return 0s64;
+    return 0s64;
+}
+
