@@ -62,10 +62,10 @@ func TimeTypeTest__s_millisForHourLocal_1__pI(p_hour: s64) s64 {
 }
 func TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this: s64) s64 {
     if true {
-        var jiterable_N67060: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(6s64), 0s64, 0s64), 1s64, 1s64), 2s64, 2s64), 3s64, 3s64), 4s64, 4s64), 5s64, 5s64);
-        var jiterator_N67060: s64 = jm_iterator_0(jiterable_N67060);
-        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67060) != 0s64))) {
-            var l_h: s64 = jm_next_0(jiterator_N67060);
+        var jiterable_N67050: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(6s64), 0s64, 0s64), 1s64, 1s64), 2s64, 2s64), 3s64, 3s64), 4s64, 4s64), 5s64, 5s64);
+        var jiterator_N67050: s64 = jm_iterator_0(jiterable_N67050);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67050) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N67050);
             var l_util: s64 = TestableTimeTypeUtil__new_1(l_h);
             if (jexc != 0s64) {
                 break;
@@ -84,10 +84,10 @@ func TimeTypeTest__m_isNight_returnsTrue_for_hours_less_than_6_0(this: s64) s64 
 }
 func TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(this: s64) s64 {
     if true {
-        var jiterable_N67282: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, 19s64), 1s64, 20s64), 2s64, 21s64), 3s64, 22s64), 4s64, 23s64);
-        var jiterator_N67282: s64 = jm_iterator_0(jiterable_N67282);
-        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67282) != 0s64))) {
-            var l_h: s64 = jm_next_0(jiterator_N67282);
+        var jiterable_N67272: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, 19s64), 1s64, 20s64), 2s64, 21s64), 3s64, 22s64), 4s64, 23s64);
+        var jiterator_N67272: s64 = jm_iterator_0(jiterable_N67272);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67272) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N67272);
             var l_util: s64 = TestableTimeTypeUtil__new_1(l_h);
             if (jexc != 0s64) {
                 break;
@@ -106,10 +106,10 @@ func TimeTypeTest__m_isNight_returnsTrue_for_hours_greater_than_18_0(this: s64) 
 }
 func TimeTypeTest__m_isNight_returnsFalse_for_boundary_hours_6_and_18_0(this: s64) s64 {
     if true {
-        var jiterable_N67500: s64 = jr_aput(jr_aput(jr_newArray(2s64), 0s64, 6s64), 1s64, 18s64);
-        var jiterator_N67500: s64 = jm_iterator_0(jiterable_N67500);
-        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67500) != 0s64))) {
-            var l_h: s64 = jm_next_0(jiterator_N67500);
+        var jiterable_N67490: s64 = jr_aput(jr_aput(jr_newArray(2s64), 0s64, 6s64), 1s64, 18s64);
+        var jiterator_N67490: s64 = jm_iterator_0(jiterable_N67490);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67490) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N67490);
             var l_util: s64 = TestableTimeTypeUtil__new_1(l_h);
             if (jexc != 0s64) {
                 break;
@@ -152,10 +152,10 @@ func TimeTypeTest__m_getHourOfDay_long_converts_epoch_to_local_hour_0(this: s64)
         return 0s64;
     }
     if true {
-        var jiterable_N67988: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, 0s64), 1s64, 6s64), 2s64, 12s64), 3s64, 18s64), 4s64, 23s64);
-        var jiterator_N67988: s64 = jm_iterator_0(jiterable_N67988);
-        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67988) != 0s64))) {
-            var l_h: s64 = jm_next_0(jiterator_N67988);
+        var jiterable_N67978: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(5s64), 0s64, 0s64), 1s64, 6s64), 2s64, 12s64), 3s64, 18s64), 4s64, 23s64);
+        var jiterator_N67978: s64 = jm_iterator_0(jiterable_N67978);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N67978) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N67978);
             var l_millis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if (jexc != 0s64) {
                 break;
@@ -178,10 +178,10 @@ func TimeTypeTest__m_isNight_long_expected_ranges_0(this: s64) s64 {
         return 0s64;
     }
     if true {
-        var jiterable_N68264: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(11s64), 0s64, 0s64), 1s64, 1s64), 2s64, 2s64), 3s64, 3s64), 4s64, 4s64), 5s64, 5s64), 6s64, 19s64), 7s64, 20s64), 8s64, 21s64), 9s64, 22s64), 10s64, 23s64);
-        var jiterator_N68264: s64 = jm_iterator_0(jiterable_N68264);
-        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N68264) != 0s64))) {
-            var l_h: s64 = jm_next_0(jiterator_N68264);
+        var jiterable_N68254: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(11s64), 0s64, 0s64), 1s64, 1s64), 2s64, 2s64), 3s64, 3s64), 4s64, 4s64), 5s64, 5s64), 6s64, 19s64), 7s64, 20s64), 8s64, 21s64), 9s64, 22s64), 10s64, 23s64);
+        var jiterator_N68254: s64 = jm_iterator_0(jiterable_N68254);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N68254) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N68254);
             var l_millis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if (jexc != 0s64) {
                 break;
@@ -196,10 +196,10 @@ func TimeTypeTest__m_isNight_long_expected_ranges_0(this: s64) s64 {
         return 0s64;
     }
     if true {
-        var jiterable_N68480: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(4s64), 0s64, 6s64), 1s64, 7s64), 2s64, 12s64), 3s64, 18s64);
-        var jiterator_N68480: s64 = jm_iterator_0(jiterable_N68480);
-        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N68480) != 0s64))) {
-            var l_h: s64 = jm_next_0(jiterator_N68480);
+        var jiterable_N68470: s64 = jr_aput(jr_aput(jr_aput(jr_aput(jr_newArray(4s64), 0s64, 6s64), 1s64, 7s64), 2s64, 12s64), 3s64, 18s64);
+        var jiterator_N68470: s64 = jm_iterator_0(jiterable_N68470);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N68470) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N68470);
             var l_millis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if (jexc != 0s64) {
                 break;
@@ -246,10 +246,10 @@ func TimeTypeTest__m_boundaries_day_for_long_based_api_0(this: s64) s64 {
         return 0s64;
     }
     if true {
-        var jiterable_N69052: s64 = jr_aput(jr_aput(jr_newArray(2s64), 0s64, 6s64), 1s64, 18s64);
-        var jiterator_N69052: s64 = jm_iterator_0(jiterable_N69052);
-        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N69052) != 0s64))) {
-            var l_h: s64 = jm_next_0(jiterator_N69052);
+        var jiterable_N69042: s64 = jr_aput(jr_aput(jr_newArray(2s64), 0s64, 6s64), 1s64, 18s64);
+        var jiterator_N69042: s64 = jm_iterator_0(jiterable_N69042);
+        for (((jexc == 0s64) and (jm_hasNext_0(jiterator_N69042) != 0s64))) {
+            var l_h: s64 = jm_next_0(jiterator_N69042);
             var l_millis: s64 = TimeTypeTest__s_millisForHourLocal_1__hI(l_h);
             if (jexc != 0s64) {
                 break;

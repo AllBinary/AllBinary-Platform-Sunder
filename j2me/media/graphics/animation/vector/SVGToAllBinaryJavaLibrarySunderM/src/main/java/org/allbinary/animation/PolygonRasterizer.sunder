@@ -65,12 +65,12 @@ func PolygonRasterizer__m_getPixelBuffer_6__pSAAAII(this: s64, p_svgPath: s64, p
     }
     if true {
         var l_i: s64 = 0s64;
-        var jfirst_N66171: bool = true;
+        var jfirst_N66157: bool = true;
         for true {
-            if (not jfirst_N66171) {
+            if (not jfirst_N66157) {
                 l_i = ji((l_i +% 1s64));
             }
-            jfirst_N66171 = false;
+            jfirst_N66157 = false;
             if (not jt(jb((l_i < jr_alen(l_pixelBuffer))))) {
                 break;
             }
@@ -118,12 +118,12 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: s64, p_polyX: s64, p_pol
     var l_maxY: s64 = 0s64;
     if true {
         var l_i: s64 = 0s64;
-        var jfirst_N66781: bool = true;
+        var jfirst_N66767: bool = true;
         for true {
-            if (not jfirst_N66781) {
+            if (not jfirst_N66767) {
                 l_i = ji((l_i +% 1s64));
             }
-            jfirst_N66781 = false;
+            jfirst_N66767 = false;
             if (not jt(jb((l_i < l_numPoints)))) {
                 break;
             }
@@ -164,24 +164,24 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: s64, p_polyX: s64, p_pol
     }
     if true {
         var l_scanY: s64 = l_minY;
-        var jfirst_N67299: bool = true;
+        var jfirst_N67285: bool = true;
         for true {
-            if (not jfirst_N67299) {
+            if (not jfirst_N67285) {
                 l_scanY = ji((l_scanY +% 1s64));
             }
-            jfirst_N67299 = false;
+            jfirst_N67285 = false;
             if (not jt(jb((l_scanY <= l_maxY)))) {
                 break;
             }
             var l_intersectCount: s64 = 0s64;
             if true {
                 var l_i: s64 = 0s64;
-                var jfirst_N67334: bool = true;
+                var jfirst_N67320: bool = true;
                 for true {
-                    if (not jfirst_N67334) {
+                    if (not jfirst_N67320) {
                         l_i = ji((l_i +% 1s64));
                     }
-                    jfirst_N67334 = false;
+                    jfirst_N67320 = false;
                     if (not jt(jb((l_i < l_numPoints)))) {
                         break;
                     }
@@ -212,23 +212,23 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: s64, p_polyX: s64, p_pol
             }
             if true {
                 var l_i: s64 = 0s64;
-                var jfirst_N67936: bool = true;
+                var jfirst_N67922: bool = true;
                 for true {
-                    if (not jfirst_N67936) {
+                    if (not jfirst_N67922) {
                         l_i = ji((l_i +% 1s64));
                     }
-                    jfirst_N67936 = false;
+                    jfirst_N67922 = false;
                     if (not jt(jb((l_i < ji((l_intersectCount -% 1s64)))))) {
                         break;
                     }
                     if true {
                         var l_j: s64 = ji((l_i +% 1s64));
-                        var jfirst_N67944: bool = true;
+                        var jfirst_N67930: bool = true;
                         for true {
-                            if (not jfirst_N67944) {
+                            if (not jfirst_N67930) {
                                 l_j = ji((l_j +% 1s64));
                             }
-                            jfirst_N67944 = false;
+                            jfirst_N67930 = false;
                             if (not jt(jb((l_j < l_intersectCount)))) {
                                 break;
                             }
@@ -258,12 +258,12 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: s64, p_polyX: s64, p_pol
             }
             if true {
                 var l_i: s64 = 0s64;
-                var jfirst_N68295: bool = true;
+                var jfirst_N68281: bool = true;
                 for true {
-                    if (not jfirst_N68295) {
+                    if (not jfirst_N68281) {
                         l_i = ji((l_i +% 2s64));
                     }
-                    jfirst_N68295 = false;
+                    jfirst_N68281 = false;
                     if (not jt(jb((l_i < l_intersectCount)))) {
                         break;
                     }
@@ -287,12 +287,12 @@ func PolygonRasterizer__m_fillPolygon_7__pAAIAIII(this: s64, p_polyX: s64, p_pol
                     var l_rowOffset: s64 = ji((l_scanY *% l_width));
                     if true {
                         var l_pixelX: s64 = l_startX;
-                        var jfirst_N68580: bool = true;
+                        var jfirst_N68566: bool = true;
                         for true {
-                            if (not jfirst_N68580) {
+                            if (not jfirst_N68566) {
                                 l_pixelX = ji((l_pixelX +% 1s64));
                             }
-                            jfirst_N68580 = false;
+                            jfirst_N68566 = false;
                             if (not jt(jb((l_pixelX <= l_endX)))) {
                                 break;
                             }

@@ -142,12 +142,12 @@ func OrderedObjectArrayPermutationUtil__m_factorial_1__pI(this: s64, p_dataLengt
     if jt(jb((l_dataLength > 1s64))) {
         if true {
             var l_i: s64 = 1s64;
-            var jfirst_N68042: bool = true;
+            var jfirst_N68028: bool = true;
             for true {
-                if (not jfirst_N68042) {
+                if (not jfirst_N68028) {
                     l_i = ji((l_i +% 1s64));
                 }
-                jfirst_N68042 = false;
+                jfirst_N68028 = false;
                 if (not jt(jb((l_i <= l_dataLength)))) {
                     break;
                 }
@@ -176,12 +176,12 @@ func OrderedObjectArrayPermutationUtil__m_generate_2__pAO(this: s64, p_data: s64
     }
     if true {
         var l_count: s64 = 0s64;
-        var jfirst_N68332: bool = true;
+        var jfirst_N68318: bool = true;
         for true {
-            if (not jfirst_N68332) {
+            if (not jfirst_N68318) {
                 l_count = jladd(l_count, 1s64);
             }
-            jfirst_N68332 = false;
+            jfirst_N68318 = false;
             if (not jt(jb((l_count < jlsub(l_iterations, 1s64))))) {
                 break;
             }
@@ -215,12 +215,12 @@ func OrderedObjectArrayPermutationUtil__s_main_1__pA(p_args: s64) s64 {
     }
     if true {
         var l_i: s64 = 0s64;
-        var jfirst_N68684: bool = true;
+        var jfirst_N68670: bool = true;
         for true {
-            if (not jfirst_N68684) {
+            if (not jfirst_N68670) {
                 l_i = ji((l_i +% 1s64));
             }
-            jfirst_N68684 = false;
+            jfirst_N68670 = false;
             if (not jt(jb((l_i < l_TOTAL)))) {
                 break;
             }

@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 
-# Checks the Sunder files the Sunder converter generated. The files are the Goose converter's output translated to Sunder
+# Own converter and runtime (2026-12): the Sunder files now come from the Sunder converter's own XSL (converter/sunder),
+# not from the Goose output translated as said below, and the runtime class files in worksunder J2SEForSunderLibrarySunderM are
+# Sunder source (the Goose route that first made them is retired: planned_language_build/sunder/retired_goose_route).
+# Checks the Sunder files the Sunder converter generated. The files were once the Goose converter's output translated to Sunder
 # (GooseToSunderTranslator), so a project is one program like Goose: the runtime (allbinary_java.sunder, the class files,
 # allbinary_sunder_c.sunder and allbinary_sunder.h), the Sunder of the dependencies (META-INF/sunder/src of their jars) and
 # this project are one tree (SunderProgramGenerator reads the folders in that order, a later file replacing an earlier one

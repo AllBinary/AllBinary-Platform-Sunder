@@ -90,7 +90,7 @@ func TransformInfoObjectConfigGeneratorFactory__m_getInstance_1__pO(this: s64, p
     }
     if jt(jb((jt(jb((jt(jb((l_type == 0s64))) or jt(jb((jm_compareTo_1__hS(l_type, jgetf_RESPONSE(InputOutputTypeData__s_getInstance_0())) == 0s64)))))) or jt(jm_isChild_0(l_transformInfoInterface))))) {
         return BasicGenerator__new_0();
-    } elif jt(jb((jm_compareTo_1__hU(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0s64))) {
+    } elif jt(jb((jm_compareTo_1__hS(l_type, jgetf_FILE(InputOutputTypeData__s_getInstance_0())) == 0s64))) {
         return StoreFileGenerator__new_1(l_transformInfoInterface);
     } else {
         jthrow(Exception__new_1(jr_literal(&jls_118142f8ae57, startof("No Such TransformInfoObjectConfigGenerator Type\0"), 47s64)));

@@ -128,7 +128,7 @@ func BasicWeblisketSession__m_setTimeout_1__pS(this: s64, p_value: s64) s64 {
 }
 func BasicWeblisketSession__m_setStoreName_1__pS(this: s64, p_value: s64) s64 {
     var l_value: s64 = p_value;
-    jm_setAttribute_2__hUS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
+    jm_setAttribute_2__hSS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()), l_value);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -171,7 +171,7 @@ func BasicWeblisketSession__m_getTimeout_0(this: s64) s64 {
     return 0s64;
 }
 func BasicWeblisketSession__m_getStoreName_0(this: s64) s64 {
-    return jm_getAttribute_1__hU(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
+    return jm_getAttribute_1__hS(BasicWeblisketSession__uget_session(this), jgetf_NAME(StoreFrontData__s_getInstance_0()));
     return 0s64;
     return 0s64;
 }
