@@ -128,7 +128,7 @@ func SelectedRTSLayersPlayerGameInput__m_setAllBinaryGameLayerManager_1__pO(this
 }
 func SelectedRTSLayersPlayerGameInput__m_isSelected_1__pO(this: s64, p_rtsLayer: s64) s64 {
     var l_rtsLayer: s64 = p_rtsLayer;
-    if jt(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) {
+    if jt(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_rtsLayer)) {
         return 1s64;
     } else {
         return 0s64;
@@ -140,12 +140,12 @@ func SelectedRTSLayersPlayerGameInput__m_upgrade_0(this: s64) s64 {
     var l_anyChanged: s64 = 0s64;
     if true {
         var l_index: s64 = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) -% 1s64));
-        var jfirst_N90781: bool = true;
+        var jfirst_N90874: bool = true;
         for true {
-            if (not jfirst_N90781) {
+            if (not jfirst_N90874) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N90781 = false;
+            jfirst_N90874 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -217,9 +217,9 @@ func SelectedRTSLayersPlayerGameInput__m_downgrade_0(this: s64) s64 {
     var l_anyChanged: s64 = 0s64;
     if true {
         var l_index: s64 = jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this));
-        var jfirst_N91596: bool = true;
+        var jfirst_N91689: bool = true;
         for true {
-            jfirst_N91596 = false;
+            jfirst_N91689 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -311,12 +311,12 @@ func SelectedRTSLayersPlayerGameInput__m_processInput_1__pO(this: s64, p_layerMa
         var l_key: s64 = 0s64;
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N92598: bool = true;
+            var jfirst_N92691: bool = true;
             for true {
-                if (not jfirst_N92598) {
+                if (not jfirst_N92691) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N92598 = false;
+                jfirst_N92691 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }
@@ -385,8 +385,8 @@ func SelectedRTSLayersPlayerGameInput__m_addSelectedRTSLayer_1__pO(this: s64, p_
             return 0s64;
         }
     } else {
-        if jt(jnot(jm_contains_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))) {
-            jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
+        if jt(jnot(jm_contains_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer))) {
+            jm_add_1__hO__xRTSLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
             if (jexc != 0s64) {
                 return 0s64;
             }
@@ -420,7 +420,7 @@ func SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this: s64, p_
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_visit_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer);
+    jm_visit_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectRTSLayerVisitorInterface(this), l_selectedLayer);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -445,7 +445,7 @@ func SelectedRTSLayersPlayerGameInput__m_setSelectedRTSLayer_1__pO(this: s64, p_
         }
     }
     if jt(jb((l_selectedLayer != CollidableDestroyableDamageableLayer__s_getNullInstance_0()))) {
-        jm_add_1__hO(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
+        jm_add_1__hO__xCollidableDestroyableDamageableLayer(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this), l_selectedLayer);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -482,12 +482,12 @@ func SelectedRTSLayersPlayerGameInput__m_selectAllPreselected_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) -% 1s64));
-        var jfirst_N94374: bool = true;
+        var jfirst_N94467: bool = true;
         for true {
-            if (not jfirst_N94374) {
+            if (not jfirst_N94467) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N94374 = false;
+            jfirst_N94467 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -526,12 +526,12 @@ func SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this: s64) s64
     }
     if true {
         var l_index: s64 = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_preSelectedRTSLayersList(this)) -% 1s64));
-        var jfirst_N94746: bool = true;
+        var jfirst_N94839: bool = true;
         for true {
-            if (not jfirst_N94746) {
+            if (not jfirst_N94839) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N94746 = false;
+            jfirst_N94839 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -558,12 +558,12 @@ func SelectedRTSLayersPlayerGameInput__m_deselectAllPreselected_0(this: s64) s64
 func SelectedRTSLayersPlayerGameInput__m_deselectAll_0(this: s64) s64 {
     if true {
         var l_index: s64 = ji((jm_size_0(SelectedRTSLayersPlayerGameInput__uget_selectedRTSLayersList(this)) -% 1s64));
-        var jfirst_N94977: bool = true;
+        var jfirst_N95070: bool = true;
         for true {
-            if (not jfirst_N94977) {
+            if (not jfirst_N95070) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N94977 = false;
+            jfirst_N95070 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }

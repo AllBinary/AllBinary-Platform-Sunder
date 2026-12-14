@@ -132,7 +132,7 @@ func BufferedWriterUtil__m_overwrite_2__pSS(this: s64, p_path: s64, p_data: s64)
             }
         }
     }
-    jm_write_2__hOS(this, l_abFile, l_data);
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -184,7 +184,7 @@ func BufferedWriterUtil__m_overwrite_2__pOS(this: s64, p_abFile: s64, p_data: s6
             }
         }
     }
-    jm_write_2__hOS(this, l_abFile, l_data);
+    jm_write_2__hOS__xAbFile_String(this, l_abFile, l_data);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -194,7 +194,7 @@ func BufferedWriterUtil__m_overwrite_2__pOS(this: s64, p_abFile: s64, p_data: s6
 func BufferedWriterUtil__m_write_2__pOS(this: s64, p_abFile: s64, p_data: s64) s64 {
     var l_abFile: s64 = p_abFile;
     var l_data: s64 = p_data;
-    var l_fileOut: s64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO(l_abFile)));
+    var l_fileOut: s64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)));
     if (jexc != 0s64) {
         return 0s64;
     }

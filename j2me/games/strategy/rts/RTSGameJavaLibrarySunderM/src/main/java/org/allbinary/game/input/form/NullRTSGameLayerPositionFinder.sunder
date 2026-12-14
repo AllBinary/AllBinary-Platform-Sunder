@@ -69,7 +69,7 @@ func NullRTSGameLayerPositionFinder__new_0() s64 {
 }
 func NullRTSGameLayerPositionFinder__m_getLayerInterface_1__pO(this: s64, p_geographicMapCellPosition: s64) s64 {
     var l_geographicMapCellPosition: s64 = p_geographicMapCellPosition;
-    var l_layerInterface: s64 = jm_getLayerInterface_1__hO(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
+    var l_layerInterface: s64 = jm_getLayerInterface_1__hO__xGeographicMapCellPosition(DropCellPositionHistory__s_getInstance_0(), l_geographicMapCellPosition);
     if (jexc != 0s64) {
         return 0s64;
     }

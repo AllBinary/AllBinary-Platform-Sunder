@@ -159,8 +159,8 @@ if [ -n "${SUNDER_RUN_TIMEOUT:-}" ]; then
 fi
 # The run output the WSL half copies back (emptied first: an old one never counts)
 : > "$object_dir/run.out"
-# A bounded wait: a WSL that stops answering (its VM restarted) fails the module instead of blocking the build
-timeout -k 30 "${SUNDER_WSL_TIMEOUT:-900}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+# A bounded wait: a WSL that stops answering (its VM restarted) fails the module instead of blocking the build (Sunder integration s1 newt3: 2700 s, the 47700-function SWT program needs about 9 min of sunder-compile and more of gcc)
+timeout -k 30 "${SUNDER_WSL_TIMEOUT:-2700}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
 status=$?
 tr -d '\000' < "$object_dir/wsl.out" | tr -d '\r' | grep -v -i -E 'hyper-v|mirrored|dns tunn|^wsl:|Falling back to NAT'
 errors=0

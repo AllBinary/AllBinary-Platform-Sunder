@@ -223,7 +223,7 @@ func SelectionHudPaintable__m_getX_0(this: s64) s64 {
 }
 func SelectionHudPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_process_1__hO(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(SelectionHudPaintable__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

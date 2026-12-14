@@ -148,11 +148,11 @@ func CommandForm__m_getSourceId_0(this: s64) s64 {
 }
 func CommandForm__m_addCommand_1__pO(this: s64, p_command: s64) s64 {
     var l_command: s64 = p_command;
-    jm_push_1__hO(CommandForm__uget_commandStack(this), l_command);
+    jm_push_1__hO__xCommand(CommandForm__uget_commandStack(this), l_command);
     if (jexc != 0s64) {
         return 0s64;
     }
-    Form__m_addCommand_1__hO(this, l_command);
+    Form__m_addCommand_1__hO__xCommand(this, l_command);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -166,16 +166,16 @@ func CommandForm__m_removeAllCommands_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N77903: bool = true;
+        var jfirst_N78666: bool = true;
         for true {
-            if (not jfirst_N77903) {
+            if (not jfirst_N78666) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N77903 = false;
+            jfirst_N78666 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
-            Form__m_removeCommand_1__hO(this, jm_pop_0(CommandForm__uget_commandStack(this)));
+            Form__m_removeCommand_1__hO__xCommand(this, jm_pop_0(CommandForm__uget_commandStack(this)));
             if (jexc != 0s64) {
                 break;
             }

@@ -86,7 +86,7 @@ func HighScores__m_getTotal_0(this: s64) s64 {
 }
 func HighScores__m_addHighScore_1__pO(this: s64, p_newHighScore: s64) s64 {
     var l_newHighScore: s64 = p_newHighScore;
-    jm_add_1__hO(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
+    jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
     if (jexc != 0s64) {
         return 0s64;
     }

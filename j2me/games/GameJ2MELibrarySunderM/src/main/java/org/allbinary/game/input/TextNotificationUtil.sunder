@@ -124,7 +124,7 @@ func TextNotificationUtil__m_fire_1__pS(this: s64, p_message: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_fireEvent_1__hO(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
+    jm_fireEvent_1__hO__xGameNotificationEvent(TextNotificationUtil__uget_gameNotificationEventHandler(this), l_gameNotificationEvent);
     if (jexc != 0s64) {
         return 0s64;
     }

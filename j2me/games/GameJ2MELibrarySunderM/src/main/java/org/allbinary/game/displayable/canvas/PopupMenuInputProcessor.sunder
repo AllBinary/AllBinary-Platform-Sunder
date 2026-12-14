@@ -107,12 +107,12 @@ func PopupMenuInputProcessor__m_processInputList_0(this: s64) s64 {
         var l_gameKeyEvent: s64 = 0s64;
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N82819: bool = true;
+            var jfirst_N82909: bool = true;
             for true {
-                if (not jfirst_N82819) {
+                if (not jfirst_N82909) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N82819 = false;
+                jfirst_N82909 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }
@@ -170,7 +170,7 @@ func PopupMenuInputProcessor__m_processMotionInputs_0(this: s64) s64 {
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         if (jexc != 0s64) {
             return 0s64;
         }

@@ -101,14 +101,14 @@ func CollidableBaseBehavior__m_collide_2__pOO(this: s64, p_ownerLayer: s64, p_al
 func CollidableBaseBehavior__m_isCollision_2__pOO(this: s64, p_ownerLayer: s64, p_collisionLayer: s64) s64 {
     var l_ownerLayer: s64 = p_ownerLayer;
     var l_collisionLayer: s64 = p_collisionLayer;
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_CollidableCompositeLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collisionLayer);
     return 0s64;
     return 0s64;
 }
 func CollidableBaseBehavior__m_isCollisionInterface_2__pOO(this: s64, p_ownerLayer: s64, p_collidableInterfaceCompositeInterface: s64) s64 {
     var l_ownerLayer: s64 = p_ownerLayer;
     var l_collidableInterfaceCompositeInterface: s64 = p_collidableInterfaceCompositeInterface;
-    return jm_isCollision_2__hOO(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
+    return jm_isCollision_2__hOO__xCollidableCompositeLayer_AllBinaryLayer(CollidableBaseBehavior__uget_layerCollisionUtil(this), l_ownerLayer, l_collidableInterfaceCompositeInterface);
     return 0s64;
     return 0s64;
 }

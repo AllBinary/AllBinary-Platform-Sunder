@@ -100,7 +100,7 @@ func SimpleTextPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) 
 }
 func SimpleTextPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_process_1__hO(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(SimpleTextPaintable__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

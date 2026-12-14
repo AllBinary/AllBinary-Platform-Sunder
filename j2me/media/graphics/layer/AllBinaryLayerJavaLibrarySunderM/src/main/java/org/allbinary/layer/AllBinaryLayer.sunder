@@ -176,7 +176,7 @@ func AllBinaryLayer__m_isVisible_0(this: s64) s64 {
 }
 func AllBinaryLayer__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    Layer__m_paint_1__hO(this, l_graphics);
+    Layer__m_paint_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -389,7 +389,7 @@ func AllBinaryLayer__m_toString_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_toStringAppend_1__hO(this, l_stringBuffer);
+    jm_toStringAppend_1__hO__xStringMaker(this, l_stringBuffer);
     if (jexc != 0s64) {
         return 0s64;
     }

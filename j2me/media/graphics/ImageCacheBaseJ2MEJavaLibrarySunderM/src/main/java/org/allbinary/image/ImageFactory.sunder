@@ -83,7 +83,7 @@ func ImageFactory__m_createImage_3__pSII(this: s64, p_caller: s64, p_width: s64,
 func ImageFactory__m_createImageFromInputStream_2__pOO(this: s64, p_key: s64, p_inputStream: s64) s64 {
     var l_key: s64 = p_key;
     var l_inputStream: s64 = p_inputStream;
-    var l_image: s64 = jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+    var l_image: s64 = jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -93,7 +93,7 @@ func ImageFactory__m_createImageFromInputStream_2__pOO(this: s64, p_key: s64, p_
 }
 func ImageFactory__m_createImageFromInputStream_1__pO(this: s64, p_inputStream: s64) s64 {
     var l_inputStream: s64 = p_inputStream;
-    return jm_createImageFromInputStream_1__hO(MIDPUtil__s_getInstance_0(), l_inputStream);
+    return jm_createImageFromInputStream_1__hO__xInputStream(MIDPUtil__s_getInstance_0(), l_inputStream);
     return 0s64;
     return 0s64;
 }

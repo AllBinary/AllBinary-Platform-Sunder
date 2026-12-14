@@ -164,7 +164,7 @@ func BasicGeographicMap__m_isOfFourDirections_2__pOO(this: s64, p_oldGeographicM
             if (not jt(jb((l_index < 4s64)))) {
                 break;
             }
-            if jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO(this, l_index, l_oldGeographicMapCellPosition)))) {
+            if jt(jb((l_newGeographicMapCellPosition == jm_getCellPositionNoThrow_2__hIO__xint_GeographicMapCellPosition(this, l_index, l_oldGeographicMapCellPosition)))) {
                 return 1s64;
             }
         }
@@ -393,7 +393,7 @@ func BasicGeographicMap__m_getCellTypeAtXY_2__pII(this: s64, p_x: s64, p_y: s64)
     if (jexc != 0s64) {
         return 0s64;
     }
-    return jm_getCellTypeAt_1__hO(this, l_cellPosition);
+    return jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     return 0s64;
     return 0s64;
 }
@@ -443,7 +443,7 @@ func BasicGeographicMap__m_getCellTypeFromMapCellTypeInt_1__pI(this: s64, p_cell
 }
 func BasicGeographicMap__m_getCellTypeAt_1__pO(this: s64, p_cellPosition: s64) s64 {
     var l_cellPosition: s64 = p_cellPosition;
-    return SimpleGeographicMap__m_getCellTypeAt_1__hO(this, l_cellPosition);
+    return SimpleGeographicMap__m_getCellTypeAt_1__hO__xGeographicMapCellPosition(this, l_cellPosition);
     return 0s64;
     return 0s64;
 }

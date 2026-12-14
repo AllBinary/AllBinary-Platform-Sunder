@@ -84,7 +84,7 @@ func PathCacheFactory__m_getSize_0(this: s64) s64 {
 func PathCacheFactory__m_add_2__pOO(this: s64, p_pathId: s64, p_list: s64) s64 {
     var l_pathId: s64 = p_pathId;
     var l_list: s64 = p_list;
-    jm_put_2__hOO(PathCacheFactory__uget_hashtable(this), l_pathId, l_list);
+    jm_put_2__hOO__xInteger_BasicArrayList(PathCacheFactory__uget_hashtable(this), l_pathId, l_list);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -93,7 +93,7 @@ func PathCacheFactory__m_add_2__pOO(this: s64, p_pathId: s64, p_list: s64) s64 {
 }
 func PathCacheFactory__m_remove_1__pO(this: s64, p_pathId: s64) s64 {
     var l_pathId: s64 = p_pathId;
-    jm_remove_1__hO(PathCacheFactory__uget_hashtable(this), l_pathId);
+    jm_remove_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathId);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -116,7 +116,7 @@ func PathCacheFactory__m_removeAll_0(this: s64) s64 {
 }
 func PathCacheFactory__m_getOrCreate_1__pO(this: s64, p_pathIdInteger: s64) s64 {
     var l_pathIdInteger: s64 = p_pathIdInteger;
-    var l_listCanBeNull: s64 = jm_get_1__hO(PathCacheFactory__uget_hashtable(this), l_pathIdInteger);
+    var l_listCanBeNull: s64 = jm_get_1__hO__xInteger(PathCacheFactory__uget_hashtable(this), l_pathIdInteger);
     if (jexc != 0s64) {
         return 0s64;
     }

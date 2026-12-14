@@ -67,7 +67,7 @@ func OnDemandLoader__m_init_3__pOIS(this: s64, p_imageCache: s64, p_level: s64, 
         if jt(jm_isInitialized_0(OnDemandLoader__uget_resourceAnimationInterfaceFactoryInterfaceFactory(this))) {
             return 0s64;
         }
-        jm_initAll_2__hOS(this, l_imageCache, l_loadingString);
+        jm_initAll_2__hOS__xImageCache_String(this, l_imageCache, l_loadingString);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -76,7 +76,7 @@ func OnDemandLoader__m_init_3__pOIS(this: s64, p_imageCache: s64, p_level: s64, 
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_initLevel_4__hOOIS(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
+        jm_initLevel_4__hOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this, l_layerPlacementInterfaceBasicArrayListFactoryInterface, l_imageCache, l_level, l_loadingString);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -92,9 +92,9 @@ func OnDemandLoader__m_initAll_2__pOS(this: s64, p_imageCache: s64, p_loadingStr
     var l_onDemandResources: s64 = 0s64;
     if true {
         var l_onDemandIndex: s64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-        var jfirst_N70714: bool = true;
+        var jfirst_N70819: bool = true;
         for true {
-            jfirst_N70714 = false;
+            jfirst_N70819 = false;
             if (not jt(jb((jr_predec(&l_onDemandIndex) >= 0s64)))) {
                 break;
             }
@@ -138,9 +138,9 @@ func OnDemandLoader__m_initLevel_4__pOOIS(this: s64, p_layerPlacementInterfaceBa
     var l_onDemandResources: s64 = 0s64;
     if true {
         var l_onDemandIndex: s64 = jr_alen(l_onDemandArray);
-        var jfirst_N71338: bool = true;
+        var jfirst_N71443: bool = true;
         for true {
-            jfirst_N71338 = false;
+            jfirst_N71443 = false;
             if (not jt(jb((jr_predec(&l_onDemandIndex) >= 0s64)))) {
                 break;
             }

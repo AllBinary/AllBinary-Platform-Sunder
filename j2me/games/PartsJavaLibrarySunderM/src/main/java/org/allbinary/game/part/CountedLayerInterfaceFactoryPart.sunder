@@ -75,7 +75,7 @@ func CountedLayerInterfaceFactoryPart__init_2(this: s64, p_total: s64, p_counted
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_init_2__hIO(this, l_total, l_countedPickedUpLayerInterfaceFactory);
+    jm_init_2__hIO__xint_CountedPickedUpLayerInterfaceFactory(this, l_total, l_countedPickedUpLayerInterfaceFactory);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -112,7 +112,7 @@ func CountedLayerInterfaceFactoryPart__m_updateMeasurement_1__pO(this: s64, p_gr
 func CountedLayerInterfaceFactoryPart__m_init_2__pIO(this: s64, p_total: s64, p_countedPickedUpLayerInterfaceFactory: s64) s64 {
     var l_total: s64 = p_total;
     var l_countedPickedUpLayerInterfaceFactory: s64 = p_countedPickedUpLayerInterfaceFactory;
-    jm_setCountedPickedUpLayerInterfaceFactory_1__hO(this, l_countedPickedUpLayerInterfaceFactory);
+    jm_setCountedPickedUpLayerInterfaceFactory_1__hO__xCountedPickedUpLayerInterfaceFactory(this, l_countedPickedUpLayerInterfaceFactory);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -130,7 +130,7 @@ func CountedLayerInterfaceFactoryPart__m_getInstance_4__pOIII(this: s64, p_hasht
         if (jexc != 0s64) {
             return 0s64;
         }
-        return jm_getNextInstance_4__hOIII(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
+        return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(jm_getCountedPickedUpLayerInterfaceFactory_0(this), l_hashtable, l_x, l_y, l_z);
     } else {
         jthrow(Exception__new_1(jr_literal(&jls_457f056e1a35, startof("No more left. Could use a listener to automatically remove\0"), 58s64)));
         if (jexc != 0s64) {
@@ -158,7 +158,7 @@ func CountedLayerInterfaceFactoryPart__m_setTotal_1__pI(this: s64, p_total: s64)
 }
 func CountedLayerInterfaceFactoryPart__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_process_1__hO(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CountedLayerInterfaceFactoryPart__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

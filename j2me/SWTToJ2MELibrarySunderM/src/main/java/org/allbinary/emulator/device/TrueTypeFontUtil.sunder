@@ -120,7 +120,7 @@ func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: s64, p_gl: s64, p_filena
                 if (jexc != 0s64) {
                     break;
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 if (jexc != 0s64) {
                     break;
                 }
@@ -134,7 +134,7 @@ func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: s64, p_gl: s64, p_filena
                 if (jexc != 0s64) {
                     break;
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 if (jexc != 0s64) {
                     break;
                 }
@@ -148,7 +148,7 @@ func TrueTypeFontUtil__m_getFontBitmapGL_4__pOSIO(this: s64, p_gl: s64, p_filena
                 if (jexc != 0s64) {
                     break;
                 }
-                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
+                TrueTypeFontUtil__uset_fontImage(this, jm_encapsulate_1__hO__xImage(TrueTypeFontUtil__uget_preResourceImageUtil(this), l_image));
                 if (jexc != 0s64) {
                     break;
                 }
@@ -212,12 +212,12 @@ func TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N81788: bool = true;
+        var jfirst_N81920: bool = true;
         for true {
-            if (not jfirst_N81788) {
+            if (not jfirst_N81920) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N81788 = false;
+            jfirst_N81920 = false;
             if (not jt(jb((l_index < jr_alen(l_pixels))))) {
                 break;
             }
@@ -232,12 +232,12 @@ func TrueTypeFontUtil__m_saveFontAtlasAsFile_0(this: s64) s64 {
     }
     if true {
         var l_row: s64 = 0s64;
-        var jfirst_N81903: bool = true;
+        var jfirst_N82035: bool = true;
         for true {
-            if (not jfirst_N81903) {
+            if (not jfirst_N82035) {
                 l_row = ji((l_row +% 1s64));
             }
-            jfirst_N81903 = false;
+            jfirst_N82035 = false;
             if (not jt(jb((l_row < l_height)))) {
                 break;
             }
@@ -296,12 +296,12 @@ func TrueTypeFontUtil__m_getFontBitmap_3__pSIO(this: s64, p_filename: s64, p_cel
     var l_y: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N82923: bool = true;
+        var jfirst_N83055: bool = true;
         for true {
-            if (not jfirst_N82923) {
+            if (not jfirst_N83055) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N82923 = false;
+            jfirst_N83055 = false;
             if (not jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) {
                 break;
             }
@@ -371,12 +371,12 @@ func TrueTypeFontUtil__m_getFontWidths_2__pSI(this: s64, p_filename: s64, p_font
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N84071: bool = true;
+        var jfirst_N84203: bool = true;
         for true {
-            if (not jfirst_N84071) {
+            if (not jfirst_N84203) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N84071 = false;
+            jfirst_N84203 = false;
             if (not jt(jb((l_index < TrueTypeFontUtil__uget_size(this))))) {
                 break;
             }

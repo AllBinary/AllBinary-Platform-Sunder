@@ -50,7 +50,7 @@ func CompositeSound__new_1(p_resource: s64) s64 {
     return 0s64;
 }
 func CompositeSound__m_init_0(this: s64) s64 {
-    jm_setPlayerP_1__hO(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570s64));
+    jm_setPlayerP_1__hO__xPlayerComposite(this, PlayerComposite__new_2(AllBinaryMediaManager__s_createPlayer_1__hU(jm_getResource_0(this)), 570s64));
     if (jexc != 0s64) {
         return 0s64;
     }

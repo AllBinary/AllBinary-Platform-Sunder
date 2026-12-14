@@ -107,7 +107,7 @@ func RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation: s64
     var l_heading: s64 = p_heading;
     var l_columnTwoHeading: s64 = p_columnTwoHeading;
     var l_recordComparatorInterface: s64 = p_recordComparatorInterface;
-    var l_highScoresCanBeNull: s64 = jm_get_1__hO(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
+    var l_highScoresCanBeNull: s64 = jm_get_1__hO__xAny(RecordStoreHighScores__sget_hashTable(), l_highScoreName);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -116,7 +116,7 @@ func RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation: s64
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_put_2__hSO(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
+        jm_put_2__hSO__xString_HighScores(RecordStoreHighScores__sget_hashTable(), jm_getName_0(l_highScores), l_highScores);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -128,7 +128,7 @@ func RecordStoreHighScores__s_getInstance_6__pOOSSSO(p_abeClientInformation: s64
 }
 func RecordStoreHighScores__m_getRecordId_1__pO(this: s64, p_abeClientInformation: s64) s64 {
     var l_abeClientInformation: s64 = p_abeClientInformation;
-    return jm_getRecordId_2__hOS(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
+    return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(RecordStoreHighScores__uget_platformRecordIdUtil(this), l_abeClientInformation, jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_UNDERSCORE(CommonSeps__s_getInstance_0())), jm_getName_0(this)), RecordStoreHighScores__uget_RECORD_ID(this))));
     return 0s64;
     return 0s64;
 }
@@ -191,7 +191,7 @@ func RecordStoreHighScores__m_addHighScore_1__pO(this: s64, p_newHighScore: s64)
         }
     }
     if true {
-        var jsave_N74206: s64 = jexc;
+        var jsave_N74249: s64 = jexc;
         jexc = 0s64;
         for true {
             if jt(jb((l_recordStore != 0s64))) {
@@ -218,7 +218,7 @@ func RecordStoreHighScores__m_addHighScore_1__pO(this: s64, p_newHighScore: s64)
             return 0s64;
         }
         if (jexc == 0s64) {
-            jexc = jsave_N74206;
+            jexc = jsave_N74249;
         }
     }
     if (jexc != 0s64) {
@@ -251,7 +251,7 @@ func RecordStoreHighScores__m_removeLowestHighScore_0(this: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
             if (jexc != 0s64) {
                 break;
             }
@@ -312,7 +312,7 @@ func RecordStoreHighScores__m_removeLowestHighScore_0(this: s64) s64 {
         }
     }
     if true {
-        var jsave_N75288: s64 = jexc;
+        var jsave_N75331: s64 = jexc;
         jexc = 0s64;
         for true {
             if jt(jb((l_recordStore != 0s64))) {
@@ -339,7 +339,7 @@ func RecordStoreHighScores__m_removeLowestHighScore_0(this: s64) s64 {
             return 0s64;
         }
         if (jexc == 0s64) {
-            jexc = jsave_N75288;
+            jexc = jsave_N75331;
         }
     }
     if (jexc != 0s64) {
@@ -355,7 +355,7 @@ func RecordStoreHighScores__m_load_0(this: s64) s64 {
         if (jexc != 0s64) {
             break;
         }
-        jm_setList_1__hO(this, BasicArrayListD__new_0());
+        jm_setList_1__hO__xBasicArrayListD(this, BasicArrayListD__new_0());
         if (jexc != 0s64) {
             break;
         }
@@ -371,7 +371,7 @@ func RecordStoreHighScores__m_load_0(this: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            l_recordAsBytes = jm_getRecord_2__hOI(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
+            l_recordAsBytes = jm_getRecord_2__hOI__xRecordStore_int(RecordStoreHighScores__uget_tsUtil(this), l_recordStore, l_id);
             if (jexc != 0s64) {
                 break;
             }
@@ -408,12 +408,12 @@ func RecordStoreHighScores__m_load_0(this: s64) s64 {
                     var l_lastIndex: s64 = l_size;
                     if true {
                         var l_index: s64 = 0s64;
-                        var jfirst_N77882: bool = true;
+                        var jfirst_N77925: bool = true;
                         for true {
-                            if (not jfirst_N77882) {
+                            if (not jfirst_N77925) {
                                 l_index = ji((l_index +% 1s64));
                             }
-                            jfirst_N77882 = false;
+                            jfirst_N77925 = false;
                             if (not jt(jb((l_index < l_size)))) {
                                 break;
                             }
@@ -430,7 +430,7 @@ func RecordStoreHighScores__m_load_0(this: s64) s64 {
                     if (jexc != 0s64) {
                         break;
                     }
-                    jm_addAt_2__hIO(l_list, l_lastIndex, l_newHighScore);
+                    jm_addAt_2__hIO__xint_HighScore(l_list, l_lastIndex, l_newHighScore);
                     if (jexc != 0s64) {
                         break;
                     }
@@ -488,7 +488,7 @@ func RecordStoreHighScores__m_load_0(this: s64) s64 {
         }
     }
     if true {
-        var jsave_N76851: s64 = jexc;
+        var jsave_N76894: s64 = jexc;
         jexc = 0s64;
         for true {
             if jt(jb((l_recordStore != 0s64))) {
@@ -515,7 +515,7 @@ func RecordStoreHighScores__m_load_0(this: s64) s64 {
             return 0s64;
         }
         if (jexc == 0s64) {
-            jexc = jsave_N76851;
+            jexc = jsave_N76894;
         }
     }
     if (jexc != 0s64) {
@@ -557,12 +557,12 @@ func RecordStoreHighScores__m_isBestScore_1__pO(this: s64, p_newHighScore: s64) 
             }
             if true {
                 var l_index: s64 = 0s64;
-                var jfirst_N79105: bool = true;
+                var jfirst_N79148: bool = true;
                 for true {
-                    if (not jfirst_N79105) {
+                    if (not jfirst_N79148) {
                         l_index = ji((l_index +% 1s64));
                     }
-                    jfirst_N79105 = false;
+                    jfirst_N79148 = false;
                     if (not jt(jb((l_index < l_size)))) {
                         break;
                     }
@@ -627,12 +627,12 @@ func RecordStoreHighScores__m_toString_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N79856: bool = true;
+        var jfirst_N79899: bool = true;
         for true {
-            if (not jfirst_N79856) {
+            if (not jfirst_N79899) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N79856 = false;
+            jfirst_N79899 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

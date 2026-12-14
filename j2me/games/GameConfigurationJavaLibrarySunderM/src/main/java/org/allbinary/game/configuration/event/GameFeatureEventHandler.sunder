@@ -71,7 +71,7 @@ func GameFeatureEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_gameFeatureListenerInterface: s64 = (l_eventListenerInterface);
-    jm_onGameFeatureChange_1__hO(l_gameFeatureListenerInterface, l_eventObject);
+    jm_onGameFeatureChange_1__hO__xGameFeatureEvent(l_gameFeatureListenerInterface, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }

@@ -89,12 +89,12 @@ func AssignWaypointsUtil__m_set_2__pOO(this: s64, p_unitLayer: s64, p_ownerAdvan
         }
         if true {
             var l_index: s64 = ji((jm_size_0(l_list) -% 1s64));
-            var jfirst_N79143: bool = true;
+            var jfirst_N79158: bool = true;
             for true {
-                if (not jfirst_N79143) {
+                if (not jfirst_N79158) {
                     l_index = ji((l_index -% 1s64));
                 }
-                jfirst_N79143 = false;
+                jfirst_N79158 = false;
                 if (not jt(jb((l_index >= 0s64)))) {
                     break;
                 }
@@ -102,7 +102,7 @@ func AssignWaypointsUtil__m_set_2__pOO(this: s64, p_unitLayer: s64, p_ownerAdvan
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
+                jm_setRtsLayer_1__hO__xRTSLayer(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_ownedWaypointLayer);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -120,7 +120,7 @@ func AssignWaypointsUtil__m_set_2__pOO(this: s64, p_unitLayer: s64, p_ownerAdvan
             break;
         }
         if jt(jb((l_waypointLayer != NullPathFindingLayer__sget_NULL_PATH_FINDING_LAYER()))) {
-            jm_setRtsLayer_1__hO(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
+            jm_setRtsLayer_1__hO__xPathFindingLayerInterface(AssignWaypointsUtil__uget_WAYPOINT_EVENT(this), l_waypointLayer);
             if (jexc != 0s64) {
                 break;
             }

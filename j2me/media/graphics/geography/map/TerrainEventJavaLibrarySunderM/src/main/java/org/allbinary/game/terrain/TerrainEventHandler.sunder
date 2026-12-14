@@ -59,7 +59,7 @@ func TerrainEventHandler__s_init_0() s64 {
 func TerrainEventHandler__s_getInstance_1__pO(p_anyType: s64) s64 {
     TerrainEventHandler__clinit();
     var l_anyType: s64 = p_anyType;
-    var l_eventHandlerCanBeNull: s64 = jm_get_1__hO(TerrainEventHandler__sget_hashtable(), l_anyType);
+    var l_eventHandlerCanBeNull: s64 = jm_get_1__hO__xAny(TerrainEventHandler__sget_hashtable(), l_anyType);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -68,7 +68,7 @@ func TerrainEventHandler__s_getInstance_1__pO(p_anyType: s64) s64 {
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_put_2__hOO(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
+        jm_put_2__hOO__xAny_Any(TerrainEventHandler__sget_hashtable(), l_anyType, l_eventHandlerCanBeNull);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -98,8 +98,8 @@ func TerrainEventHandler__new_0() s64 {
 }
 func TerrainEventHandler__m_addListener_1__pO(this: s64, p_terrainEventListener: s64) s64 {
     var l_terrainEventListener: s64 = p_terrainEventListener;
-    if jt(jnot(jm_contains_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener))) {
-        jm_add_1__hO(TerrainEventHandler__uget_list(this), l_terrainEventListener);
+    if jt(jnot(jm_contains_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener))) {
+        jm_add_1__hO__xTerrainEventListener(TerrainEventHandler__uget_list(this), l_terrainEventListener);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -121,11 +121,11 @@ func TerrainEventHandler__m_removeAllListeners_0(this: s64) s64 {
 }
 func TerrainEventHandler__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
-    jm_remove_1__hO(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(TerrainEventHandler__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -136,9 +136,9 @@ func TerrainEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     if true {
         var l_index: s64 = jm_size_0(TerrainEventHandler__uget_list(this));
-        var jfirst_N69420: bool = true;
+        var jfirst_N69463: bool = true;
         for true {
-            jfirst_N69420 = false;
+            jfirst_N69463 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -147,7 +147,7 @@ func TerrainEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) s64 {
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_onTerrainEvent_1__hO(l_terrainEventListener, l_eventObject);
+                jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListener, l_eventObject);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -169,7 +169,7 @@ func TerrainEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -180,7 +180,7 @@ func TerrainEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_even
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_terrainEventListenerInterface: s64 = l_eventListenerInterface;
-    jm_onTerrainEvent_1__hO(l_terrainEventListenerInterface, l_eventObject);
+    jm_onTerrainEvent_1__hO__xTerrainEvent(l_terrainEventListenerInterface, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }

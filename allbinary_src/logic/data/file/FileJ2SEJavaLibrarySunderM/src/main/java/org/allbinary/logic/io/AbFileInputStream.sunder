@@ -52,7 +52,7 @@ func AbFileInputStream__new_1(p_name: s64) s64 {
 func AbFileInputStream__s_createFromAbFile_1__pO(p_file: s64) s64 {
     AbFileInputStream__clinit();
     var l_file: s64 = p_file;
-    return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO(l_file)));
+    return AbFileInputStream__new_1(jm_getPath_0(AbFileNativeUtil__s_get_1__hO__xAbFile(l_file)));
     return 0s64;
     return 0s64;
 }

@@ -94,7 +94,7 @@ func WaypointPathRunnableBase__m_setPriority_0(this: s64) s64 {
     var l_pathFindingLayer: s64 = WaypointPathRunnableBase__uget_pathFindingLayer(this);
     var l_targetLayer: s64 = WaypointPathRunnableBase__uget_targetPathFindingLayer(this);
     if jt(jb((l_targetLayer != 0s64))) {
-        var l_distance: s64 = jm_getDistance_2__hOO(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer);
+        var l_distance: s64 = jm_getDistance_2__hOO__xAllBinaryLayer_AllBinaryLayer(WaypointPathRunnableBase__uget_layerDistanceUtil(this), l_targetLayer, l_pathFindingLayer);
         if (jexc != 0s64) {
             return 0s64;
         }

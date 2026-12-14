@@ -99,7 +99,7 @@ func GameFeatureChoiceGroups__m_get_0(this: s64) s64 {
 func GameFeatureChoiceGroups__m_add_2__pSO(this: s64, p_name: s64, p_list: s64) s64 {
     var l_name: s64 = p_name;
     var l_list: s64 = p_list;
-    jm_put_2__hSO(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
+    jm_put_2__hSO__xString_BasicArrayList(GameFeatureChoiceGroups__uget_hashtable(this), l_name, l_list);
     if (jexc != 0s64) {
         return 0s64;
     }

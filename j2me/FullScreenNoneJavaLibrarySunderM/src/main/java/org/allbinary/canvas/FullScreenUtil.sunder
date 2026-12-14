@@ -70,7 +70,7 @@ func FullScreenUtil__m_initOnRun_2__pOO(this: s64, p_fullScreenInterface: s64, p
     var l_fullScreenInterface: s64 = p_fullScreenInterface;
     var l_commandListener: s64 = p_commandListener;
     if jt(jb((l_commandListener != 0s64))) {
-        jm_init_1__hO(this, l_fullScreenInterface);
+        jm_init_1__hO__xCanvas(this, l_fullScreenInterface);
         if (jexc != 0s64) {
             return 0s64;
         }

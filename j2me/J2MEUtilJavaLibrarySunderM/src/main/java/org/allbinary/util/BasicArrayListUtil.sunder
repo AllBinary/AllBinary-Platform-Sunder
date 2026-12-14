@@ -81,7 +81,7 @@ func BasicArrayListUtil__s_getInstance_0() s64 {
 }
 func BasicArrayListUtil__m_getRandom_1__pO(this: s64, p_list: s64) s64 {
     var l_list: s64 = p_list;
-    var l_i_random: s64 = jm_getRandomIndex_1__hO(this, l_list);
+    var l_i_random: s64 = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -124,7 +124,7 @@ func BasicArrayListUtil__m_reverse_1__pO(this: s64, p_list: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            jm_addAt_2__hIO(l_list, ji((l_secondSwapIndex +% 1s64)), l_temp);
+            jm_addAt_2__hIO__xint_Any(l_list, ji((l_secondSwapIndex +% 1s64)), l_temp);
             if (jexc != 0s64) {
                 break;
             }
@@ -239,7 +239,7 @@ func BasicArrayListUtil__s_main_1__pA(p_args: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_reverse_1__hO(BasicArrayListUtil__s_getInstance_0(), l_list);
+    jm_reverse_1__hO__xBasicArrayList(BasicArrayListUtil__s_getInstance_0(), l_list);
     if (jexc != 0s64) {
         return 0s64;
     }

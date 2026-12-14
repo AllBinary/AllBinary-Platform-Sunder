@@ -61,7 +61,7 @@ func LockablePaintable__m_paint_4__pOIII(this: s64, p_graphics: s64, p_currentIn
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
     if jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) and jt(jb((l_currentIndex >= jm_getLockedIndex_0(this))))))) {
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, l_x, l_y);
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, l_x, l_y);
         if (jexc != 0s64) {
             return 0s64;
         }

@@ -137,7 +137,7 @@ func CommandFormInputProcessor__m_processCommand_0(this: s64) s64 {
             return 0s64;
         }
     } else {
-        jm_runTask_1__hO(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
+        jm_runTask_1__hO__xCommandRunnable(PrimaryThreadPool__s_getInstance_0(), CommandRunnable__new_2(this, l_command));
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -168,12 +168,12 @@ func CommandFormInputProcessor__m_processInputList_0(this: s64) s64 {
         var l_gameKeyEvent: s64 = 0s64;
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N83522: bool = true;
+            var jfirst_N83635: bool = true;
             for true {
-                if (not jfirst_N83522) {
+                if (not jfirst_N83635) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N83522 = false;
+                jfirst_N83635 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }
@@ -231,7 +231,7 @@ func CommandFormInputProcessor__m_processMotionInputs_0(this: s64) s64 {
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_processMotionInput_1__hO(this, l_motionGestureEvent);
+        jm_processMotionInput_1__hO__xMotionGestureEvent(this, l_motionGestureEvent);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -259,8 +259,8 @@ func CommandFormInputProcessor__m_processMotionInput_1__pO(this: s64, p_motionGe
         if (jexc != 0s64) {
             return 0s64;
         }
-        if jt(jm_isInForm_1__hO(CommandFormInputProcessor__uget_form(this), l_point)) {
-            var l_index: s64 = jm_getSelectedIndexForPoint_1__hO(CommandFormInputProcessor__uget_form(this), l_point);
+        if jt(jm_isInForm_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point)) {
+            var l_index: s64 = jm_getSelectedIndexForPoint_1__hO__xGPoint(CommandFormInputProcessor__uget_form(this), l_point);
             if (jexc != 0s64) {
                 return 0s64;
             }

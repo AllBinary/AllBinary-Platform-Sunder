@@ -133,12 +133,12 @@ func LicenseInitInfoUtil__m_write_1__pO(this: s64, p_initData: s64) s64 {
         var l_licenseServerCrypted: s64 = 0s64;
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N71528: bool = true;
+            var jfirst_N71648: bool = true;
             for true {
-                if (not jfirst_N71528) {
+                if (not jfirst_N71648) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N71528 = false;
+                jfirst_N71648 = false;
                 if (not jt(jb((l_index < l_numberOfLicenseServers)))) {
                     break;
                 }
@@ -238,12 +238,12 @@ func LicenseInitInfoUtil__m_readAgain_1__pI(this: s64, p_initializeCounter: s64)
             var l_licenseServerDecoded: s64 = 0s64;
             if true {
                 var l_index: s64 = 0s64;
-                var jfirst_N72911: bool = true;
+                var jfirst_N73031: bool = true;
                 for true {
-                    if (not jfirst_N72911) {
+                    if (not jfirst_N73031) {
                         l_index = ji((l_index +% 1s64));
                     }
-                    jfirst_N72911 = false;
+                    jfirst_N73031 = false;
                     if (not jt(jb((l_index < l_numberOfLicenseServers)))) {
                         break;
                     }

@@ -76,7 +76,7 @@ func PositionWidget__m_set_1__pI(this: s64, p_position: s64) s64 {
 }
 func PositionWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    BasicHud__m_paintString_2__hOS(this, l_graphics, PositionWidget__uget_positionString(this));
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, PositionWidget__uget_positionString(this));
     if (jexc != 0s64) {
         return 0s64;
     }

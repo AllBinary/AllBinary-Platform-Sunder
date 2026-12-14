@@ -125,23 +125,23 @@ func ImageModifierUtil__m_setColor_4__pOOIO(this: s64, p_unusedOriginalImage: s6
         var l_index3: s64 = 0s64;
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N74799: bool = true;
+            var jfirst_N75051: bool = true;
             for true {
-                if (not jfirst_N74799) {
+                if (not jfirst_N75051) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N74799 = false;
+                jfirst_N75051 = false;
                 if (not jt(jb((l_index < l_width)))) {
                     break;
                 }
                 if true {
                     var l_index2: s64 = 0s64;
-                    var jfirst_N74807: bool = true;
+                    var jfirst_N75059: bool = true;
                     for true {
-                        if (not jfirst_N74807) {
+                        if (not jfirst_N75059) {
                             l_index2 = ji((l_index2 +% 1s64));
                         }
-                        jfirst_N74807 = false;
+                        jfirst_N75059 = false;
                         if (not jt(jb((l_index2 < l_height)))) {
                             break;
                         }
@@ -193,7 +193,7 @@ func ImageModifierUtil__m_changeColor_4__pOOIO(this: s64, p_unusedOriginalImage:
     var l_basicColor: s64 = p_basicColor;
     if jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
         if jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) {
-            var l_openGLESImage: s64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            var l_openGLESImage: s64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             if (jexc != 0s64) {
                 return 0s64;
             }
@@ -245,12 +245,12 @@ func ImageModifierUtil__m_changeColor_4__pOOIO(this: s64, p_unusedOriginalImage:
         var l_size: s64 = jr_alen(jgetf_data(l_imageData));
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N76794: bool = true;
+            var jfirst_N77046: bool = true;
             for true {
-                if (not jfirst_N76794) {
+                if (not jfirst_N77046) {
                     l_index = ji((l_index +% 4s64));
                 }
-                jfirst_N76794 = false;
+                jfirst_N77046 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }
@@ -297,7 +297,7 @@ func ImageModifierUtil__m_setAlpha_4__pOOII(this: s64, p_unusedOriginalImage: s6
     var l_alphaInt: s64 = p_alphaInt;
     if jt(jm_isFeature_1__hU(ImageModifierUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
         if jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) {
-            var l_openGLESImage: s64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            var l_openGLESImage: s64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             if (jexc != 0s64) {
                 return 0s64;
             }
@@ -309,7 +309,7 @@ func ImageModifierUtil__m_setAlpha_4__pOOII(this: s64, p_unusedOriginalImage: s6
             return 0s64;
         }
     }
-    jm_setAlphaSWT_2__hOI(this, l_image, l_alphaInt);
+    jm_setAlphaSWT_2__hOI__xImage_int(this, l_image, l_alphaInt);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -352,12 +352,12 @@ func ImageModifierUtil__m_getImageArray_1__pA(this: s64, p_originalImageArray: s
         var l_originalImage: s64 = 0s64;
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N78557: bool = true;
+            var jfirst_N78809: bool = true;
             for true {
-                if (not jfirst_N78557) {
+                if (not jfirst_N78809) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N78557 = false;
+                jfirst_N78809 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }
@@ -365,7 +365,7 @@ func ImageModifierUtil__m_getImageArray_1__pA(this: s64, p_originalImageArray: s
                 if (jexc != 0s64) {
                     break;
                 }
-                var l_image: s64 = jm_createImage_1__hO(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
+                var l_image: s64 = jm_createImage_1__hO__xImage(ImageModifierUtil__uget_imageCopyUtil(this), l_originalImage);
                 if (jexc != 0s64) {
                     break;
                 }

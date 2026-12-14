@@ -84,8 +84,8 @@ func EnumerationUtil__m_getAsArray_1__pO(this: s64, p_enumeration: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    for (jt(jm_hasMoreElements_1__hO(this, l_enumeration))) {
-        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO(this, l_enumeration));
+    for (jt(jm_hasMoreElements_1__hO__xEnumeration(this, l_enumeration))) {
+        jm_add_1__hO(l_basicArrayList, jm_nextElement_1__hO__xEnumeration(this, l_enumeration));
         if (jexc != 0s64) {
             break;
         }

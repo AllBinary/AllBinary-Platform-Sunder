@@ -87,7 +87,7 @@ func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: s64, p_hashtable: s64, 
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_list: s64 = jm_get_1__hO(l_hashtable, l_name);
+    var l_list: s64 = jm_get_1__hO__xAny(l_hashtable, l_name);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -103,12 +103,12 @@ func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: s64, p_hashtable: s64, 
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N80676: bool = true;
+        var jfirst_N81198: bool = true;
         for true {
-            if (not jfirst_N80676) {
+            if (not jfirst_N81198) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N80676 = false;
+            jfirst_N81198 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -128,7 +128,7 @@ func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: s64, p_hashtable: s64, 
             if (jexc != 0s64) {
                 break;
             }
-            if jt(jm_isFeature_1__hO(l_features, l_gameFeature)) {
+            if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
                 jm_setSelectedIndex_2__hIZ(l_choiceGroup, l_index, 1s64);
                 if (jexc != 0s64) {
                     break;
@@ -157,19 +157,19 @@ func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: s64, p_form: s64, p_has
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_objectArray: s64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    var l_objectArray: s64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     if (jexc != 0s64) {
         return 0s64;
     }
     var l_name: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N81493: bool = true;
+        var jfirst_N82015: bool = true;
         for true {
-            if (not jfirst_N81493) {
+            if (not jfirst_N82015) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N81493 = false;
+            jfirst_N82015 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -185,7 +185,7 @@ func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: s64, p_form: s64, p_has
             if (jexc != 0s64) {
                 break;
             }
-            jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI(this, l_hashtable, l_name, l_option));
+            jm_appendItem_2__hOO(GameFeatureFormUtil__uget_meUtil(this), l_form, jm_getChoiceGroup_3__hOSI__xABHashtable_String_int(this, l_hashtable, l_name, l_option));
             if (jexc != 0s64) {
                 break;
             }
@@ -205,12 +205,12 @@ func GameFeatureFormUtil__m_setDefault_1__pO(this: s64, p_form: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N81983: bool = true;
+        var jfirst_N82505: bool = true;
         for true {
-            if (not jfirst_N81983) {
+            if (not jfirst_N82505) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N81983 = false;
+            jfirst_N82505 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -219,12 +219,12 @@ func GameFeatureFormUtil__m_setDefault_1__pO(this: s64, p_form: s64) s64 {
                 break;
             }
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
-                jm_setDefault_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item);
+                jm_setDefault_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item);
                 if (jexc != 0s64) {
                     break;
                 }
             } elif jt(jb(jisa(jclass(l_item), jcid_ChoiceGroup))) {
-                jm_setDefault_1__hO(GameFeatureUtil__s_getInstance_0(), l_item);
+                jm_setDefault_1__hO__xChoiceGroup(GameFeatureUtil__s_getInstance_0(), l_item);
                 if (jexc != 0s64) {
                     break;
                 }

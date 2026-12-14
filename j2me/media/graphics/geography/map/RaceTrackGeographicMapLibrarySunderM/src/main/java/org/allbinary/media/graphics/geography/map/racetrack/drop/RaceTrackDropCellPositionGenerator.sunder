@@ -83,7 +83,7 @@ func RaceTrackDropCellPositionGenerator__m_init_0(this: s64) s64 {
 }
 func RaceTrackDropCellPositionGenerator__m_isDropAllowedAt_1__pO(this: s64, p_geographicMapCellPosition: s64) s64 {
     var l_geographicMapCellPosition: s64 = p_geographicMapCellPosition;
-    var l_raceTrackGeographicMapCellType: s64 = jm_getCellTypeAt_1__hO(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition);
+    var l_raceTrackGeographicMapCellType: s64 = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_raceTrackGeographicMap(this), l_geographicMapCellPosition);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -140,10 +140,10 @@ func RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: s64, p_allBinaryG
             }
             l_total = 0s64;
             l_ahead = l_index;
-            for (jt(jm_isDropAllowedAt_1__hO(this, jm_get_1__hI(l_trackedList, l_ahead)))) {
+            for (jt(jm_isDropAllowedAt_1__hO__xGeographicMapCellPosition(this, jm_get_1__hI(l_trackedList, l_ahead)))) {
                 l_total = ji((l_total +% 1s64));
                 if jt(jb((l_total > RaceTrackDropCellPositionGenerator__uget_STRAIGHTAWAY(this)))) {
-                    jm_add_1__hO(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
+                    jm_add_1__hO__xGeographicMapCellPosition(RaceTrackDropCellPositionGenerator__uget_list(this), l_geographicMapCellPosition);
                     if (jexc != 0s64) {
                         break;
                     }
@@ -177,7 +177,7 @@ func RaceTrackDropCellPositionGenerator__m_update_2__pOO(this: s64, p_allBinaryG
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
-            jm_drop_2__hOI(this, l_allBinaryGameLayerManager, l_index);
+            jm_drop_2__hOI__xAllBinaryGameLayerManager_int(this, l_allBinaryGameLayerManager, l_index);
             if (jexc != 0s64) {
                 break;
             }
@@ -196,7 +196,7 @@ func RaceTrackDropCellPositionGenerator__m_processTick_1__pO(this: s64, p_allBin
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_drop_2__hOI(this, l_allBinaryLayerManager, l_index);
+        jm_drop_2__hOI__xAllBinaryLayerManager_int(this, l_allBinaryLayerManager, l_index);
         if (jexc != 0s64) {
             return 0s64;
         }

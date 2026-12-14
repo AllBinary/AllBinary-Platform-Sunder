@@ -83,7 +83,7 @@ func Feature__s_add_2__pSO(p_name: s64, p_gameFeature: s64) s64 {
     Feature__clinit();
     var l_name: s64 = p_name;
     var l_gameFeature: s64 = p_gameFeature;
-    jm_put_2__hSO(Feature__sget_hashtable(), l_name, l_gameFeature);
+    jm_put_2__hSO__xString_Feature(Feature__sget_hashtable(), l_name, l_gameFeature);
     if (jexc != 0s64) {
         return 0s64;
     }

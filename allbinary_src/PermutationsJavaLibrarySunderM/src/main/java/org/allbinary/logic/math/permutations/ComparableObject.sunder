@@ -49,9 +49,9 @@ func ComparableObject__new_0() s64 {
 }
 func ComparableObject__m_compareTo_1__pO(this: s64, p_anyType: s64) s64 {
     var l_anyType: s64 = p_anyType;
-    if jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))) {
+    if jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) < jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))) {
         return ((-1s64));
-    } elif jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO(TsUtil__s_getInstance_0(), l_anyType)))) {
+    } elif jt(jb((jm_hashCode_1__hO(TsUtil__s_getInstance_0(), this) > jm_hashCode_1__hO__xAny(TsUtil__s_getInstance_0(), l_anyType)))) {
         return 1s64;
     }
     return 0s64;

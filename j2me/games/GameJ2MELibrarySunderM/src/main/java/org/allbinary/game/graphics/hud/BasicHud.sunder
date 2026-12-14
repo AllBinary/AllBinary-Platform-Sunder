@@ -92,7 +92,7 @@ func BasicHud__init_4(this: s64, p_location: s64, p_direction: s64, p_bufferZone
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -305,7 +305,7 @@ func BasicHud__m_paintSSO_4__pOSSI(this: s64, p_graphics: s64, p_string: s64, p_
     var l_string: s64 = p_string;
     var l_string2: s64 = p_string2;
     var l_offset: s64 = p_offset;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -330,7 +330,7 @@ func BasicHud__m_paintSSOO_5__pOSSII(this: s64, p_graphics: s64, p_string: s64, 
     var l_string2: s64 = p_string2;
     var l_offset: s64 = p_offset;
     var l_offset2: s64 = p_offset2;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -359,7 +359,7 @@ func BasicHud__m_paintDXY_9__pOAIIAIIII(this: s64, p_graphics: s64, p_charArray:
     var l_len2: s64 = p_len2;
     var l_xOffset: s64 = p_xOffset;
     var l_xOffset2: s64 = p_xOffset2;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -391,7 +391,7 @@ func BasicHud__m_paintDX_8__pOAIIAIII(this: s64, p_graphics: s64, p_charArray: s
     var l_offset2: s64 = p_offset2;
     var l_len2: s64 = p_len2;
     var l_xOffset: s64 = p_xOffset;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -419,7 +419,7 @@ func BasicHud__m_paintOffsetAndLength_4__pOAII(this: s64, p_graphics: s64, p_cha
     var l_charArray: s64 = p_charArray;
     var l_offset: s64 = p_offset;
     var l_len: s64 = p_len;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -441,7 +441,7 @@ func BasicHud__m_paintOffsetAndLength_4__pOAII(this: s64, p_graphics: s64, p_cha
 func BasicHud__m_paintString_2__pOS(this: s64, p_graphics: s64, p_string: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_string: s64 = p_string;
-    jm_process_1__hO(BasicHud__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(BasicHud__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

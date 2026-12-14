@@ -167,7 +167,7 @@ func WaypointSelectedLogHelper__m_addWaypointFromBuildingList_3__pOOO(this: s64,
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -252,7 +252,7 @@ func WaypointSelectedLogHelper__m_insertWaypointList_5__pOIOSO(this: s64, p_asso
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_list));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -294,7 +294,7 @@ func WaypointSelectedLogHelper__m_setRandomGeographicMapCellHistoryList_2__pOO(t
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_pathsList));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xBasicArrayList(WaypointSelectedLogHelper__uget_stringUtil(this), l_pathsList));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -338,7 +338,7 @@ func WaypointSelectedLogHelper__m_setCurrentPathGeographicMapCellPosition_3__pOO
     var l_existingCurrentPathGeographicMapCellPosition: s64 = p_existingCurrentPathGeographicMapCellPosition;
     var l_currentPathGeographicMapCellPosition: s64 = p_currentPathGeographicMapCellPosition;
     if jt(jb((l_existingCurrentPathGeographicMapCellPosition == 0s64))) {
-        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_a7564daecab1, startof(" currentPathGeographicMapCellPosition: \0"), 39s64)), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_currentPathGeographicMapCellPosition))), this, jr_literal(&jls_bcfd5d3558c2, startof("setCurrentPathGeographicMapCellPosition\0"), 39s64));
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_a7564daecab1, startof(" currentPathGeographicMapCellPosition: \0"), 39s64)), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(this), l_currentPathGeographicMapCellPosition))), this, jr_literal(&jls_bcfd5d3558c2, startof("setCurrentPathGeographicMapCellPosition\0"), 39s64));
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -351,7 +351,7 @@ func WaypointSelectedLogHelper__m_setNextUnvisitedPathGeographicMapCellPosition_
     var l_existingNextUnvisitedPathGeographicMapCellPosition: s64 = p_existingNextUnvisitedPathGeographicMapCellPosition;
     var l_nextUnvisitedPathGeographicMapCellPosition: s64 = p_nextUnvisitedPathGeographicMapCellPosition;
     if jt(jb((l_existingNextUnvisitedPathGeographicMapCellPosition != l_nextUnvisitedPathGeographicMapCellPosition))) {
-        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_4b179bc038a3, startof(" nextUnvisitedPathGeographicMapCellPosition: \0"), 45s64)), jm_toString_1__hO(WaypointSelectedLogHelper__uget_stringUtil(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_literal(&jls_5e806fadfd97, startof("setNextUnvisitedPathGeographicMapCellPosition\0"), 45s64));
+        jm_putF_3__hSOS(WaypointSelectedLogHelper__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jm_getName_0(l_associatedAdvancedRTSGameLayer)), jr_literal(&jls_4b179bc038a3, startof(" nextUnvisitedPathGeographicMapCellPosition: \0"), 45s64)), jm_toString_1__hO__xGeographicMapCellPosition(WaypointSelectedLogHelper__uget_stringUtil(this), l_nextUnvisitedPathGeographicMapCellPosition))), this, jr_literal(&jls_5e806fadfd97, startof("setNextUnvisitedPathGeographicMapCellPosition\0"), 45s64));
         if (jexc != 0s64) {
             return 0s64;
         }

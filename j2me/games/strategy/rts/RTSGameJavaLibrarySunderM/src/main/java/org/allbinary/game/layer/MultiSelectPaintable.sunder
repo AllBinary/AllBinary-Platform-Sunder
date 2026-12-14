@@ -71,7 +71,7 @@ func MultiSelectPaintable__new_0() s64 {
 }
 func MultiSelectPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -106,12 +106,12 @@ func MultiSelectPaintable__m_update_1__pO(this: s64, p_list: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((jm_size_0(l_list) -% 1s64));
-        var jfirst_N77804: bool = true;
+        var jfirst_N77819: bool = true;
         for true {
-            if (not jfirst_N77804) {
+            if (not jfirst_N77819) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N77804 = false;
+            jfirst_N77819 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -140,12 +140,12 @@ func MultiSelectPaintable__m_update_1__pO(this: s64, p_list: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((jm_size_0(MultiSelectPaintable__uget_rootNameList(this)) -% 1s64));
-        var jfirst_N78161: bool = true;
+        var jfirst_N78176: bool = true;
         for true {
-            if (not jfirst_N78161) {
+            if (not jfirst_N78176) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N78161 = false;
+            jfirst_N78176 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }

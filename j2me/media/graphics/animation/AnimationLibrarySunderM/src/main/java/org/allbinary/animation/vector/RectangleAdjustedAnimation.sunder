@@ -45,7 +45,7 @@ func RectangleAdjustedAnimation__init_5(this: s64, p_width: s64, p_height: s64, 
     RectangleAdjustedAnimation__uset_height(this, l_height);
     RectangleAdjustedAnimation__uset_offsetX(this, l_offsetX);
     RectangleAdjustedAnimation__uset_offsetY(this, l_offsetY);
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -112,7 +112,7 @@ func RectangleAdjustedAnimation__m_getBasicColorP_0(this: s64) s64 {
 }
 func RectangleAdjustedAnimation__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
     var l_basicColor: s64 = p_basicColor;
-    Animation__m_setBasicColorP_1__hO(this, l_basicColor);
+    Animation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }

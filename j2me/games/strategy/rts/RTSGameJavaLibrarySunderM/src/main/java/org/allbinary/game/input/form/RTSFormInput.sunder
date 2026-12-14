@@ -64,12 +64,12 @@ func RTSFormInput__init_1(this: s64, p_groupInterfaceArray: s64) s64 {
     var l_size: s64 = jr_alen(RTSFormInput__uget_newUnconstructedRTSLayerInterfaceArray(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N83598: bool = true;
+        var jfirst_N84405: bool = true;
         for true {
-            if (not jfirst_N83598) {
+            if (not jfirst_N84405) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N83598 = false;
+            jfirst_N84405 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -116,7 +116,7 @@ func RTSFormInput__m_processAtPoint_4__pOOOO(this: s64, p_associatedRtsLayer: s6
     var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
     var l_layerManager: s64 = p_layerManager;
     var l_point: s64 = p_point;
-    var l_index: s64 = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point);
+    var l_index: s64 = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -134,7 +134,7 @@ func RTSFormInput__m_processAtPoint_4__pOOOO(this: s64, p_associatedRtsLayer: s6
     if jt(jb((l_item == 0s64))) {
         return 0s64;
     }
-    jm_processGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+    jm_processGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -143,7 +143,7 @@ func RTSFormInput__m_processAtPoint_4__pOOOO(this: s64, p_associatedRtsLayer: s6
 }
 func RTSFormInput__m_process_1__pO(this: s64, p_layerManager: s64) s64 {
     var l_layerManager: s64 = p_layerManager;
-    jm_setAllBinaryGameLayerManager_1__hO(this, l_layerManager);
+    jm_setAllBinaryGameLayerManager_1__hO__xAllBinaryGameLayerManager(this, l_layerManager);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -164,7 +164,7 @@ func RTSFormInput__m_processSticky_4__pOOOO(this: s64, p_associatedRtsLayer: s64
     var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
     var l_layerManager: s64 = p_layerManager;
     var l_point: s64 = p_point;
-    var l_index: s64 = jm_getIndexAt_2__hOO(this, l_rtsPlayerLayerInterface, l_point);
+    var l_index: s64 = jm_getIndexAt_2__hOO__xRTSPlayerLayerInterface_GPoint(this, l_rtsPlayerLayerInterface, l_point);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -182,7 +182,7 @@ func RTSFormInput__m_processSticky_4__pOOOO(this: s64, p_associatedRtsLayer: s64
     if jt(jb((l_item == 0s64))) {
         return 0s64;
     }
-    jm_processStickyGameSpecific_5__hOOOOI(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
+    jm_processStickyGameSpecific_5__hOOOOI__xCollidableDestroyableDamageableLayer_RTSPlayerLayerInterface_AllBinaryLayerManager_ABCustomItem_int(this, l_associatedRtsLayer, l_rtsPlayerLayerInterface, l_layerManager, l_item, l_index);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -202,7 +202,7 @@ func RTSFormInput__m_processStickyGameSpecific_5__pOOOOI(this: s64, p_associated
 func RTSFormInput__m_getItemAt_2__pOO(this: s64, p_rtsPlayerLayerInterface: s64, p_point: s64) s64 {
     var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
     var l_point: s64 = p_point;
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_660accad0f79, startof("Point: \0"), 7s64)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_literal(&jls_670584828259, startof("getItemAt\0"), 9s64));
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_660accad0f79, startof("Point: \0"), 7s64)), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_literal(&jls_670584828259, startof("getItemAt\0"), 9s64));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -210,14 +210,14 @@ func RTSFormInput__m_getItemAt_2__pOO(this: s64, p_rtsPlayerLayerInterface: s64,
     if (jexc != 0s64) {
         return 0s64;
     }
-    return jm_getSelectedItem_1__hO(l_scrollSelectionForm, l_point);
+    return jm_getSelectedItem_1__hO__xGPoint(l_scrollSelectionForm, l_point);
     return 0s64;
     return 0s64;
 }
 func RTSFormInput__m_getIndexAt_2__pOO(this: s64, p_rtsPlayerLayerInterface: s64, p_point: s64) s64 {
     var l_rtsPlayerLayerInterface: s64 = p_rtsPlayerLayerInterface;
     var l_point: s64 = p_point;
-    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_660accad0f79, startof("Point: \0"), 7s64)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_point))), this, jr_literal(&jls_670584828259, startof("getItemAt\0"), 9s64));
+    jm_putF_3__hSOS(RTSFormInput__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_660accad0f79, startof("Point: \0"), 7s64)), jm_toString_1__hO__xGPoint(StringUtil__s_getInstance_0(), l_point))), this, jr_literal(&jls_670584828259, startof("getItemAt\0"), 9s64));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -225,7 +225,7 @@ func RTSFormInput__m_getIndexAt_2__pOO(this: s64, p_rtsPlayerLayerInterface: s64
     if (jexc != 0s64) {
         return 0s64;
     }
-    return jm_getSelectedIndexForPoint_1__hO(l_scrollSelectionForm, l_point);
+    return jm_getSelectedIndexForPoint_1__hO__xGPoint(l_scrollSelectionForm, l_point);
     return 0s64;
     return 0s64;
 }

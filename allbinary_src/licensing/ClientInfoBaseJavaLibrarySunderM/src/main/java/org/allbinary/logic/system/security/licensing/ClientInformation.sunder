@@ -174,7 +174,7 @@ func ClientInformation__m_toHashtable_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_hardwareInterface: s64 = jm_getInstance_1__hO(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
+    var l_hardwareInterface: s64 = jm_getInstance_1__hO__xGenericOperatingSystem(SystemHardwareFactory__s_getInstance_0(), l_genericOperatingSystem);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -215,12 +215,12 @@ func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: s64, p_list:
     }
     if true {
         var l_index: s64 = l_size;
-        var jfirst_N89900: bool = true;
+        var jfirst_N89949: bool = true;
         for true {
-            if (not jfirst_N89900) {
+            if (not jfirst_N89949) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N89900 = false;
+            jfirst_N89949 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -230,12 +230,12 @@ func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: s64, p_list:
             }
             if true {
                 var l_index2: s64 = l_currentSize;
-                var jfirst_N89982: bool = true;
+                var jfirst_N90031: bool = true;
                 for true {
-                    if (not jfirst_N89982) {
+                    if (not jfirst_N90031) {
                         l_index2 = ji((l_index2 -% 1s64));
                     }
-                    jfirst_N89982 = false;
+                    jfirst_N90031 = false;
                     if (not jt(jb((l_index2 >= 0s64)))) {
                         break;
                     }

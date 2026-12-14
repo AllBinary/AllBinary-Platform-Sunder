@@ -101,7 +101,7 @@ func LapWidget__m_update_1__pO(this: s64, p_lapInfo: s64) s64 {
 }
 func LapWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    BasicHud__m_paintString_2__hOS(this, l_graphics, LapWidget__uget_string(this));
+    BasicHud__m_paintString_2__hOS__xGraphics_String(this, l_graphics, LapWidget__uget_string(this));
     if (jexc != 0s64) {
         return 0s64;
     }

@@ -82,11 +82,11 @@ func DropCellPositionHistory__s_getInstance_0() s64 {
 func DropCellPositionHistory__m_add_2__pOO(this: s64, p_cellPosition: s64, p_layerInterface: s64) s64 {
     var l_cellPosition: s64 = p_cellPosition;
     var l_layerInterface: s64 = p_layerInterface;
-    jm_add_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+    jm_add_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_add_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
+    jm_add_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -98,16 +98,16 @@ func DropCellPositionHistory__m_addAll_2__pOO(this: s64, p_list: s64, p_layerInt
     var l_layerInterface: s64 = p_layerInterface;
     if true {
         var l_index: s64 = ji((jm_size_0(l_list) -% 1s64));
-        var jfirst_N69148: bool = true;
+        var jfirst_N69163: bool = true;
         for true {
-            if (not jfirst_N69148) {
+            if (not jfirst_N69163) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N69148 = false;
+            jfirst_N69163 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
-            jm_add_2__hOO(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
+            jm_add_2__hOO__xCellPosition_AllBinaryLayer(this, jm_get_1__hI(l_list, l_index), l_layerInterface);
             if (jexc != 0s64) {
                 break;
             }
@@ -121,7 +121,7 @@ func DropCellPositionHistory__m_addAll_2__pOO(this: s64, p_list: s64, p_layerInt
 }
 func DropCellPositionHistory__m_remove_1__pO(this: s64, p_cellPosition: s64) s64 {
     var l_cellPosition: s64 = p_cellPosition;
-    var l_index: s64 = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+    var l_index: s64 = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -142,7 +142,7 @@ func DropCellPositionHistory__m_removeAll_1__pO(this: s64, p_layerInterface: s64
     var l_layerInterface: s64 = p_layerInterface;
     var l_index: s64 = 0s64;
     for (jt(jb((l_index != ((-1s64)))))) {
-        l_index = jm_indexOf_1__hO(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
+        l_index = jm_indexOf_1__hO__xAllBinaryLayer(DropCellPositionHistory__uget_layerList(this), l_layerInterface);
         if (jexc != 0s64) {
             break;
         }
@@ -177,7 +177,7 @@ func DropCellPositionHistory__m_clear_0(this: s64) s64 {
 }
 func DropCellPositionHistory__m_isCellPositionWithDrop_1__pO(this: s64, p_cellPosition: s64) s64 {
     var l_cellPosition: s64 = p_cellPosition;
-    return jm_contains_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+    return jm_contains_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
     return 0s64;
     return 0s64;
 }
@@ -185,16 +185,16 @@ func DropCellPositionHistory__m_anyCellPositionWithDrop_1__pO(this: s64, p_list:
     var l_list: s64 = p_list;
     if true {
         var l_index: s64 = ji((jm_size_0(l_list) -% 1s64));
-        var jfirst_N69994: bool = true;
+        var jfirst_N70009: bool = true;
         for true {
-            if (not jfirst_N69994) {
+            if (not jfirst_N70009) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N69994 = false;
+            jfirst_N70009 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
-            if jt(jm_isCellPositionWithDrop_1__hO(this, jm_get_1__hI(l_list, l_index))) {
+            if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, jm_get_1__hI(l_list, l_index))) {
                 return 1s64;
             }
         }
@@ -211,12 +211,12 @@ func DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this: s64, p_list:
     var l_cellPosition: s64 = 0s64;
     if true {
         var l_index: s64 = ji((jm_size_0(l_list) -% 1s64));
-        var jfirst_N70245: bool = true;
+        var jfirst_N70260: bool = true;
         for true {
-            if (not jfirst_N70245) {
+            if (not jfirst_N70260) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N70245 = false;
+            jfirst_N70260 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -224,7 +224,7 @@ func DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this: s64, p_list:
             if (jexc != 0s64) {
                 break;
             }
-            if jt(jm_isCellPositionWithDrop_1__hO(this, l_cellPosition)) {
+            if jt(jm_isCellPositionWithDrop_1__hO__xCellPosition(this, l_cellPosition)) {
                 return l_cellPosition;
             }
         }
@@ -238,7 +238,7 @@ func DropCellPositionHistory__m_getCellPositionWithDrop_1__pO(this: s64, p_list:
 }
 func DropCellPositionHistory__m_getLayerInterface_1__pO(this: s64, p_cellPosition: s64) s64 {
     var l_cellPosition: s64 = p_cellPosition;
-    var l_index: s64 = jm_indexOf_1__hO(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
+    var l_index: s64 = jm_indexOf_1__hO__xCellPosition(DropCellPositionHistory__uget_positionList(this), l_cellPosition);
     if (jexc != 0s64) {
         return 0s64;
     }

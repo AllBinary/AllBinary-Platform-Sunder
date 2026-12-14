@@ -111,7 +111,7 @@ func OpenGLESGL10Image__m_initVertices_0(this: s64) s64 {
 func OpenGLESGL10Image__m_set_1__pO(this: s64, p_gl: s64) s64 {
     var l_gl: s64 = p_gl;
     var l_gl10: s64 = l_gl;
-    if jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl10)) {
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL10(this, l_gl10)) {
         jm_load_6__hOIIOIZ(OpenGLESGL10Image__uget_textureFactory(this), l_gl10, GL10__sget_GL_TEXTURE_2D(), 0s64, this, 0s64, 1s64);
         if (jexc != 0s64) {
             return 0s64;
@@ -139,7 +139,7 @@ func OpenGLESGL10Image__m_drawRegion_9__pOIDDDDIII(this: s64, p_gl: s64, p_viewH
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
     var l_z: s64 = p_z;
-    jm_drawRegion_9__hOIDDDDIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
+    jm_drawRegion_9__hOIDDDDIII__xGL10_int_float_float_float_float_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_viewHeight, l_x_src, l_y_src, l_width, l_height, l_x, l_y, l_z);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -151,7 +151,7 @@ func OpenGLESGL10Image__m_draw_4__pOIII(this: s64, p_gl: s64, p_x: s64, p_y: s64
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
     var l_z: s64 = p_z;
-    jm_draw_4__hOIII(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z);
+    jm_draw_4__hOIII__xGL10_int_int_int(OpenGLESGL10Image__uget_openGLESImageDraw(this), l_gl, l_x, l_y, l_z);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -310,11 +310,11 @@ func OpenGLESGL10Image_1__m_drawRegion_9__pOIDDDDIII(this: s64, p_gl: s64, p_vie
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -463,11 +463,11 @@ func OpenGLESGL10Image_1__m_draw_4__pOIII(this: s64, p_gl: s64, p_x: s64, p_y: s
         return 0s64;
     }
     var l_imageProcessor: s64 = OpenGLESGL10Image_1__uget_imageProcessor(this);
-    jm_scale_3__hUDD(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
+    jm_scale_3__hUDD__xGL10_float_float(l_imageProcessor, l_gl, jgetf_scaleX(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_scaleY(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_colorMask_5__hUDDDD(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
+    jm_colorMask_5__hUDDDD__xGL10_float_float_float_float(l_imageProcessor, l_gl, jgetf_redf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_greenf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_bluef(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)), jgetf_alphaf(OpenGLESGL10Image_1__uget_openGLESImageProperties(this)));
     if (jexc != 0s64) {
         return 0s64;
     }

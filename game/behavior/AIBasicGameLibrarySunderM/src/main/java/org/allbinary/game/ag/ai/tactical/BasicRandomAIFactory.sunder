@@ -51,7 +51,7 @@ func BasicRandomAIFactory__m_getInstance_3__pOOO(this: s64, p_hashtable: s64, p_
     var l_hashtable: s64 = p_hashtable;
     var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
     var l_gameInput: s64 = p_gameInput;
-    var l_visitor: s64 = jm_get_1__hO(l_hashtable, BasicAI__sget_AI_VISITOR());
+    var l_visitor: s64 = jm_get_1__hO__xAny(l_hashtable, BasicAI__sget_AI_VISITOR());
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -61,7 +61,7 @@ func BasicRandomAIFactory__m_getInstance_3__pOOO(this: s64, p_hashtable: s64, p_
             return 0s64;
         }
     }
-    var l_inputProbability: s64 = jm_get_1__hO(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
+    var l_inputProbability: s64 = jm_get_1__hO__xAny(l_hashtable, InputProbability__sget_INPUT_PROBABILITY());
     if (jexc != 0s64) {
         return 0s64;
     }

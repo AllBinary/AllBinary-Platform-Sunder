@@ -74,8 +74,8 @@ func PressGameKeyEventHandler__new_0() s64 {
 }
 func PressGameKeyEventHandler__m_addListener_1__pO(this: s64, p_playerGameInput: s64) s64 {
     var l_playerGameInput: s64 = p_playerGameInput;
-    if jt(jnot(jm_contains_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput))) {
-        jm_add_1__hO(PressGameKeyEventHandler__uget_list(this), l_playerGameInput);
+    if jt(jnot(jm_contains_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput))) {
+        jm_add_1__hO__xPlayerGameInput(PressGameKeyEventHandler__uget_list(this), l_playerGameInput);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -97,11 +97,11 @@ func PressGameKeyEventHandler__m_removeAllListeners_0(this: s64) s64 {
 }
 func PressGameKeyEventHandler__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
-    jm_remove_1__hO(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(PressGameKeyEventHandler__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -123,7 +123,7 @@ func PressGameKeyEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) 
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_onPressGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -145,7 +145,7 @@ func PressGameKeyEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) 
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -156,7 +156,7 @@ func PressGameKeyEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_pressGameKeyEventListenerInterface: s64 = (l_eventListenerInterface);
-    jm_onPressGameKeyEvent_1__hO(l_pressGameKeyEventListenerInterface, l_eventObject);
+    jm_onPressGameKeyEvent_1__hO__xGameKeyEvent(l_pressGameKeyEventListenerInterface, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }

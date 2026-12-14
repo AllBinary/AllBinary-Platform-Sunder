@@ -75,8 +75,8 @@ func PlayerQueue__new_1(p_max: s64) s64 {
 func PlayerQueue__m_add_1__pO(this: s64, p_sound: s64) s64 {
     var l_sound: s64 = p_sound;
     for true {
-        if jt(jnot(jm_contains_1__hO(PlayerQueue__uget_list(this), l_sound))) {
-            jm_add_1__hO(PlayerQueue__uget_list(this), l_sound);
+        if jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) {
+            jm_add_1__hO__xSound(PlayerQueue__uget_list(this), l_sound);
             if (jexc != 0s64) {
                 break;
             }

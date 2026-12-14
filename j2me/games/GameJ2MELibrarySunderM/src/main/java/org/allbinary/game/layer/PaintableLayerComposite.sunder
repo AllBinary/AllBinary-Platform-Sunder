@@ -61,7 +61,7 @@ func PaintableLayerComposite__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
-            jm_paint_1__hO(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics);
+            jm_paint_1__hO__xGraphics(jr_aget(PaintableLayerComposite__uget_paintableArray(this), l_index), l_graphics);
             if (jexc != 0s64) {
                 break;
             }
@@ -88,7 +88,7 @@ func PaintableLayerComposite__m_paintThreed_1__pO(this: s64, p_graphics: s64) s6
             if (jexc != 0s64) {
                 break;
             }
-            jm_paintThreed_1__hO(l_paintableInterface, l_graphics);
+            jm_paintThreed_1__hO__xGraphics(l_paintableInterface, l_graphics);
             if (jexc != 0s64) {
                 break;
             }

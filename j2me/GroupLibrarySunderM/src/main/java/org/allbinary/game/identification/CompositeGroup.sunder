@@ -101,7 +101,7 @@ func CompositeGroup__m_add_1__pO(this: s64, p_groupInterface: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_add_1__hO(CompositeGroup__uget_list(this), l_groupInterface);
+    jm_add_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -110,7 +110,7 @@ func CompositeGroup__m_add_1__pO(this: s64, p_groupInterface: s64) s64 {
 }
 func CompositeGroup__m_isInGroup_1__pO(this: s64, p_groupInterface: s64) s64 {
     var l_groupInterface: s64 = p_groupInterface;
-    if jt(jm_contains_1__hO(CompositeGroup__uget_list(this), l_groupInterface)) {
+    if jt(jm_contains_1__hO__xGroup(CompositeGroup__uget_list(this), l_groupInterface)) {
         return 1s64;
     } else {
         return 0s64;

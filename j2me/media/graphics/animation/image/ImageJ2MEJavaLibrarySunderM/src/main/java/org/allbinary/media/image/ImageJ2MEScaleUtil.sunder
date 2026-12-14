@@ -77,9 +77,9 @@ func ImageJ2MEScaleUtil__m_scaleArray_3__pAII(this: s64, p_images: s64, p_width:
     }
     if true {
         var l_index: s64 = jr_alen(l_images);
-        var jfirst_N70315: bool = true;
+        var jfirst_N70342: bool = true;
         for true {
-            jfirst_N70315 = false;
+            jfirst_N70342 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -127,18 +127,18 @@ func ImageJ2MEScaleUtil__m_scale_3__pOII(this: s64, p_image: s64, p_width: s64, 
     var l_dy: s64 = 0s64;
     if true {
         var l_index: s64 = l_height;
-        var jfirst_N71158: bool = true;
+        var jfirst_N71185: bool = true;
         for true {
-            jfirst_N71158 = false;
+            jfirst_N71185 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
             l_dy = jishr((ji((l_index *% l_heightRatioFactor))), 3s64);
             if true {
                 var l_index2: s64 = l_width;
-                var jfirst_N71217: bool = true;
+                var jfirst_N71244: bool = true;
                 for true {
-                    jfirst_N71217 = false;
+                    jfirst_N71244 = false;
                     if (not jt(jb((jr_predec(&l_index2) >= 0s64)))) {
                         break;
                     }

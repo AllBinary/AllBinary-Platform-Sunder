@@ -152,7 +152,7 @@ func AllBinaryGameLayer__m_onChangeEvent_1__pO(this: s64, p_layerManagerEvent: s
 }
 func AllBinaryGameLayer__m_paintFirst_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_paint_1__hO(AllBinaryGameLayer__uget_paintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(AllBinaryGameLayer__uget_paintable(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

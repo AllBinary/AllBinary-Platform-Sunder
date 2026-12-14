@@ -52,7 +52,7 @@ func MotionEventCircularPool__init_1(this: s64, p_id: s64) s64 {
         return 0s64;
     }
     MotionEventCircularPool__initFields(this);
-    jm_initAllBinaryEventCircularPool_1__hO(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
+    jm_initAllBinaryEventCircularPool_1__hO__xMotionEventFactory(MotionEventCircularPool__uget_eventPool(this), MotionEventFactory__new_2(MotionEventCircularPool__uget_eventPool(this), l_id));
     if (jexc != 0s64) {
         return 0s64;
     }

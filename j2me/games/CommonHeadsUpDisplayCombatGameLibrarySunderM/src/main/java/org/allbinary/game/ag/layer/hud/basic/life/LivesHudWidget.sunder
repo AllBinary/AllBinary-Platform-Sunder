@@ -70,7 +70,7 @@ func LivesHudWidget__new_4(p_animationInterface: s64, p_lifeInterface: s64, p_lo
 }
 func LivesHudWidget__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -103,7 +103,7 @@ func LivesHudWidget__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
 }
 func LivesHudWidget__m_onDisplayChangeEvent_1__pO(this: s64, p_displayChangeEvent: s64) s64 {
     var l_displayChangeEvent: s64 = p_displayChangeEvent;
-    BasicHud__m_onDisplayChangeEvent_1__hO(this, l_displayChangeEvent);
+    BasicHud__m_onDisplayChangeEvent_1__hO__xDisplayChangeEvent(this, l_displayChangeEvent);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -123,7 +123,7 @@ func LivesHudWidget__m_setX_1__pI(this: s64, p_x: s64) s64 {
 }
 func LivesHudWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_process_1__hO(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(LivesHudWidget__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -135,7 +135,7 @@ func LivesHudWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
-            jm_paintXY_3__hOII(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
+            jm_paintXY_3__hOII__xGraphics_int_int(LivesHudWidget__uget_animationInterface(this), l_graphics, jr_aget(LivesHudWidget__uget_xArray(this), l_index), jm_getY_0(this));
             if (jexc != 0s64) {
                 break;
             }

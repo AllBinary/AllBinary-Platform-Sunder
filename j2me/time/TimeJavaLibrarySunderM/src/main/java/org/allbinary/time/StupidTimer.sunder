@@ -69,12 +69,12 @@ func StupidTimer__m_visit_2__pOO(this: s64, p_visitorInterface: s64, p_timeDelay
     var l_timeDelayHelper: s64 = p_timeDelayHelper;
     var l_tookTooLong: s64 = 0s64;
     var l_WAITING_FOR: s64 = jr_literal(&jls_bb07ac2fc099, startof("Waiting for: \0"), 13s64);
-    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
+    PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface))), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
     var l_index: s64 = 0s64;
-    for (jt(jm_visitBool_1__hO(this, l_visitorInterface))) {
+    for (jt(jm_visitBool_1__hO__xVisitor(this, l_visitorInterface))) {
         if jt(jb((jirem(l_index, 10s64) == 0s64))) {
             PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendint_1__hI(jm_append_1__hS(StringMaker__new_0(), l_WAITING_FOR), l_index)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)));
             if (jexc != 0s64) {
@@ -97,7 +97,7 @@ func StupidTimer__m_visit_2__pOO(this: s64, p_visitorInterface: s64, p_timeDelay
         return 0s64;
     }
     if jt(l_tookTooLong) {
-        jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_2b65d7783117, startof("Took Too Long: \0"), 15s64)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_visitorInterface)))));
+        jm_put_4__hSOSO(StupidTimer__uget_logUtil(this), jgetf_EXCEPTION(StupidTimer__uget_commonStrings(this)), this, jgetf_VISIT(StupidTimer__uget_commonStrings(this)), Exception__new_1(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_2b65d7783117, startof("Took Too Long: \0"), 15s64)), jm_toString_1__hO__xVisitor(StringUtil__s_getInstance_0(), l_visitorInterface)))));
         if (jexc != 0s64) {
             return 0s64;
         }

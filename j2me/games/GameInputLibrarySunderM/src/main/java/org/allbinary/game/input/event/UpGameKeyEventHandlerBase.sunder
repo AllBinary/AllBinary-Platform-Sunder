@@ -81,8 +81,8 @@ func UpGameKeyEventHandlerBase__new_0() s64 {
 }
 func UpGameKeyEventHandlerBase__m_addListener_1__pO(this: s64, p_playerGameInput: s64) s64 {
     var l_playerGameInput: s64 = p_playerGameInput;
-    if jt(jnot(jm_contains_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) {
-        jm_add_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
+    if jt(jnot(jm_contains_1__hO__xPlayerGameInput(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) {
+        jm_add_1__hO__xPlayerGameInput(UpGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -104,11 +104,11 @@ func UpGameKeyEventHandlerBase__m_removeAllListeners_0(this: s64) s64 {
 }
 func UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
-    jm_remove_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_removeListenerSingleThreaded_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListenerSingleThreaded_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -117,11 +117,11 @@ func UpGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: s64, 
 }
 func UpGameKeyEventHandlerBase__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
-    jm_remove_1__hO(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(UpGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -143,7 +143,7 @@ func UpGameKeyEventHandlerBase__m_fireEvent_1__pO(this: s64, p_eventObject: s64)
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_onUpGameKeyEvent_1__hO(l_playerGameInput, l_eventObject);
+                jm_onUpGameKeyEvent_1__hO__xGameKeyEvent(l_playerGameInput, l_eventObject);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -165,7 +165,7 @@ func UpGameKeyEventHandlerBase__m_fireEvent_1__pO(this: s64, p_eventObject: s64)
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -176,7 +176,7 @@ func UpGameKeyEventHandlerBase__m_process_2__pOO(this: s64, p_eventObject: s64, 
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_upGameKeyEventListenerInterface: s64 = l_eventListenerInterface;
-    jm_onUpGameKeyEvent_1__hO(l_upGameKeyEventListenerInterface, l_eventObject);
+    jm_onUpGameKeyEvent_1__hO__xGameKeyEvent(l_upGameKeyEventListenerInterface, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }

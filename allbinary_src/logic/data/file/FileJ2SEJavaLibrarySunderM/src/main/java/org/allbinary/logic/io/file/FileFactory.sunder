@@ -75,7 +75,7 @@ func FileFactory__m_getInstance_1__pS(this: s64, p_filePath: s64) s64 {
 func FileFactory__m_getInstance_2__pOS(this: s64, p_file: s64, p_childFilePath: s64) s64 {
     var l_file: s64 = p_file;
     var l_childFilePath: s64 = p_childFilePath;
-    return AbFile__s_createAbFileWithChild_2__hOS(l_file, l_childFilePath);
+    return AbFile__s_createAbFileWithChild_2__hOS__xAbFile_String(l_file, l_childFilePath);
     return 0s64;
     return 0s64;
 }

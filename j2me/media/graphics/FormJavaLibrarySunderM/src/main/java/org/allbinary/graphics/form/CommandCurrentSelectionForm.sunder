@@ -77,7 +77,7 @@ func CommandCurrentSelectionForm__m_updateMeasurement_1__pO(this: s64, p_graphic
     if (jexc != 0s64) {
         return 0s64;
     }
-    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO(this, l_graphics);
+    ScrollCurrentSelectionForm__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -91,9 +91,9 @@ func CommandCurrentSelectionForm__m_initAnimations_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = jr_alen(CommandCurrentSelectionForm__uget_selectedAnimationArray(this));
-        var jfirst_N75324: bool = true;
+        var jfirst_N75437: bool = true;
         for true {
-            jfirst_N75324 = false;
+            jfirst_N75437 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -108,9 +108,9 @@ func CommandCurrentSelectionForm__m_initAnimations_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = jr_alen(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this));
-        var jfirst_N75438: bool = true;
+        var jfirst_N75551: bool = true;
         for true {
-            jfirst_N75438 = false;
+            jfirst_N75551 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -130,9 +130,9 @@ func CommandCurrentSelectionForm__m_addAll_1__pA(this: s64, p_items: s64) s64 {
     var l_items: s64 = p_items;
     if true {
         var l_index: s64 = jr_alen(l_items);
-        var jfirst_N75577: bool = true;
+        var jfirst_N75690: bool = true;
         for true {
-            jfirst_N75577 = false;
+            jfirst_N75690 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -200,13 +200,13 @@ func CommandCurrentSelectionForm__m_updateAll_2__pOA(this: s64, p_graphics: s64,
     var l_items: s64 = p_items;
     if true {
         var l_index: s64 = jr_alen(l_items);
-        var jfirst_N76762: bool = true;
+        var jfirst_N76875: bool = true;
         for true {
-            jfirst_N76762 = false;
+            jfirst_N76875 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
-            jm_preMeasurement_1__hO(jr_aget(l_items, l_index), l_graphics);
+            jm_preMeasurement_1__hO__xGraphics(jr_aget(l_items, l_index), l_graphics);
             if (jexc != 0s64) {
                 break;
             }
@@ -264,7 +264,7 @@ func CommandCurrentSelectionForm__m_updateAt_2__pIO(this: s64, p_index: s64, p_i
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -289,7 +289,7 @@ func CommandCurrentSelectionForm__m_updateAt_2__pIO(this: s64, p_index: s64, p_i
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_selectedButtonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_selectedButtonColor);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -316,7 +316,7 @@ func CommandCurrentSelectionForm__m_updateAt_2__pIO(this: s64, p_index: s64, p_i
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -341,7 +341,7 @@ func CommandCurrentSelectionForm__m_updateAt_2__pIO(this: s64, p_index: s64, p_i
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_setBasicColorP_1__hO(l_rectangleAdjustedAnimation, l_buttonColor);
+        jm_setBasicColorP_1__hO__xBasicColor(l_rectangleAdjustedAnimation, l_buttonColor);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -364,11 +364,11 @@ func CommandCurrentSelectionForm__m_getSelectedCommand_0(this: s64) s64 {
 }
 func CommandCurrentSelectionForm__m_append_1__pO(this: s64, p_item: s64) s64 {
     var l_item: s64 = p_item;
-    var l_result: s64 = ScrollCurrentSelectionForm__m_append_1__hO(this, l_item);
+    var l_result: s64 = ScrollCurrentSelectionForm__m_append_1__hO__xABCustomItem(this, l_item);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_addAt_2__hIO(this, l_result, l_item);
+    jm_addAt_2__hIO__xint_ABCustomItem(this, l_result, l_item);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -400,7 +400,7 @@ func CommandCurrentSelectionForm__m_deleteAll_0(this: s64) s64 {
 func CommandCurrentSelectionForm__m_insert_2__pIO(this: s64, p_itemNum: s64, p_item: s64) s64 {
     var l_itemNum: s64 = p_itemNum;
     var l_item: s64 = p_item;
-    ScrollCurrentSelectionForm__m_insert_2__hIO(this, l_itemNum, l_item);
+    ScrollCurrentSelectionForm__m_insert_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -410,7 +410,7 @@ func CommandCurrentSelectionForm__m_insert_2__pIO(this: s64, p_itemNum: s64, p_i
 func CommandCurrentSelectionForm__m_set_2__pIO(this: s64, p_itemNum: s64, p_item: s64) s64 {
     var l_itemNum: s64 = p_itemNum;
     var l_item: s64 = p_item;
-    ScrollCurrentSelectionForm__m_set_2__hIO(this, l_itemNum, l_item);
+    ScrollCurrentSelectionForm__m_set_2__hIO__xint_ABCustomItem(this, l_itemNum, l_item);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -419,11 +419,11 @@ func CommandCurrentSelectionForm__m_set_2__pIO(this: s64, p_itemNum: s64, p_item
 }
 func CommandCurrentSelectionForm__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_process_1__hO(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(CommandCurrentSelectionForm__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    ScrollCurrentSelectionForm__m_paint_1__hO(this, l_graphics);
+    ScrollCurrentSelectionForm__m_paint_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -436,11 +436,11 @@ func CommandCurrentSelectionForm__m_paintItem_5__pOIOII(this: s64, p_graphics: s
     var l_item: s64 = p_item;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_selectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
     if (jexc != 0s64) {
         return 0s64;
     }
-    return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+    return ScrollCurrentSelectionForm__m_paintItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
     return 0s64;
     return 0s64;
 }
@@ -450,11 +450,11 @@ func CommandCurrentSelectionForm__m_paintUnselectedItem_5__pOIOII(this: s64, p_g
     var l_item: s64 = p_item;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
-    jm_paintXY_3__hOII(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(CommandCurrentSelectionForm__uget_unSelectedAnimationArray(this), l_index), l_graphics, l_x, l_y);
     if (jexc != 0s64) {
         return 0s64;
     }
-    return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII(this, l_graphics, l_index, l_item, l_x, l_y);
+    return ScrollCurrentSelectionForm__m_paintUnselectedItem_5__hOIOII__xGraphics_int_ABCustomItem_int_int(this, l_graphics, l_index, l_item, l_x, l_y);
     return 0s64;
     return 0s64;
 }

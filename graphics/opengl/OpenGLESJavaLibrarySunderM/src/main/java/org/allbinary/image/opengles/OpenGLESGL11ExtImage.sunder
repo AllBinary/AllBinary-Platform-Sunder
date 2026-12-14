@@ -98,7 +98,7 @@ func OpenGLESGL11ExtImage__m_set_1__pO(this: s64, p_gl: s64) s64 {
         return 0s64;
     }
     var l_gl11: s64 = l_gl;
-    if jt(OpenGLESImage__m_initTexture_1__hO(this, l_gl11)) {
+    if jt(OpenGLESImage__m_initTexture_1__hO__xGL11(this, l_gl11)) {
         jm_load_6__hOIIOIZ(OpenGLESGL11ExtImage__uget_textureFactory(this), l_gl11, GL10__sget_GL_TEXTURE_2D(), 0s64, this, 0s64, 1s64);
         if (jexc != 0s64) {
             return 0s64;

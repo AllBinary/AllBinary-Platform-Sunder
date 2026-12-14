@@ -48,7 +48,7 @@ func ResolveCompleteMotionGestureListener__init_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_addListener_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
+    jm_addListener_1__hO__xGameKeyFromMotionGestureEventListener(CompleteMotionGestureInputEventHandler__s_getInstance_0(), GameKeyFromMotionGestureEventListener__new_0());
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -94,12 +94,12 @@ func ResolveCompleteMotionGestureListener__m_onMotionGestureCompleted_1__pO(this
             if (jexc != 0s64) {
                 break;
             }
-            if jt(jb((jm_isMotionGestureArrayEquals_1__hO(l_association, l_list) == 1s64))) {
+            if jt(jb((jm_isMotionGestureArrayEquals_1__hO__xBasicArrayList(l_association, l_list) == 1s64))) {
                 var l_completeMotionGestureInputEvent: s64 = jm_getCommandAction_0(l_association);
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_fireEvent_1__hO(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
+                jm_fireEvent_1__hO__xGameKeyCompleteMotionGestureInputEvent(CompleteMotionGestureInputEventHandler__s_getInstance_0(), l_completeMotionGestureInputEvent);
                 if (jexc != 0s64) {
                     break;
                 }

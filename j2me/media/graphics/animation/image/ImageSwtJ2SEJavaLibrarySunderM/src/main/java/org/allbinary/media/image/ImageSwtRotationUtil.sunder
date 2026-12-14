@@ -127,7 +127,7 @@ func ImageSwtRotationUtil__m_rotateImage_4__pOOOI(this: s64, p_originalSwtImage:
     var l_newSwtImage: s64 = p_newSwtImage;
     var l_gc: s64 = p_gc;
     var l_totalAngle: s64 = p_totalAngle;
-    return jm_getRotatedImage2_4__hOOOI(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_originalSwtImage, l_newSwtImage, l_gc, l_totalAngle);
     return 0s64;
     return 0s64;
 }
@@ -136,7 +136,7 @@ func ImageSwtRotationUtil__m_getRotatedImageSWT_4__pOOOI(this: s64, p_bufferedIm
     var l_newSwtImage: s64 = p_newSwtImage;
     var l_gc: s64 = p_gc;
     var l_totalAngle: s64 = p_totalAngle;
-    return jm_getRotatedImage2_4__hOOOI(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
+    return jm_getRotatedImage2_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(this, l_bufferedImage, l_newSwtImage, l_gc, l_totalAngle);
     return 0s64;
     return 0s64;
 }
@@ -152,17 +152,17 @@ func ImageSwtRotationUtil__m_getRotatedImages_3__pOII(this: s64, p_bufferedImage
     var l_size: s64 = jr_alen(l_bufferedImageArray);
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N76485: bool = true;
+        var jfirst_N76648: bool = true;
         for true {
-            if (not jfirst_N76485) {
+            if (not jfirst_N76648) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N76485 = false;
+            jfirst_N76648 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
             l_angle = ji(((jidiv(l_totalAngle, l_size)) *% l_index));
-            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI(this, l_bufferedImage, l_angle));
+            jr_aset(l_bufferedImageArray, l_index, jm_getRotatedImage_2__hOI__xSwtGraphicsImage_int(this, l_bufferedImage, l_angle));
             if (jexc != 0s64) {
                 break;
             }
@@ -216,12 +216,12 @@ func ImageSwtRotationUtil__m_createSpriteImage_1__pA(this: s64, p_bufferedImageA
     var l_nextBufferedImage: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N77475: bool = true;
+        var jfirst_N77638: bool = true;
         for true {
-            if (not jfirst_N77475) {
+            if (not jfirst_N77638) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N77475 = false;
+            jfirst_N77638 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

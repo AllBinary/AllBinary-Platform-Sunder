@@ -55,11 +55,11 @@ func MainGameDemoStatePaintable__new_2(p_ownershipPaintableInterface: s64, p_men
 }
 func MainGameDemoStatePaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_paint_1__hO(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics);
+    jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_menuPaintableInterface(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paint_1__hO(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics);
+    jm_paint_1__hO__xGraphics(MainGameDemoStatePaintable__uget_ownershipPaintableInterface(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

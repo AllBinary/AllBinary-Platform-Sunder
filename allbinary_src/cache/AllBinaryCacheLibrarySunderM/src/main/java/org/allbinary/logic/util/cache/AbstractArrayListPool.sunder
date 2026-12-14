@@ -78,7 +78,7 @@ func AbstractArrayListPool__m_remove_1__pO(this: s64, p_key: s64) s64 {
 }
 func AbstractArrayListPool__m_add_1__pO(this: s64, p_cacheableInterface: s64) s64 {
     var l_cacheableInterface: s64 = p_cacheableInterface;
-    jm_add_1__hO(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
+    jm_add_1__hO__xCacheableInterface(AbstractArrayListPool__uget_buffers(this), l_cacheableInterface);
     if (jexc != 0s64) {
         return 0s64;
     }

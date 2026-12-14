@@ -61,7 +61,7 @@ func MultiGeographicMapBehavior__m_getCellTypeAt_3__pAAO(this: s64, p_geographic
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
-            l_cellType = jm_getCellTypeAt_1__hO(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
+            l_cellType = jm_getCellTypeAt_1__hO__xGeographicMapCellPosition(jr_aget(l_geographicMapInterfaceArray, l_index), l_geographicMapCellPosition);
             if (jexc != 0s64) {
                 break;
             }

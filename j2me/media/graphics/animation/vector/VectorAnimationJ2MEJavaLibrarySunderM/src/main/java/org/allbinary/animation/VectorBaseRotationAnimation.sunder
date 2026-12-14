@@ -48,7 +48,7 @@ func VectorBaseRotationAnimation__init_4(this: s64, p_angleInfo: s64, p_currentP
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -202,7 +202,7 @@ func VectorBaseRotationAnimation__m_getBasicColorP_0(this: s64) s64 {
 }
 func VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
     var l_basicColor: s64 = p_basicColor;
-    RotationAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }

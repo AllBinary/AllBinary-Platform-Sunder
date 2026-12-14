@@ -204,7 +204,7 @@ func StartCanvas__init_7(this: s64, p_abeClientInformation: s64, p_commandListen
     }
     StartCanvas__uset_overlayPaintable(this, l_overlayPaintable);
     StartCanvas__uset_highScoresFactoryInterface(this, l_highScoresFactoryInterface);
-    jm_setDefaultPaintableInterface_1__hO(this, l_paintable);
+    jm_setDefaultPaintableInterface_1__hO__xPaintable(this, l_paintable);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -266,7 +266,7 @@ func StartCanvas__m_onDisplayChangeEvent_1__pO(this: s64, p_displayChangeEvent: 
             if (jexc != 0s64) {
                 break;
             }
-            jm_init_2__hOO(l_scrollSelectionForm, l_rectangle, l_formType);
+            jm_init_2__hOO__xRectangle_FormType(l_scrollSelectionForm, l_rectangle, l_formType);
             if (jexc != 0s64) {
                 break;
             }
@@ -320,7 +320,7 @@ func StartCanvas__m_getCustomCommands_0(this: s64) s64 {
             if (jexc != 0s64) {
                 return 0s64;
             }
-            if jt(jb((jt(jb((jm_size_0(l_list) > 0s64))) and jt(jnot(jm_isPurchased_1__hO(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0s64))))))) {
+            if jt(jb((jt(jb((jm_size_0(l_list) > 0s64))) and jt(jnot(jm_isPurchased_1__hO__xLockableFeature(l_inApplicationPurchaseFactory, jm_get_1__hI(l_list, 0s64))))))) {
                 jm_add_1__hU(l_commandList, jgetf_BUY_COMMAND(l_gameCommandsFactory));
                 if (jexc != 0s64) {
                     return 0s64;
@@ -390,16 +390,16 @@ func StartCanvas__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
     var l_size: s64 = jr_alen(l_commandArray);
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N100178: bool = true;
+        var jfirst_N100746: bool = true;
         for true {
-            if (not jfirst_N100178) {
+            if (not jfirst_N100746) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N100178 = false;
+            jfirst_N100746 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
-            jm_addCommand_1__hO(this, jr_aget(l_commandArray, l_index));
+            jm_addCommand_1__hO__xCommand(this, jr_aget(l_commandArray, l_index));
             if (jexc != 0s64) {
                 break;
             }
@@ -412,7 +412,7 @@ func StartCanvas__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -553,7 +553,7 @@ func StartCanvas__m_addGameKeyEvent_2__pIZ(this: s64, p_keyCode: s64, p_repeated
             if (jexc != 0s64) {
                 break;
             }
-            jm_fireEvent_1__hO(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(DownGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
             if (jexc != 0s64) {
                 break;
             }
@@ -592,7 +592,7 @@ func StartCanvas__m_removeGameKeyEvent_2__pIZ(this: s64, p_keyCode: s64, p_repea
             if (jexc != 0s64) {
                 break;
             }
-            jm_fireEvent_1__hO(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
+            jm_fireEvent_1__hO__xGameKeyEvent(UpGameKeyEventHandler__s_getInstance_0(), l_gameKeyEvent);
             if (jexc != 0s64) {
                 break;
             }
@@ -694,27 +694,27 @@ func StartCanvas__m_setHighScoreSubmitted_1__pZ(this: s64, p_isNotUsed: s64) s64
 }
 func StartCanvas__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_paint_1__hO(StartCanvas__uget_paintableInterface(this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paintXY_3__hOII(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0s64, 0s64);
+    jm_paintXY_3__hOII__xGraphics_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0s64, 0s64);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paint_1__hO(StartCanvas__uget_highScoresPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_highScoresPaintable(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paint_1__hO(jm_getBasicGameDemoPaintable_0(this), l_graphics);
+    jm_paint_1__hO__xGraphics(jm_getBasicGameDemoPaintable_0(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paint_1__hO(StartCanvas__uget_overlayPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_overlayPaintable(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paint_1__hO(StartCanvas__uget_progressPaintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(StartCanvas__uget_progressPaintable(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -723,11 +723,11 @@ func StartCanvas__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
 }
 func StartCanvas__m_paintThreed_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_paintThreed_1__hO(StartCanvas__uget_paintableInterface(this), l_graphics);
+    jm_paintThreed_1__hO__xGraphics(StartCanvas__uget_paintableInterface(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paintThreedXYZ_4__hOIII(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0s64, 0s64, 0s64);
+    jm_paintThreedXYZ_4__hOIII__xGraphics_int_int_int(StartCanvas__uget_paintedSpecialAnimationInterface(this), l_graphics, 0s64, 0s64, 0s64);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -757,7 +757,7 @@ func StartCanvas__m_demoStateChange_0(this: s64) s64 {
             if jt(jb((l_highScores == NullHighScoresSingletonFactory__s_getInstance_0()))) {
                 l_newState = 0s64;
             } else {
-                jm_setHighScores_1__hO(jm_getRealHighScoresPaintable_0(this), l_highScores);
+                jm_setHighScores_1__hO__xHighScores(jm_getRealHighScoresPaintable_0(this), l_highScores);
                 if (jexc != 0s64) {
                     return 0s64;
                 }

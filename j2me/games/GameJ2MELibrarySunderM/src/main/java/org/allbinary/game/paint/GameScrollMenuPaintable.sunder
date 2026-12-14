@@ -39,7 +39,7 @@ func GameScrollMenuPaintable__init_4(this: s64, p_mainDemoStatePaintable: s64, p
         return 0s64;
     }
     GameScrollMenuPaintable__initFields(this);
-    jm_setColor_1__hO(this, l_basicColor);
+    jm_setColor_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -88,11 +88,11 @@ func GameScrollMenuPaintable__m_setColor_1__pO(this: s64, p_basicColor: s64) s64
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setBasicColorP_1__hO(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(jm_getOwnershipPaintableInterface_0(l_mainGameDemoStatePaintable), l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setButtonBasicColor_1__hO(l_scrollSelectionForm, l_basicColor);
+    jm_setButtonBasicColor_1__hO__xBasicColor(l_scrollSelectionForm, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -100,12 +100,12 @@ func GameScrollMenuPaintable__m_setColor_1__pO(this: s64, p_basicColor: s64) s64
     var l_stringComponent: s64 = 0s64;
     if true {
         var l_index: s64 = ji((jm_size_0(l_scrollSelectionForm) -% 1s64));
-        var jfirst_N74560: bool = true;
+        var jfirst_N74595: bool = true;
         for true {
-            if (not jfirst_N74560) {
+            if (not jfirst_N74595) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N74560 = false;
+            jfirst_N74595 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -118,7 +118,7 @@ func GameScrollMenuPaintable__m_setColor_1__pO(this: s64, p_basicColor: s64) s64
                 break;
             }
             if jt(jb((l_stringComponent != 0s64))) {
-                jm_setForegroundBasicColor_1__hO(l_stringComponent, l_basicColor);
+                jm_setForegroundBasicColor_1__hO__xBasicColor(l_stringComponent, l_basicColor);
                 if (jexc != 0s64) {
                     break;
                 }

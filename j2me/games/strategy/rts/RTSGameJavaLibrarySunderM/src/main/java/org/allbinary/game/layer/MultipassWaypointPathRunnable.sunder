@@ -196,7 +196,7 @@ func MultipassWaypointPathRunnable__m_processFirstRunnable_0(this: s64) s64 {
                 break;
             }
         }
-        MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
+        MultipassWaypointPathRunnable__uset_pathFindingInfo(this, jm_getPathFindingInfo_1__hO__xGeographicMapCellPosition(jm_getWaypoint_0(jm_getWaypointBehavior_0(MultipassWaypointPathRunnable__uget_targetPathFindingLayer(this))), l_geographicMapCellPosition));
         if (jexc != 0s64) {
             break;
         }
@@ -328,7 +328,7 @@ func MultipassWaypointPathRunnable__m_processEndRunnable_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-# jclass FirstRunnable extends WaypointPathRunnableBase
+# jclass FirstRunnable extends ARunnable
 # jfield FirstRunnable jouter multipassWaypointPathRunnable
 # jouter FirstRunnable MultipassWaypointPathRunnable
 var FirstRunnable__sinit: s64 = 0s64;
@@ -337,7 +337,7 @@ func FirstRunnable__clinit() s64 {
         return 0s64;
     }
     FirstRunnable__sinit = 1s64;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     return 0s64;
     return 0s64;
 }
@@ -345,36 +345,37 @@ func FirstRunnable__initFields(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__init_1(this: s64, p_multipassWaypointPathRunnable: s64) s64 {
+func FirstRunnable__init_2(this: s64, p_jouter: s64, p_multipassWaypointPathRunnable: s64) s64 {
+    FirstRunnable__uset_jouter(this, p_jouter);
     var l_multipassWaypointPathRunnable: s64 = p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     if (jexc != 0s64) {
         return 0s64;
     }
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    FirstRunnable__initFields(this);
+    FirstRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0s64;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: s64) s64 {
-    MultipassWaypointPathRunnable__clinit();
-    var this: s64 = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+func FirstRunnable__new_2(p_jouter: s64, p_multipassWaypointPathRunnable: s64) s64 {
+    FirstRunnable__clinit();
+    var this: s64 = jnew(jcid_FirstRunnable, jsize_FirstRunnable);
+    FirstRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if (jexc != 0s64) {
         return 0s64;
     }
     return this;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__m_run_0(this: s64) s64 {
-    jm_processFirstRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+func FirstRunnable__m_run_0(this: s64) s64 {
+    jm_processFirstRunnable_0(FirstRunnable__uget_multipassWaypointPathRunnable(this));
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-# jclass SecondRunnable extends WaypointPathRunnableBase
+# jclass SecondRunnable extends ARunnable
 # jfield SecondRunnable jouter multipassWaypointPathRunnable
 # jouter SecondRunnable MultipassWaypointPathRunnable
 var SecondRunnable__sinit: s64 = 0s64;
@@ -383,7 +384,7 @@ func SecondRunnable__clinit() s64 {
         return 0s64;
     }
     SecondRunnable__sinit = 1s64;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     return 0s64;
     return 0s64;
 }
@@ -391,36 +392,37 @@ func SecondRunnable__initFields(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__init_1(this: s64, p_multipassWaypointPathRunnable: s64) s64 {
+func SecondRunnable__init_2(this: s64, p_jouter: s64, p_multipassWaypointPathRunnable: s64) s64 {
+    SecondRunnable__uset_jouter(this, p_jouter);
     var l_multipassWaypointPathRunnable: s64 = p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     if (jexc != 0s64) {
         return 0s64;
     }
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    SecondRunnable__initFields(this);
+    SecondRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0s64;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: s64) s64 {
-    MultipassWaypointPathRunnable__clinit();
-    var this: s64 = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+func SecondRunnable__new_2(p_jouter: s64, p_multipassWaypointPathRunnable: s64) s64 {
+    SecondRunnable__clinit();
+    var this: s64 = jnew(jcid_SecondRunnable, jsize_SecondRunnable);
+    SecondRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if (jexc != 0s64) {
         return 0s64;
     }
     return this;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__m_run_0(this: s64) s64 {
-    jm_processSecondRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+func SecondRunnable__m_run_0(this: s64) s64 {
+    jm_processSecondRunnable_0(SecondRunnable__uget_multipassWaypointPathRunnable(this));
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-# jclass EndRunnable extends WaypointPathRunnableBase
+# jclass EndRunnable extends ARunnable
 # jfield EndRunnable jouter multipassWaypointPathRunnable
 # jouter EndRunnable MultipassWaypointPathRunnable
 var EndRunnable__sinit: s64 = 0s64;
@@ -429,7 +431,7 @@ func EndRunnable__clinit() s64 {
         return 0s64;
     }
     EndRunnable__sinit = 1s64;
-    WaypointPathRunnableBase__clinit();
+    ARunnable__clinit();
     return 0s64;
     return 0s64;
 }
@@ -437,29 +439,30 @@ func EndRunnable__initFields(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__init_1(this: s64, p_multipassWaypointPathRunnable: s64) s64 {
+func EndRunnable__init_2(this: s64, p_jouter: s64, p_multipassWaypointPathRunnable: s64) s64 {
+    EndRunnable__uset_jouter(this, p_jouter);
     var l_multipassWaypointPathRunnable: s64 = p_multipassWaypointPathRunnable;
-    WaypointPathRunnableBase__init_0(this);
+    ARunnable__init_0(this);
     if (jexc != 0s64) {
         return 0s64;
     }
-    MultipassWaypointPathRunnable__initFields(this);
-    MultipassWaypointPathRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
+    EndRunnable__initFields(this);
+    EndRunnable__uset_multipassWaypointPathRunnable(this, l_multipassWaypointPathRunnable);
     return 0s64;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__new_1(p_multipassWaypointPathRunnable: s64) s64 {
-    MultipassWaypointPathRunnable__clinit();
-    var this: s64 = jnew(jcid_MultipassWaypointPathRunnable, jsize_MultipassWaypointPathRunnable);
-    MultipassWaypointPathRunnable__init_1(this, p_multipassWaypointPathRunnable);
+func EndRunnable__new_2(p_jouter: s64, p_multipassWaypointPathRunnable: s64) s64 {
+    EndRunnable__clinit();
+    var this: s64 = jnew(jcid_EndRunnable, jsize_EndRunnable);
+    EndRunnable__init_2(this, p_jouter, p_multipassWaypointPathRunnable);
     if (jexc != 0s64) {
         return 0s64;
     }
     return this;
     return 0s64;
 }
-func MultipassWaypointPathRunnable__m_run_0(this: s64) s64 {
-    jm_processEndRunnable_0(MultipassWaypointPathRunnable__uget_multipassWaypointPathRunnable(this));
+func EndRunnable__m_run_0(this: s64) s64 {
+    jm_processEndRunnable_0(EndRunnable__uget_multipassWaypointPathRunnable(this));
     if (jexc != 0s64) {
         return 0s64;
     }

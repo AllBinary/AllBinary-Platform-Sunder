@@ -62,7 +62,7 @@ func PreGameLockablePaintable__m_paint_4__pOIII(this: s64, p_graphics: s64, p_cu
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
     if jt(jb((jt(jm_isLocked_0(LockedUtil__s_getInstance_0())) and jt(jb((jm_getSelectedIndex_0(jm_getPaintableForm_0(this)) >= jm_getLockedIndex_0(this))))))) {
-        jm_paintXY_3__hOII(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) -% PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) +% 34s64)));
+        jm_paintXY_3__hOII__xGraphics_int_int(jm_getAnimation_0(this), l_graphics, ji((jm_getDx_0(jm_getPaintableForm_0(this)) -% PreGameLockablePaintable__uget_halfWidth(this))), ji((jm_getDy_0(jm_getPaintableForm_0(this)) +% 34s64)));
         if (jexc != 0s64) {
             return 0s64;
         }

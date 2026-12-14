@@ -165,7 +165,7 @@ func GameConfigurationCentral__m_load_1__pO(this: s64, p_abeClientInformation: s
         if (jexc != 0s64) {
             break;
         }
-        jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+        jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
         if (jexc != 0s64) {
             break;
         }
@@ -182,7 +182,7 @@ func GameConfigurationCentral__m_load_1__pO(this: s64, p_abeClientInformation: s
             if (jexc != 0s64) {
                 break;
             }
-            var l_value: s64 = jm_get_1__hO(l_hashtable, l_anyType);
+            var l_value: s64 = jm_get_1__hO__xAny(l_hashtable, l_anyType);
             if (jexc != 0s64) {
                 break;
             }

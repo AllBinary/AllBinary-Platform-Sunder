@@ -129,7 +129,7 @@ func ApplicationConfiguration__m_update_1__pO(this: s64, p_gameFeature: s64) s64
         if (jexc != 0s64) {
             return 0s64;
         }
-        if jt(jm_isFeature_1__hO(l_features, l_gameFeature)) {
+        if jt(jm_isFeature_1__hO__xFeature(l_features, l_gameFeature)) {
             if jt(jnot(jm_isFullscreen_0(this))) {
                 jm_setFullscreen_1__hZ(this, 1s64);
                 if (jexc != 0s64) {

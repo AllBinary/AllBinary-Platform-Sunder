@@ -68,7 +68,7 @@ func PostGameCommandFactory__s_getInstance_0() s64 {
 }
 func PostGameCommandFactory__m_addCommands_1__pO(this: s64, p_canvas: s64) s64 {
     var l_canvas: s64 = p_canvas;
-    jm_addCommands_1__hO(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
+    jm_addCommands_1__hO__xMyCanvas(MultiPlayerGameFeatureFactory__s_getInstance_0(), l_canvas);
     if (jexc != 0s64) {
         return 0s64;
     }

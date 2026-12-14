@@ -78,7 +78,7 @@ func RTSLayerHudPaintable__new_0() s64 {
 }
 func RTSLayerHudPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    SelectionHudPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -118,19 +118,19 @@ func RTSLayerHudPaintable__m_updateSelectionInfo_0(this: s64) s64 {
 }
 func RTSLayerHudPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    SelectionHudPaintable__m_paint_1__hO(this, l_graphics);
+    SelectionHudPaintable__m_paint_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
     var l_size: s64 = jr_alen(RTSLayerHudPaintable__uget_weaponProperties(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N77858: bool = true;
+        var jfirst_N77873: bool = true;
         for true {
-            if (not jfirst_N77858) {
+            if (not jfirst_N77873) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N77858 = false;
+            jfirst_N77873 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

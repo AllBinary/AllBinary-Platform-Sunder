@@ -78,7 +78,7 @@ func KeyValueDrawString__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s
 func KeyValueDrawString__m_paint_2__pOI(this: s64, p_graphics: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_y: s64 = p_y;
-    jm_process_1__hO(KeyValueDrawString__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(KeyValueDrawString__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

@@ -73,10 +73,10 @@ func KeyValueFactory__s_getInstance_0() s64 {
 }
 func KeyValueFactory__m_get_1__pS(this: s64, p_key: s64) s64 {
     var l_key: s64 = p_key;
-    if jt(jnot(jm_containsKey_1__hO(KeyValueFactory__uget_MAP(this), l_key))) {
+    if jt(jnot(jm_containsKey_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key))) {
         return l_key;
     }
-    return jm_get_1__hO(KeyValueFactory__uget_MAP(this), l_key);
+    return jm_get_1__hO__xAny(KeyValueFactory__uget_MAP(this), l_key);
     return 0s64;
     return 0s64;
 }

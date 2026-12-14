@@ -64,11 +64,11 @@ func GameOptionsForm__init_4(this: s64, p_commandListener: s64, p_title: s64, p_
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_initCommands_1__hO(this, l_commandListener);
+    jm_initCommands_1__hO__xCommandListener(this, l_commandListener);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setItemStateListener_1__hO(this, GameFeatureItemStateListener__new_1(this));
+    jm_setItemStateListener_1__hO__xGameFeatureItemStateListener(this, GameFeatureItemStateListener__new_1(this));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -95,7 +95,7 @@ func GameOptionsForm__m_closeClientInformation_1__pO(this: s64, p_abeClientInfor
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_save_1__hO(this, l_abeClientInformation);
+    jm_save_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -138,7 +138,7 @@ func GameOptionsForm__m_addTextFields_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_objectArray: s64 = jm_getKeysAsArray_1__hO(HashtableUtil__s_getInstance_0(), l_hashtable);
+    var l_objectArray: s64 = jm_getKeysAsArray_1__hO__xABHashtable(HashtableUtil__s_getInstance_0(), l_hashtable);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -146,16 +146,16 @@ func GameOptionsForm__m_addTextFields_0(this: s64) s64 {
     var l_textField: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N82421: bool = true;
+        var jfirst_N83527: bool = true;
         for true {
-            if (not jfirst_N82421) {
+            if (not jfirst_N83527) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N82421 = false;
+            jfirst_N83527 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
-            l_gameConfigurationTextInput = jm_get_1__hO(l_hashtable, jr_aget(l_objectArray, l_index));
+            l_gameConfigurationTextInput = jm_get_1__hO__xAny(l_hashtable, jr_aget(l_objectArray, l_index));
             if (jexc != 0s64) {
                 break;
             }
@@ -198,12 +198,12 @@ func GameOptionsForm__m_addConfiguration_0(this: s64) s64 {
     var l_gauge: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N83059: bool = true;
+        var jfirst_N84165: bool = true;
         for true {
-            if (not jfirst_N83059) {
+            if (not jfirst_N84165) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N83059 = false;
+            jfirst_N84165 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -223,11 +223,11 @@ func GameOptionsForm__m_addConfiguration_0(this: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            jm_setDefaultCommand_1__hO(l_gauge, l_GAUGE_CHANGE);
+            jm_setDefaultCommand_1__hO__xCommand(l_gauge, l_GAUGE_CHANGE);
             if (jexc != 0s64) {
                 break;
             }
-            jm_setItemCommandListener_1__hO(l_gauge, GameFeatureItemCommandListener__new_1(this));
+            jm_setItemCommandListener_1__hO__xGameFeatureItemCommandListener(l_gauge, GameFeatureItemCommandListener__new_1(this));
             if (jexc != 0s64) {
                 break;
             }
@@ -261,7 +261,7 @@ func GameOptionsForm__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -277,12 +277,12 @@ func GameOptionsForm__m_save_1__pO(this: s64, p_abeClientInformation: s64) s64 {
     var l_item: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N83800: bool = true;
+        var jfirst_N84906: bool = true;
         for true {
-            if (not jfirst_N83800) {
+            if (not jfirst_N84906) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N83800 = false;
+            jfirst_N84906 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -291,12 +291,12 @@ func GameOptionsForm__m_save_1__pO(this: s64, p_abeClientInformation: s64) s64 {
                 break;
             }
             if jt(jb(jisa(jclass(l_item), jcid_GameConfigurationGauge))) {
-                jm_update_1__hO(GameConfigurationUtil__s_getInstance_0(), l_item);
+                jm_update_1__hO__xGameConfigurationGauge(GameConfigurationUtil__s_getInstance_0(), l_item);
                 if (jexc != 0s64) {
                     break;
                 }
             } elif jt(jb(jisa(jclass(l_item), jcid_TextField))) {
-                GameConfigurationTextInput__s_update_1__hO(l_item);
+                GameConfigurationTextInput__s_update_1__hO__xTextField(l_item);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -330,7 +330,7 @@ func GameOptionsForm__m_save_1__pO(this: s64, p_abeClientInformation: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_loadAll_1__hO(l_keyValuePersistance, l_abeClientInformation);
+    jm_loadAll_1__hO__xAbeClientInformationInterface(l_keyValuePersistance, l_abeClientInformation);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -338,7 +338,7 @@ func GameOptionsForm__m_save_1__pO(this: s64, p_abeClientInformation: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_save_2__hOO(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
+    jm_save_2__hOO__xAbeClientInformationInterface_ABHashtable(l_keyValuePersistance, l_abeClientInformation, l_hashtable);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -349,12 +349,12 @@ func GameOptionsForm__m_save_1__pO(this: s64, p_abeClientInformation: s64) s64 {
     var l_integer: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N84577: bool = true;
+        var jfirst_N85683: bool = true;
         for true {
-            if (not jfirst_N84577) {
+            if (not jfirst_N85683) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N84577 = false;
+            jfirst_N85683 = false;
             if (not jt(jb((l_index < l_size2)))) {
                 break;
             }
@@ -362,7 +362,7 @@ func GameOptionsForm__m_save_1__pO(this: s64, p_abeClientInformation: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            jm_delete_2__hOI(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
+            jm_delete_2__hOI__xAbeClientInformationInterface_int(l_keyValuePersistance, l_abeClientInformation, jm_intValue_0(l_integer));
             if (jexc != 0s64) {
                 break;
             }

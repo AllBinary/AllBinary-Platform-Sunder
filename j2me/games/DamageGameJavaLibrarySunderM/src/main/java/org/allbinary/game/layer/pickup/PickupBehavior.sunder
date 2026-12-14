@@ -128,20 +128,20 @@ func PickupBehavior__m_doPickupLayer_1__pO(this: s64, p_pickupLayerInterface: s6
             break;
         }
         if jt(jb((jt(jb((jt(jb((jt(jb((l_pickedUpLayerType == jgetf_BEAM(l_pickedUpLayerTypeFactory)))) or jt(jb((l_pickedUpLayerType == jgetf_MINE(l_pickedUpLayerTypeFactory))))))) or jt(jb((l_pickedUpLayerType == jgetf_PROJECTILE(l_pickedUpLayerTypeFactory))))))) or jt(jb((l_pickedUpLayerType == jgetf_ENHANCEMENT(l_pickedUpLayerTypeFactory))))))) {
-            jm_add_1__hO(this, l_pickedUpLayerInterfaceFactoryInterface);
+            jm_add_1__hO__xCountedPickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface);
             if (jexc != 0s64) {
                 break;
             }
         } elif jt(jb((jm_getPickedUpLayerType_0(l_pickedUpLayerInterfaceFactoryInterface) == jgetf_PART(l_pickedUpLayerTypeFactory)))) {
             var l_collidableDestroyableDamageableLayer: s64 = PickupBehavior__uget_ownerLayerInterface(this);
-            jm_addPart_1__hO(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
+            jm_addPart_1__hO__xPickedUpLayerInterfaceFactoryInterface(l_collidableDestroyableDamageableLayer, l_pickedUpLayerInterfaceFactoryInterface);
             if (jexc != 0s64) {
                 break;
             }
         } elif jt(jb((l_pickedUpLayerType == jgetf_NONE(l_pickedUpLayerTypeFactory)))) {
         } else {
             var l_pickupProcessorInterface: s64 = l_pickedUpLayerInterfaceFactoryInterface;
-            jm_doPickup_1__hO(this, l_pickupProcessorInterface);
+            jm_doPickup_1__hO__xPickupProcessorInterface(this, l_pickupProcessorInterface);
             if (jexc != 0s64) {
                 break;
             }
@@ -176,7 +176,7 @@ func PickupBehavior__m_add_1__pO(this: s64, p_countedPickedUpLayerInterfaceFacto
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_addAt_2__hOI(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
+    jm_addAt_2__hOI__xCountedPickedUpLayerInterfaceFactoryInterface_int(this, l_countedPickedUpLayerInterfaceFactoryInterface, l_partIndex);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -210,12 +210,12 @@ func PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this:
     var l_countedPickedUpLayerInterfaceFactory: s64 = 0s64;
     if true {
         var l_index: s64 = PickupBehavior__uget_countedIndex(this);
-        var jfirst_N74677: bool = true;
+        var jfirst_N74692: bool = true;
         for true {
-            if (not jfirst_N74677) {
+            if (not jfirst_N74692) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N74677 = false;
+            jfirst_N74692 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -229,9 +229,9 @@ func PickupBehavior__m_getFirstAvailableCountedLayerInterfaceFactory_1__pA(this:
             }
             if true {
                 var l_index2: s64 = jr_alen(l_pickedUpLayerTypeArray);
-                var jfirst_N74775: bool = true;
+                var jfirst_N74790: bool = true;
                 for true {
-                    jfirst_N74775 = false;
+                    jfirst_N74790 = false;
                     if (not jt(jb((jr_predec(&l_index2) >= 0s64)))) {
                         break;
                     }
@@ -266,12 +266,12 @@ func PickupBehavior__m_getCountedLayerInterfaceFactoryForSlot_1__pI(this: s64, p
     var l_nextCountedLayerInterfaceFactory: s64 = 0s64;
     if true {
         var l_index: s64 = PickupBehavior__uget_countedIndex(this);
-        var jfirst_N75310: bool = true;
+        var jfirst_N75325: bool = true;
         for true {
-            if (not jfirst_N75310) {
+            if (not jfirst_N75325) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N75310 = false;
+            jfirst_N75325 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

@@ -58,7 +58,7 @@ func CustomGravityConstantVelocityMovement__new_2(p_speedBasicDecimal: s64, p_cu
 }
 func CustomGravityConstantVelocityMovement__m_process_1__pO(this: s64, p_layer: s64) s64 {
     var l_layer: s64 = p_layer;
-    BasicConstantVelocityMovement__m_process_1__hO(this, l_layer);
+    BasicConstantVelocityMovement__m_process_1__hO__xAllBinaryGameLayer(this, l_layer);
     if (jexc != 0s64) {
         return 0s64;
     }

@@ -107,7 +107,7 @@ func InputMapping__m_remove_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -115,7 +115,7 @@ func InputMapping__m_remove_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+    jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -123,16 +123,16 @@ func InputMapping__m_remove_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_list: s64 = jm_getMappedInput_1__hO(this, l_input);
+    var l_list: s64 = jm_getMappedInput_1__hO__xInput(this, l_input);
     if (jexc != 0s64) {
         return 0s64;
     }
-    if jt(jm_contains_1__hO(l_list, l_mappedToInput)) {
-        jm_remove_1__hO(l_list, l_mappedToInput);
+    if jt(jm_contains_1__hO__xInput(l_list, l_mappedToInput)) {
+        jm_remove_1__hO__xInput(l_list, l_mappedToInput);
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_remove_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
+        jm_remove_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -144,7 +144,7 @@ func InputMapping__m_remove_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -152,7 +152,7 @@ func InputMapping__m_remove_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -169,7 +169,7 @@ func InputMapping__m_remove_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_input));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_input));
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -177,7 +177,7 @@ func InputMapping__m_remove_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO(l_stringUtil, l_mappedToInput));
+        jm_append_1__hS(l_stringBuffer, jm_toString_1__hO__xInput(l_stringUtil, l_mappedToInput));
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -201,16 +201,16 @@ func InputMapping__m_addMapping_1__pO(this: s64, p_inputToGameKeyMapping: s64) s
 func InputMapping__m_add_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64) s64 {
     var l_input: s64 = p_input;
     var l_mappedToInput: s64 = p_mappedToInput;
-    var l_list: s64 = jm_getMappedInput_1__hO(this, l_input);
+    var l_list: s64 = jm_getMappedInput_1__hO__xInput(this, l_input);
     if (jexc != 0s64) {
         return 0s64;
     }
-    if jt(jnot(jm_contains_1__hO(l_list, l_mappedToInput))) {
-        jm_add_1__hO(l_list, l_mappedToInput);
+    if jt(jnot(jm_contains_1__hO__xInput(l_list, l_mappedToInput))) {
+        jm_add_1__hO__xInput(l_list, l_mappedToInput);
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_add_1__hO(InputMapping__uget_mappedList(this), l_mappedToInput);
+        jm_add_1__hO__xInput(InputMapping__uget_mappedList(this), l_mappedToInput);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -220,13 +220,13 @@ func InputMapping__m_add_2__pOO(this: s64, p_input: s64, p_mappedToInput: s64) s
 }
 func InputMapping__m_isMapped_1__pO(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
-    return jm_contains_1__hO(InputMapping__uget_mappedList(this), l_input);
+    return jm_contains_1__hO__xInput(InputMapping__uget_mappedList(this), l_input);
     return 0s64;
     return 0s64;
 }
 func InputMapping__m_getMappedInput_1__pO(this: s64, p_id: s64) s64 {
     var l_id: s64 = p_id;
-    var l_mappingInputCanBeNullList: s64 = jm_get_1__hO(InputMapping__uget_hashtable(this), l_id);
+    var l_mappingInputCanBeNullList: s64 = jm_get_1__hO__xInput(InputMapping__uget_hashtable(this), l_id);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -235,7 +235,7 @@ func InputMapping__m_getMappedInput_1__pO(this: s64, p_id: s64) s64 {
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_put_2__hOO(InputMapping__uget_hashtable(this), l_id, l_list);
+        jm_put_2__hOO__xInput_BasicArrayList(InputMapping__uget_hashtable(this), l_id, l_list);
         if (jexc != 0s64) {
             return 0s64;
         }

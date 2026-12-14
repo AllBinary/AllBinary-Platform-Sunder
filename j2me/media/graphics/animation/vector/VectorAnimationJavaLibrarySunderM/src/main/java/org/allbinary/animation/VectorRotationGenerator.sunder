@@ -138,7 +138,7 @@ func VectorRotationGenerator__m_getInstanceFrames_4__pIIAI(this: s64, p_width: s
         if (jexc != 0s64) {
             break;
         }
-        var l_newPoints: s64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
+        var l_newPoints: s64 = jm_toAnimationArrayFromListOfPointListWithPointsPerFrame_2__hOI__xBasicArrayList_int(VectorRotationGenerator__uget_vectorAnimationUtil(this), l_pointsBasicArrayList, jm_size_0(l_pointBasicArrayList));
         if (jexc != 0s64) {
             break;
         }
@@ -181,7 +181,7 @@ func VectorRotationGenerator__m_getListAtAngle_4__pIIOO(this: s64, p_width: s64,
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_rotateToAngle_1__hO(l_graphicsPipe, l_angle);
+    jm_rotateToAngle_1__hO__xAngle(l_graphicsPipe, l_angle);
     if (jexc != 0s64) {
         return 0s64;
     }

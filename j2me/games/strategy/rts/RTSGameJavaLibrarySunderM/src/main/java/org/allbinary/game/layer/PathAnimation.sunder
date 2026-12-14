@@ -121,12 +121,12 @@ func PathAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y:
                 var l_start: s64 = ji((l_size -% 2s64));
                 if true {
                     var l_index: s64 = 0s64;
-                    var jfirst_N76923: bool = true;
+                    var jfirst_N76938: bool = true;
                     for true {
-                        if (not jfirst_N76923) {
+                        if (not jfirst_N76938) {
                             l_index = ji((l_index +% 1s64));
                         }
-                        jfirst_N76923 = false;
+                        jfirst_N76938 = false;
                         if (not jt(jb((l_index < ji((l_size -% 1s64)))))) {
                             break;
                         }
@@ -139,7 +139,7 @@ func PathAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y:
                             if (jexc != 0s64) {
                                 break;
                             }
-                        } elif jt(jm_isVisited_1__hO(l_geographicMapCellHistory, l_geographicMapCellPosition)) {
+                        } elif jt(jm_isVisited_1__hO__xGeographicMapCellPosition(l_geographicMapCellHistory, l_geographicMapCellPosition)) {
                             jm_setBasicColorP_1__hO(this, PathAnimation__uget_endColor(this));
                             if (jexc != 0s64) {
                                 break;
@@ -174,7 +174,7 @@ func PathAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y:
                         if (jexc != 0s64) {
                             break;
                         }
-                        jm_paint_4__hOOOO(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer);
+                        jm_paint_4__hOOOO__xGraphics_GPoint_GPoint_AllBinaryTiledLayer(PathAnimation__uget_linePathAnimation(this), l_graphics, l_point, l_nextPoint, l_tiledLayer);
                         if (jexc != 0s64) {
                             break;
                         }

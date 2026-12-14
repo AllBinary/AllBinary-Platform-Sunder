@@ -209,7 +209,7 @@ func InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics:
             if (jexc != 0s64) {
                 break;
             }
-            l_keyMappings = jm_get_1__hO(this, l_list);
+            l_keyMappings = jm_get_1__hO__xBasicArrayList(this, l_list);
             if (jexc != 0s64) {
                 break;
             }
@@ -313,7 +313,7 @@ func InputMappingHelpPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics:
         return 0s64;
     }
     InputMappingHelpPaintable__uset_updateMyFontProperties(this, l_updateMyFontProperties);
-    HelpPaintable__m_updateMeasurement_1__hO(this, l_graphics);
+    HelpPaintable__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -327,7 +327,7 @@ func InputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKey: s6
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_literal(&jls_57ad1aa94e94, startof("selected GameKey: \0"), 18s64)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_literal(&jls_c2b552624dc1, startof(" Input: \0"), 8s64)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
+    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jr_literal(&jls_57ad1aa94e94, startof("selected GameKey: \0"), 18s64)), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey)), jr_literal(&jls_c2b552624dc1, startof(" Input: \0"), 8s64)), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -374,7 +374,7 @@ func InputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKey: s6
             if (jexc != 0s64) {
                 break;
             }
-            l_list = jm_getMappedInput_1__hO(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
+            l_list = jm_getMappedInput_1__hO__xGameKey(jm_getInputMapping_0(l_gameKeyMapping), l_gameKey);
             if (jexc != 0s64) {
                 break;
             }
@@ -411,7 +411,7 @@ func InputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKey: s6
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_literal(&jls_8f9ae04bf534, startof("Found: selected GameKey: \0"), 25s64)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
+                jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_literal(&jls_8f9ae04bf534, startof("Found: selected GameKey: \0"), 25s64)), jm_toString_1__hO__xGameKey(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedGameKey))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
                 if (jexc != 0s64) {
                     break;
                 }
@@ -419,7 +419,7 @@ func InputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKey: s6
                 if (jexc != 0s64) {
                     break;
                 }
-                var l_indexOfSelectedInput: s64 = jm_indexOf_1__hO(l_list, l_selectedInput);
+                var l_indexOfSelectedInput: s64 = jm_indexOf_1__hO__xInput(l_list, l_selectedInput);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -428,7 +428,7 @@ func InputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKey: s6
                     if (jexc != 0s64) {
                         break;
                     }
-                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_literal(&jls_17c504c25ca4, startof("Found: selected Input: \0"), 23s64)), jm_toString_1__hO(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
+                    jm_putF_3__hSOS(InputMappingHelpPaintable__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jr_literal(&jls_17c504c25ca4, startof("Found: selected Input: \0"), 23s64)), jm_toString_1__hO__xInput(InputMappingHelpPaintable__uget_stringUtil(this), l_selectedInput))), this, jgetf_UPDATE(InputMappingHelpPaintable__uget_commonStrings(this)));
                     if (jexc != 0s64) {
                         break;
                     }
@@ -528,7 +528,7 @@ func InputMappingHelpPaintable__m_get_1__pO(this: s64, p_keyList: s64) s64 {
 }
 func InputMappingHelpPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_process_1__hO(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(InputMappingHelpPaintable__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

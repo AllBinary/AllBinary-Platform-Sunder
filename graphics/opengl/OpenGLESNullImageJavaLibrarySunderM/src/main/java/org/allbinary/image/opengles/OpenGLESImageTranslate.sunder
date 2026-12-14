@@ -71,7 +71,7 @@ func OpenGLESImageTranslate__m_translate_4__pOODD(this: s64, p_gl: s64, p_openGL
     var l_openGLESImage: s64 = p_openGLESImage;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
-    jm_translate_3__hODD(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
+    jm_translate_3__hODD__xGL10_float_float(jgetf_imageProcessor(l_openGLESImage), l_gl, l_x, l_y);
     if (jexc != 0s64) {
         return 0s64;
     }

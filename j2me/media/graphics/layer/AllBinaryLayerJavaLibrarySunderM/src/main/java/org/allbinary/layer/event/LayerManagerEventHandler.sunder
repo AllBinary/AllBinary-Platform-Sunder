@@ -82,8 +82,8 @@ func LayerManagerEventHandler__new_0() s64 {
 }
 func LayerManagerEventHandler__m_addListener_1__pO(this: s64, p_layerManagerEventListener: s64) s64 {
     var l_layerManagerEventListener: s64 = p_layerManagerEventListener;
-    if jt(jnot(jm_contains_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
-        jm_add_1__hO(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
+    if jt(jnot(jm_contains_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener))) {
+        jm_add_1__hO__xLayerManagerEventListener(LayerManagerEventHandler__uget_list(this), l_layerManagerEventListener);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -105,11 +105,11 @@ func LayerManagerEventHandler__m_removeAllListeners_0(this: s64) s64 {
 }
 func LayerManagerEventHandler__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
-    jm_remove_1__hO(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(LayerManagerEventHandler__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -131,7 +131,7 @@ func LayerManagerEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) 
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+                jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -153,7 +153,7 @@ func LayerManagerEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) 
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -175,7 +175,7 @@ func LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: s64, p_eventObject:
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListener, l_eventObject);
+                jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListener, l_eventObject);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -208,7 +208,7 @@ func LayerManagerEventHandler__m_fireDeleteEvent_1__pO(this: s64, p_eventObject:
                 break;
             }
             l_layerManagerEventListenerInterface = (l_eventListenerInterface);
-            jm_onDeleteLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+            jm_onDeleteLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
             if (jexc != 0s64) {
                 break;
             }
@@ -237,7 +237,7 @@ func LayerManagerEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_layerManagerEventListenerInterface: s64 = (l_eventListenerInterface);
-    jm_onCreateLayerManagerEvent_1__hO(l_layerManagerEventListenerInterface, l_eventObject);
+    jm_onCreateLayerManagerEvent_1__hO__xLayerManagerEvent(l_layerManagerEventListenerInterface, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }

@@ -67,19 +67,19 @@ func LayerInterfaceFactoryImageItem__m_paintXY_3__pOII(this: s64, p_graphics: s6
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
-    ABCustomImageItem__m_paintXY_3__hOII(this, l_graphics, l_x, l_y);
+    ABCustomImageItem__m_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     if (jexc != 0s64) {
         return 0s64;
     }
     if true {
         var l_index: s64 = jr_alen(LayerInterfaceFactoryImageItem__uget_animationArray(this));
-        var jfirst_N75991: bool = true;
+        var jfirst_N76026: bool = true;
         for true {
-            jfirst_N75991 = false;
+            jfirst_N76026 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
-            jm_paintXY_3__hOII(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
+            jm_paintXY_3__hOII__xGraphics_int_int(jr_aget(LayerInterfaceFactoryImageItem__uget_animationArray(this), l_index), l_graphics, l_x, l_y);
             if (jexc != 0s64) {
                 break;
             }

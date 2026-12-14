@@ -74,8 +74,8 @@ func CompleteMotionGestureInputEventHandler__new_0() s64 {
 }
 func CompleteMotionGestureInputEventHandler__m_addListener_1__pO(this: s64, p_completeMotionGestureInputEventListener: s64) s64 {
     var l_completeMotionGestureInputEventListener: s64 = p_completeMotionGestureInputEventListener;
-    if jt(jnot(jm_contains_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))) {
-        jm_add_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener);
+    if jt(jnot(jm_contains_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener))) {
+        jm_add_1__hO__xCompleteMotionGestureInputEventListener(CompleteMotionGestureInputEventHandler__uget_list(this), l_completeMotionGestureInputEventListener);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -97,11 +97,11 @@ func CompleteMotionGestureInputEventHandler__m_removeAllListeners_0(this: s64) s
 }
 func CompleteMotionGestureInputEventHandler__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
-    jm_remove_1__hO(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface);
+    jm_remove_1__hO__xEventListenerInterface(CompleteMotionGestureInputEventHandler__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_removeListener_1__hO(this, l_eventListenerInterface);
+    BasicEventHandler__m_removeListener_1__hO__xEventListenerInterface(this, l_eventListenerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -123,7 +123,7 @@ func CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: s64, p_even
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListener, l_eventObject);
+                jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListener, l_eventObject);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -145,7 +145,7 @@ func CompleteMotionGestureInputEventHandler__m_fireEvent_1__pO(this: s64, p_even
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicEventHandler__m_fireEvent_1__hO(this, l_eventObject);
+    BasicEventHandler__m_fireEvent_1__hO__xAllBinaryEventObject(this, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -156,7 +156,7 @@ func CompleteMotionGestureInputEventHandler__m_process_2__pOO(this: s64, p_event
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_completeMotionGestureInputEventListenerInterface: s64 = l_eventListenerInterface;
-    jm_onCompleteMotionGestureInputEvent_1__hO(l_completeMotionGestureInputEventListenerInterface, l_eventObject);
+    jm_onCompleteMotionGestureInputEvent_1__hO__xCompleteMotionGestureInputEvent(l_completeMotionGestureInputEventListenerInterface, l_eventObject);
     if (jexc != 0s64) {
         return 0s64;
     }

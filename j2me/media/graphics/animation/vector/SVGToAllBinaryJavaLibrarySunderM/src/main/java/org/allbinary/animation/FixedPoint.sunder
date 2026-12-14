@@ -57,13 +57,13 @@ func FixedPoint__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func FixedPoint__m_toFixed_1__pD(this: s64, p_val: s64) s64 {
+func FixedPoint__m_toFixed_1__pD__xdouble(this: s64, p_val: s64) s64 {
     var l_val: s64 = p_val;
     return jr_d2i((jd((jf(l_val) * jf(jd(65536.0f64))))));
     return 0s64;
     return 0s64;
 }
-func FixedPoint__m_toFixed_1__pD(this: s64, p_val: s64) s64 {
+func FixedPoint__m_toFixed_1__pD__xfloat(this: s64, p_val: s64) s64 {
     var l_val: s64 = p_val;
     return jr_d2i((jd2f(jd((jf(l_val) * jf(jd(65536.0f64)))))));
     return 0s64;

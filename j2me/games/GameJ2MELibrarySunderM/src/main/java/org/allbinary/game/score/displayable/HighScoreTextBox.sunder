@@ -106,7 +106,7 @@ func HighScoreTextBox__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setCommandListener_1__hO(this, l_cmdListener);
+    jm_setCommandListener_1__hO__xCommandListener(this, l_cmdListener);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -187,11 +187,11 @@ func HighScoreTextBox__m_update_0(this: s64) s64 {
 }
 func HighScoreTextBox__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    CustomTextBox__m_paint_1__hO(this, l_graphics);
+    CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paint_1__hO(HighScoreTextBox__uget_paintable(this), l_graphics);
+    jm_paint_1__hO__xGraphics(HighScoreTextBox__uget_paintable(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

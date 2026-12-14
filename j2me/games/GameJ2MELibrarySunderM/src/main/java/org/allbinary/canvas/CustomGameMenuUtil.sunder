@@ -54,7 +54,7 @@ func CustomGameMenuUtil__s_add_1__pO(p_canvas: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    if jt(AppletUtil__s_isAppletLoader_1__hO(l_canvas)) {
+    if jt(AppletUtil__s_isAppletLoader_1__hO__xMyCanvas(l_canvas)) {
     } elif jt(J2MEUtil__s_isHTML_0()) {
     } else {
         jm_addCommand_1__hU(l_canvas, jgetf_EXIT_COMMAND(l_gameCommandsFactory));

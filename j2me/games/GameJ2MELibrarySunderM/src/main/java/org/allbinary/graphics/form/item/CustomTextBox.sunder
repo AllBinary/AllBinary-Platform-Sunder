@@ -140,7 +140,7 @@ func CustomTextBox__m_keyPressedByDevice_2__pII(this: s64, p_keyCode: s64, p_dev
         if (jexc != 0s64) {
             break;
         }
-        if jt(jm_isSubmission_1__hO(l_platformKeyFactory, l_input)) {
+        if jt(jm_isSubmission_1__hO__xInput(l_platformKeyFactory, l_input)) {
             jm_submit_0(this);
             if (jexc != 0s64) {
                 break;
@@ -193,11 +193,11 @@ func CustomTextBox__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
             return 0s64;
         }
     }
-    jm_paintXY_3__hOII(this, l_graphics, 8s64, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) +% 2s64)));
+    jm_paintXY_3__hOII__xGraphics_int_int(this, l_graphics, 8s64, ji((jm_getHeight_0(jm_getFont_0(l_graphics)) +% 2s64)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    GameCommandCanvas__m_paint_1__hO(this, l_graphics);
+    GameCommandCanvas__m_paint_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -208,7 +208,7 @@ func CustomTextBox__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y:
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
-    jm_paintXY_3__hOII(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
+    jm_paintXY_3__hOII__xGraphics_int_int(CustomTextBox__uget_textFieldItem(this), l_graphics, l_x, l_y);
     if (jexc != 0s64) {
         return 0s64;
     }

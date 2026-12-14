@@ -65,7 +65,7 @@ func NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this: s64, p_allBinaryLayerMa
         return 0s64;
     }
     if jt(jb((jr_alen(NumberOnOwnGroupSequenceAI__uget_numberOnSameTeam(this)) > l_index))) {
-        var l_size: s64 = jm_getGroupSizeFromInterface_1__hO(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
+        var l_size: s64 = jm_getGroupSizeFromInterface_1__hO__xAllBinaryLayer(GroupLayerManagerListener__s_getInstance_0(), l_layerInterface);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -76,7 +76,7 @@ func NumberOnOwnGroupSequenceAI__m_processAI_1__pO(this: s64, p_allBinaryLayerMa
             }
         }
     }
-    SequenceAI__m_processAI_1__hO(this, l_allBinaryLayerManager);
+    SequenceAI__m_processAI_1__hO__xAllBinaryLayerManager(this, l_allBinaryLayerManager);
     if (jexc != 0s64) {
         return 0s64;
     }

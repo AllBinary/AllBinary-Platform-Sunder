@@ -83,7 +83,7 @@ func ImageRotationUtil__m_rotateImage_3__pOOI(this: s64, p_originalImage: s64, p
     var l_originalImage2: s64 = l_originalImage;
     if jt(jm_isFeature_1__hU(ImageRotationUtil__uget_features(this), jgetf_OPENGL(OpenGLFeatureFactory__s_getInstance_0()))) {
         if jt(jb((jm_getType_0(l_image) >= OpenGLESImage__sget_TYPE()))) {
-            var l_openGLESImage: s64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO(l_image);
+            var l_openGLESImage: s64 = SwtOpenGLESImageBridge__s_getOpenGLESImage_1__hO__xImage(l_image);
             if (jexc != 0s64) {
                 return 0s64;
             }
@@ -112,7 +112,7 @@ func ImageRotationUtil__m_rotateImage_3__pOOI(this: s64, p_originalImage: s64, p
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_rotateImage_4__hOOOI(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
+        jm_rotateImage_4__hOOOI__xSwtGraphicsImage_SwtGraphicsImage_GC_int(ImageRotationUtil__uget_imageSwtRotationUtil(this), l_originalSwtImage, l_copySwtImage, l_gc, l_totalAngle);
         if (jexc != 0s64) {
             return 0s64;
         }

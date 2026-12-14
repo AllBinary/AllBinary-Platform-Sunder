@@ -72,7 +72,7 @@ func TrackingEventCircularStaticPool__s_getInstance_0() s64 {
     return 0s64;
 }
 func TrackingEventCircularStaticPool__m_init_0(this: s64) s64 {
-    jm_initAllBinaryEventCircularPool_1__hO(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
+    jm_initAllBinaryEventCircularPool_1__hO__xTrackingEventFactory(TrackingEventCircularStaticPool__uget_EVENT_POOL(this), TrackingEventFactory__new_0());
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -85,7 +85,7 @@ func TrackingEventCircularStaticPool__m_getNextInstance_1__pO(this: s64, p_layer
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setLayerInterfaceForCircularStaticPool_1__hO(l_trackingEvent, l_layerInterface);
+    jm_setLayerInterfaceForCircularStaticPool_1__hO__xAllBinaryLayer(l_trackingEvent, l_layerInterface);
     if (jexc != 0s64) {
         return 0s64;
     }

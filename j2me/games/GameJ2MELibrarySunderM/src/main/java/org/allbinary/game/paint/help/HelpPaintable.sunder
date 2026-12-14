@@ -133,7 +133,7 @@ func HelpPaintable__m_setInputInfoP_1__pA(this: s64, p_inputInfo: s64) s64 {
 }
 func HelpPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
-    jm_process_1__hO(HelpPaintable__uget_myFontProcessor(this), l_graphics);
+    jm_process_1__hO__xGraphics(HelpPaintable__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }

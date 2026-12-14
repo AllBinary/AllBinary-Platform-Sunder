@@ -71,7 +71,7 @@ func PlayerComposite__new_2(p_player: s64, p_repeatTime: s64) s64 {
 }
 func PlayerComposite__m_addPlayerListener_1__pO(this: s64, p_playerListener: s64) s64 {
     var l_playerListener: s64 = p_playerListener;
-    jm_addPlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    jm_addPlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -80,7 +80,7 @@ func PlayerComposite__m_addPlayerListener_1__pO(this: s64, p_playerListener: s64
 }
 func PlayerComposite__m_removePlayerListener_1__pO(this: s64, p_playerListener: s64) s64 {
     var l_playerListener: s64 = p_playerListener;
-    jm_removePlayerListener_1__hO(PlayerComposite__uget_player(this), l_playerListener);
+    jm_removePlayerListener_1__hO__xPlayerListener(PlayerComposite__uget_player(this), l_playerListener);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -125,7 +125,7 @@ func PlayerComposite__m_getTimeBase_0(this: s64) s64 {
 }
 func PlayerComposite__m_setTimeBase_1__pO(this: s64, p_timeBase: s64) s64 {
     var l_timeBase: s64 = p_timeBase;
-    jm_setTimeBase_1__hO((PlayerComposite__uget_player(this)), l_timeBase);
+    jm_setTimeBase_1__hO__xTimeBase((PlayerComposite__uget_player(this)), l_timeBase);
     if (jexc != 0s64) {
         return 0s64;
     }

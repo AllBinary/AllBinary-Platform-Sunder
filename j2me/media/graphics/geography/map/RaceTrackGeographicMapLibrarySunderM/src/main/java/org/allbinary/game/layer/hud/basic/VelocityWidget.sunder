@@ -95,15 +95,15 @@ func VelocityWidget__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    BasicHud__m_updateMeasurement_1__hO(this, l_graphics);
+    BasicHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {
         return 0s64;
     }
-    VelocityWidget__uset_offset(this, ji((MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) +% MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2s64))));
+    VelocityWidget__uset_offset(this, ji((MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, jm_getMaxDigits_0(VelocityWidget__uget_primitiveLongUtil(this))) +% MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2s64))));
     if (jexc != 0s64) {
         return 0s64;
     }
-    VelocityWidget__uset_offset2(this, ji((ji((VelocityWidget__uget_offset(this) -% MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, VelocityWidget__uget_totalDigits(this)))) -% MyFontProcessor__s_defaultStringWidth_2__hOI(l_font, 2s64))));
+    VelocityWidget__uset_offset2(this, ji((ji((VelocityWidget__uget_offset(this) -% MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, VelocityWidget__uget_totalDigits(this)))) -% MyFontProcessor__s_defaultStringWidth_2__hOI__xFont_int(l_font, 2s64))));
     if (jexc != 0s64) {
         return 0s64;
     }

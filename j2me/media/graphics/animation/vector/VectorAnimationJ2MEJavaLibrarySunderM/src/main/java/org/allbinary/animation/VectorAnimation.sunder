@@ -89,7 +89,7 @@ func VectorAnimation__init_3(this: s64, p_currentPoints: s64, p_basicColor: s64,
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setBasicColorP_1__hO(this, l_basicColor);
+    jm_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -112,7 +112,7 @@ func VectorAnimation__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
     if jt(jb((jt(jb((jm_getBasicColorP_0(this) == 0s64))) or jt(jb((jm_intValue_0(jm_getBasicColorP_0(this)) != jm_intValue_0(l_basicColor))))))) {
         l_changed = 1s64;
     }
-    IndexedAnimation__m_setBasicColorP_1__hO(this, l_basicColor);
+    IndexedAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -131,7 +131,7 @@ func VectorAnimation__m_changeBasicColor_1__pO(this: s64, p_basicColor: s64) s64
     if jt(jb((jt(jb((jm_getChangeBasicColor_0(this) == 0s64))) or jt(jb((jm_intValue_0(jm_getChangeBasicColor_0(this)) != jm_intValue_0(l_basicColor))))))) {
         l_changed = 1s64;
     }
-    IndexedAnimation__m_changeBasicColor_1__hO(this, l_basicColor);
+    IndexedAnimation__m_changeBasicColor_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -283,7 +283,7 @@ func VectorAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_paintVectors_3__hOII(this, l_graphics, l_x, l_y);
+    jm_paintVectors_3__hOII__xGraphics_int_int(this, l_graphics, l_x, l_y);
     if (jexc != 0s64) {
         return 0s64;
     }

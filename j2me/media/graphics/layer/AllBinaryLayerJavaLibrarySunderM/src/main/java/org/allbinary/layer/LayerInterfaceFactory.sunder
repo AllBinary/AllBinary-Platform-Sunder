@@ -96,11 +96,11 @@ func LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: s64, p_hashtable: s6
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings));
+    jm_putF_3__hSOS(LayerInterfaceFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), LayerInterfaceFactory__uget_HASHTABLE_LABEL(this)), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jgetf_GET_INSTANCE(l_commonStrings));
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_typeInteger: s64 = jm_get_1__hO(l_hashtable, Layer__sget_ID());
+    var l_typeInteger: s64 = jm_get_1__hO__xAny(l_hashtable, Layer__sget_ID());
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -108,13 +108,13 @@ func LayerInterfaceFactory__m_getNexInstance_4__pOIII(this: s64, p_hashtable: s6
     if (jexc != 0s64) {
         return 0s64;
     }
-    return jm_getNextInstance_4__hOIII(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z);
+    return jm_getNextInstance_4__hOIII__xABHashtable_int_int_int(l_layerInterfaceFactoryInterface, l_hashtable, l_x, l_y, l_z);
     return 0s64;
     return 0s64;
 }
 func LayerInterfaceFactory__m_add_1__pO(this: s64, p_layerInterfaceFactoryInterface: s64) s64 {
     var l_layerInterfaceFactoryInterface: s64 = p_layerInterfaceFactoryInterface;
-    jm_add_1__hO(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface);
+    jm_add_1__hO__xLayerInterfaceFactoryInterface(LayerInterfaceFactory__uget_list(this), l_layerInterfaceFactoryInterface);
     if (jexc != 0s64) {
         return 0s64;
     }

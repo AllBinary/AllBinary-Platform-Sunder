@@ -119,23 +119,23 @@ func TouchButtonsMappingPaintable__m_createPaintableTable_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((l_totalColumns -% 1s64));
-        var jfirst_N70377: bool = true;
+        var jfirst_N70404: bool = true;
         for true {
-            if (not jfirst_N70377) {
+            if (not jfirst_N70404) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N70377 = false;
+            jfirst_N70404 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
             if true {
                 var l_rowIndex: s64 = ji((l_totalRows -% 1s64));
-                var jfirst_N70385: bool = true;
+                var jfirst_N70412: bool = true;
                 for true {
-                    if (not jfirst_N70385) {
+                    if (not jfirst_N70412) {
                         l_rowIndex = ji((l_rowIndex -% 1s64));
                     }
-                    jfirst_N70385 = false;
+                    jfirst_N70412 = false;
                     if (not jt(jb((l_rowIndex >= 0s64)))) {
                         break;
                     }
@@ -169,27 +169,27 @@ func TouchButtonsMappingPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64
     }
     if true {
         var l_index: s64 = ji((l_totalColumns -% 1s64));
-        var jfirst_N70882: bool = true;
+        var jfirst_N70909: bool = true;
         for true {
-            if (not jfirst_N70882) {
+            if (not jfirst_N70909) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N70882 = false;
+            jfirst_N70909 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
             if true {
                 var l_rowIndex: s64 = ji((l_totalRows -% 1s64));
-                var jfirst_N70890: bool = true;
+                var jfirst_N70917: bool = true;
                 for true {
-                    if (not jfirst_N70890) {
+                    if (not jfirst_N70917) {
                         l_rowIndex = ji((l_rowIndex -% 1s64));
                     }
-                    jfirst_N70890 = false;
+                    jfirst_N70917 = false;
                     if (not jt(jb((l_rowIndex >= 0s64)))) {
                         break;
                     }
-                    jm_paint_1__hO(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics);
+                    jm_paint_1__hO__xGraphics(jr_aget(jr_aget(TouchButtonsMappingPaintable__uget_paintableTable(this), l_index), l_rowIndex), l_graphics);
                     if (jexc != 0s64) {
                         break;
                     }

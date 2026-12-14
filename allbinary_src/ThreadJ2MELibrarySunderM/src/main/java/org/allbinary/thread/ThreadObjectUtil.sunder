@@ -78,7 +78,7 @@ func ThreadObjectUtil__m_waitObject_1__pO(this: s64, p_anyType: s64) s64 {
 func ThreadObjectUtil__m_waitObjectFor_2__pOL(this: s64, p_anyType: s64, p_delay: s64) s64 {
     var l_anyType: s64 = p_anyType;
     var l_delay: s64 = p_delay;
-    jm_waitFor_2__hOL(TsUtil__s_getInstance_0(), l_anyType, l_delay);
+    jm_waitFor_2__hOL__xAny_long(TsUtil__s_getInstance_0(), l_anyType, l_delay);
     if (jexc != 0s64) {
         return 0s64;
     }
