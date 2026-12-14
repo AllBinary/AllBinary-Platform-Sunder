@@ -79,7 +79,7 @@ func DownGameKeyEventHandlerBase__new_0() s64 {
     return this;
     return 0s64;
 }
-func DownGameKeyEventHandlerBase__m_addListener_1__pO(this: s64, p_playerGameInput: s64) s64 {
+func DownGameKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(this: s64, p_playerGameInput: s64) s64 {
     var l_playerGameInput: s64 = p_playerGameInput;
     if jt(jnot(jm_contains_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput))) {
         jm_add_1__hO__xPlayerGameInput(DownGameKeyEventHandlerBase__uget_list(this), l_playerGameInput);
@@ -102,7 +102,7 @@ func DownGameKeyEventHandlerBase__m_removeAllListeners_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+func DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
@@ -115,7 +115,7 @@ func DownGameKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: s64
     return 0s64;
     return 0s64;
 }
-func DownGameKeyEventHandlerBase__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+func DownGameKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(DownGameKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
@@ -128,13 +128,13 @@ func DownGameKeyEventHandlerBase__m_removeListener_1__pO(this: s64, p_eventListe
     return 0s64;
     return 0s64;
 }
-func DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func DownGameKeyEventHandlerBase__m_fireEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     if true {
         var l_index: s64 = jm_size_0(DownGameKeyEventHandlerBase__uget_list(this));
-        var jfirst_N68254: bool = true;
+        var jfirst_N67834: bool = true;
         for true {
-            jfirst_N68254 = false;
+            jfirst_N67834 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -172,7 +172,7 @@ func DownGameKeyEventHandlerBase__m_fireEvent_1__pO(this: s64, p_eventObject: s6
     return 0s64;
     return 0s64;
 }
-func DownGameKeyEventHandlerBase__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+func DownGameKeyEventHandlerBase__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_downGameKeyEventListenerInterface: s64 = l_eventListenerInterface;

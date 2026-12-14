@@ -72,7 +72,7 @@ func ViewPositionEventHandler__new_0() s64 {
     return this;
     return 0s64;
 }
-func ViewPositionEventHandler__m_addListener_1__pO(this: s64, p_layerInterface: s64) s64 {
+func ViewPositionEventHandler__m_addListener_1__pO__xAllBinaryLayer(this: s64, p_layerInterface: s64) s64 {
     var l_layerInterface: s64 = p_layerInterface;
     if jt(jnot(jm_contains_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface))) {
         jm_add_1__hO__xAllBinaryLayer(ViewPositionEventHandler__uget_list(this), l_layerInterface);
@@ -95,7 +95,7 @@ func ViewPositionEventHandler__m_removeAllListeners_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ViewPositionEventHandler__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+func ViewPositionEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(ViewPositionEventHandler__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
@@ -108,13 +108,13 @@ func ViewPositionEventHandler__m_removeListener_1__pO(this: s64, p_eventListener
     return 0s64;
     return 0s64;
 }
-func ViewPositionEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func ViewPositionEventHandler__m_fireEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     if true {
         var l_index: s64 = jm_size_0(ViewPositionEventHandler__uget_list(this));
-        var jfirst_N69701: bool = true;
+        var jfirst_N71754: bool = true;
         for true {
-            jfirst_N69701 = false;
+            jfirst_N71754 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -152,7 +152,7 @@ func ViewPositionEventHandler__m_fireEvent_1__pO(this: s64, p_eventObject: s64) 
     return 0s64;
     return 0s64;
 }
-func ViewPositionEventHandler__m_process_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+func ViewPositionEventHandler__m_process_2__pOO__xAllBinaryEventObject_EventListenerInterface(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_viewPositionEventListenerInterface: s64 = (l_eventListenerInterface);

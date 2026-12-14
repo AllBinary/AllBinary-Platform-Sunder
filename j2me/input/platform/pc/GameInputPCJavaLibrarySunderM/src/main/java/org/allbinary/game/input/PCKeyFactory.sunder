@@ -391,7 +391,7 @@ func PCKeyFactory__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func PCKeyFactory__m_isSubmission_1__pO(this: s64, p_input: s64) s64 {
+func PCKeyFactory__m_isSubmission_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == PCKeyFactory__uget_ENTER(this)))) {
         return 1s64;
@@ -400,7 +400,7 @@ func PCKeyFactory__m_isSubmission_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PCKeyFactory__m_isDelete_1__pO(this: s64, p_input: s64) s64 {
+func PCKeyFactory__m_isDelete_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == PCKeyFactory__uget_DEL(this)))) {
         return 1s64;
@@ -409,7 +409,7 @@ func PCKeyFactory__m_isDelete_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PCKeyFactory__m_isBackSpace_1__pO(this: s64, p_input: s64) s64 {
+func PCKeyFactory__m_isBackSpace_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == PCKeyFactory__uget_BACK_SPACE(this)))) {
         return 1s64;
@@ -418,7 +418,7 @@ func PCKeyFactory__m_isBackSpace_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PCKeyFactory__m_isUp_1__pO(this: s64, p_input: s64) s64 {
+func PCKeyFactory__m_isUp_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_UP(this)))) or jt(jb((l_input == PCKeyFactory__uget_DPAD_UP2(this))))))) {
         return 1s64;
@@ -427,7 +427,7 @@ func PCKeyFactory__m_isUp_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PCKeyFactory__m_isDown_1__pO(this: s64, p_input: s64) s64 {
+func PCKeyFactory__m_isDown_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_DOWN(this)))) or jt(jb((l_input == PCKeyFactory__uget_DPAD_DOWN2(this))))))) {
         return 1s64;
@@ -436,7 +436,7 @@ func PCKeyFactory__m_isDown_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PCKeyFactory__m_isLeft_1__pO(this: s64, p_input: s64) s64 {
+func PCKeyFactory__m_isLeft_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_LEFT(this)))) or jt(jb((l_input == PCKeyFactory__uget_DPAD_LEFT2(this))))))) {
         return 1s64;
@@ -445,7 +445,7 @@ func PCKeyFactory__m_isLeft_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PCKeyFactory__m_isRight_1__pO(this: s64, p_input: s64) s64 {
+func PCKeyFactory__m_isRight_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((jt(jb((l_input == PCKeyFactory__uget_DPAD_RIGHT(this)))) or jt(jb((l_input == PCKeyFactory__uget_DPAD_RIGHT2(this))))))) {
         return 1s64;
@@ -454,7 +454,7 @@ func PCKeyFactory__m_isRight_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PCKeyFactory__m_isEnter_1__pO(this: s64, p_input: s64) s64 {
+func PCKeyFactory__m_isEnter_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == PCKeyFactory__uget_ENTER(this)))) {
         return 1s64;

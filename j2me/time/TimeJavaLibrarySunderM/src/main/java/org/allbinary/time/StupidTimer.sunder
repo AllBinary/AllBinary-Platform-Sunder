@@ -50,7 +50,7 @@ func StupidTimer__new_0() s64 {
     return this;
     return 0s64;
 }
-func StupidTimer__m_visitBool_1__pO(this: s64, p_visitorInterface: s64) s64 {
+func StupidTimer__m_visitBool_1__pO__xVisitor(this: s64, p_visitorInterface: s64) s64 {
     var l_visitorInterface: s64 = p_visitorInterface;
     var l_result: s64 = jm_visit_1__hU(l_visitorInterface, jgetf_NULL_OBJECT(StupidTimer__uget_nullUtil(this)));
     if (jexc != 0s64) {
@@ -64,7 +64,7 @@ func StupidTimer__m_visitBool_1__pO(this: s64, p_visitorInterface: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func StupidTimer__m_visit_2__pOO(this: s64, p_visitorInterface: s64, p_timeDelayHelper: s64) s64 {
+func StupidTimer__m_visit_2__pOO__xVisitor_TimeDelayHelper(this: s64, p_visitorInterface: s64, p_timeDelayHelper: s64) s64 {
     var l_visitorInterface: s64 = p_visitorInterface;
     var l_timeDelayHelper: s64 = p_timeDelayHelper;
     var l_tookTooLong: s64 = 0s64;

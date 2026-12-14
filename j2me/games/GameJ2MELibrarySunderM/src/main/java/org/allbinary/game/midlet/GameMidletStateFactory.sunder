@@ -67,7 +67,7 @@ func GameMidletStateFactory__m_getCurrentGameState_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameMidletStateFactory__m_setCurrentGameState_1__pO(this: s64, p_currentGameState: s64) s64 {
+func GameMidletStateFactory__m_setCurrentGameState_1__pO__xGameState(this: s64, p_currentGameState: s64) s64 {
     var l_currentGameState: s64 = p_currentGameState;
     jm_putF_3__hSOS(GameMidletStateFactory__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_CURRENT(CommonLabels__s_getInstance_0())), jr_literal(&jls_aacc97af9367, startof(" GameState: \0"), 12s64)), jm_toString_1__hO__xGameState(StringUtil__s_getInstance_0(), l_currentGameState))), this, jr_literal(&jls_f36f118937fb, startof("setCurrentGameState\0"), 19s64));
     if (jexc != 0s64) {

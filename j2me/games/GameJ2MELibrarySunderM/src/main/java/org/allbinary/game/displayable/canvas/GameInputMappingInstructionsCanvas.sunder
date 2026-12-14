@@ -97,7 +97,7 @@ func GameInputMappingInstructionsCanvas__init_2(this: s64, p_commandListener: s6
     if (jexc != 0s64) {
         return 0s64;
     }
-    GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0s64));
+    GameInputMappingInstructionsCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0s64));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -114,7 +114,7 @@ func GameInputMappingInstructionsCanvas__new_2(p_commandListener: s64, p_allBina
     return this;
     return 0s64;
 }
-func GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
+func GameInputMappingInstructionsCanvas__m_initCommands_1__pO__xCommandListener(this: s64, p_cmdListener: s64) s64 {
     var l_cmdListener: s64 = p_cmdListener;
     jm_removeAllCommands_0(this);
     if (jexc != 0s64) {
@@ -131,7 +131,7 @@ func GameInputMappingInstructionsCanvas__m_initCommands_1__pO(this: s64, p_cmdLi
     return 0s64;
     return 0s64;
 }
-func GameInputMappingInstructionsCanvas__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func GameInputMappingInstructionsCanvas__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_process_1__hO__xGraphics(GameInputMappingInstructionsCanvas__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {

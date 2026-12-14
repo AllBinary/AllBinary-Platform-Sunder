@@ -70,7 +70,7 @@ func ImageCreationUtil__new_0() s64 {
 func ImageCreationUtil__m_createImageWH_2__pII(this: s64, p_width: s64, p_height: s64) s64 {
     var l_width: s64 = p_width;
     var l_height: s64 = p_height;
-    var l_image: s64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), l_width, l_height);
+    var l_image: s64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(this)), l_width, l_height);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -83,7 +83,7 @@ func ImageCreationUtil__m_createImage_4__pIIDD(this: s64, p_width: s64, p_height
     var l_height: s64 = p_height;
     var l_maxScaleX: s64 = p_maxScaleX;
     var l_maxScaleY: s64 = p_maxScaleY;
-    var l_image: s64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jr_classNameOf(this), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX)))))) +% 1s64)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY)))))) +% 1s64)));
+    var l_image: s64 = jm_get_3__hSII(GameFeatureImageCacheFactory__s_getInstance_0(), jm_getName_0(jr_classOfObject(this)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_width))) * jf(l_maxScaleX)))))) +% 1s64)), ji((jr_d2i((jd2f(jd((jf(jd2f(jl2d(l_height))) * jf(l_maxScaleY)))))) +% 1s64)));
     if (jexc != 0s64) {
         return 0s64;
     }

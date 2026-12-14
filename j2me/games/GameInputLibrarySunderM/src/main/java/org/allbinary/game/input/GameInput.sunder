@@ -65,7 +65,7 @@ func GameInput__new_2(p_gameKeyEventList: s64, p_removalGameKeyEventList: s64) s
     return this;
     return 0s64;
 }
-func GameInput__m_add_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+func GameInput__m_add_1__pO__xGameKeyEvent(this: s64, p_gameKeyEvent: s64) s64 {
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     if jt(jb((jt(GameInput__uget_isRemoveDuplicateKeyPresses(this)) and jt(jm_contains_1__hO__xGameKeyEvent(GameInput__uget_gameKeyEventList(this), l_gameKeyEvent))))) {
         return 0s64;
@@ -84,7 +84,7 @@ func GameInput__m_add_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameInput__m_addForRemoval_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+func GameInput__m_addForRemoval_1__pO__xGameKeyEvent(this: s64, p_gameKeyEvent: s64) s64 {
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     jm_add_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
     if (jexc != 0s64) {
@@ -93,7 +93,7 @@ func GameInput__m_addForRemoval_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameInput__m_isForRemoval_1__pO(this: s64, p_gameKeyEvent: s64) s64 {
+func GameInput__m_isForRemoval_1__pO__xGameKeyEvent(this: s64, p_gameKeyEvent: s64) s64 {
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     return jm_contains_1__hO__xGameKeyEvent(GameInput__uget_removalGameKeyEventList(this), l_gameKeyEvent);
     return 0s64;
@@ -112,9 +112,9 @@ func GameInput__m_removeNonAIInputGameKeyEvents_0(this: s64) s64 {
     var l_gameKeyEvent: s64 = 0s64;
     if true {
         var l_index: s64 = jm_size_0(l_list);
-        var jfirst_N69046: bool = true;
+        var jfirst_N67890: bool = true;
         for true {
-            jfirst_N69046 = false;
+            jfirst_N67890 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -145,12 +145,12 @@ func GameInput__m_update_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69389: bool = true;
+        var jfirst_N68233: bool = true;
         for true {
-            if (not jfirst_N69389) {
+            if (not jfirst_N68233) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69389 = false;
+            jfirst_N68233 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -160,9 +160,9 @@ func GameInput__m_update_0(this: s64) s64 {
             }
             if true {
                 var l_index2: s64 = jm_size_0(l_list);
-                var jfirst_N69452: bool = true;
+                var jfirst_N68296: bool = true;
                 for true {
-                    jfirst_N69452 = false;
+                    jfirst_N68296 = false;
                     if (not jt(jb((jr_predec(&l_index2) >= 0s64)))) {
                         break;
                     }

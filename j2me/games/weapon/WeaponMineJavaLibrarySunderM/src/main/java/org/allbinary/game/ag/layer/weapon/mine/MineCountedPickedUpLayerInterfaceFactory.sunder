@@ -94,7 +94,7 @@ func MineCountedPickedUpLayerInterfaceFactory__m_getTotal_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: s64, p_hashtable: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+func MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII__xABHashtable_int_int_int(this: s64, p_hashtable: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
     var l_hashtable: s64 = p_hashtable;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -108,7 +108,7 @@ func MineCountedPickedUpLayerInterfaceFactory__m_getNextInstance_4__pOIII(this: 
         return 0s64;
     }
     var l_scoreableInterface: s64 = l_sourceLayerInterface;
-    return jm_getInstanceWeaponLayer_8__hOIIIIIOO(MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, l_x, l_y, l_z, jm_intValue_0(l_angle), 0s64, MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties(this), l_scoreableInterface);
+    return jm_getInstanceWeaponLayer_8__hOIIIIIOO(MineCountedPickedUpLayerInterfaceFactory__uget_weaponLayerCircularStaticPool(this), l_sourceLayerInterface, l_x, l_y, l_z, ji(jm_intValue_0(l_angle)), 0s64, MineCountedPickedUpLayerInterfaceFactory__uget_weaponProperties(this), l_scoreableInterface);
     return 0s64;
     return 0s64;
 }

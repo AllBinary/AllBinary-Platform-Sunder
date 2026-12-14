@@ -67,7 +67,7 @@ func ByteUtil__new_0() s64 {
     return this;
     return 0s64;
 }
-func ByteUtil__m_xor_2__pAI(this: s64, p_array: s64, p_mask: s64) s64 {
+func ByteUtil__m_xor_2__pAI__xbyteA_byte(this: s64, p_array: s64, p_mask: s64) s64 {
     var l_array: s64 = p_array;
     var l_mask: s64 = p_mask;
     var l_bytes: s64 = jr_newArray(jr_alen(l_array));
@@ -95,7 +95,7 @@ func ByteUtil__m_xor_2__pAI(this: s64, p_array: s64, p_mask: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ByteUtil__m_not_1__pA(this: s64, p_array: s64) s64 {
+func ByteUtil__m_not_1__pA__xbyteA(this: s64, p_array: s64) s64 {
     var l_array: s64 = p_array;
     var l_bytes: s64 = jr_newArray(jr_alen(l_array));
     if (jexc != 0s64) {
@@ -117,7 +117,7 @@ func ByteUtil__m_not_1__pA(this: s64, p_array: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ByteUtil__m_xorByte_2__pAI(this: s64, p_array: s64, p_index: s64) s64 {
+func ByteUtil__m_xorByte_2__pAI__xbyteA_int(this: s64, p_array: s64, p_index: s64) s64 {
     var l_array: s64 = p_array;
     var l_index: s64 = p_index;
     var l_mask: s64 = 0s64;
@@ -145,11 +145,11 @@ func ByteUtil__m_xorByte_2__pAI(this: s64, p_array: s64, p_index: s64) s64 {
     if jt(jb((l_index == 7s64))) {
         l_mask = jr_i8(((-127s64)));
     }
-    return jm_xor_2__hAI(this, l_array, l_mask);
+    return jm_xor_2__hAI__xbyteA_byte(this, l_array, l_mask);
     return 0s64;
     return 0s64;
 }
-func ByteUtil__m_compare_2__pAA(this: s64, p_newByteArray: s64, p_oldByteArray: s64) s64 {
+func ByteUtil__m_compare_2__pAA__xbyteA_byteA(this: s64, p_newByteArray: s64, p_oldByteArray: s64) s64 {
     var l_newByteArray: s64 = p_newByteArray;
     var l_oldByteArray: s64 = p_oldByteArray;
     if jt(jb((jr_alen(l_newByteArray) != jr_alen(l_oldByteArray)))) {
@@ -180,7 +180,7 @@ func ByteUtil__m_compare_2__pAA(this: s64, p_newByteArray: s64, p_oldByteArray: 
     return 0s64;
     return 0s64;
 }
-func ByteUtil__m_compareWithStats_4__pAIAA(this: s64, p_newByteArray: s64, p_newSize: s64, p_oldByteArray: s64, p_stats: s64) s64 {
+func ByteUtil__m_compareWithStats_4__pAIAA__xbyteA_int_byteA_intA(this: s64, p_newByteArray: s64, p_newSize: s64, p_oldByteArray: s64, p_stats: s64) s64 {
     var l_newByteArray: s64 = p_newByteArray;
     var l_newSize: s64 = p_newSize;
     var l_oldByteArray: s64 = p_oldByteArray;

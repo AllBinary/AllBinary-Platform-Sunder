@@ -57,14 +57,14 @@ func ArrayUtil__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOf_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOf_2__pAI__xAnyA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
-    return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classNameOf(l_original));
+    return jm_copyOfType_3__hAIU(this, l_original, l_newLength, jr_classOfObject(l_original));
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOfType_3__pAIO(this: s64, p_original: s64, p_newLength: s64, p_newType: s64) s64 {
+func ArrayUtil__m_copyOfType_3__pAIO__xAnyA_int_Class(this: s64, p_original: s64, p_newLength: s64, p_newType: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_newType: s64 = p_newType;
@@ -80,7 +80,7 @@ func ArrayUtil__m_copyOfType_3__pAIO(this: s64, p_original: s64, p_newLength: s6
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOfbyte_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOfbyte_2__pAI__xbyteA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_copy: s64 = jr_newArray(l_newLength);
@@ -95,7 +95,7 @@ func ArrayUtil__m_copyOfbyte_2__pAI(this: s64, p_original: s64, p_newLength: s64
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOfshort_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOfshort_2__pAI__xshortA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_copy: s64 = jr_newArray(l_newLength);
@@ -110,7 +110,7 @@ func ArrayUtil__m_copyOfshort_2__pAI(this: s64, p_original: s64, p_newLength: s6
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOfint_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOfint_2__pAI__xintA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_copy: s64 = jr_newArray(l_newLength);
@@ -125,7 +125,7 @@ func ArrayUtil__m_copyOfint_2__pAI(this: s64, p_original: s64, p_newLength: s64)
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOflong_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOflong_2__pAI__xlongA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_copy: s64 = jr_newArray(l_newLength);
@@ -140,7 +140,7 @@ func ArrayUtil__m_copyOflong_2__pAI(this: s64, p_original: s64, p_newLength: s64
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOfchar_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOfchar_2__pAI__xcharA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_copy: s64 = jr_newArray(l_newLength);
@@ -155,7 +155,7 @@ func ArrayUtil__m_copyOfchar_2__pAI(this: s64, p_original: s64, p_newLength: s64
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOffloat_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOffloat_2__pAI__xfloatA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_copy: s64 = jr_newArray(l_newLength);
@@ -170,7 +170,7 @@ func ArrayUtil__m_copyOffloat_2__pAI(this: s64, p_original: s64, p_newLength: s6
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOfdouble_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOfdouble_2__pAI__xdoubleA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_copy: s64 = jr_newArray(l_newLength);
@@ -185,7 +185,7 @@ func ArrayUtil__m_copyOfdouble_2__pAI(this: s64, p_original: s64, p_newLength: s
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_copyOfboolean_2__pAI(this: s64, p_original: s64, p_newLength: s64) s64 {
+func ArrayUtil__m_copyOfboolean_2__pAI__xbooleanA_int(this: s64, p_original: s64, p_newLength: s64) s64 {
     var l_original: s64 = p_original;
     var l_newLength: s64 = p_newLength;
     var l_copy: s64 = jr_newArray(l_newLength);
@@ -200,19 +200,19 @@ func ArrayUtil__m_copyOfboolean_2__pAI(this: s64, p_original: s64, p_newLength: 
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_reverse_1__pA(this: s64, p_intArray: s64) s64 {
+func ArrayUtil__m_reverse_1__pA__xintA(this: s64, p_intArray: s64) s64 {
     var l_intArray: s64 = p_intArray;
     var l_length: s64 = ji((jr_alen(l_intArray) -% 1s64));
     var l_temp: s64 = 0s64;
     var l_size: s64 = jidiv(l_length, 2s64);
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N70021: bool = true;
+        var jfirst_N69027: bool = true;
         for true {
-            if (not jfirst_N70021) {
+            if (not jfirst_N69027) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N70021 = false;
+            jfirst_N69027 = false;
             if (not jt(jb((l_index <= l_size)))) {
                 break;
             }
@@ -236,7 +236,7 @@ func ArrayUtil__m_reverse_1__pA(this: s64, p_intArray: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_flip_3__pAII(this: s64, p_intArray: s64, p_width: s64, p_height: s64) s64 {
+func ArrayUtil__m_flip_3__pAII__xintA_int_int(this: s64, p_intArray: s64, p_width: s64, p_height: s64) s64 {
     var l_intArray: s64 = p_intArray;
     var l_width: s64 = p_width;
     var l_height: s64 = p_height;
@@ -246,23 +246,23 @@ func ArrayUtil__m_flip_3__pAII(this: s64, p_intArray: s64, p_width: s64, p_heigh
     var l_rowIndex: s64 = 0s64;
     if true {
         var l_y: s64 = 0s64;
-        var jfirst_N70424: bool = true;
+        var jfirst_N69430: bool = true;
         for true {
-            if (not jfirst_N70424) {
+            if (not jfirst_N69430) {
                 l_y = ji((l_y +% 1s64));
             }
-            jfirst_N70424 = false;
+            jfirst_N69430 = false;
             if (not jt(jb((l_y <= jidiv(l_length, 2s64))))) {
                 break;
             }
             if true {
                 var l_x: s64 = 0s64;
-                var jfirst_N70432: bool = true;
+                var jfirst_N69438: bool = true;
                 for true {
-                    if (not jfirst_N70432) {
+                    if (not jfirst_N69438) {
                         l_x = ji((l_x +% 1s64));
                     }
-                    jfirst_N70432 = false;
+                    jfirst_N69438 = false;
                     if (not jt(jb((l_x < l_width)))) {
                         break;
                     }
@@ -293,7 +293,7 @@ func ArrayUtil__m_flip_3__pAII(this: s64, p_intArray: s64, p_width: s64, p_heigh
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: s64, p_twoDimensionalIntArray: s64) s64 {
+func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA__xintAA(this: s64, p_twoDimensionalIntArray: s64) s64 {
     var l_twoDimensionalIntArray: s64 = p_twoDimensionalIntArray;
     var l_stringBuffer: s64 = StringMaker__new_0();
     if (jexc != 0s64) {
@@ -310,12 +310,12 @@ func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: s64, p_twoDimension
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N71144: bool = true;
+        var jfirst_N70150: bool = true;
         for true {
-            if (not jfirst_N71144) {
+            if (not jfirst_N70150) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N71144 = false;
+            jfirst_N70150 = false;
             if (not jt(jb((l_index < l_endIndex)))) {
                 break;
             }
@@ -325,12 +325,12 @@ func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: s64, p_twoDimension
             }
             if true {
                 var l_index2: s64 = 0s64;
-                var jfirst_N71191: bool = true;
+                var jfirst_N70197: bool = true;
                 for true {
-                    if (not jfirst_N71191) {
+                    if (not jfirst_N70197) {
                         l_index2 = ji((l_index2 +% 1s64));
                     }
-                    jfirst_N71191 = false;
+                    jfirst_N70197 = false;
                     if (not jt(jb((l_index2 < l_endIndex2)))) {
                         break;
                     }
@@ -364,7 +364,7 @@ func ArrayUtil__m_toStringFromTwoDimensionaArray_1__pA(this: s64, p_twoDimension
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_toStringFromObjectArray_1__pA(this: s64, p_objectArray: s64) s64 {
+func ArrayUtil__m_toStringFromObjectArray_1__pA__xAnyA(this: s64, p_objectArray: s64) s64 {
     var l_objectArray: s64 = p_objectArray;
     var l_stringBuffer: s64 = StringMaker__new_0();
     if (jexc != 0s64) {
@@ -376,12 +376,12 @@ func ArrayUtil__m_toStringFromObjectArray_1__pA(this: s64, p_objectArray: s64) s
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N71693: bool = true;
+        var jfirst_N70699: bool = true;
         for true {
-            if (not jfirst_N71693) {
+            if (not jfirst_N70699) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N71693 = false;
+            jfirst_N70699 = false;
             if (not jt(jb((l_index < jr_alen(l_objectArray))))) {
                 break;
             }
@@ -402,7 +402,7 @@ func ArrayUtil__m_toStringFromObjectArray_1__pA(this: s64, p_objectArray: s64) s
     return 0s64;
     return 0s64;
 }
-func ArrayUtil__m_toStringFromByteArray_1__pA(this: s64, p_byteArray: s64) s64 {
+func ArrayUtil__m_toStringFromByteArray_1__pA__xbyteA(this: s64, p_byteArray: s64) s64 {
     var l_byteArray: s64 = p_byteArray;
     var l_stringBuffer: s64 = StringMaker__new_0();
     if (jexc != 0s64) {
@@ -414,12 +414,12 @@ func ArrayUtil__m_toStringFromByteArray_1__pA(this: s64, p_byteArray: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N72073: bool = true;
+        var jfirst_N71079: bool = true;
         for true {
-            if (not jfirst_N72073) {
+            if (not jfirst_N71079) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N72073 = false;
+            jfirst_N71079 = false;
             if (not jt(jb((l_index < jr_alen(l_byteArray))))) {
                 break;
             }

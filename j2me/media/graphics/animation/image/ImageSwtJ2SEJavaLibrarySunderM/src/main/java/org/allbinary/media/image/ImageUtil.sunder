@@ -117,7 +117,7 @@ func ImageUtil__m_create_2__pII(this: s64, p_width: s64, p_height: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ImageUtil__m_createBufferedImage_3__pAIZ(this: s64, p_bufferedImageArray: s64, p_percent: s64, p_scale: s64) s64 {
+func ImageUtil__m_createBufferedImage_3__pAIZ__xSwtGraphicsImageA_int_boolean(this: s64, p_bufferedImageArray: s64, p_percent: s64, p_scale: s64) s64 {
     var l_bufferedImageArray: s64 = p_bufferedImageArray;
     var l_percent: s64 = p_percent;
     var l_scale: s64 = p_scale;
@@ -130,12 +130,12 @@ func ImageUtil__m_createBufferedImage_3__pAIZ(this: s64, p_bufferedImageArray: s
     var l_imageData: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N96644: bool = true;
+        var jfirst_N91879: bool = true;
         for true {
-            if (not jfirst_N96644) {
+            if (not jfirst_N91879) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N96644 = false;
+            jfirst_N91879 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -162,7 +162,7 @@ func ImageUtil__m_createBufferedImage_3__pAIZ(this: s64, p_bufferedImageArray: s
     return 0s64;
     return 0s64;
 }
-func ImageUtil__m_createBufferedImage2_3__pADZ(this: s64, p_bufferedImageArray: s64, p_percent: s64, p_scale: s64) s64 {
+func ImageUtil__m_createBufferedImage2_3__pADZ__xSwtGraphicsImageA_float_boolean(this: s64, p_bufferedImageArray: s64, p_percent: s64, p_scale: s64) s64 {
     var l_bufferedImageArray: s64 = p_bufferedImageArray;
     var l_percent: s64 = p_percent;
     var l_scale: s64 = p_scale;
@@ -175,12 +175,12 @@ func ImageUtil__m_createBufferedImage2_3__pADZ(this: s64, p_bufferedImageArray: 
     var l_imageData: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N97319: bool = true;
+        var jfirst_N92554: bool = true;
         for true {
-            if (not jfirst_N97319) {
+            if (not jfirst_N92554) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N97319 = false;
+            jfirst_N92554 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -207,7 +207,7 @@ func ImageUtil__m_createBufferedImage2_3__pADZ(this: s64, p_bufferedImageArray: 
     return 0s64;
     return 0s64;
 }
-func ImageUtil__m_createBufferedImage3_4__pAIIZ(this: s64, p_bufferedImageArray: s64, p_width: s64, p_height: s64, p_scale: s64) s64 {
+func ImageUtil__m_createBufferedImage3_4__pAIIZ__xSwtGraphicsImageA_int_int_boolean(this: s64, p_bufferedImageArray: s64, p_width: s64, p_height: s64, p_scale: s64) s64 {
     var l_bufferedImageArray: s64 = p_bufferedImageArray;
     var l_width: s64 = p_width;
     var l_height: s64 = p_height;
@@ -219,12 +219,12 @@ func ImageUtil__m_createBufferedImage3_4__pAIIZ(this: s64, p_bufferedImageArray:
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N97922: bool = true;
+        var jfirst_N93157: bool = true;
         for true {
-            if (not jfirst_N97922) {
+            if (not jfirst_N93157) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N97922 = false;
+            jfirst_N93157 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -241,7 +241,7 @@ func ImageUtil__m_createBufferedImage3_4__pAIIZ(this: s64, p_bufferedImageArray:
     return 0s64;
     return 0s64;
 }
-func ImageUtil__m_createBufferedImage4_3__pOII(this: s64, p_bufferedImage: s64, p_newWidth: s64, p_newHeight: s64) s64 {
+func ImageUtil__m_createBufferedImage4_3__pOII__xSwtGraphicsImage_int_int(this: s64, p_bufferedImage: s64, p_newWidth: s64, p_newHeight: s64) s64 {
     var l_bufferedImage: s64 = p_bufferedImage;
     var l_newWidth: s64 = p_newWidth;
     var l_newHeight: s64 = p_newHeight;
@@ -249,7 +249,7 @@ func ImageUtil__m_createBufferedImage4_3__pOII(this: s64, p_bufferedImage: s64, 
     return 0s64;
     return 0s64;
 }
-func ImageUtil__m_createBufferedImage5_4__pOIIZ(this: s64, p_bufferedImage: s64, p_newWidth: s64, p_newHeight: s64, p_scale: s64) s64 {
+func ImageUtil__m_createBufferedImage5_4__pOIIZ__xSwtGraphicsImage_int_int_boolean(this: s64, p_bufferedImage: s64, p_newWidth: s64, p_newHeight: s64, p_scale: s64) s64 {
     var l_bufferedImage: s64 = p_bufferedImage;
     var l_newWidth: s64 = p_newWidth;
     var l_newHeight: s64 = p_newHeight;
@@ -258,7 +258,7 @@ func ImageUtil__m_createBufferedImage5_4__pOIIZ(this: s64, p_bufferedImage: s64,
     return 0s64;
     return 0s64;
 }
-func ImageUtil__m_createBufferedImage6_5__pOIIZZ(this: s64, p_bufferedImage: s64, p_newWidth: s64, p_newHeight: s64, p_scale: s64, p_allowTranslate: s64) s64 {
+func ImageUtil__m_createBufferedImage6_5__pOIIZZ__xSwtGraphicsImage_int_int_boolean_boolean(this: s64, p_bufferedImage: s64, p_newWidth: s64, p_newHeight: s64, p_scale: s64, p_allowTranslate: s64) s64 {
     var l_bufferedImage: s64 = p_bufferedImage;
     var l_newWidth: s64 = p_newWidth;
     var l_newHeight: s64 = p_newHeight;
@@ -338,7 +338,7 @@ func ImageUtil__m_createBufferedImage6_5__pOIIZZ(this: s64, p_bufferedImage: s64
     return 0s64;
     return 0s64;
 }
-func ImageUtil__m_drawTransformedImage_6__pOOIIII(this: s64, p_image: s64, p_parent: s64, p_dx: s64, p_dy: s64, p_width: s64, p_height: s64) s64 {
+func ImageUtil__m_drawTransformedImage_6__pOOIIII__xSwtGraphicsImage_Composite_int_int_int_int(this: s64, p_image: s64, p_parent: s64, p_dx: s64, p_dy: s64, p_width: s64, p_height: s64) s64 {
     var l_image: s64 = p_image;
     var l_parent: s64 = p_parent;
     var l_dx: s64 = p_dx;
@@ -357,7 +357,7 @@ func ImageUtil__m_drawTransformedImage_6__pOOIIII(this: s64, p_image: s64, p_par
     return 0s64;
     return 0s64;
 }
-func ImageUtil__m_toString_1__pO(this: s64, p_bufferedImage: s64) s64 {
+func ImageUtil__m_toString_1__pO__xSwtGraphicsImage(this: s64, p_bufferedImage: s64) s64 {
     var l_bufferedImage: s64 = p_bufferedImage;
     var l_commonLabels: s64 = CommonLabels__s_getInstance_0();
     if (jexc != 0s64) {
@@ -433,7 +433,7 @@ func ImageUtil_1__new_6(p_jouter: s64, p_c_dx: s64, p_c_dy: s64, p_c_image: s64,
     return this;
     return 0s64;
 }
-func ImageUtil_1__m_paintControl_1__pO(this: s64, p_event: s64) s64 {
+func ImageUtil_1__m_paintControl_1__pO__xPaintEvent(this: s64, p_event: s64) s64 {
     var l_event: s64 = p_event;
     var l_gc: s64 = jgetf_gc(l_event);
     var l_affineTransform: s64 = Transform__new_1(jm_getDevice_0(l_gc));

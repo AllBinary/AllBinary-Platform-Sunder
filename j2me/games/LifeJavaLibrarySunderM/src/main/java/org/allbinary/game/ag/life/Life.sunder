@@ -46,7 +46,11 @@ func Life__initFields(this: s64) s64 {
 func Life__s_createLife_0() s64 {
     Life__clinit();
     for true {
-        return Life__new_2(jr_i16(0s64), jr_i16(0s64));
+        var jreturn_N65760: s64 = Life__new_2(jr_i16(0s64), jr_i16(0s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N65760;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {

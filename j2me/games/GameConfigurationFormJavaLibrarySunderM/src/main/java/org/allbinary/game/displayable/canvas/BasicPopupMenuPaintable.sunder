@@ -95,7 +95,7 @@ func BasicPopupMenuPaintable__new_3(p_rectangle: s64, p_backgroundBasicColor: s6
     return this;
     return 0s64;
 }
-func BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func BasicPopupMenuPaintable__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -171,7 +171,7 @@ func BasicPopupMenuPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s
     return 0s64;
     return 0s64;
 }
-func BasicPopupMenuPaintable__m_init_1__pO(this: s64, p_rectangle: s64) s64 {
+func BasicPopupMenuPaintable__m_init_1__pO__xRectangle(this: s64, p_rectangle: s64) s64 {
     var l_rectangle: s64 = p_rectangle;
     BasicPopupMenuPaintable__uset_rectangle(this, l_rectangle);
     var l_width: s64 = jm_getWidth_0(BasicPopupMenuPaintable__uget_rectangle(this));
@@ -197,7 +197,7 @@ func BasicPopupMenuPaintable__m_init_1__pO(this: s64, p_rectangle: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicPopupMenuPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func BasicPopupMenuPaintable__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_process_1__hO__xGraphics(BasicPopupMenuPaintable__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {

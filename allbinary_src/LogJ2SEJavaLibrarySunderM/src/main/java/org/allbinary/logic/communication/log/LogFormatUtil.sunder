@@ -120,7 +120,7 @@ func LogFormatUtil__new_0() s64 {
     return this;
     return 0s64;
 }
-func LogFormatUtil__m_get_4__pSSSO(this: s64, p_className: s64, p_functionName: s64, p_specialMessage: s64, p_exception: s64) s64 {
+func LogFormatUtil__m_get_4__pSSSO__xString_String_String_Any(this: s64, p_className: s64, p_functionName: s64, p_specialMessage: s64, p_exception: s64) s64 {
     var l_className: s64 = p_className;
     var l_functionName: s64 = p_functionName;
     var l_specialMessage: s64 = p_specialMessage;
@@ -129,7 +129,7 @@ func LogFormatUtil__m_get_4__pSSSO(this: s64, p_className: s64, p_functionName: 
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1(l_stringBuffer, jr_strOf(jm_getO_1__hO__xAny(this, l_exception)));
+    jm_append_1__hO(l_stringBuffer, jm_getO_1__hO__xAny(this, l_exception));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -208,7 +208,7 @@ func LogFormatUtil__m_getF_2__pSS(this: s64, p_className: s64, p_functionName: s
     return 0s64;
     return 0s64;
 }
-func LogFormatUtil__m_getO_1__pO(this: s64, p_exception: s64) s64 {
+func LogFormatUtil__m_getO_1__pO__xAny(this: s64, p_exception: s64) s64 {
     var l_exception: s64 = p_exception;
     if jt(jb((l_exception != jgetf_NULL_OBJECT(LogFormatUtil__uget_nullUtil(this))))) {
         var l_stringBuffer: s64 = StringMaker__new_0();

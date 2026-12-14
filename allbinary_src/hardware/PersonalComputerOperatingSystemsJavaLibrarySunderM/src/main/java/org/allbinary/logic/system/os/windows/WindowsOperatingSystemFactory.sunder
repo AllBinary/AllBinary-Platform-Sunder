@@ -126,7 +126,11 @@ func WindowsOperatingSystemFactory__m_getOperatingSystemInstance_0(this: s64) s6
                 }
             }
         }
-        return l_operatingSystemInterface;
+        var jreturn_N67931: s64 = l_operatingSystemInterface;
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N67931;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {

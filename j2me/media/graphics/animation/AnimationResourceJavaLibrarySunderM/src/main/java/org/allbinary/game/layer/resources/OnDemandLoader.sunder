@@ -55,7 +55,7 @@ func OnDemandLoader__new_3(p_onDemandResourcesFactory: s64, p_gameLayerPlacement
     return this;
     return 0s64;
 }
-func OnDemandLoader__m_init_3__pOIS(this: s64, p_imageCache: s64, p_level: s64, p_loadingString: s64) s64 {
+func OnDemandLoader__m_init_3__pOIS__xImageCache_int_String(this: s64, p_imageCache: s64, p_level: s64, p_loadingString: s64) s64 {
     var l_imageCache: s64 = p_imageCache;
     var l_level: s64 = p_level;
     var l_loadingString: s64 = p_loadingString;
@@ -84,7 +84,7 @@ func OnDemandLoader__m_init_3__pOIS(this: s64, p_imageCache: s64, p_level: s64, 
     return 0s64;
     return 0s64;
 }
-func OnDemandLoader__m_initAll_2__pOS(this: s64, p_imageCache: s64, p_loadingString: s64) s64 {
+func OnDemandLoader__m_initAll_2__pOS__xImageCache_String(this: s64, p_imageCache: s64, p_loadingString: s64) s64 {
     var l_imageCache: s64 = p_imageCache;
     var l_loadingString: s64 = p_loadingString;
     var l_index: s64 = 0s64;
@@ -92,13 +92,13 @@ func OnDemandLoader__m_initAll_2__pOS(this: s64, p_imageCache: s64, p_loadingStr
     var l_onDemandResources: s64 = 0s64;
     if true {
         var l_onDemandIndex: s64 = jm_size_0(OnDemandLoader__uget_onDemandResourcesFactory(this));
-        var jfirst_N70819: bool = true;
+        var jfirst_N69161: bool = true;
         for true {
-            jfirst_N70819 = false;
+            jfirst_N69161 = false;
             if (not jt(jb((jr_predec(&l_onDemandIndex) >= 0s64)))) {
                 break;
             }
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), l_onDemandIndex);
             if (jexc != 0s64) {
                 break;
             }
@@ -116,7 +116,7 @@ func OnDemandLoader__m_initAll_2__pOS(this: s64, p_imageCache: s64, p_loadingStr
     return 0s64;
     return 0s64;
 }
-func OnDemandLoader__m_initLevel_4__pOOIS(this: s64, p_layerPlacementInterfaceBasicArrayListFactoryInterface: s64, p_imageCache: s64, p_level: s64, p_loadingString: s64) s64 {
+func OnDemandLoader__m_initLevel_4__pOOIS__xLayerPlacementInterfaceBasicArrayListFactoryInterface_ImageCache_int_String(this: s64, p_layerPlacementInterfaceBasicArrayListFactoryInterface: s64, p_imageCache: s64, p_level: s64, p_loadingString: s64) s64 {
     var l_layerPlacementInterfaceBasicArrayListFactoryInterface: s64 = p_layerPlacementInterfaceBasicArrayListFactoryInterface;
     var l_imageCache: s64 = p_imageCache;
     var l_level: s64 = p_level;
@@ -138,13 +138,13 @@ func OnDemandLoader__m_initLevel_4__pOOIS(this: s64, p_layerPlacementInterfaceBa
     var l_onDemandResources: s64 = 0s64;
     if true {
         var l_onDemandIndex: s64 = jr_alen(l_onDemandArray);
-        var jfirst_N71443: bool = true;
+        var jfirst_N69785: bool = true;
         for true {
-            jfirst_N71443 = false;
+            jfirst_N69785 = false;
             if (not jt(jb((jr_predec(&l_onDemandIndex) >= 0s64)))) {
                 break;
             }
-            l_onDemandResources = jm_removeAt_1(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
+            l_onDemandResources = jm_remove_1__hI(OnDemandLoader__uget_onDemandResourcesFactory(this), jr_aget(l_onDemandArray, l_onDemandIndex));
             if (jexc != 0s64) {
                 break;
             }

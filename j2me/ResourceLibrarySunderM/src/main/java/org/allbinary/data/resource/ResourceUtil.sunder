@@ -95,9 +95,9 @@ func ResourceUtil__m_setLoadingPaths_2__pSS(this: s64, p_path: s64, p_ext: s64) 
     return 0s64;
     return 0s64;
 }
-func ResourceUtil__m_setClassLoader_1__pO(this: s64, p_classLoader: s64) s64 {
+func ResourceUtil__m_setClassLoader_1__pO__xClassLoader(this: s64, p_classLoader: s64) s64 {
     var l_classLoader: s64 = p_classLoader;
-    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_8b2ee9daff9c, startof("Resource Loader: \0"), 17s64)), jr_classNameOf(l_classLoader))), this, jr_literal(&jls_fc2fa99e49f4, startof("setClassLoader\0"), 14s64));
+    jm_putF_3__hSOS(ResourceUtil__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_8b2ee9daff9c, startof("Resource Loader: \0"), 17s64)), jm_getName_0(jr_classOfObject(l_classLoader)))), this, jr_literal(&jls_fc2fa99e49f4, startof("setClassLoader\0"), 14s64));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -142,7 +142,7 @@ func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: s64, p_resource: s6
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_inputStream: s64 = jm_getResourceAsStream_1__hS(jr_classNameOf(l_resource), l_resourcePath);
+    var l_inputStream: s64 = jm_getResourceAsStream_1__hS(jr_classOfObject(l_resource), l_resourcePath);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -168,7 +168,7 @@ func ResourceUtil__m_getResourceAsStreamAtStart_2__pSI(this: s64, p_resource: s6
     return 0s64;
     return 0s64;
 }
-func ResourceUtil__m_addResource_2__pSO(this: s64, p_resource: s64, p_value: s64) s64 {
+func ResourceUtil__m_addResource_2__pSO__xString_Integer(this: s64, p_resource: s64, p_value: s64) s64 {
     var l_resource: s64 = p_resource;
     var l_value: s64 = p_value;
     return 0s64;

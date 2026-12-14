@@ -69,7 +69,7 @@ func LoadGameForm__new_4(p_commandListener: s64, p_title: s64, p_backgrounBasicC
     return this;
     return 0s64;
 }
-func LoadGameForm__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
+func LoadGameForm__m_initCommands_1__pO__xCommandListener(this: s64, p_cmdListener: s64) s64 {
     var l_cmdListener: s64 = p_cmdListener;
     var l_gameCommandsFactory: s64 = GameCommandsFactory__s_getInstance_0();
     if (jexc != 0s64) {
@@ -127,7 +127,7 @@ func LoadGameForm__m_update_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func LoadGameForm__m_add_3__pOSI(this: s64, p_list: s64, p_name: s64, p_option: s64) s64 {
+func LoadGameForm__m_add_3__pOSI__xBasicArrayList_String_int(this: s64, p_list: s64, p_name: s64, p_option: s64) s64 {
     var l_list: s64 = p_list;
     var l_name: s64 = p_name;
     var l_option: s64 = p_option;
@@ -148,7 +148,7 @@ func LoadGameForm__m_add_3__pOSI(this: s64, p_list: s64, p_name: s64, p_option: 
     return 0s64;
     return 0s64;
 }
-func LoadGameForm__m_getChoiceGroup_3__pOSI(this: s64, p_list: s64, p_name: s64, p_option: s64) s64 {
+func LoadGameForm__m_getChoiceGroup_3__pOSI__xBasicArrayList_String_int(this: s64, p_list: s64, p_name: s64, p_option: s64) s64 {
     var l_list: s64 = p_list;
     var l_name: s64 = p_name;
     var l_option: s64 = p_option;
@@ -164,12 +164,12 @@ func LoadGameForm__m_getChoiceGroup_3__pOSI(this: s64, p_list: s64, p_name: s64,
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N81226: bool = true;
+        var jfirst_N80810: bool = true;
         for true {
-            if (not jfirst_N81226) {
+            if (not jfirst_N80810) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N81226 = false;
+            jfirst_N80810 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

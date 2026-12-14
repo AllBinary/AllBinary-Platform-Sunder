@@ -71,12 +71,12 @@ func CancelTouchButtonInputFactory__init_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((jr_alen(CancelTouchButtonInputFactory__uget_cancelInputArray(this)) -% 1s64));
-        var jfirst_N67580: bool = true;
+        var jfirst_N67159: bool = true;
         for true {
-            if (not jfirst_N67580) {
+            if (not jfirst_N67159) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N67580 = false;
+            jfirst_N67159 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -118,7 +118,7 @@ func CancelTouchButtonInputFactory__new_0() s64 {
     return this;
     return 0s64;
 }
-func CancelTouchButtonInputFactory__m_getCancel_1__pO(this: s64, p_touchButtonInput: s64) s64 {
+func CancelTouchButtonInputFactory__m_getCancel_1__pO__xTouchButtonInput(this: s64, p_touchButtonInput: s64) s64 {
     var l_touchButtonInput: s64 = p_touchButtonInput;
     return jr_aget(CancelTouchButtonInputFactory__uget_cancelInputArray(this), jm_getSourceId_0(l_touchButtonInput));
     return 0s64;

@@ -63,7 +63,7 @@ func CustomTextBoxIndexedAnimation__new_1(p_customTextBox: s64) s64 {
     return this;
     return 0s64;
 }
-func CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+func CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO__xBasicColor(this: s64, p_basicColor: s64) s64 {
     var l_basicColor: s64 = p_basicColor;
     jm_setForegroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor);
     if (jexc != 0s64) {
@@ -72,7 +72,7 @@ func CustomTextBoxIndexedAnimation__m_setBasicColorP_1__pO(this: s64, p_basicCol
     return 0s64;
     return 0s64;
 }
-func CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+func CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO__xBasicColor(this: s64, p_basicColor: s64) s64 {
     var l_basicColor: s64 = p_basicColor;
     jm_setBackgroundBasicColorP_1__hO__xBasicColor(jm_getTextFieldItem_0(CustomTextBoxIndexedAnimation__uget_customTextBox(this)), l_basicColor);
     if (jexc != 0s64) {
@@ -81,7 +81,7 @@ func CustomTextBoxIndexedAnimation__m_setBackgroundBasicColorP_1__pO(this: s64, 
     return 0s64;
     return 0s64;
 }
-func CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this: s64, p_text: s64, p_textChangeListener: s64) s64 {
+func CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: s64, p_text: s64, p_textChangeListener: s64) s64 {
     var l_text: s64 = p_text;
     var l_textChangeListener: s64 = p_textChangeListener;
     jm_setText_1__hS(this, l_text);
@@ -92,7 +92,7 @@ func CustomTextBoxIndexedAnimation__m_setTextWithOnMeasure_2__pSO(this: s64, p_t
     return 0s64;
     return 0s64;
 }
-func CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func CustomTextBoxIndexedAnimation__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -143,7 +143,7 @@ func CustomTextBoxIndexedAnimation__m_getFontHeight_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func CustomTextBoxIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -154,7 +154,7 @@ func CustomTextBoxIndexedAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64
     return 0s64;
     return 0s64;
 }
-func CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+func CustomTextBoxIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;

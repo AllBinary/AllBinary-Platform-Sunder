@@ -81,7 +81,7 @@ func LevelHudWidget__new_3(p_maxlevel: s64, p_location: s64, p_direction: s64) s
     return this;
     return 0s64;
 }
-func LevelHudWidget__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func LevelHudWidget__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -154,7 +154,7 @@ func LevelHudWidget__m_isComplete_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func LevelHudWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func LevelHudWidget__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, LevelHudWidget__uget_levelString(this), 0s64, jr_alen(LevelHudWidget__uget_levelString(this)), LevelHudWidget__uget_levelNumberCharArray(this), 0s64, LevelHudWidget__uget_levelNumberTotalDigits(this), LevelHudWidget__uget_offset(this));
     if (jexc != 0s64) {
@@ -163,7 +163,7 @@ func LevelHudWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func LevelHudWidget__m_paintThreed_1__pO(this: s64, p_graphics: s64) s64 {
+func LevelHudWidget__m_paintThreed_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     return 0s64;
     return 0s64;

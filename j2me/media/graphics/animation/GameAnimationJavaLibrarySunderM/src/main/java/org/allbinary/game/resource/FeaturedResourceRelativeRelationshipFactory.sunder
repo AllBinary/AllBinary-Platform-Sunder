@@ -72,7 +72,7 @@ func FeaturedResourceRelativeRelationshipFactory__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO(this: s64, p_resource: s64, p_layer: s64) s64 {
+func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_2__pSO__xString_AllBinaryLayer(this: s64, p_resource: s64, p_layer: s64) s64 {
     var l_resource: s64 = p_resource;
     var l_layer: s64 = p_layer;
     var l_featureReleaseList: s64 = jm_getList_0(this);
@@ -85,12 +85,12 @@ func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69859: bool = true;
+        var jfirst_N71847: bool = true;
         for true {
-            if (not jfirst_N69859) {
+            if (not jfirst_N71847) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69859 = false;
+            jfirst_N71847 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -119,7 +119,7 @@ func FeaturedResourceRelativeRelationshipFactory__m_getRelativeRelationshipList_
     return 0s64;
     return 0s64;
 }
-func FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: s64, p_list: s64, p_layer: s64) s64 {
+func FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO__xBasicArrayList_AllBinaryLayer(this: s64, p_list: s64, p_layer: s64) s64 {
     var l_list: s64 = p_list;
     var l_layer: s64 = p_layer;
     var l_pointFactory: s64 = PointFactory__s_getInstance_0();
@@ -136,12 +136,12 @@ func FeaturedResourceRelativeRelationshipFactory__m_duplicate_2__pOO(this: s64, 
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N70451: bool = true;
+        var jfirst_N72439: bool = true;
         for true {
-            if (not jfirst_N70451) {
+            if (not jfirst_N72439) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N70451 = false;
+            jfirst_N72439 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

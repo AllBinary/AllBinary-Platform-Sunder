@@ -75,7 +75,7 @@ func BasicPersitance__new_1(p_recordId: s64) s64 {
     return this;
     return 0s64;
 }
-func BasicPersitance__m_deleteRecoreStore_1__pO(this: s64, p_abeClientInformation: s64) s64 {
+func BasicPersitance__m_deleteRecoreStore_1__pO__xAbeClientInformationInterface(this: s64, p_abeClientInformation: s64) s64 {
     var l_abeClientInformation: s64 = p_abeClientInformation;
     RecordStore__s_deleteRecordStore_1__hO(jm_getRecordId_1__hO__xAbeClientInformationInterface(this, l_abeClientInformation));
     if (jexc != 0s64) {
@@ -84,7 +84,7 @@ func BasicPersitance__m_deleteRecoreStore_1__pO(this: s64, p_abeClientInformatio
     return 0s64;
     return 0s64;
 }
-func BasicPersitance__m_deleteAll_1__pO(this: s64, p_abeClientInformation: s64) s64 {
+func BasicPersitance__m_deleteAll_1__pO__xAbeClientInformationInterface(this: s64, p_abeClientInformation: s64) s64 {
     var l_abeClientInformation: s64 = p_abeClientInformation;
     var l_size: s64 = jm_size_0(BasicPersitance__uget_idList(this));
     if (jexc != 0s64) {
@@ -92,12 +92,12 @@ func BasicPersitance__m_deleteAll_1__pO(this: s64, p_abeClientInformation: s64) 
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69509: bool = true;
+        var jfirst_N68060: bool = true;
         for true {
-            if (not jfirst_N69509) {
+            if (not jfirst_N68060) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69509 = false;
+            jfirst_N68060 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -105,7 +105,7 @@ func BasicPersitance__m_deleteAll_1__pO(this: s64, p_abeClientInformation: s64) 
             if (jexc != 0s64) {
                 break;
             }
-            jm_delete_2__hOI__xAbeClientInformationInterface_int(this, l_abeClientInformation, jm_intValue_0(l_integer));
+            jm_delete_2__hOU(this, l_abeClientInformation, jm_intValue_0(l_integer));
             if (jexc != 0s64) {
                 break;
             }
@@ -121,7 +121,7 @@ func BasicPersitance__m_deleteAll_1__pO(this: s64, p_abeClientInformation: s64) 
     return 0s64;
     return 0s64;
 }
-func BasicPersitance__m_delete_2__pOI(this: s64, p_abeClientInformation: s64, p_deleteId: s64) s64 {
+func BasicPersitance__m_delete_2__pOI__xAbeClientInformationInterface_int(this: s64, p_abeClientInformation: s64, p_deleteId: s64) s64 {
     var l_abeClientInformation: s64 = p_abeClientInformation;
     var l_deleteId: s64 = p_deleteId;
     var l_recordStore: s64 = NullRecordStore__sget_NULL_RECORD_STORE();
@@ -149,7 +149,7 @@ func BasicPersitance__m_delete_2__pOI(this: s64, p_abeClientInformation: s64, p_
         }
     }
     if true {
-        var jsave_N69820: s64 = jexc;
+        var jsave_N68371: s64 = jexc;
         jexc = 0s64;
         if jt(jb((l_recordStore != 0s64))) {
             PreLogUtil__s_put_3__hSOS(jgetf_CLOSING_RECORDSTORE(BasicPersitance__uget_persistanceStrings(this)), this, jgetf_delete(BasicPersitance__uget_commonStrings(this)));
@@ -162,7 +162,7 @@ func BasicPersitance__m_delete_2__pOI(this: s64, p_abeClientInformation: s64, p_
             }
         }
         if (jexc == 0s64) {
-            jexc = jsave_N69820;
+            jexc = jsave_N68371;
         }
     }
     if (jexc != 0s64) {
@@ -171,7 +171,7 @@ func BasicPersitance__m_delete_2__pOI(this: s64, p_abeClientInformation: s64, p_
     return 0s64;
     return 0s64;
 }
-func BasicPersitance__m_getRecordId_1__pO(this: s64, p_abeClientInformation: s64) s64 {
+func BasicPersitance__m_getRecordId_1__pO__xAbeClientInformationInterface(this: s64, p_abeClientInformation: s64) s64 {
     var l_abeClientInformation: s64 = p_abeClientInformation;
     return jm_getRecordId_2__hOS__xAbeClientInformationInterface_String(BasicPersitance__uget_platformRecordIdUtil(this), l_abeClientInformation, BasicPersitance__uget_recordId(this));
     return 0s64;

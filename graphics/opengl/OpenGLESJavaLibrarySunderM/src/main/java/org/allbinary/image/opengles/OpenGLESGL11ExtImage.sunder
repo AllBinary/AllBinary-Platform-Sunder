@@ -64,7 +64,7 @@ func OpenGLESGL11ExtImage__new_3(p_image: s64, p_bitmapFactory: s64, p_textureFa
     return this;
     return 0s64;
 }
-func OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: s64, p_displayChangeEvent: s64) s64 {
+func OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: s64, p_displayChangeEvent: s64) s64 {
     var l_displayChangeEvent: s64 = p_displayChangeEvent;
     for true {
         jm_putF_3__hSOS(OpenGLESGL11ExtImage__uget_logUtil(this), jgetf_START(OpenGLESGL11ExtImage__uget_commonStrings(this)), this, jr_literal(&jls_fea8cc335b8c, startof("onResize\0"), 8s64));
@@ -91,7 +91,7 @@ func OpenGLESGL11ExtImage__m_onDisplayChangeEvent_1__pO(this: s64, p_displayChan
     return 0s64;
     return 0s64;
 }
-func OpenGLESGL11ExtImage__m_set_1__pO(this: s64, p_gl: s64) s64 {
+func OpenGLESGL11ExtImage__m_set_1__pO__xGL(this: s64, p_gl: s64) s64 {
     var l_gl: s64 = p_gl;
     jm_onDisplayChangeEvent_1__hU(this, jgetf_displayChangeEvent(DisplayInfoSingleton__s_getInstance_0()));
     if (jexc != 0s64) {
@@ -119,7 +119,7 @@ func OpenGLESGL11ExtImage__m_set_1__pO(this: s64, p_gl: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func OpenGLESGL11ExtImage__m_draw_4__pOIII(this: s64, p_gl: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+func OpenGLESGL11ExtImage__m_draw_4__pOIII__xGL10_int_int_int(this: s64, p_gl: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
     var l_gl: s64 = p_gl;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;

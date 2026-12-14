@@ -65,7 +65,7 @@ func GameInitializationUtil__new_0() s64 {
     return this;
     return 0s64;
 }
-func GameInitializationUtil__m_initDemo_3__pOOO(this: s64, p_abeClientInformation: s64, p_canvas: s64, p_gameInitializationInterfaceFactoryInterface: s64) s64 {
+func GameInitializationUtil__m_initDemo_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this: s64, p_abeClientInformation: s64, p_canvas: s64, p_gameInitializationInterfaceFactoryInterface: s64) s64 {
     var l_abeClientInformation: s64 = p_abeClientInformation;
     var l_canvas: s64 = p_canvas;
     var l_gameInitializationInterfaceFactoryInterface: s64 = p_gameInitializationInterfaceFactoryInterface;
@@ -92,7 +92,7 @@ func GameInitializationUtil__m_initDemo_3__pOOO(this: s64, p_abeClientInformatio
             if (jexc != 0s64) {
                 return 0s64;
             }
-            jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
+            jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_EARLY(l_resourceLoadingLevelFactory)));
             if (jexc != 0s64) {
                 return 0s64;
             }
@@ -114,7 +114,7 @@ func GameInitializationUtil__m_initDemo_3__pOOO(this: s64, p_abeClientInformatio
     return 0s64;
     return 0s64;
 }
-func GameInitializationUtil__m_initGame_3__pOOO(this: s64, p_abeClientInformation: s64, p_canvas: s64, p_gameInitializationInterfaceFactoryInterface: s64) s64 {
+func GameInitializationUtil__m_initGame_3__pOOO__xAbeClientInformationInterface_MyCanvas_BasicBuildGameInitializerFactory(this: s64, p_abeClientInformation: s64, p_canvas: s64, p_gameInitializationInterfaceFactoryInterface: s64) s64 {
     var l_abeClientInformation: s64 = p_abeClientInformation;
     var l_canvas: s64 = p_canvas;
     var l_gameInitializationInterfaceFactoryInterface: s64 = p_gameInitializationInterfaceFactoryInterface;
@@ -127,7 +127,7 @@ func GameInitializationUtil__m_initGame_3__pOOO(this: s64, p_abeClientInformatio
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_init_3__hOUI(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)));
+        jm_init_3__hOUI__xAbeClientInformationInterface_CommandListener_int(l_gameInitializationInterface, l_abeClientInformation, jm_getCustomCommandListener_0(l_canvas), jm_getLevel_0(jgetf_LOAD_ALL(l_resourceLoadingLevelFactory)));
         if (jexc != 0s64) {
             return 0s64;
         }

@@ -164,7 +164,11 @@ func OperatingSystemFactory__m_getOperatingSystemInstance_0(this: s64) s64 {
                 break;
             }
         }
-        return OperatingSystemFactory__uget_genericOperatingSystem(this);
+        var jreturn_N69158: s64 = OperatingSystemFactory__uget_genericOperatingSystem(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N69158;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {

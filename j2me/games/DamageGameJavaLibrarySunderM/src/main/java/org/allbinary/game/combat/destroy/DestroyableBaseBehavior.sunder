@@ -67,7 +67,7 @@ func DestroyableBaseBehavior__s_getInstance_0() s64 {
     return 0s64;
 }
 func DestroyableBaseBehavior__m_getName_0(this: s64) s64 {
-    return jr_classNameOf(this);
+    return jm_getName_0(jr_classOfObject(this));
     return 0s64;
     return 0s64;
 }

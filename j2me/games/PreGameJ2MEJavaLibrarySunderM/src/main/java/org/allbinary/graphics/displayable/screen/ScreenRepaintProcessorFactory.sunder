@@ -67,7 +67,7 @@ func ScreenRepaintProcessorFactory__new_0() s64 {
     return this;
     return 0s64;
 }
-func ScreenRepaintProcessorFactory__m_create_1__pO(this: s64, p_displayable: s64) s64 {
+func ScreenRepaintProcessorFactory__m_create_1__pO__xDisplayable(this: s64, p_displayable: s64) s64 {
     var l_displayable: s64 = p_displayable;
     if jt(jnot(J2MEUtil__s_isJ2ME_0())) {
         return ScreenRepaintProcessor__new_1(l_displayable);

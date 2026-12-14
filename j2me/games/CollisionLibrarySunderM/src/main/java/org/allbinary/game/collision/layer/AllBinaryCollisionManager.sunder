@@ -67,7 +67,7 @@ func AllBinaryCollisionManager__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func AllBinaryCollisionManager__m_process_3__pOOI(this: s64, p_layerManager: s64, p_collidableInterfaceCompositeInterface: s64, p_startIndex: s64) s64 {
+func AllBinaryCollisionManager__m_process_3__pOOI__xLayerManager_CollidableInterfaceCompositeInterface_int(this: s64, p_layerManager: s64, p_collidableInterfaceCompositeInterface: s64, p_startIndex: s64) s64 {
     var l_layerManager: s64 = p_layerManager;
     var l_collidableInterfaceCompositeInterface: s64 = p_collidableInterfaceCompositeInterface;
     var l_startIndex: s64 = p_startIndex;
@@ -77,12 +77,12 @@ func AllBinaryCollisionManager__m_process_3__pOOI(this: s64, p_layerManager: s64
     }
     if true {
         var l_index: s64 = ji((l_startIndex +% 1s64));
-        var jfirst_N69978: bool = true;
+        var jfirst_N71866: bool = true;
         for true {
-            if (not jfirst_N69978) {
+            if (not jfirst_N71866) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69978 = false;
+            jfirst_N71866 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -102,7 +102,7 @@ func AllBinaryCollisionManager__m_process_3__pOOI(this: s64, p_layerManager: s64
     return 0s64;
     return 0s64;
 }
-func AllBinaryCollisionManager__m_collide_3__pOOO(this: s64, p_layerManager: s64, p_collidableInterfaceCompositeInterface: s64, p_collidableInterfaceCompositeInterface2: s64) s64 {
+func AllBinaryCollisionManager__m_collide_3__pOOO__xLayerManager_CollidableInterfaceCompositeInterface_CollidableInterfaceCompositeInterface(this: s64, p_layerManager: s64, p_collidableInterfaceCompositeInterface: s64, p_collidableInterfaceCompositeInterface2: s64) s64 {
     var l_layerManager: s64 = p_layerManager;
     var l_collidableInterfaceCompositeInterface: s64 = p_collidableInterfaceCompositeInterface;
     var l_collidableInterfaceCompositeInterface2: s64 = p_collidableInterfaceCompositeInterface2;

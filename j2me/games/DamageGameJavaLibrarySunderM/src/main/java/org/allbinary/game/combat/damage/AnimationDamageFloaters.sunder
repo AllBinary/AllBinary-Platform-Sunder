@@ -47,16 +47,16 @@ func AnimationDamageFloaters__init_4(this: s64, p_layerInterface: s64, p_animati
     AnimationDamageFloaters__uset_animationInterfaceArray(this, l_animationInterfaceArray);
     if true {
         var l_index: s64 = ji((jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)) -% 1s64));
-        var jfirst_N71435: bool = true;
+        var jfirst_N72755: bool = true;
         for true {
-            if (not jfirst_N71435) {
+            if (not jfirst_N72755) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N71435 = false;
+            jfirst_N72755 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
-            jm_setFrame_1__hI(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) -% 1s64)));
+            jm_setFrame_1__hU(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index), ji((jm_getSize_0(jr_aget(AnimationDamageFloaters__uget_animationInterfaceArray(this), l_index)) -% 1s64)));
             if (jexc != 0s64) {
                 break;
             }
@@ -102,7 +102,7 @@ func AnimationDamageFloaters__m_add_1__pI(this: s64, p_damage: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func AnimationDamageFloaters__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func AnimationDamageFloaters__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     for true {
         var l_viewPosition: s64 = jm_getViewPosition_0(AnimationDamageFloaters__uget_layerInterface(this));
@@ -119,12 +119,12 @@ func AnimationDamageFloaters__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
         }
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N72163: bool = true;
+            var jfirst_N73483: bool = true;
             for true {
-                if (not jfirst_N72163) {
+                if (not jfirst_N73483) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N72163 = false;
+                jfirst_N73483 = false;
                 if (not jt(jb((l_index < jr_alen(AnimationDamageFloaters__uget_animationInterfaceArray(this)))))) {
                     break;
                 }

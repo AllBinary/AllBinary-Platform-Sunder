@@ -72,7 +72,7 @@ func LockedFeatureNotificationUtil__s_getInstance_0() s64 {
     return 0s64;
 }
 func LockedFeatureNotificationUtil__m_fire_0(this: s64) s64 {
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -83,9 +83,9 @@ func LockedFeatureNotificationUtil__m_fire_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func LockedFeatureNotificationUtil__m_fireWithColor_1__pO(this: s64, p_basicColor: s64) s64 {
+func LockedFeatureNotificationUtil__m_fireWithColor_1__pO__xBasicColor(this: s64, p_basicColor: s64) s64 {
     var l_basicColor: s64 = p_basicColor;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }

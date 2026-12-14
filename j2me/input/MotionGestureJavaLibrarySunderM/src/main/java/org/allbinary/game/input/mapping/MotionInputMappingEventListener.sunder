@@ -47,7 +47,7 @@ func MotionInputMappingEventListener__new_0() s64 {
     return this;
     return 0s64;
 }
-func MotionInputMappingEventListener__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func MotionInputMappingEventListener__m_onEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
     if (jexc != 0s64) {
@@ -56,13 +56,13 @@ func MotionInputMappingEventListener__m_onEvent_1__pO(this: s64, p_eventObject: 
     return 0s64;
     return 0s64;
 }
-func MotionInputMappingEventListener__m_onInputMappingEvent_1__pO(this: s64, p_inputMappingEvent: s64) s64 {
+func MotionInputMappingEventListener__m_onInputMappingEvent_1__pO__xInputMappingEvent(this: s64, p_inputMappingEvent: s64) s64 {
     var l_inputMappingEvent: s64 = p_inputMappingEvent;
     jm_updateAll_0(GameKeyCompleteMotionGestureInputEventFactory__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_updateAll_1__hU(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent));
+    jm_updateAll_1__hU__xInputToGameKeyMapping(BasicTouchInputFactory__s_getInstance_0(), jm_getInputToGameKeyMapping_0(l_inputMappingEvent));
     if (jexc != 0s64) {
         return 0s64;
     }

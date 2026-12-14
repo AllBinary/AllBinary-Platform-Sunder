@@ -74,7 +74,7 @@ func GameNotificationHud__new_4(p_location: s64, p_direction: s64, p_bufferZone:
     return this;
     return 0s64;
 }
-func GameNotificationHud__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func GameNotificationHud__m_onEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
     if (jexc != 0s64) {
@@ -83,7 +83,7 @@ func GameNotificationHud__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameNotificationHud__m_onGameNotificationEvent_1__pO(this: s64, p_gameNotificationEvent: s64) s64 {
+func GameNotificationHud__m_onGameNotificationEvent_1__pO__xGameNotificationEvent(this: s64, p_gameNotificationEvent: s64) s64 {
     var l_gameNotificationEvent: s64 = p_gameNotificationEvent;
     if jt(jb((GameNotificationHud__uget_lastGameNotificationEvent(this) != l_gameNotificationEvent))) {
         GameNotificationHud__uset_lastGameNotificationEvent(this, l_gameNotificationEvent);
@@ -92,14 +92,14 @@ func GameNotificationHud__m_onGameNotificationEvent_1__pO(this: s64, p_gameNotif
             return 0s64;
         }
     }
-    jm_add_4__hSUUU(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
+    jm_add_4__hSUUU__xString_Integer_BasicColor_Boolean(this, jm_getString_0(l_gameNotificationEvent), jm_getSeconds_0(l_gameNotificationEvent), jm_getBasicColorP_0(l_gameNotificationEvent), jm_getPermanent_0(l_gameNotificationEvent));
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-func GameNotificationHud__m_add_4__pSOOO(this: s64, p_string: s64, p_seconds: s64, p_basicColor: s64, p_permanent: s64) s64 {
+func GameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this: s64, p_string: s64, p_seconds: s64, p_basicColor: s64, p_permanent: s64) s64 {
     var l_string: s64 = p_string;
     var l_seconds: s64 = p_seconds;
     var l_basicColor: s64 = p_basicColor;
@@ -111,7 +111,7 @@ func GameNotificationHud__m_processTick_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameNotificationHud__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func GameNotificationHud__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     return 0s64;
     return 0s64;

@@ -80,9 +80,9 @@ func J2MEKeyFactory__m_init_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = jr_alen(l_gameKeyArray);
-        var jfirst_N67387: bool = true;
+        var jfirst_N67042: bool = true;
         for true {
-            jfirst_N67387 = false;
+            jfirst_N67042 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -98,7 +98,7 @@ func J2MEKeyFactory__m_init_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func J2MEKeyFactory__m_isSubmission_1__pO(this: s64, p_input: s64) s64 {
+func J2MEKeyFactory__m_isSubmission_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this))))) {
         return 1s64;
@@ -107,7 +107,7 @@ func J2MEKeyFactory__m_isSubmission_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func J2MEKeyFactory__m_isDelete_1__pO(this: s64, p_input: s64) s64 {
+func J2MEKeyFactory__m_isDelete_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == jgetf_GAME_D(J2MEKeyFactory__uget_gameKeyFactory(this))))) {
         return 1s64;
@@ -116,13 +116,13 @@ func J2MEKeyFactory__m_isDelete_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func J2MEKeyFactory__m_isBackSpace_1__pO(this: s64, p_input: s64) s64 {
+func J2MEKeyFactory__m_isBackSpace_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     return 0s64;
     return 0s64;
     return 0s64;
 }
-func J2MEKeyFactory__m_isUp_1__pO(this: s64, p_input: s64) s64 {
+func J2MEKeyFactory__m_isUp_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == jgetf_UP(J2MEKeyFactory__uget_gameKeyFactory(this))))) {
         return 1s64;
@@ -131,7 +131,7 @@ func J2MEKeyFactory__m_isUp_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func J2MEKeyFactory__m_isDown_1__pO(this: s64, p_input: s64) s64 {
+func J2MEKeyFactory__m_isDown_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == jgetf_DOWN(J2MEKeyFactory__uget_gameKeyFactory(this))))) {
         return 1s64;
@@ -140,7 +140,7 @@ func J2MEKeyFactory__m_isDown_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func J2MEKeyFactory__m_isLeft_1__pO(this: s64, p_input: s64) s64 {
+func J2MEKeyFactory__m_isLeft_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == jgetf_LEFT(J2MEKeyFactory__uget_gameKeyFactory(this))))) {
         return 1s64;
@@ -149,7 +149,7 @@ func J2MEKeyFactory__m_isLeft_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func J2MEKeyFactory__m_isRight_1__pO(this: s64, p_input: s64) s64 {
+func J2MEKeyFactory__m_isRight_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == jgetf_RIGHT(J2MEKeyFactory__uget_gameKeyFactory(this))))) {
         return 1s64;
@@ -158,7 +158,7 @@ func J2MEKeyFactory__m_isRight_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func J2MEKeyFactory__m_isEnter_1__pO(this: s64, p_input: s64) s64 {
+func J2MEKeyFactory__m_isEnter_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == jgetf_FIRE(J2MEKeyFactory__uget_gameKeyFactory(this))))) {
         return 1s64;

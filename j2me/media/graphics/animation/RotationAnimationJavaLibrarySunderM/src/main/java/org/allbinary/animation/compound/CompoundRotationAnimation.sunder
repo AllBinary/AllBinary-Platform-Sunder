@@ -112,7 +112,7 @@ func CompoundRotationAnimation__m_nextRotation_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func CompoundRotationAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+func CompoundRotationAnimation__m_setSequence_1__pA__xintA(this: s64, p_sequence: s64) s64 {
     var l_sequence: s64 = p_sequence;
     return 0s64;
     return 0s64;
@@ -122,7 +122,7 @@ func CompoundRotationAnimation__m_getSequence_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func CompoundRotationAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func CompoundRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -133,7 +133,7 @@ func CompoundRotationAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_
     return 0s64;
     return 0s64;
 }
-func CompoundRotationAnimation__m_paintThreedXYZ_4__pOIII(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+func CompoundRotationAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -199,7 +199,7 @@ func CompoundRotationAnimation__m_setAnimation_1__pI(this: s64, p_index: s64) s6
     return 0s64;
     return 0s64;
 }
-func CompoundRotationAnimation__m_setFrameByDirection_1__pO(this: s64, p_direction: s64) s64 {
+func CompoundRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: s64, p_direction: s64) s64 {
     var l_direction: s64 = p_direction;
     jm_setFrameByDirection_1__hO__xDirection(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(this))), l_direction);
     if (jexc != 0s64) {
@@ -208,7 +208,7 @@ func CompoundRotationAnimation__m_setFrameByDirection_1__pO(this: s64, p_directi
     return 0s64;
     return 0s64;
 }
-func CompoundRotationAnimation__m_setFrameToAngle_1__pO(this: s64, p_angle: s64) s64 {
+func CompoundRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: s64, p_angle: s64) s64 {
     var l_angle: s64 = p_angle;
     jm_setFrameToAngle_1__hO__xAngle(jr_aget(CompoundRotationAnimation__uget_animationInterfaceArray(this), jm_getIndex_0(CompoundRotationAnimation__uget_circularIndexUtil(this))), l_angle);
     if (jexc != 0s64) {
@@ -217,7 +217,7 @@ func CompoundRotationAnimation__m_setFrameToAngle_1__pO(this: s64, p_angle: s64)
     return 0s64;
     return 0s64;
 }
-func CompoundRotationAnimation__m_adjustFrameToAngle_1__pO(this: s64, p_newAngle: s64) s64 {
+func CompoundRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: s64, p_newAngle: s64) s64 {
     var l_newAngle: s64 = p_newAngle;
     jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle));
     if (jexc != 0s64) {
@@ -245,19 +245,19 @@ func CompoundRotationAnimation__m_getAnimationInterfaceArray_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA(this: s64, p_animationInterfaceArray: s64) s64 {
+func CompoundRotationAnimation__m_setAnimationInterfaceArray_1__pA__xRotationAnimationA(this: s64, p_animationInterfaceArray: s64) s64 {
     var l_animationInterfaceArray: s64 = p_animationInterfaceArray;
     CompoundRotationAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
     return 0s64;
     return 0s64;
 }
-func CompoundRotationAnimation__m_set_1__pO(this: s64, p_gl: s64) s64 {
+func CompoundRotationAnimation__m_set_1__pO__xGL(this: s64, p_gl: s64) s64 {
     var l_gl: s64 = p_gl;
     if true {
         var l_index: s64 = jr_alen(CompoundRotationAnimation__uget_animationInterfaceArray(this));
-        var jfirst_N71590: bool = true;
+        var jfirst_N70983: bool = true;
         for true {
-            jfirst_N71590 = false;
+            jfirst_N70983 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }

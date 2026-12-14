@@ -66,7 +66,7 @@ func MidletExitProcessorFactory__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func MidletExitProcessorFactory__m_getExitInstance_1__pO(this: s64, p_midlet: s64) s64 {
+func MidletExitProcessorFactory__m_getExitInstance_1__pO__xMIDlet(this: s64, p_midlet: s64) s64 {
     var l_midlet: s64 = p_midlet;
     if jt(jb((jt(AppletUtil__s_isAppletLoader_1__hO__xMIDlet(l_midlet)) or jt(J2MEUtil__s_isJ2ME_0())))) {
         return Processor__s_getInstance_0();

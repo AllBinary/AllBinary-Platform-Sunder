@@ -75,7 +75,7 @@ func GameFeatureFormUtil__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: s64, p_hashtable: s64, p_name: s64, p_option: s64) s64 {
+func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI__xABHashtable_String_int(this: s64, p_hashtable: s64, p_name: s64, p_option: s64) s64 {
     var l_hashtable: s64 = p_hashtable;
     var l_name: s64 = p_name;
     var l_option: s64 = p_option;
@@ -103,12 +103,12 @@ func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: s64, p_hashtable: s64, 
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N81198: bool = true;
+        var jfirst_N80009: bool = true;
         for true {
-            if (not jfirst_N81198) {
+            if (not jfirst_N80009) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N81198 = false;
+            jfirst_N80009 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -143,7 +143,7 @@ func GameFeatureFormUtil__m_getChoiceGroup_3__pOSI(this: s64, p_hashtable: s64, 
     return 0s64;
     return 0s64;
 }
-func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: s64, p_form: s64, p_hashtable: s64, p_option: s64) s64 {
+func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI__xCommandForm_ABHashtable_int(this: s64, p_form: s64, p_hashtable: s64, p_option: s64) s64 {
     var l_form: s64 = p_form;
     var l_hashtable: s64 = p_hashtable;
     var l_option: s64 = p_option;
@@ -164,12 +164,12 @@ func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: s64, p_form: s64, p_has
     var l_name: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N82015: bool = true;
+        var jfirst_N80826: bool = true;
         for true {
-            if (not jfirst_N82015) {
+            if (not jfirst_N80826) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N82015 = false;
+            jfirst_N80826 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -197,7 +197,7 @@ func GameFeatureFormUtil__m_addChoiceGroup_3__pOOI(this: s64, p_form: s64, p_has
     return 0s64;
     return 0s64;
 }
-func GameFeatureFormUtil__m_setDefault_1__pO(this: s64, p_form: s64) s64 {
+func GameFeatureFormUtil__m_setDefault_1__pO__xCommandForm(this: s64, p_form: s64) s64 {
     var l_form: s64 = p_form;
     var l_size: s64 = jm_size_0(l_form);
     if (jexc != 0s64) {
@@ -205,12 +205,12 @@ func GameFeatureFormUtil__m_setDefault_1__pO(this: s64, p_form: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N82505: bool = true;
+        var jfirst_N81316: bool = true;
         for true {
-            if (not jfirst_N82505) {
+            if (not jfirst_N81316) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N82505 = false;
+            jfirst_N81316 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

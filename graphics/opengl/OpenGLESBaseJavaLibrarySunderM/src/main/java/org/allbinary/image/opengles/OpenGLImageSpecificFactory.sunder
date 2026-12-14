@@ -75,7 +75,7 @@ func OpenGLImageSpecificFactory__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func OpenGLImageSpecificFactory__m_setImageFactory_1__pO(this: s64, p_imageFactory: s64) s64 {
+func OpenGLImageSpecificFactory__m_setImageFactory_1__pO__xOpenGLImageFactory(this: s64, p_imageFactory: s64) s64 {
     var l_imageFactory: s64 = p_imageFactory;
     OpenGLImageSpecificFactory__uset_imageFactory(this, l_imageFactory);
     PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_c98ebd7af082, startof("Selected Image Factory: \0"), 24s64)), jm_toString_1__hO(StringUtil__s_getInstance_0(), OpenGLImageSpecificFactory__uget_imageFactory(this)))), this, jr_literal(&jls_a0f3a1c9d82c, startof("setImageFactory\0"), 15s64));

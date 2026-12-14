@@ -84,7 +84,7 @@ func SmallBasicColorCacheFactory__new_0() s64 {
     return this;
     return 0s64;
 }
-func SmallBasicColorCacheFactory__m_add_1__pO(this: s64, p_basicDefaultColor: s64) s64 {
+func SmallBasicColorCacheFactory__m_add_1__pO__xBasicColor(this: s64, p_basicDefaultColor: s64) s64 {
     var l_basicDefaultColor: s64 = p_basicDefaultColor;
     jr_aset(SmallBasicColorCacheFactory__uget_BASIC_COLOR_ARRAY(this), SmallBasicColorCacheFactory__uget_colorIndex(this), l_basicDefaultColor);
     if (jexc != 0s64) {
@@ -103,12 +103,12 @@ func SmallBasicColorCacheFactory__m_getAndOrCreate_1__pI(this: s64, p_colorAsInt
     var l_basicColor: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N66862: bool = true;
+        var jfirst_N66581: bool = true;
         for true {
-            if (not jfirst_N66862) {
+            if (not jfirst_N66581) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N66862 = false;
+            jfirst_N66581 = false;
             if (not jt(jb((l_index < SmallBasicColorCacheFactory__uget_SIZE(this))))) {
                 break;
             }

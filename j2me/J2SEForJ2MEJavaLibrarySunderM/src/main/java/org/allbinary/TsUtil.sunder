@@ -78,13 +78,13 @@ func TsUtil__m_intBitsToFloat_1__pI(this: s64, p_bits: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func TsUtil__m_hashCode_1__pO(this: s64, p_anyType: s64) s64 {
+func TsUtil__m_hashCode_1__pO__xAny(this: s64, p_anyType: s64) s64 {
     var l_anyType: s64 = p_anyType;
     return jm_hashCode_0(l_anyType);
     return 0s64;
     return 0s64;
 }
-func TsUtil__m_waitFor_2__pOL(this: s64, p_any: s64, p_timeoutMillis: s64) s64 {
+func TsUtil__m_waitFor_2__pOL__xAny_long(this: s64, p_any: s64, p_timeoutMillis: s64) s64 {
     var l_any: s64 = p_any;
     var l_timeoutMillis: s64 = p_timeoutMillis;
     var l_anyType: s64 = l_any;
@@ -95,7 +95,7 @@ func TsUtil__m_waitFor_2__pOL(this: s64, p_any: s64, p_timeoutMillis: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func TsUtil__m_getRecord_2__pOI(this: s64, p_anyType: s64, p_recordId: s64) s64 {
+func TsUtil__m_getRecord_2__pOI__xAny_int(this: s64, p_anyType: s64, p_recordId: s64) s64 {
     var l_anyType: s64 = p_anyType;
     var l_recordId: s64 = p_recordId;
     var l_recordStore: s64 = l_anyType;
@@ -105,7 +105,7 @@ func TsUtil__m_getRecord_2__pOI(this: s64, p_anyType: s64, p_recordId: s64) s64 
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_getRecord_3__hIAI(l_recordStore, l_recordId, l_data, 0s64);
+        jm_getRecord_3__hIAI__xint_byteA_int(l_recordStore, l_recordId, l_data, 0s64);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -134,16 +134,16 @@ func TsUtil__m_equalIgnoreCase_2__pSS(this: s64, p_a: s64, p_b: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func TsUtil__m_equalsNotstring_2__pOO(this: s64, p_anyType: s64, p_object2: s64) s64 {
+func TsUtil__m_equalsNotstring_2__pOO__xAny_Any(this: s64, p_anyType: s64, p_object2: s64) s64 {
     var l_anyType: s64 = p_anyType;
     var l_object2: s64 = p_object2;
     return jm_equals_1__hO__xAny(l_anyType, l_object2);
     return 0s64;
     return 0s64;
 }
-func TsUtil__m_getClassClassLoader_1__pO(this: s64, p_anyType: s64) s64 {
+func TsUtil__m_getClassClassLoader_1__pO__xAny(this: s64, p_anyType: s64) s64 {
     var l_anyType: s64 = p_anyType;
-    return jm_getClassLoader_0(jr_classNameOf(l_anyType));
+    return jm_getClassLoader_0(jr_classOfObject(l_anyType));
     return 0s64;
     return 0s64;
 }
@@ -165,7 +165,7 @@ func TsUtil__m_getByteArray_1__pS(this: s64, p_string: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func TsUtil__m_isItemListener_1__pO(this: s64, p_owner: s64) s64 {
+func TsUtil__m_isItemListener_1__pO__xDisplayable(this: s64, p_owner: s64) s64 {
     var l_owner: s64 = p_owner;
     if jt(jb(jisa(jclass(l_owner), jcid_Form))) {
         return 1s64;

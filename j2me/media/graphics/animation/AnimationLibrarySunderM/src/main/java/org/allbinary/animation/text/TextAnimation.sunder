@@ -83,7 +83,7 @@ func TextAnimation__new_2(p_text: s64, p_animationBehavior: s64) s64 {
     return this;
     return 0s64;
 }
-func TextAnimation__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func TextAnimation__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -124,7 +124,7 @@ func TextAnimation__m_nextFrame_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func TextAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func TextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -139,7 +139,7 @@ func TextAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y:
     return 0s64;
     return 0s64;
 }
-func TextAnimation__m_paintXYNoUpdate_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func TextAnimation__m_paintXYNoUpdate_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -150,12 +150,12 @@ func TextAnimation__m_paintXYNoUpdate_3__pOII(this: s64, p_graphics: s64, p_x: s
     var l_size: s64 = jr_alen(TextAnimation__uget_textArrayP(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N77363: bool = true;
+        var jfirst_N69981: bool = true;
         for true {
-            if (not jfirst_N77363) {
+            if (not jfirst_N69981) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N77363 = false;
+            jfirst_N69981 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -171,7 +171,7 @@ func TextAnimation__m_paintXYNoUpdate_3__pOII(this: s64, p_graphics: s64, p_x: s
     return 0s64;
     return 0s64;
 }
-func TextAnimation__m_setTextWithOnMeasure_2__pSO(this: s64, p_text: s64, p_textChangeListener: s64) s64 {
+func TextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: s64, p_text: s64, p_textChangeListener: s64) s64 {
     var l_text: s64 = p_text;
     var l_textChangeListener: s64 = p_textChangeListener;
     jm_setText_1__hS(this, l_text);
@@ -229,12 +229,12 @@ func TextAnimation__m_setText_1__pS(this: s64, p_text: s64) s64 {
         }
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N78436: bool = true;
+            var jfirst_N71054: bool = true;
             for true {
-                if (not jfirst_N78436) {
+                if (not jfirst_N71054) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N78436 = false;
+                jfirst_N71054 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }

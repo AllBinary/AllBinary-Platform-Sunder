@@ -51,7 +51,7 @@ func PickupLayer__init_7(this: s64, p_name: s64, p_remoteInfo: s64, p_total: s64
         return 0s64;
     }
     PickupLayer__initFields(this);
-    jm_setCollidableInferface_1__hU(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
+    jm_setCollidableInferface_1__hU__xCollidableBaseBehavior(this, jm_createBehavior_0(CollidableAlwaysPickupNeverCollideBehaviorFactory__s_getInstance_0()));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -80,7 +80,7 @@ func PickupLayer__new_7(p_name: s64, p_remoteInfo: s64, p_total: s64, p_pickedUp
     return this;
     return 0s64;
 }
-func PickupLayer__m_init_2__pOO(this: s64, p_pickedUpLayerInterfaceFactoryInterface: s64, p_animationInterface: s64) s64 {
+func PickupLayer__m_init_2__pOO__xPickedUpLayerInterfaceFactoryInterface_Animation(this: s64, p_pickedUpLayerInterfaceFactoryInterface: s64, p_animationInterface: s64) s64 {
     var l_pickedUpLayerInterfaceFactoryInterface: s64 = p_pickedUpLayerInterfaceFactoryInterface;
     var l_animationInterface: s64 = p_animationInterface;
     PickupLayer__uset_pickedUpLayerInterfaceFactoryInterface(this, l_pickedUpLayerInterfaceFactoryInterface);
@@ -103,7 +103,7 @@ func PickupLayer__m_initXYZ_3__pIII(this: s64, p_x: s64, p_y: s64, p_z: s64) s64
     return 0s64;
     return 0s64;
 }
-func PickupLayer__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func PickupLayer__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_viewPosition: s64 = jm_getViewPosition_0(this);
     if (jexc != 0s64) {
@@ -124,7 +124,7 @@ func PickupLayer__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PickupLayer__m_paintThreed_1__pO(this: s64, p_graphics: s64) s64 {
+func PickupLayer__m_paintThreed_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_viewPosition: s64 = jm_getViewPosition_0(this);
     if (jexc != 0s64) {
@@ -187,7 +187,7 @@ func PickupLayer__m_getDamage_1__pI(this: s64, p_damageType: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PickupLayer__m_set_1__pO(this: s64, p_gl: s64) s64 {
+func PickupLayer__m_set_1__pO__xGL(this: s64, p_gl: s64) s64 {
     var l_gl: s64 = p_gl;
     var l_openGLSurfaceChangedInterface: s64 = PickupLayer__uget_animationInterface(this);
     jm_set_1__hO__xGL(l_openGLSurfaceChangedInterface, l_gl);

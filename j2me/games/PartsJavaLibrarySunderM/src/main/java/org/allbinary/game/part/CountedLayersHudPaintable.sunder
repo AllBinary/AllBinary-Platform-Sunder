@@ -80,7 +80,7 @@ func CountedLayersHudPaintable__new_5(p_partInterfaceArray: s64, p_dropSize: s64
     return this;
     return 0s64;
 }
-func CountedLayersHudPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func CountedLayersHudPaintable__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -107,7 +107,7 @@ func CountedLayersHudPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics:
     return 0s64;
     return 0s64;
 }
-func CountedLayersHudPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func CountedLayersHudPaintable__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_process_1__hO__xGraphics(CountedLayersHudPaintable__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
@@ -127,12 +127,12 @@ func CountedLayersHudPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_charArray: s64 = 0s64;
     if true {
         var l_index: s64 = CountedLayersHudPaintable__uget_startIndex(this);
-        var jfirst_N73085: bool = true;
+        var jfirst_N74799: bool = true;
         for true {
-            if (not jfirst_N73085) {
+            if (not jfirst_N74799) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N73085 = false;
+            jfirst_N74799 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -170,7 +170,7 @@ func CountedLayersHudPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0s64, jr_alen(l_charArray), ji((l_widthEdge -% jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0s64);
+                jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0s64, jr_alen(l_charArray), ji((l_widthEdge -% jm_getXOffset_0(l_countedLayerInterfaceFactory))), l_y, 0s64);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -194,7 +194,7 @@ func CountedLayersHudPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func CountedLayersHudPaintable__m_paintThreed_1__pO(this: s64, p_graphics: s64) s64 {
+func CountedLayersHudPaintable__m_paintThreed_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     return 0s64;
     return 0s64;

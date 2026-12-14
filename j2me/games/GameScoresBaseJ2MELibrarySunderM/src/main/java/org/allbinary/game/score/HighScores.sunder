@@ -63,7 +63,7 @@ func HighScores__new_3(p_name: s64, p_heading: s64, p_columnTwoHeading: s64) s64
     return this;
     return 0s64;
 }
-func HighScores__m_setList_1__pO(this: s64, p_orderedHighScoresList: s64) s64 {
+func HighScores__m_setList_1__pO__xBasicArrayList(this: s64, p_orderedHighScoresList: s64) s64 {
     var l_orderedHighScoresList: s64 = p_orderedHighScoresList;
     HighScores__uset_orderedHighScoresList(this, l_orderedHighScoresList);
     return 0s64;
@@ -84,7 +84,7 @@ func HighScores__m_getTotal_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HighScores__m_addHighScore_1__pO(this: s64, p_newHighScore: s64) s64 {
+func HighScores__m_addHighScore_1__pO__xHighScore(this: s64, p_newHighScore: s64) s64 {
     var l_newHighScore: s64 = p_newHighScore;
     jm_add_1__hO__xHighScore(HighScores__uget_orderedHighScoresList(this), l_newHighScore);
     if (jexc != 0s64) {
@@ -108,7 +108,7 @@ func HighScores__m_getColumnTwoHeading_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HighScores__m_isBestScore_1__pO(this: s64, p_newHighScore: s64) s64 {
+func HighScores__m_isBestScore_1__pO__xHighScore(this: s64, p_newHighScore: s64) s64 {
     var l_newHighScore: s64 = p_newHighScore;
     return 0s64;
     return 0s64;

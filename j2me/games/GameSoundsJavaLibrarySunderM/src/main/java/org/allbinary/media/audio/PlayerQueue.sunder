@@ -72,7 +72,7 @@ func PlayerQueue__new_1(p_max: s64) s64 {
     return this;
     return 0s64;
 }
-func PlayerQueue__m_add_1__pO(this: s64, p_sound: s64) s64 {
+func PlayerQueue__m_add_1__pO__xSound(this: s64, p_sound: s64) s64 {
     var l_sound: s64 = p_sound;
     for true {
         if jt(jnot(jm_contains_1__hO__xSound(PlayerQueue__uget_list(this), l_sound))) {
@@ -126,7 +126,11 @@ func PlayerQueue__m_process_0(this: s64) s64 {
             }
             l_played = 1s64;
         }
-        return l_played;
+        var jreturn_N67701: s64 = l_played;
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N67701;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {

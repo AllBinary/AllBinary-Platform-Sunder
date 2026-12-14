@@ -275,7 +275,7 @@ func DemoCanvas__new_7(p_abeClientInformation: s64, p_commandListener: s64, p_hi
     return this;
     return 0s64;
 }
-func DemoCanvas__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func DemoCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
     if (jexc != 0s64) {
@@ -284,7 +284,7 @@ func DemoCanvas__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_onDisplayChangeEvent_1__pO(this: s64, p_displayChangeEvent: s64) s64 {
+func DemoCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: s64, p_displayChangeEvent: s64) s64 {
     var l_displayChangeEvent: s64 = p_displayChangeEvent;
     for true {
         jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(DemoCanvas__uget_commonLabels(this))), jm_toString_0(DemoCanvas__uget_displayInfo(this)))), this, jgetf_ON_DISPLAY_CHANGE_EVENT(DemoCanvas__uget_canvasStrings(this)));
@@ -415,7 +415,7 @@ func DemoCanvas__m_getCustomCommands_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
+func DemoCanvas__m_initCommands_1__pO__xCommandListener(this: s64, p_cmdListener: s64) s64 {
     var l_cmdListener: s64 = p_cmdListener;
     jm_removeAllCommands_0(this);
     if (jexc != 0s64) {
@@ -428,12 +428,12 @@ func DemoCanvas__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
     var l_size: s64 = jr_alen(l_commandArray);
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N106765: bool = true;
+        var jfirst_N106842: bool = true;
         for true {
-            if (not jfirst_N106765) {
+            if (not jfirst_N106842) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N106765 = false;
+            jfirst_N106842 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -462,14 +462,14 @@ func DemoCanvas__m_initPostPaint_0(this: s64) s64 {
     return 0s64;
 }
 func DemoCanvas__m_mediaInit_0(this: s64) s64 {
-    AllBinaryMediaManager__s_init_1__hU(EarlySoundsFactory__s_getInstance_0());
+    AllBinaryMediaManager__s_init_1__hU__xEarlySoundsFactory(EarlySoundsFactory__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_itemStateChanged_1__pO(this: s64, p_item: s64) s64 {
+func DemoCanvas__m_itemStateChanged_1__pO__xLcduiItem(this: s64, p_item: s64) s64 {
     var l_item: s64 = p_item;
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(DemoCanvas__uget_commonStrings(this)), this);
     if (jexc != 0s64) {
@@ -760,7 +760,7 @@ func DemoCanvas__m_isGameOver_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_setLoadStateHashtable_1__pO(this: s64, p_hashtable: s64) s64 {
+func DemoCanvas__m_setLoadStateHashtable_1__pO__xABHashtable(this: s64, p_hashtable: s64) s64 {
     var l_hashtable: s64 = p_hashtable;
     jm_putF_3__hSOS(DemoCanvas__uget_logUtil(this), jr_literal(&jls_22cfcfc9b4b6, startof("Trying to continue a demo lol - only continue a game canvas not the demo\0"), 72s64), this, jr_literal(&jls_37361f9b03e7, startof("setLoadStateHashtable\0"), 21s64));
     if (jexc != 0s64) {
@@ -792,7 +792,7 @@ func DemoCanvas__m_setHighScoreSubmitted_1__pZ(this: s64, p_isNotUsed: s64) s64 
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func DemoCanvas__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_paint_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics);
     if (jexc != 0s64) {
@@ -825,7 +825,7 @@ func DemoCanvas__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_paintThreed_1__pO(this: s64, p_graphics: s64) s64 {
+func DemoCanvas__m_paintThreed_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_paintThreed_1__hO__xGraphics(DemoCanvas__uget_paintableInterface(this), l_graphics);
     if (jexc != 0s64) {
@@ -1472,7 +1472,7 @@ func DemoCanvas__m_end_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_setGameState_1__pO(this: s64, p_gameState: s64) s64 {
+func DemoCanvas__m_setGameState_1__pO__xGameState(this: s64, p_gameState: s64) s64 {
     var l_gameState: s64 = p_gameState;
     return 0s64;
     return 0s64;
@@ -1523,7 +1523,7 @@ func DemoCanvas__m_getRealHighScoresPaintable_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_setSpecialAnimationInterface_1__pO(this: s64, p_specialAnimationInterface: s64) s64 {
+func DemoCanvas__m_setSpecialAnimationInterface_1__pO__xSpecialAnimation(this: s64, p_specialAnimationInterface: s64) s64 {
     var l_specialAnimationInterface: s64 = p_specialAnimationInterface;
     jm_setFrame_1__hI(l_specialAnimationInterface, 0s64);
     if (jexc != 0s64) {
@@ -1538,7 +1538,7 @@ func DemoCanvas__m_getSpecialAnimationInterface_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_setPaintableInterface_1__pO(this: s64, p_paintableInterface: s64) s64 {
+func DemoCanvas__m_setPaintableInterface_1__pO__xPaintableInterface(this: s64, p_paintableInterface: s64) s64 {
     var l_paintableInterface: s64 = p_paintableInterface;
     DemoCanvas__uset_paintableInterface(this, l_paintableInterface);
     return 0s64;
@@ -1549,7 +1549,7 @@ func DemoCanvas__m_getPaintableInterface_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_setDefaultPaintableInterface_1__pO(this: s64, p_defaultPaintableInterface: s64) s64 {
+func DemoCanvas__m_setDefaultPaintableInterface_1__pO__xPaintable(this: s64, p_defaultPaintableInterface: s64) s64 {
     var l_defaultPaintableInterface: s64 = p_defaultPaintableInterface;
     DemoCanvas__uset_defaultPaintableInterface(this, l_defaultPaintableInterface);
     return 0s64;
@@ -1565,7 +1565,7 @@ func DemoCanvas__m_getHighScoresFactoryInterface_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_setMenuInputProcessor_1__pO(this: s64, p_menuInputProcessor: s64) s64 {
+func DemoCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this: s64, p_menuInputProcessor: s64) s64 {
     var l_menuInputProcessor: s64 = p_menuInputProcessor;
     DemoCanvas__uset_menuInputProcessor(this, l_menuInputProcessor);
     return 0s64;
@@ -1581,7 +1581,7 @@ func DemoCanvas__m_getMenuForm_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_setMenuForm_1__pO(this: s64, p_menuForm: s64) s64 {
+func DemoCanvas__m_setMenuForm_1__pO__xScrollSelectionForm(this: s64, p_menuForm: s64) s64 {
     var l_menuForm: s64 = p_menuForm;
     DemoCanvas__uset_menuForm(this, l_menuForm);
     return 0s64;
@@ -1597,7 +1597,7 @@ func DemoCanvas__m_getOverlayPaintable_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func DemoCanvas__m_setBasicGameDemoPaintable_1__pO(this: s64, p_basicGameDemoPaintable: s64) s64 {
+func DemoCanvas__m_setBasicGameDemoPaintable_1__pO__xStatePaintable(this: s64, p_basicGameDemoPaintable: s64) s64 {
     var l_basicGameDemoPaintable: s64 = p_basicGameDemoPaintable;
     DemoCanvas__uset_basicGameDemoPaintable(this, l_basicGameDemoPaintable);
     return 0s64;

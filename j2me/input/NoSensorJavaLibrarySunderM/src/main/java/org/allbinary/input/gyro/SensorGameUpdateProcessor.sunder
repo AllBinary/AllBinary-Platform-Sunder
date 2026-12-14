@@ -52,7 +52,7 @@ func SensorGameUpdateProcessor__new_0() s64 {
     return this;
     return 0s64;
 }
-func SensorGameUpdateProcessor__m_setInputSensor_1__pO(this: s64, p_inputSensor: s64) s64 {
+func SensorGameUpdateProcessor__m_setInputSensor_1__pO__xAllBinarySensor(this: s64, p_inputSensor: s64) s64 {
     var l_inputSensor: s64 = p_inputSensor;
     SensorGameUpdateProcessor__uset_inputSensor(this, l_inputSensor);
     return 0s64;
@@ -63,12 +63,12 @@ func SensorGameUpdateProcessor__m_getInputSensor_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func SensorGameUpdateProcessor__m_process_1__pO(this: s64, p_anyType: s64) s64 {
+func SensorGameUpdateProcessor__m_process_1__pO__xAny(this: s64, p_anyType: s64) s64 {
     var l_anyType: s64 = p_anyType;
     return 0s64;
     return 0s64;
 }
-func SensorGameUpdateProcessor__m_sendNotifications_1__pO(this: s64, p_anyType: s64) s64 {
+func SensorGameUpdateProcessor__m_sendNotifications_1__pO__xAny(this: s64, p_anyType: s64) s64 {
     var l_anyType: s64 = p_anyType;
     return 0s64;
     return 0s64;
@@ -83,7 +83,7 @@ func SensorGameUpdateProcessor__m_isAnySensor_0(this: s64) s64 {
     return 0s64;
 }
 func SensorGameUpdateProcessor__m_setNoSensors_0(this: s64) s64 {
-    jm_setInputSensor_1__hU(this, NoAllBinarySensor__s_getInstance_0());
+    jm_setInputSensor_1__hU__xNoAllBinarySensor(this, NoAllBinarySensor__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }

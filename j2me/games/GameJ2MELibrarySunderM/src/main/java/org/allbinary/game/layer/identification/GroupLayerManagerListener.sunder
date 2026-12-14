@@ -88,12 +88,12 @@ func GroupLayerManagerListener__m_clear_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((l_size -% 1s64));
-        var jfirst_N72567: bool = true;
+        var jfirst_N81793: bool = true;
         for true {
-            if (not jfirst_N72567) {
+            if (not jfirst_N81793) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N72567 = false;
+            jfirst_N81793 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -113,7 +113,7 @@ func GroupLayerManagerListener__m_clear_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(this: s64, p_groupInterfaceCompositeInterface: s64) s64 {
+func GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO__xGroupInterfaceCompositeInterface(this: s64, p_groupInterfaceCompositeInterface: s64) s64 {
     var l_groupInterfaceCompositeInterface: s64 = p_groupInterfaceCompositeInterface;
     var l_groupInterfaceArray: s64 = jm_getGroupInterface_0(l_groupInterfaceCompositeInterface);
     if (jexc != 0s64) {
@@ -123,7 +123,7 @@ func GroupLayerManagerListener__m_getGroupSizeFromInterface_1__pO(this: s64, p_g
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_getGroupSize_1__pO(this: s64, p_groupInterface: s64) s64 {
+func GroupLayerManagerListener__m_getGroupSize_1__pO__xGroup(this: s64, p_groupInterface: s64) s64 {
     var l_groupInterface: s64 = p_groupInterface;
     var l_id: s64 = jm_getGroupId_0(l_groupInterface);
     if (jexc != 0s64) {
@@ -133,7 +133,7 @@ func GroupLayerManagerListener__m_getGroupSize_1__pO(this: s64, p_groupInterface
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_getList_1__pO(this: s64, p_groupInterface: s64) s64 {
+func GroupLayerManagerListener__m_getList_1__pO__xGroup(this: s64, p_groupInterface: s64) s64 {
     var l_groupInterface: s64 = p_groupInterface;
     var l_id: s64 = jm_getGroupId_0(l_groupInterface);
     if (jexc != 0s64) {
@@ -167,7 +167,7 @@ func GroupLayerManagerListener__m_getGroupSizeById_1__pI(this: s64, p_groupId: s
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this: s64, p_groupInterface: s64) s64 {
+func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO__xGroup(this: s64, p_groupInterface: s64) s64 {
     var l_groupInterface: s64 = p_groupInterface;
     var l_id: s64 = jm_getGroupId_0(l_groupInterface);
     if (jexc != 0s64) {
@@ -179,12 +179,12 @@ func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this: s64, p_grou
     }
     if true {
         var l_index: s64 = ji((l_size -% 1s64));
-        var jfirst_N73600: bool = true;
+        var jfirst_N82826: bool = true;
         for true {
-            if (not jfirst_N73600) {
+            if (not jfirst_N82826) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N73600 = false;
+            jfirst_N82826 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -210,7 +210,7 @@ func GroupLayerManagerListener__m_areAllOtherGroupsEmpty_1__pO(this: s64, p_grou
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_isIdInList_2__pIO(this: s64, p_id: s64, p_excludeGroupList: s64) s64 {
+func GroupLayerManagerListener__m_isIdInList_2__pIO__xint_BasicArrayList(this: s64, p_id: s64, p_excludeGroupList: s64) s64 {
     var l_id: s64 = p_id;
     var l_excludeGroupList: s64 = p_excludeGroupList;
     var l_size: s64 = jm_size_0(l_excludeGroupList);
@@ -222,12 +222,12 @@ func GroupLayerManagerListener__m_isIdInList_2__pIO(this: s64, p_id: s64, p_excl
     var l_groupId: s64 = 0s64;
     if true {
         var l_index: s64 = ji((l_size -% 1s64));
-        var jfirst_N74072: bool = true;
+        var jfirst_N83298: bool = true;
         for true {
-            if (not jfirst_N74072) {
+            if (not jfirst_N83298) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N74072 = false;
+            jfirst_N83298 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -238,12 +238,12 @@ func GroupLayerManagerListener__m_isIdInList_2__pIO(this: s64, p_id: s64, p_excl
             var l_size2: s64 = jr_alen(l_groupInterfaceArray);
             if true {
                 var l_index2: s64 = 0s64;
-                var jfirst_N74188: bool = true;
+                var jfirst_N83414: bool = true;
                 for true {
-                    if (not jfirst_N74188) {
+                    if (not jfirst_N83414) {
                         l_index2 = ji((l_index2 +% 1s64));
                     }
-                    jfirst_N74188 = false;
+                    jfirst_N83414 = false;
                     if (not jt(jb((l_index2 < l_size2)))) {
                         break;
                     }
@@ -272,7 +272,7 @@ func GroupLayerManagerListener__m_isIdInList_2__pIO(this: s64, p_id: s64, p_excl
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this: s64, p_excludeGroupList: s64, p_maxSize: s64) s64 {
+func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI__xBasicArrayList_int(this: s64, p_excludeGroupList: s64, p_maxSize: s64) s64 {
     var l_excludeGroupList: s64 = p_excludeGroupList;
     var l_maxSize: s64 = p_maxSize;
     var l_size: s64 = jm_size_0(GroupLayerManagerListener__uget_list(this));
@@ -281,12 +281,12 @@ func GroupLayerManagerListener__m_areAllOtherGroupsLessThan_2__pOI(this: s64, p_
     }
     if true {
         var l_index: s64 = ji((l_size -% 1s64));
-        var jfirst_N74589: bool = true;
+        var jfirst_N83815: bool = true;
         for true {
-            if (not jfirst_N74589) {
+            if (not jfirst_N83815) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N74589 = false;
+            jfirst_N83815 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -322,7 +322,7 @@ func GroupLayerManagerListener__m_init_1__pI(this: s64, p_total: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func GroupLayerManagerListener__m_onEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
     if (jexc != 0s64) {
@@ -331,7 +331,7 @@ func GroupLayerManagerListener__m_onEvent_1__pO(this: s64, p_eventObject: s64) s
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this: s64, p_layerManagerEvent: s64) s64 {
+func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO__xLayerManagerEvent(this: s64, p_layerManagerEvent: s64) s64 {
     var l_layerManagerEvent: s64 = p_layerManagerEvent;
     var l_layerInterface: s64 = jm_getLayerInterface_0(l_layerManagerEvent);
     if (jexc != 0s64) {
@@ -346,12 +346,12 @@ func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this: s64, p_l
     var l_groupList: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N75341: bool = true;
+        var jfirst_N84567: bool = true;
         for true {
-            if (not jfirst_N75341) {
+            if (not jfirst_N84567) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N75341 = false;
+            jfirst_N84567 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -384,7 +384,7 @@ func GroupLayerManagerListener__m_onCreateLayerManagerEvent_1__pO(this: s64, p_l
     return 0s64;
     return 0s64;
 }
-func GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this: s64, p_layerManagerEvent: s64) s64 {
+func GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO__xLayerManagerEvent(this: s64, p_layerManagerEvent: s64) s64 {
     var l_layerManagerEvent: s64 = p_layerManagerEvent;
     var l_layerInterface: s64 = jm_getLayerInterface_0(l_layerManagerEvent);
     if (jexc != 0s64) {
@@ -399,12 +399,12 @@ func GroupLayerManagerListener__m_onDeleteLayerManagerEvent_1__pO(this: s64, p_l
     var l_groupList: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N76006: bool = true;
+        var jfirst_N85232: bool = true;
         for true {
-            if (not jfirst_N76006) {
+            if (not jfirst_N85232) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N76006 = false;
+            jfirst_N85232 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -448,12 +448,12 @@ func GroupLayerManagerListener__m_log_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((l_size -% 1s64));
-        var jfirst_N76544: bool = true;
+        var jfirst_N85770: bool = true;
         for true {
-            if (not jfirst_N76544) {
+            if (not jfirst_N85770) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N76544 = false;
+            jfirst_N85770 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }

@@ -61,7 +61,7 @@ func KeyValueDrawCharArray__new_2(p_label: s64, p_x: s64) s64 {
     return this;
     return 0s64;
 }
-func KeyValueDrawCharArray__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func KeyValueDrawCharArray__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_labelWidth: s64 = ji((jm_stringWidth_1__hS(jm_getFont_0(l_graphics), KeyValueDrawCharArray__uget_LABEL(this)) -% jm_length_0(KeyValueDrawCharArray__uget_LABEL(this))));
     if (jexc != 0s64) {
@@ -75,7 +75,7 @@ func KeyValueDrawCharArray__m_updateMeasurement_1__pO(this: s64, p_graphics: s64
     return 0s64;
     return 0s64;
 }
-func KeyValueDrawCharArray__m_paint_2__pOI(this: s64, p_graphics: s64, p_y: s64) s64 {
+func KeyValueDrawCharArray__m_paint_2__pOI__xGraphics_int(this: s64, p_graphics: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_y: s64 = p_y;
     jm_process_1__hO__xGraphics(KeyValueDrawCharArray__uget_myFontProcessor(this), l_graphics);
@@ -93,7 +93,7 @@ func KeyValueDrawCharArray__m_paint_2__pOI(this: s64, p_graphics: s64, p_y: s64)
     return 0s64;
     return 0s64;
 }
-func KeyValueDrawCharArray__m_update_2__pAI(this: s64, p_value: s64, p_len: s64) s64 {
+func KeyValueDrawCharArray__m_update_2__pAI__xcharA_int(this: s64, p_value: s64, p_len: s64) s64 {
     var l_value: s64 = p_value;
     var l_len: s64 = p_len;
     KeyValueDrawCharArray__uset_value(this, l_value);

@@ -96,12 +96,12 @@ func Sounds__m_init_0(this: s64) s64 {
     }
     if true {
         var l_i: s64 = 0s64;
-        var jfirst_N82586: bool = true;
+        var jfirst_N84822: bool = true;
         for true {
-            if (not jfirst_N82586) {
+            if (not jfirst_N84822) {
                 l_i = ji((l_i +% 1s64));
             }
-            jfirst_N82586 = false;
+            jfirst_N84822 = false;
             if (not jt(jb((l_i < jr_alen(l_soundInterfaceArray))))) {
                 break;
             }
@@ -134,7 +134,7 @@ func Sounds__m_init_0(this: s64) s64 {
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_soundInterface));
+                jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classOfObject(l_soundInterface)));
                 if (jexc != 0s64) {
                     break;
                 }
@@ -183,12 +183,12 @@ func Sounds__m_stopAll_0(this: s64) s64 {
     var l_player: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N83543: bool = true;
+        var jfirst_N85779: bool = true;
         for true {
-            if (not jfirst_N83543) {
+            if (not jfirst_N85779) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N83543 = false;
+            jfirst_N85779 = false;
             if (not jt(jb((l_index < jr_alen(l_soundInterfaceArray))))) {
                 break;
             }
@@ -232,12 +232,12 @@ func Sounds__m_closeAll_0(this: s64) s64 {
     var l_player: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N84048: bool = true;
+        var jfirst_N86284: bool = true;
         for true {
-            if (not jfirst_N84048) {
+            if (not jfirst_N86284) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N84048 = false;
+            jfirst_N86284 = false;
             if (not jt(jb((l_index < jr_alen(l_soundInterfaceArray))))) {
                 break;
             }

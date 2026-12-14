@@ -138,7 +138,7 @@ func NullGL10__m_glColorMask_4__pZZZZ(this: s64, p_red: s64, p_green: s64, p_blu
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glColorPointer_4__pIIIO(this: s64, p_size: s64, p_type: s64, p_stride: s64, p_pointer: s64) s64 {
+func NullGL10__m_glColorPointer_4__pIIIO__xint_int_int_Buffer(this: s64, p_size: s64, p_type: s64, p_stride: s64, p_pointer: s64) s64 {
     var l_size: s64 = p_size;
     var l_type: s64 = p_type;
     var l_stride: s64 = p_stride;
@@ -147,7 +147,7 @@ func NullGL10__m_glColorPointer_4__pIIIO(this: s64, p_size: s64, p_type: s64, p_
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: s64, p_target: s64, p_level: s64, p_internalformat: s64, p_width: s64, p_height: s64, p_border: s64, p_imageSize: s64, p_data: s64) s64 {
+func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO__xint_int_int_int_int_int_int_Buffer(this: s64, p_target: s64, p_level: s64, p_internalformat: s64, p_width: s64, p_height: s64, p_border: s64, p_imageSize: s64, p_data: s64) s64 {
     var l_target: s64 = p_target;
     var l_level: s64 = p_level;
     var l_internalformat: s64 = p_internalformat;
@@ -160,7 +160,7 @@ func NullGL10__m_glCompressedTexImage2D_8__pIIIIIIIO(this: s64, p_target: s64, p
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO(this: s64, p_target: s64, p_level: s64, p_xoffset: s64, p_yoffset: s64, p_width: s64, p_height: s64, p_format: s64, p_imageSize: s64, p_data: s64) s64 {
+func NullGL10__m_glCompressedTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: s64, p_target: s64, p_level: s64, p_xoffset: s64, p_yoffset: s64, p_width: s64, p_height: s64, p_format: s64, p_imageSize: s64, p_data: s64) s64 {
     var l_target: s64 = p_target;
     var l_level: s64 = p_level;
     var l_xoffset: s64 = p_xoffset;
@@ -206,7 +206,7 @@ func NullGL10__m_glCullFace_1__pI(this: s64, p_mode: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glDeleteTextures_3__pIAI(this: s64, p_n: s64, p_textures: s64, p_offset: s64) s64 {
+func NullGL10__m_glDeleteTextures_3__pIAI__xint_intA_int(this: s64, p_n: s64, p_textures: s64, p_offset: s64) s64 {
     var l_n: s64 = p_n;
     var l_textures: s64 = p_textures;
     var l_offset: s64 = p_offset;
@@ -214,7 +214,7 @@ func NullGL10__m_glDeleteTextures_3__pIAI(this: s64, p_n: s64, p_textures: s64, 
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glDeleteTextures_2__pIO(this: s64, p_n: s64, p_textures: s64) s64 {
+func NullGL10__m_glDeleteTextures_2__pIO__xint_IntBuffer(this: s64, p_n: s64, p_textures: s64) s64 {
     var l_n: s64 = p_n;
     var l_textures: s64 = p_textures;
     return 0s64;
@@ -260,7 +260,7 @@ func NullGL10__m_glDrawArrays_3__pIII(this: s64, p_mode: s64, p_first: s64, p_co
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glDrawElements_4__pIIIO(this: s64, p_mode: s64, p_count: s64, p_type: s64, p_indices: s64) s64 {
+func NullGL10__m_glDrawElements_4__pIIIO__xint_int_int_Buffer(this: s64, p_mode: s64, p_count: s64, p_type: s64, p_indices: s64) s64 {
     var l_mode: s64 = p_mode;
     var l_count: s64 = p_count;
     var l_type: s64 = p_type;
@@ -298,7 +298,7 @@ func NullGL10__m_glFogf_2__pID(this: s64, p_pname: s64, p_param: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glFogfv_3__pIAI(this: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
+func NullGL10__m_glFogfv_3__pIAI__xint_floatA_int(this: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
     var l_offset: s64 = p_offset;
@@ -306,7 +306,7 @@ func NullGL10__m_glFogfv_3__pIAI(this: s64, p_pname: s64, p_params: s64, p_offse
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glFogfv_2__pIO(this: s64, p_pname: s64, p_params: s64) s64 {
+func NullGL10__m_glFogfv_2__pIO__xint_FloatBuffer(this: s64, p_pname: s64, p_params: s64) s64 {
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
     return 0s64;
@@ -330,7 +330,7 @@ func NullGL10__m_glFrustumf_6__pDDDDDD(this: s64, p_left: s64, p_right: s64, p_b
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glGenTextures_3__pIAI(this: s64, p_n: s64, p_textures: s64, p_offset: s64) s64 {
+func NullGL10__m_glGenTextures_3__pIAI__xint_intA_int(this: s64, p_n: s64, p_textures: s64, p_offset: s64) s64 {
     var l_n: s64 = p_n;
     var l_textures: s64 = p_textures;
     var l_offset: s64 = p_offset;
@@ -338,7 +338,7 @@ func NullGL10__m_glGenTextures_3__pIAI(this: s64, p_n: s64, p_textures: s64, p_o
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glGenTextures_2__pIO(this: s64, p_n: s64, p_textures: s64) s64 {
+func NullGL10__m_glGenTextures_2__pIO__xint_IntBuffer(this: s64, p_n: s64, p_textures: s64) s64 {
     var l_n: s64 = p_n;
     var l_textures: s64 = p_textures;
     return 0s64;
@@ -350,7 +350,7 @@ func NullGL10__m_glGetError_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glGetIntegerv_3__pIAI(this: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
+func NullGL10__m_glGetIntegerv_3__pIAI__xint_intA_int(this: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
     var l_offset: s64 = p_offset;
@@ -358,7 +358,7 @@ func NullGL10__m_glGetIntegerv_3__pIAI(this: s64, p_pname: s64, p_params: s64, p
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glGetIntegerv_2__pIO(this: s64, p_pname: s64, p_params: s64) s64 {
+func NullGL10__m_glGetIntegerv_2__pIO__xint_IntBuffer(this: s64, p_pname: s64, p_params: s64) s64 {
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
     return 0s64;
@@ -385,7 +385,7 @@ func NullGL10__m_glLightModelf_2__pID(this: s64, p_pname: s64, p_param: s64) s64
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glLightModelfv_3__pIAI(this: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
+func NullGL10__m_glLightModelfv_3__pIAI__xint_floatA_int(this: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
     var l_offset: s64 = p_offset;
@@ -393,7 +393,7 @@ func NullGL10__m_glLightModelfv_3__pIAI(this: s64, p_pname: s64, p_params: s64, 
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glLightModelfv_2__pIO(this: s64, p_pname: s64, p_params: s64) s64 {
+func NullGL10__m_glLightModelfv_2__pIO__xint_FloatBuffer(this: s64, p_pname: s64, p_params: s64) s64 {
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
     return 0s64;
@@ -408,7 +408,7 @@ func NullGL10__m_glLightf_3__pIID(this: s64, p_light: s64, p_pname: s64, p_param
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glLightfv_4__pIIAI(this: s64, p_light: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
+func NullGL10__m_glLightfv_4__pIIAI__xint_int_floatA_int(this: s64, p_light: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
     var l_light: s64 = p_light;
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
@@ -417,7 +417,7 @@ func NullGL10__m_glLightfv_4__pIIAI(this: s64, p_light: s64, p_pname: s64, p_par
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glLightfv_3__pIIO(this: s64, p_light: s64, p_pname: s64, p_params: s64) s64 {
+func NullGL10__m_glLightfv_3__pIIO__xint_int_FloatBuffer(this: s64, p_light: s64, p_pname: s64, p_params: s64) s64 {
     var l_light: s64 = p_light;
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
@@ -436,14 +436,14 @@ func NullGL10__m_glLoadIdentity_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glLoadMatrixf_2__pAI(this: s64, p_m: s64, p_offset: s64) s64 {
+func NullGL10__m_glLoadMatrixf_2__pAI__xfloatA_int(this: s64, p_m: s64, p_offset: s64) s64 {
     var l_m: s64 = p_m;
     var l_offset: s64 = p_offset;
     return 0s64;
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glLoadMatrixf_1__pO(this: s64, p_m: s64) s64 {
+func NullGL10__m_glLoadMatrixf_1__pO__xFloatBuffer(this: s64, p_m: s64) s64 {
     var l_m: s64 = p_m;
     return 0s64;
     return 0s64;
@@ -463,7 +463,7 @@ func NullGL10__m_glMaterialf_3__pIID(this: s64, p_face: s64, p_pname: s64, p_par
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glMaterialfv_4__pIIAI(this: s64, p_face: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
+func NullGL10__m_glMaterialfv_4__pIIAI__xint_int_floatA_int(this: s64, p_face: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
     var l_face: s64 = p_face;
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
@@ -472,7 +472,7 @@ func NullGL10__m_glMaterialfv_4__pIIAI(this: s64, p_face: s64, p_pname: s64, p_p
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glMaterialfv_3__pIIO(this: s64, p_face: s64, p_pname: s64, p_params: s64) s64 {
+func NullGL10__m_glMaterialfv_3__pIIO__xint_int_FloatBuffer(this: s64, p_face: s64, p_pname: s64, p_params: s64) s64 {
     var l_face: s64 = p_face;
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
@@ -486,14 +486,14 @@ func NullGL10__m_glMatrixMode_1__pI(this: s64, p_mode: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glMultMatrixf_2__pAI(this: s64, p_m: s64, p_offset: s64) s64 {
+func NullGL10__m_glMultMatrixf_2__pAI__xfloatA_int(this: s64, p_m: s64, p_offset: s64) s64 {
     var l_m: s64 = p_m;
     var l_offset: s64 = p_offset;
     return 0s64;
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glMultMatrixf_1__pO(this: s64, p_m: s64) s64 {
+func NullGL10__m_glMultMatrixf_1__pO__xFloatBuffer(this: s64, p_m: s64) s64 {
     var l_m: s64 = p_m;
     return 0s64;
     return 0s64;
@@ -517,7 +517,7 @@ func NullGL10__m_glNormal3f_3__pDDD(this: s64, p_nx: s64, p_ny: s64, p_nz: s64) 
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glNormalPointer_3__pIIO(this: s64, p_type: s64, p_stride: s64, p_pointer: s64) s64 {
+func NullGL10__m_glNormalPointer_3__pIIO__xint_int_Buffer(this: s64, p_type: s64, p_stride: s64, p_pointer: s64) s64 {
     var l_type: s64 = p_type;
     var l_stride: s64 = p_stride;
     var l_pointer: s64 = p_pointer;
@@ -566,7 +566,7 @@ func NullGL10__m_glPushMatrix_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glReadPixels_7__pIIIIIIO(this: s64, p_x: s64, p_y: s64, p_width: s64, p_height: s64, p_format: s64, p_type: s64, p_pixels: s64) s64 {
+func NullGL10__m_glReadPixels_7__pIIIIIIO__xint_int_int_int_int_int_Buffer(this: s64, p_x: s64, p_y: s64, p_width: s64, p_height: s64, p_format: s64, p_type: s64, p_pixels: s64) s64 {
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
     var l_width: s64 = p_width;
@@ -656,7 +656,7 @@ func NullGL10__m_glStencilOp_3__pIII(this: s64, p_fail: s64, p_zfail: s64, p_zpa
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glTexCoordPointer_4__pIIIO(this: s64, p_size: s64, p_type: s64, p_stride: s64, p_pointer: s64) s64 {
+func NullGL10__m_glTexCoordPointer_4__pIIIO__xint_int_int_Buffer(this: s64, p_size: s64, p_type: s64, p_stride: s64, p_pointer: s64) s64 {
     var l_size: s64 = p_size;
     var l_type: s64 = p_type;
     var l_stride: s64 = p_stride;
@@ -673,7 +673,7 @@ func NullGL10__m_glTexEnvf_3__pIID(this: s64, p_target: s64, p_pname: s64, p_par
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glTexEnvfv_4__pIIAI(this: s64, p_target: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
+func NullGL10__m_glTexEnvfv_4__pIIAI__xint_int_floatA_int(this: s64, p_target: s64, p_pname: s64, p_params: s64, p_offset: s64) s64 {
     var l_target: s64 = p_target;
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
@@ -682,7 +682,7 @@ func NullGL10__m_glTexEnvfv_4__pIIAI(this: s64, p_target: s64, p_pname: s64, p_p
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glTexEnvfv_3__pIIO(this: s64, p_target: s64, p_pname: s64, p_params: s64) s64 {
+func NullGL10__m_glTexEnvfv_3__pIIO__xint_int_FloatBuffer(this: s64, p_target: s64, p_pname: s64, p_params: s64) s64 {
     var l_target: s64 = p_target;
     var l_pname: s64 = p_pname;
     var l_params: s64 = p_params;
@@ -690,7 +690,7 @@ func NullGL10__m_glTexEnvfv_3__pIIO(this: s64, p_target: s64, p_pname: s64, p_pa
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glTexImage2D_9__pIIIIIIIIO(this: s64, p_target: s64, p_level: s64, p_internalformat: s64, p_width: s64, p_height: s64, p_border: s64, p_format: s64, p_type: s64, p_pixels: s64) s64 {
+func NullGL10__m_glTexImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: s64, p_target: s64, p_level: s64, p_internalformat: s64, p_width: s64, p_height: s64, p_border: s64, p_format: s64, p_type: s64, p_pixels: s64) s64 {
     var l_target: s64 = p_target;
     var l_level: s64 = p_level;
     var l_internalformat: s64 = p_internalformat;
@@ -720,7 +720,7 @@ func NullGL10__m_glTexParameteri_3__pIII(this: s64, p_target: s64, p_pname: s64,
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO(this: s64, p_target: s64, p_level: s64, p_xoffset: s64, p_yoffset: s64, p_width: s64, p_height: s64, p_format: s64, p_type: s64, p_pixels: s64) s64 {
+func NullGL10__m_glTexSubImage2D_9__pIIIIIIIIO__xint_int_int_int_int_int_int_int_Buffer(this: s64, p_target: s64, p_level: s64, p_xoffset: s64, p_yoffset: s64, p_width: s64, p_height: s64, p_format: s64, p_type: s64, p_pixels: s64) s64 {
     var l_target: s64 = p_target;
     var l_level: s64 = p_level;
     var l_xoffset: s64 = p_xoffset;
@@ -742,7 +742,7 @@ func NullGL10__m_glTranslatef_3__pDDD(this: s64, p_x: s64, p_y: s64, p_z: s64) s
     return 0s64;
     return 0s64;
 }
-func NullGL10__m_glVertexPointer_4__pIIIO(this: s64, p_size: s64, p_type: s64, p_stride: s64, p_pointer: s64) s64 {
+func NullGL10__m_glVertexPointer_4__pIIIO__xint_int_int_Buffer(this: s64, p_size: s64, p_type: s64, p_stride: s64, p_pointer: s64) s64 {
     var l_size: s64 = p_size;
     var l_type: s64 = p_type;
     var l_stride: s64 = p_stride;

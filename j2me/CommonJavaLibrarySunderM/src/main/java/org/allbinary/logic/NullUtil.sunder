@@ -44,7 +44,7 @@ func NullUtil__initFields(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    NullUtil__uset_NULL_CLASS(this, jr_classNameOf(NullUtil__uget_NULL_OBJECT(this)));
+    NullUtil__uset_NULL_CLASS(this, jr_classOfObject(NullUtil__uget_NULL_OBJECT(this)));
     if (jexc != 0s64) {
         return 0s64;
     }

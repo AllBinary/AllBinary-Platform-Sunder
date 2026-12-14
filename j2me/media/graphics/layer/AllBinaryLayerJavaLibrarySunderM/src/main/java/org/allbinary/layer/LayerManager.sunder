@@ -65,13 +65,13 @@ func LayerManager__new_1(p_layerManagerLogging: s64) s64 {
     return this;
     return 0s64;
 }
-func LayerManager__m_contains_1__pO(this: s64, p_layerInterface: s64) s64 {
+func LayerManager__m_contains_1__pO__xAllBinaryLayer(this: s64, p_layerInterface: s64) s64 {
     var l_layerInterface: s64 = p_layerInterface;
     return jm_contains_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
     return 0s64;
     return 0s64;
 }
-func LayerManager__m_update_1__pO(this: s64, p_layerInterface: s64) s64 {
+func LayerManager__m_update_1__pO__xAllBinaryLayer(this: s64, p_layerInterface: s64) s64 {
     var l_layerInterface: s64 = p_layerInterface;
     var l_had: s64 = jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_list(this), l_layerInterface);
     if (jexc != 0s64) {
@@ -85,12 +85,12 @@ func LayerManager__m_update_1__pO(this: s64, p_layerInterface: s64) s64 {
         }
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N71528: bool = true;
+            var jfirst_N72700: bool = true;
             for true {
-                if (not jfirst_N71528) {
+                if (not jfirst_N72700) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N71528 = false;
+                jfirst_N72700 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }
@@ -118,7 +118,7 @@ func LayerManager__m_update_1__pO(this: s64, p_layerInterface: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func LayerManager__m_insert_1__pO(this: s64, p_layerInterface: s64) s64 {
+func LayerManager__m_insert_1__pO__xAllBinaryLayer(this: s64, p_layerInterface: s64) s64 {
     var l_layerInterface: s64 = p_layerInterface;
     var l_nextLayerInterface: s64 = 0s64;
     var l_size: s64 = jm_size_0(LayerManager__uget_list(this));
@@ -127,12 +127,12 @@ func LayerManager__m_insert_1__pO(this: s64, p_layerInterface: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N71930: bool = true;
+        var jfirst_N73102: bool = true;
         for true {
-            if (not jfirst_N71930) {
+            if (not jfirst_N73102) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N71930 = false;
+            jfirst_N73102 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -159,7 +159,7 @@ func LayerManager__m_insert_1__pO(this: s64, p_layerInterface: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func LayerManager__m_append_1__pO(this: s64, p_layerInterface: s64) s64 {
+func LayerManager__m_append_1__pO__xAllBinaryLayer(this: s64, p_layerInterface: s64) s64 {
     var l_layerInterface: s64 = p_layerInterface;
     jm_append_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
     if (jexc != 0s64) {
@@ -172,7 +172,7 @@ func LayerManager__m_append_1__pO(this: s64, p_layerInterface: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func LayerManager__m_appendAt_2__pOI(this: s64, p_layerInterface: s64, p_index: s64) s64 {
+func LayerManager__m_appendAt_2__pOI__xAllBinaryLayer_int(this: s64, p_layerInterface: s64, p_index: s64) s64 {
     var l_layerInterface: s64 = p_layerInterface;
     var l_index: s64 = p_index;
     jm_appendAt_2__hOI__xAllBinaryLayer_int(LayerManager__uget_layerManagerLogging(this), l_layerInterface, l_index);
@@ -186,7 +186,7 @@ func LayerManager__m_appendAt_2__pOI(this: s64, p_layerInterface: s64, p_index: 
     return 0s64;
     return 0s64;
 }
-func LayerManager__m_remove_1__pO(this: s64, p_layerInterface: s64) s64 {
+func LayerManager__m_remove_1__pO__xAllBinaryLayer(this: s64, p_layerInterface: s64) s64 {
     var l_layerInterface: s64 = p_layerInterface;
     if true {
         jm_remove_1__hO__xAllBinaryLayer(LayerManager__uget_layerManagerLogging(this), l_layerInterface);
@@ -238,7 +238,7 @@ func LayerManager__m_cleanup_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func LayerManager__m_paint_3__pOII(this: s64, p_g: s64, p_x: s64, p_y: s64) s64 {
+func LayerManager__m_paint_3__pOII__xGraphics_int_int(this: s64, p_g: s64, p_x: s64, p_y: s64) s64 {
     var l_g: s64 = p_g;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -246,9 +246,9 @@ func LayerManager__m_paint_3__pOII(this: s64, p_g: s64, p_x: s64, p_y: s64) s64 
         var l_comp: s64 = 0s64;
         if true {
             var l_index: s64 = jm_size_0(LayerManager__uget_list(this));
-            var jfirst_N73101: bool = true;
+            var jfirst_N74273: bool = true;
             for true {
-                jfirst_N73101 = false;
+                jfirst_N74273 = false;
                 if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                     break;
                 }

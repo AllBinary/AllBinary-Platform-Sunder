@@ -79,7 +79,7 @@ func BasicArrayListUtil__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func BasicArrayListUtil__m_getRandom_1__pO(this: s64, p_list: s64) s64 {
+func BasicArrayListUtil__m_getRandom_1__pO__xBasicArrayList(this: s64, p_list: s64) s64 {
     var l_list: s64 = p_list;
     var l_i_random: s64 = jm_getRandomIndex_1__hO__xBasicArrayList(this, l_list);
     if (jexc != 0s64) {
@@ -89,13 +89,13 @@ func BasicArrayListUtil__m_getRandom_1__pO(this: s64, p_list: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicArrayListUtil__m_getRandomIndex_1__pO(this: s64, p_list: s64) s64 {
+func BasicArrayListUtil__m_getRandomIndex_1__pO__xBasicArrayList(this: s64, p_list: s64) s64 {
     var l_list: s64 = p_list;
     return jm_getAbsoluteNextInt_1__hI(BasicArrayListUtil__uget_myRandomFactory(this), jm_size_0(l_list));
     return 0s64;
     return 0s64;
 }
-func BasicArrayListUtil__m_reverse_1__pO(this: s64, p_list: s64) s64 {
+func BasicArrayListUtil__m_reverse_1__pO__xBasicArrayList(this: s64, p_list: s64) s64 {
     var l_list: s64 = p_list;
     var l_lastMinusOneIndex: s64 = ji((jm_size_0(l_list) -% 2s64));
     if (jexc != 0s64) {
@@ -106,12 +106,12 @@ func BasicArrayListUtil__m_reverse_1__pO(this: s64, p_list: s64) s64 {
     var l_secondSwapIndex: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N68114: bool = true;
+        var jfirst_N67362: bool = true;
         for true {
-            if (not jfirst_N68114) {
+            if (not jfirst_N67362) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N68114 = false;
+            jfirst_N67362 = false;
             if (not jt(jb((l_index <= l_size)))) {
                 break;
             }
@@ -120,7 +120,7 @@ func BasicArrayListUtil__m_reverse_1__pO(this: s64, p_list: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            jm_addAt_2__hIU(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex));
+            jm_addAt_2__hIU__xint_Any(l_list, l_index, jm_removeAt_1__hI(l_list, l_secondSwapIndex));
             if (jexc != 0s64) {
                 break;
             }
@@ -136,7 +136,7 @@ func BasicArrayListUtil__m_reverse_1__pO(this: s64, p_list: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicArrayListUtil__m_log_1__pO(this: s64, p_list: s64) s64 {
+func BasicArrayListUtil__m_log_1__pO__xBasicArrayList(this: s64, p_list: s64) s64 {
     var l_list: s64 = p_list;
     var l_S_LABEL: s64 = jr_literal(&jls_b0dd61290b37, startof(" s: \0"), 4s64);
     var l_size: s64 = jm_size_0(l_list);
@@ -157,12 +157,12 @@ func BasicArrayListUtil__m_log_1__pO(this: s64, p_list: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((l_size -% 1s64));
-        var jfirst_N68640: bool = true;
+        var jfirst_N67888: bool = true;
         for true {
-            if (not jfirst_N68640) {
+            if (not jfirst_N67888) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N68640 = false;
+            jfirst_N67888 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }

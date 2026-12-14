@@ -50,7 +50,7 @@ func ImageArrayAnimation__init_2(this: s64, p_imageArray: s64, p_animationBehavi
         return 0s64;
     }
     ImageArrayAnimation__initFields(this);
-    jm_setImageArray_1__hA(this, l_imageArray);
+    jm_setImageArray_1__hA__xImageA(this, l_imageArray);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -107,7 +107,7 @@ func ImageArrayAnimation__m_getSize_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ImageArrayAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+func ImageArrayAnimation__m_setSequence_1__pA__xintA(this: s64, p_sequence: s64) s64 {
     var l_sequence: s64 = p_sequence;
     return 0s64;
     return 0s64;
@@ -128,7 +128,7 @@ func ImageArrayAnimation__m_getImageArray_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ImageArrayAnimation__m_setImageArray_1__pA(this: s64, p_imageArray: s64) s64 {
+func ImageArrayAnimation__m_setImageArray_1__pA__xImageA(this: s64, p_imageArray: s64) s64 {
     var l_imageArray: s64 = p_imageArray;
     ImageArrayAnimation__uset_imageArray(this, l_imageArray);
     ImageArrayAnimation__uset_totalFrames(this, jr_alen(l_imageArray));
@@ -139,7 +139,7 @@ func ImageArrayAnimation__m_setImageArray_1__pA(this: s64, p_imageArray: s64) s6
     return 0s64;
     return 0s64;
 }
-func ImageArrayAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func ImageArrayAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;

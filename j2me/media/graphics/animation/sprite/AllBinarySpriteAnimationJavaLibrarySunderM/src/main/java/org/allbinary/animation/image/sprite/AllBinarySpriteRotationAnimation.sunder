@@ -38,7 +38,7 @@ func AllBinarySpriteRotationAnimation__init_3(this: s64, p_sprite: s64, p_image:
         return 0s64;
     }
     AllBinarySpriteRotationAnimation__initFields(this);
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -60,7 +60,7 @@ func AllBinarySpriteRotationAnimation__m_nextRotation_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -72,14 +72,14 @@ func AllBinarySpriteRotationAnimation__m_previousRotation_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_adjustAngle_1__hU(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
+    jm_adjustAngle_1__hI(AllBinarySpriteRotationAnimation__uget_angleInfo(this), jm_getFrame_0(AllBinarySpriteRotationAnimation__uget_sprite(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-func AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this: s64, p_direction: s64) s64 {
+func AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: s64, p_direction: s64) s64 {
     var l_direction: s64 = p_direction;
     var l_angle: s64 = jm_getFrameAngle_1__hO__xDirection(AllBinarySpriteRotationAnimation__uget_directionUtil(this), l_direction);
     if (jexc != 0s64) {
@@ -92,7 +92,7 @@ func AllBinarySpriteRotationAnimation__m_setFrameByDirection_1__pO(this: s64, p_
     return 0s64;
     return 0s64;
 }
-func AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO(this: s64, p_angle: s64) s64 {
+func AllBinarySpriteRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: s64, p_angle: s64) s64 {
     var l_angle: s64 = p_angle;
     jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if (jexc != 0s64) {
@@ -114,7 +114,7 @@ func AllBinarySpriteRotationAnimation__m_setFrame_1__pI(this: s64, p_index: s64)
     return 0s64;
     return 0s64;
 }
-func AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO(this: s64, p_angle: s64) s64 {
+func AllBinarySpriteRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: s64, p_angle: s64) s64 {
     var l_angle: s64 = p_angle;
     jm_adjustFrame_1__hI(this, jm_getValue_0(l_angle));
     if (jexc != 0s64) {

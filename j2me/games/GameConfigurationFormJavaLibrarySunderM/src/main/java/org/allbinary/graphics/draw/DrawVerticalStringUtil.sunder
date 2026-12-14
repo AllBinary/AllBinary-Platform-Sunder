@@ -79,7 +79,7 @@ func DrawVerticalStringUtil__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: s64, p_graphics: s64, p_string: s64) s64 {
+func DrawVerticalStringUtil__m_updateMeasurement_2__pOS__xGraphics_String(this: s64, p_graphics: s64, p_string: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_string: s64 = p_string;
     var l_openGLFeatureUtil: s64 = OpenGLFeatureUtil__s_getInstance_0();
@@ -115,12 +115,12 @@ func DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: s64, p_graphics: s
     }
     if true {
         var l_index: s64 = ji((l_size -% 1s64));
-        var jfirst_N69181: bool = true;
+        var jfirst_N68277: bool = true;
         for true {
-            if (not jfirst_N69181) {
+            if (not jfirst_N68277) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N69181 = false;
+            jfirst_N68277 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -143,7 +143,7 @@ func DrawVerticalStringUtil__m_updateMeasurement_2__pOS(this: s64, p_graphics: s
     return 0s64;
     return 0s64;
 }
-func DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: s64, p_graphics: s64, p_string: s64, p_x: s64, p_y: s64, p_anchor: s64) s64 {
+func DrawVerticalStringUtil__m_paintVerticle_5__pOSIII__xGraphics_String_int_int_int(this: s64, p_graphics: s64, p_string: s64, p_x: s64, p_y: s64, p_anchor: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_string: s64 = p_string;
     var l_x: s64 = p_x;
@@ -156,12 +156,12 @@ func DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: s64, p_graphics: s6
     var l_aChar: s64 = 0s64;
     if true {
         var l_index: s64 = ji((l_size -% 1s64));
-        var jfirst_N69573: bool = true;
+        var jfirst_N68669: bool = true;
         for true {
-            if (not jfirst_N69573) {
+            if (not jfirst_N68669) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N69573 = false;
+            jfirst_N68669 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -181,7 +181,7 @@ func DrawVerticalStringUtil__m_paintVerticle_5__pOSIII(this: s64, p_graphics: s6
     return 0s64;
     return 0s64;
 }
-func DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: s64, p_graphics: s64, p_string: s64, p_offset: s64, p_length: s64, p_x: s64, p_y: s64) s64 {
+func DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII__xGraphics_String_int_int_int_int(this: s64, p_graphics: s64, p_string: s64, p_offset: s64, p_length: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_string: s64 = p_string;
     var l_offset: s64 = p_offset;
@@ -213,7 +213,7 @@ func DrawVerticalStringUtil__m_drawCenterString_6__pOSIIII(this: s64, p_graphics
     return 0s64;
     return 0s64;
 }
-func DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: s64, p_graphics: s64, p_stringArray: s64, p_maxWidth: s64, p_x: s64, p_y: s64) s64 {
+func DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII__xGraphics_StringA_int_int_int(this: s64, p_graphics: s64, p_stringArray: s64, p_maxWidth: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_stringArray: s64 = p_stringArray;
     var l_maxWidth: s64 = p_maxWidth;
@@ -222,12 +222,12 @@ func DrawVerticalStringUtil__m_drawCenterStrings_5__pOAIII(this: s64, p_graphics
     var l_extraLines: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N70517: bool = true;
+        var jfirst_N69613: bool = true;
         for true {
-            if (not jfirst_N70517) {
+            if (not jfirst_N69613) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N70517 = false;
+            jfirst_N69613 = false;
             if (not jt(jb((l_index < jr_alen(l_stringArray))))) {
                 break;
             }

@@ -71,7 +71,7 @@ func AnalogControllerHelper__new_1(p_reduceTimeFactor: s64) s64 {
     return this;
     return 0s64;
 }
-func AnalogControllerHelper__m_right_2__pOI(this: s64, p_collidableDestroyableDamageableLayer: s64, p_xAnalogValue: s64) s64 {
+func AnalogControllerHelper__m_right_2__pOI__xCollidableDestroyableDamageableLayer_int(this: s64, p_collidableDestroyableDamageableLayer: s64, p_xAnalogValue: s64) s64 {
     var l_collidableDestroyableDamageableLayer: s64 = p_collidableDestroyableDamageableLayer;
     var l_xAnalogValue: s64 = p_xAnalogValue;
     jsetf_delay(AnalogControllerHelper__uget_rightTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) -% l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this))));
@@ -84,7 +84,7 @@ func AnalogControllerHelper__m_right_2__pOI(this: s64, p_collidableDestroyableDa
     return 0s64;
     return 0s64;
 }
-func AnalogControllerHelper__m_left_2__pOI(this: s64, p_collidableDestroyableDamageableLayer: s64, p_xAnalogValue: s64) s64 {
+func AnalogControllerHelper__m_left_2__pOI__xCollidableDestroyableDamageableLayer_int(this: s64, p_collidableDestroyableDamageableLayer: s64, p_xAnalogValue: s64) s64 {
     var l_collidableDestroyableDamageableLayer: s64 = p_collidableDestroyableDamageableLayer;
     var l_xAnalogValue: s64 = p_xAnalogValue;
     jsetf_delay(AnalogControllerHelper__uget_leftTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) +% l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this))));
@@ -97,7 +97,7 @@ func AnalogControllerHelper__m_left_2__pOI(this: s64, p_collidableDestroyableDam
     return 0s64;
     return 0s64;
 }
-func AnalogControllerHelper__m_up_2__pOI(this: s64, p_collidableDestroyableDamageableLayer: s64, p_xAnalogValue: s64) s64 {
+func AnalogControllerHelper__m_up_2__pOI__xCollidableDestroyableDamageableLayer_int(this: s64, p_collidableDestroyableDamageableLayer: s64, p_xAnalogValue: s64) s64 {
     var l_collidableDestroyableDamageableLayer: s64 = p_collidableDestroyableDamageableLayer;
     var l_xAnalogValue: s64 = p_xAnalogValue;
     jsetf_delay(AnalogControllerHelper__uget_upTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) -% l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this))));
@@ -110,7 +110,7 @@ func AnalogControllerHelper__m_up_2__pOI(this: s64, p_collidableDestroyableDamag
     return 0s64;
     return 0s64;
 }
-func AnalogControllerHelper__m_down_2__pOI(this: s64, p_collidableDestroyableDamageableLayer: s64, p_xAnalogValue: s64) s64 {
+func AnalogControllerHelper__m_down_2__pOI__xCollidableDestroyableDamageableLayer_int(this: s64, p_collidableDestroyableDamageableLayer: s64, p_xAnalogValue: s64) s64 {
     var l_collidableDestroyableDamageableLayer: s64 = p_collidableDestroyableDamageableLayer;
     var l_xAnalogValue: s64 = p_xAnalogValue;
     jsetf_delay(AnalogControllerHelper__uget_downTimeElapsedHelper(this), (jishr((ji((AnalogControllerHelper__uget_SCALE_VALUE(this) +% l_xAnalogValue))), AnalogControllerHelper__uget_reduceTimeFactor(this))));

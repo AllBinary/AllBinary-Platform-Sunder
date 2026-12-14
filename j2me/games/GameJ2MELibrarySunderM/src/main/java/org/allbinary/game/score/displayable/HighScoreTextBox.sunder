@@ -92,7 +92,7 @@ func HighScoreTextBox__new_9(p_highScoresFactoryInterface: s64, p_highScoresHelp
     return this;
     return 0s64;
 }
-func HighScoreTextBox__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
+func HighScoreTextBox__m_initCommands_1__pO__xCommandListener(this: s64, p_cmdListener: s64) s64 {
     var l_cmdListener: s64 = p_cmdListener;
     jm_removeAllCommands_0(this);
     if (jexc != 0s64) {
@@ -185,7 +185,7 @@ func HighScoreTextBox__m_update_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HighScoreTextBox__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func HighScoreTextBox__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     CustomTextBox__m_paint_1__hO__xGraphics(this, l_graphics);
     if (jexc != 0s64) {

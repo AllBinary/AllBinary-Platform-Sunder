@@ -66,7 +66,7 @@ func FullScreenUtil__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func FullScreenUtil__m_initOnRun_2__pOO(this: s64, p_fullScreenInterface: s64, p_commandListener: s64) s64 {
+func FullScreenUtil__m_initOnRun_2__pOO__xCanvas_CommandListener(this: s64, p_fullScreenInterface: s64, p_commandListener: s64) s64 {
     var l_fullScreenInterface: s64 = p_fullScreenInterface;
     var l_commandListener: s64 = p_commandListener;
     jm_waitOnNotify_1__hI((l_fullScreenInterface), 0s64);
@@ -82,7 +82,7 @@ func FullScreenUtil__m_initOnRun_2__pOO(this: s64, p_fullScreenInterface: s64, p
     return 0s64;
     return 0s64;
 }
-func FullScreenUtil__m_init_1__pO(this: s64, p_fullScreenInterface: s64) s64 {
+func FullScreenUtil__m_init_1__pO__xCanvas(this: s64, p_fullScreenInterface: s64) s64 {
     var l_fullScreenInterface: s64 = p_fullScreenInterface;
     var l_mainFeatureFactory: s64 = MainFeatureFactory__s_getInstance_0();
     if (jexc != 0s64) {
@@ -123,9 +123,9 @@ func FullScreenUtil__m_isScreenChange_1__pZ(this: s64, p_isFullScreen: s64) s64 
     return 0s64;
     return 0s64;
 }
-func FullScreenUtil__m_isScreenChangeCanvas_1__pO(this: s64, p_fullScreenInterface: s64) s64 {
+func FullScreenUtil__m_isScreenChangeCanvas_1__pO__xCanvas(this: s64, p_fullScreenInterface: s64) s64 {
     var l_fullScreenInterface: s64 = p_fullScreenInterface;
-    return jm_isScreenChange_1__hZ(this, jm_isFullScreenMode_0(l_fullScreenInterface));
+    return jm_isScreenChange_1__hU(this, jm_isFullScreenMode_0(l_fullScreenInterface));
     return 0s64;
     return 0s64;
 }

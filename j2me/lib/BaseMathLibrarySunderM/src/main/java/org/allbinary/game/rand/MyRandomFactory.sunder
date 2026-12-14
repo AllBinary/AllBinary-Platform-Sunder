@@ -108,16 +108,16 @@ func MyRandomFactory__m_getAbsoluteNextIntAllowZero_1__pI(this: s64, p_range: s6
     return 0s64;
     return 0s64;
 }
-func MyRandomFactory__m_shuffle_1__pA(this: s64, p_intArray: s64) s64 {
+func MyRandomFactory__m_shuffle_1__pA__xintA(this: s64, p_intArray: s64) s64 {
     var l_intArray: s64 = p_intArray;
-    jm_shuffleTotal_2__hAI(this, l_intArray, ji((jr_alen(l_intArray) *% 7s64)));
+    jm_shuffleTotal_2__hAI__xintA_int(this, l_intArray, ji((jr_alen(l_intArray) *% 7s64)));
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-func MyRandomFactory__m_shuffleTotal_2__pAI(this: s64, p_intArray: s64, p_shuffleTotal: s64) s64 {
+func MyRandomFactory__m_shuffleTotal_2__pAI__xintA_int(this: s64, p_intArray: s64, p_shuffleTotal: s64) s64 {
     var l_intArray: s64 = p_intArray;
     var l_shuffleTotal: s64 = p_shuffleTotal;
     var l_size: s64 = jr_alen(l_intArray);
@@ -126,12 +126,12 @@ func MyRandomFactory__m_shuffleTotal_2__pAI(this: s64, p_intArray: s64, p_shuffl
     var l_value: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N68038: bool = true;
+        var jfirst_N67186: bool = true;
         for true {
-            if (not jfirst_N68038) {
+            if (not jfirst_N67186) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N68038 = false;
+            jfirst_N67186 = false;
             if (not jt(jb((l_index < l_shuffleTotal)))) {
                 break;
             }
@@ -163,17 +163,17 @@ func MyRandomFactory__m_shuffleTotal_2__pAI(this: s64, p_intArray: s64, p_shuffl
     return 0s64;
     return 0s64;
 }
-func MyRandomFactory__m_shuffle2_2__pAA(this: s64, p_intArray: s64, p_intArray2: s64) s64 {
+func MyRandomFactory__m_shuffle2_2__pAA__xintA_intA(this: s64, p_intArray: s64, p_intArray2: s64) s64 {
     var l_intArray: s64 = p_intArray;
     var l_intArray2: s64 = p_intArray2;
-    jm_shuffle2Total_3__hAAI(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) *% 7s64)));
+    jm_shuffle2Total_3__hAAI__xintA_intA_int(this, l_intArray, l_intArray2, ji((jr_alen(l_intArray) *% 7s64)));
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-func MyRandomFactory__m_shuffle2Total_3__pAAI(this: s64, p_intArray: s64, p_intArray2: s64, p_shuffleTotal: s64) s64 {
+func MyRandomFactory__m_shuffle2Total_3__pAAI__xintA_intA_int(this: s64, p_intArray: s64, p_intArray2: s64, p_shuffleTotal: s64) s64 {
     var l_intArray: s64 = p_intArray;
     var l_intArray2: s64 = p_intArray2;
     var l_shuffleTotal: s64 = p_shuffleTotal;
@@ -184,12 +184,12 @@ func MyRandomFactory__m_shuffle2Total_3__pAAI(this: s64, p_intArray: s64, p_intA
     var l_value2: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N68683: bool = true;
+        var jfirst_N67831: bool = true;
         for true {
-            if (not jfirst_N68683) {
+            if (not jfirst_N67831) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N68683 = false;
+            jfirst_N67831 = false;
             if (not jt(jb((l_index < l_shuffleTotal)))) {
                 break;
             }
@@ -251,12 +251,12 @@ func MyRandomFactory__s_main_1__pA(p_args: s64) s64 {
     var l_size2: s64 = 100s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69370: bool = true;
+        var jfirst_N68518: bool = true;
         for true {
-            if (not jfirst_N69370) {
+            if (not jfirst_N68518) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69370 = false;
+            jfirst_N68518 = false;
             if (not jt(jb((l_index < l_size2)))) {
                 break;
             }
@@ -288,12 +288,12 @@ func MyRandomFactory__s_main_1__pA(p_args: s64) s64 {
     var l_size: s64 = jr_alen(l_intArray);
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69761: bool = true;
+        var jfirst_N68909: bool = true;
         for true {
-            if (not jfirst_N69761) {
+            if (not jfirst_N68909) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69761 = false;
+            jfirst_N68909 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -310,18 +310,18 @@ func MyRandomFactory__s_main_1__pA(p_args: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_shuffle2_2__hAA(l_randomFactory, l_intArray, l_intArray2);
+    jm_shuffle2_2__hAA__xintA_intA(l_randomFactory, l_intArray, l_intArray2);
     if (jexc != 0s64) {
         return 0s64;
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69948: bool = true;
+        var jfirst_N69096: bool = true;
         for true {
-            if (not jfirst_N69948) {
+            if (not jfirst_N69096) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69948 = false;
+            jfirst_N69096 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -344,12 +344,12 @@ func MyRandomFactory__s_main_1__pA(p_args: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N70182: bool = true;
+        var jfirst_N69330: bool = true;
         for true {
-            if (not jfirst_N70182) {
+            if (not jfirst_N69330) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N70182 = false;
+            jfirst_N69330 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -369,24 +369,24 @@ func MyRandomFactory__s_main_1__pA(p_args: s64) s64 {
     var l_found: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N70400: bool = true;
+        var jfirst_N69548: bool = true;
         for true {
-            if (not jfirst_N70400) {
+            if (not jfirst_N69548) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N70400 = false;
+            jfirst_N69548 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
             l_found = 0s64;
             if true {
                 var l_index2: s64 = 0s64;
-                var jfirst_N70429: bool = true;
+                var jfirst_N69577: bool = true;
                 for true {
-                    if (not jfirst_N70429) {
+                    if (not jfirst_N69577) {
                         l_index2 = ji((l_index2 +% 1s64));
                     }
-                    jfirst_N70429 = false;
+                    jfirst_N69577 = false;
                     if (not jt(jb((l_index2 < l_size)))) {
                         break;
                     }

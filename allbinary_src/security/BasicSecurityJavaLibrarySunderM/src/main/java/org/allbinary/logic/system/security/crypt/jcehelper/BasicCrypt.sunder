@@ -81,10 +81,14 @@ func BasicCrypt__new_1(p_keyAsString: s64) s64 {
     return this;
     return 0s64;
 }
-func BasicCrypt__m_encrypt_1__pA(this: s64, p_array: s64) s64 {
+func BasicCrypt__m_encrypt_1__pA__xbyteA(this: s64, p_array: s64) s64 {
     var l_array: s64 = p_array;
     for true {
-        return jm_mutilate_1__hA(this, l_array);
+        var jreturn_N66872: s64 = jm_mutilate_1__hA__xbyteA(this, l_array);
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N66872;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
@@ -102,10 +106,14 @@ func BasicCrypt__m_encrypt_1__pA(this: s64, p_array: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicCrypt__m_decrypt_1__pA(this: s64, p_array: s64) s64 {
+func BasicCrypt__m_decrypt_1__pA__xbyteA(this: s64, p_array: s64) s64 {
     var l_array: s64 = p_array;
     for true {
-        return jm_mutilate_1__hA(this, l_array);
+        var jreturn_N67088: s64 = jm_mutilate_1__hA__xbyteA(this, l_array);
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N67088;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
@@ -123,17 +131,17 @@ func BasicCrypt__m_decrypt_1__pA(this: s64, p_array: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicCrypt__m_mutilate_1__pA(this: s64, p_array: s64) s64 {
+func BasicCrypt__m_mutilate_1__pA__xbyteA(this: s64, p_array: s64) s64 {
     var l_array: s64 = p_array;
     var l_value: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N67760: bool = true;
+        var jfirst_N67319: bool = true;
         for true {
-            if (not jfirst_N67760) {
+            if (not jfirst_N67319) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N67760 = false;
+            jfirst_N67319 = false;
             if (not jt(jb((l_index < jr_alen(BasicCrypt__uget_key(this)))))) {
                 break;
             }
@@ -141,7 +149,7 @@ func BasicCrypt__m_mutilate_1__pA(this: s64, p_array: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            l_array = jm_xor_2__hAI(BasicCrypt__uget_byteUtil(this), l_array, l_value);
+            l_array = jm_xor_2__hAI__xbyteA_byte(BasicCrypt__uget_byteUtil(this), l_array, l_value);
             if (jexc != 0s64) {
                 break;
             }

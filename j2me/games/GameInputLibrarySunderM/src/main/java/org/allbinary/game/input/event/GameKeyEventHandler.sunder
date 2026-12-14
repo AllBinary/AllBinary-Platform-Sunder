@@ -103,7 +103,7 @@ func GameKeyEventHandler__m_removeAllListeners_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this: s64, p_eventListenerInterface: s64, p_playerInputId: s64) s64 {
+func GameKeyEventHandler__m_addListenerForPlayer_2__pOI__xEventListenerInterface_int(this: s64, p_eventListenerInterface: s64, p_playerInputId: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_playerInputId: s64 = p_playerInputId;
     jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(this)));
@@ -125,7 +125,7 @@ func GameKeyEventHandler__m_addListenerForPlayer_2__pOI(this: s64, p_eventListen
     return 0s64;
     return 0s64;
 }
-func GameKeyEventHandler__m_addListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+func GameKeyEventHandler__m_addListener_1__pO__xEventListenerInterface(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_ADD_LISTENER(GameKeyEventHandler__uget_commonStrings(this)));
     if (jexc != 0s64) {
@@ -146,7 +146,7 @@ func GameKeyEventHandler__m_addListener_1__pO(this: s64, p_eventListenerInterfac
     return 0s64;
     return 0s64;
 }
-func GameKeyEventHandler__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+func GameKeyEventHandler__m_removeListener_1__pO__xEventListenerInterface(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     jm_putF_3__hSOS(GameKeyEventHandler__uget_logUtil(this), jm_toString_0(l_eventListenerInterface), this, jgetf_REMOVE_LISTENER(GameKeyEventHandler__uget_commonStrings(this)));
     if (jexc != 0s64) {

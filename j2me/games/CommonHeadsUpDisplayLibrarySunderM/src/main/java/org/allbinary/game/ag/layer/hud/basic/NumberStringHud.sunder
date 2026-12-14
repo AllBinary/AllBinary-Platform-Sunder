@@ -76,7 +76,7 @@ func NumberStringHud__new_6(p_prependString: s64, p_max: s64, p_location: s64, p
     return this;
     return 0s64;
 }
-func NumberStringHud__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func NumberStringHud__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -133,7 +133,7 @@ func NumberStringHud__m_reduce_1__pI(this: s64, p_value: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func NumberStringHud__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func NumberStringHud__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     BasicHud__m_paintDX_8__hOAIIAIII(this, l_graphics, NumberStringHud__uget_PREPEND_STRING(this), 0s64, jr_alen(NumberStringHud__uget_PREPEND_STRING(this)), NumberStringHud__uget_valueString(this), 0s64, NumberStringHud__uget_valueTotalDigits(this), NumberStringHud__uget_offset(this));
     if (jexc != 0s64) {
@@ -142,7 +142,7 @@ func NumberStringHud__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func NumberStringHud__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func NumberStringHud__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -158,18 +158,18 @@ func NumberStringHud__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray, 0s64, l_len, l_x, l_y, 0s64);
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray, 0s64, l_len, l_x, l_y, 0s64);
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_drawChars_6__hAIIIII(l_graphics, l_charArray2, 0s64, l_len2, ji((l_x -% NumberStringHud__uget_offset(this))), l_y, 0s64);
+    jm_drawChars_6__hAIIIII__xcharA_int_int_int_int_int(l_graphics, l_charArray2, 0s64, l_len2, ji((l_x -% NumberStringHud__uget_offset(this))), l_y, 0s64);
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-func NumberStringHud__m_paintThreed_1__pO(this: s64, p_graphics: s64) s64 {
+func NumberStringHud__m_paintThreed_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     return 0s64;
     return 0s64;

@@ -66,10 +66,10 @@ func MirrorMotionGestureEventUtil__new_0() s64 {
     return this;
     return 0s64;
 }
-func MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI(this: s64, p_motionGestureEvent: s64, p_halfWidth: s64) s64 {
+func MirrorMotionGestureEventUtil__m_mirrorVerticle_2__pOI__xMotionGestureEvent_int(this: s64, p_motionGestureEvent: s64, p_halfWidth: s64) s64 {
     var l_motionGestureEvent: s64 = p_motionGestureEvent;
     var l_halfWidth: s64 = p_halfWidth;
-    var l_event: s64 = jm_getInstance_1__hU(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent));
+    var l_event: s64 = jm_getInstance_1__hU__xMotionGestureInput(MirrorMotionGestureEventUtil__uget_motionEventCircularPool(this), jm_getMotionGesture_0(l_motionGestureEvent));
     if (jexc != 0s64) {
         return 0s64;
     }

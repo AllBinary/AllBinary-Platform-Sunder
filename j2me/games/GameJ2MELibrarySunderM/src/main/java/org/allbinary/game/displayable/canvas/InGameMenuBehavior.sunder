@@ -66,7 +66,7 @@ func InGameMenuBehavior__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this: s64, p_allBinaryGameCanvas: s64, p_displayChangeEvent: s64) s64 {
+func InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO__xAllBinaryGameCanvas_DisplayChangeEvent(this: s64, p_allBinaryGameCanvas: s64, p_displayChangeEvent: s64) s64 {
     var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
     var l_displayChangeEvent: s64 = p_displayChangeEvent;
     jm_updateMenuFromEvent_1__hO__xDisplayChangeEvent(l_allBinaryGameCanvas, l_displayChangeEvent);
@@ -76,7 +76,7 @@ func InGameMenuBehavior__m_onDisplayChangeEvent_2__pOO(this: s64, p_allBinaryGam
     return 0s64;
     return 0s64;
 }
-func InGameMenuBehavior__m_initSpecialPaint_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+func InGameMenuBehavior__m_initSpecialPaint_1__pO__xAllBinaryGameCanvas(this: s64, p_allBinaryGameCanvas: s64) s64 {
     var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
     jm_setNonBotPaintableP_1__hO__xGameCanvasNonBotPaintable(l_allBinaryGameCanvas, GameCanvasNonBotPaintable__new_1(l_allBinaryGameCanvas));
     if (jexc != 0s64) {
@@ -85,7 +85,7 @@ func InGameMenuBehavior__m_initSpecialPaint_1__pO(this: s64, p_allBinaryGameCanv
     return 0s64;
     return 0s64;
 }
-func InGameMenuBehavior__m_initMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+func InGameMenuBehavior__m_initMenu_1__pO__xAllBinaryGameCanvas(this: s64, p_allBinaryGameCanvas: s64) s64 {
     var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
     jm_initMenu2_0(l_allBinaryGameCanvas);
     if (jexc != 0s64) {
@@ -94,7 +94,7 @@ func InGameMenuBehavior__m_initMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64)
     return 0s64;
     return 0s64;
 }
-func InGameMenuBehavior__m_updateMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+func InGameMenuBehavior__m_updateMenu_1__pO__xAllBinaryGameCanvas(this: s64, p_allBinaryGameCanvas: s64) s64 {
     var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
     jm_initMenu2_0(l_allBinaryGameCanvas);
     if (jexc != 0s64) {
@@ -103,7 +103,7 @@ func InGameMenuBehavior__m_updateMenu_1__pO(this: s64, p_allBinaryGameCanvas: s6
     return 0s64;
     return 0s64;
 }
-func InGameMenuBehavior__m_popupMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+func InGameMenuBehavior__m_popupMenu_1__pO__xAllBinaryGameCanvas(this: s64, p_allBinaryGameCanvas: s64) s64 {
     var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
     jm_popupMenu2_0(l_allBinaryGameCanvas);
     if (jexc != 0s64) {
@@ -112,7 +112,7 @@ func InGameMenuBehavior__m_popupMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64
     return 0s64;
     return 0s64;
 }
-func InGameMenuBehavior__m_closeMenu_1__pO(this: s64, p_allBinaryGameCanvas: s64) s64 {
+func InGameMenuBehavior__m_closeMenu_1__pO__xAllBinaryGameCanvas(this: s64, p_allBinaryGameCanvas: s64) s64 {
     var l_allBinaryGameCanvas: s64 = p_allBinaryGameCanvas;
     jm_closeMenu2_0(l_allBinaryGameCanvas);
     if (jexc != 0s64) {

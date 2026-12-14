@@ -71,7 +71,7 @@ func CamelCaseUtil__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func CamelCaseUtil__m_getAsCamelCase_2__pSO(this: s64, p_string: s64, p_stringBuilder: s64) s64 {
+func CamelCaseUtil__m_getAsCamelCase_2__pSO__xString_StringMaker(this: s64, p_string: s64, p_stringBuilder: s64) s64 {
     var l_string: s64 = p_string;
     var l_stringBuilder: s64 = p_stringBuilder;
     var l_stringValidationUtil: s64 = StringValidationUtil__s_getInstance_0();
@@ -101,12 +101,12 @@ func CamelCaseUtil__m_getAsCamelCase_2__pSO(this: s64, p_string: s64, p_stringBu
     var l_word: s64 = 0s64;
     if true {
         var l_i: s64 = 0s64;
-        var jfirst_N69269: bool = true;
+        var jfirst_N67233: bool = true;
         for true {
-            if (not jfirst_N69269) {
+            if (not jfirst_N67233) {
                 l_i = ji((l_i +% 1s64));
             }
-            jfirst_N69269 = false;
+            jfirst_N67233 = false;
             if (not jt(jb((l_i < l_size)))) {
                 break;
             }
@@ -118,7 +118,7 @@ func CamelCaseUtil__m_getAsCamelCase_2__pSO(this: s64, p_string: s64, p_stringBu
             if jt(jm_isEmpty_1__hS(l_stringValidationUtil, l_word)) {
                 jif1 = l_word;
             } else {
-                jif1 = jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hC(jm_charAt_1__hI(l_word, 0s64))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1s64))));
+                jif1 = jm_toString_0(jm_append_1__hS(jm_appendchar_1__hS(StringMaker__new_0(), Character__s_toUpperCase_1__hU(jm_charAt_1__hI(l_word, 0s64))), jm_toLowerCase_0(jm_substring_1__hI(l_word, 1s64))));
             }
             l_word = jif1;
             if (jexc != 0s64) {

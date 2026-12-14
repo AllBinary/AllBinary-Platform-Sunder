@@ -65,7 +65,7 @@ func GameSpeed__m_getSpeed_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    return (ji((ji((jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) -% jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))) +% 1s64)));
+    return (ji((jlsub(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)), jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))) +% 1s64)));
     return 0s64;
     return 0s64;
 }
@@ -74,7 +74,7 @@ func GameSpeed__m_getDelay_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    return ji((19s64 *% (ji((jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)) -% jm_intValue_0(jm_getValue_0(l_speedGameConfiguration)))))));
+    return ji((19s64 *% (jlsub(jm_intValue_0(jm_getMaxValue_0(l_speedGameConfiguration)), jm_intValue_0(jm_getValue_0(l_speedGameConfiguration))))));
     return 0s64;
     return 0s64;
 }

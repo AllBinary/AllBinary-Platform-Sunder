@@ -52,7 +52,7 @@ func ImageArrayBaseRotationAnimation__init_3(this: s64, p_originalImageArray: s6
     }
     ImageArrayBaseRotationAnimation__initFields(this);
     ImageArrayBaseRotationAnimation__uset_originalImageArray(this, l_originalImageArray);
-    jm_setImageArray_1__hU(this, jm_getImageArray_1__hA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray));
+    jm_setImageArray_1__hU__xImageA(this, jm_getImageArray_1__hA__xImageA(ImageArrayBaseRotationAnimation__uget_imageModifierUtil(this), l_originalImageArray));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -162,7 +162,7 @@ func ImageArrayBaseRotationAnimation__m_setFrame_1__pI(this: s64, p_index2: s64)
     return 0s64;
     return 0s64;
 }
-func ImageArrayBaseRotationAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+func ImageArrayBaseRotationAnimation__m_setSequence_1__pA__xintA(this: s64, p_sequence: s64) s64 {
     var l_sequence: s64 = p_sequence;
     return 0s64;
     return 0s64;
@@ -172,7 +172,7 @@ func ImageArrayBaseRotationAnimation__m_getSequence_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this: s64, p_imageArray: s64) s64 {
+func ImageArrayBaseRotationAnimation__m_setImageArray_1__pA__xImageA(this: s64, p_imageArray: s64) s64 {
     var l_imageArray: s64 = p_imageArray;
     ImageArrayBaseRotationAnimation__uset_imageArray(this, l_imageArray);
     ImageArrayBaseRotationAnimation__uset_totalFrames(this, jr_alen(l_imageArray));
@@ -183,7 +183,7 @@ func ImageArrayBaseRotationAnimation__m_setImageArray_1__pA(this: s64, p_imageAr
     return 0s64;
     return 0s64;
 }
-func ImageArrayBaseRotationAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func ImageArrayBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -202,12 +202,12 @@ func ImageArrayBaseRotationAnimation__m_close_0(this: s64) s64 {
     var l_size2: s64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N75182: bool = true;
+        var jfirst_N73015: bool = true;
         for true {
-            if (not jfirst_N75182) {
+            if (not jfirst_N73015) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N75182 = false;
+            jfirst_N73015 = false;
             if (not jt(jb((l_index < l_size2)))) {
                 break;
             }
@@ -223,12 +223,12 @@ func ImageArrayBaseRotationAnimation__m_close_0(this: s64) s64 {
     var l_size: s64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N75351: bool = true;
+        var jfirst_N73184: bool = true;
         for true {
-            if (not jfirst_N75351) {
+            if (not jfirst_N73184) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N75351 = false;
+            jfirst_N73184 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -256,12 +256,12 @@ func ImageArrayBaseRotationAnimation__m_finalize_0(this: s64) s64 {
     var l_size2: s64 = jr_alen(ImageArrayBaseRotationAnimation__uget_imageArray(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N75640: bool = true;
+        var jfirst_N73473: bool = true;
         for true {
-            if (not jfirst_N75640) {
+            if (not jfirst_N73473) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N75640 = false;
+            jfirst_N73473 = false;
             if (not jt(jb((l_index < l_size2)))) {
                 break;
             }
@@ -277,12 +277,12 @@ func ImageArrayBaseRotationAnimation__m_finalize_0(this: s64) s64 {
     var l_size: s64 = jr_alen(ImageArrayBaseRotationAnimation__uget_originalImageArray(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N75809: bool = true;
+        var jfirst_N73642: bool = true;
         for true {
-            if (not jfirst_N75809) {
+            if (not jfirst_N73642) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N75809 = false;
+            jfirst_N73642 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

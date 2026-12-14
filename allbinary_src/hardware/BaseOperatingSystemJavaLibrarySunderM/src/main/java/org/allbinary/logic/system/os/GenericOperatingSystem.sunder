@@ -64,7 +64,7 @@ func GenericOperatingSystem__init_0(this: s64) s64 {
             return 0s64;
         }
     }
-    if jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) {
+    if jt(jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getArch_0(l_systemProperties))) {
         GenericOperatingSystem__uset_osArch(this, l_EMPTY_STRING);
     } else {
         GenericOperatingSystem__uset_osArch(this, jm_getArch_0(l_systemProperties));
@@ -72,7 +72,7 @@ func GenericOperatingSystem__init_0(this: s64) s64 {
             return 0s64;
         }
     }
-    if jt(jm_isEmpty_1__hU(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) {
+    if jt(jm_isEmpty_1__hU__xString(l_stringValidationUtil, jm_getVersion_0(l_systemProperties))) {
         GenericOperatingSystem__uset_osVersion(this, l_EMPTY_STRING);
     } else {
         GenericOperatingSystem__uset_osVersion(this, jm_getVersion_0(l_systemProperties));
@@ -159,7 +159,7 @@ func GenericOperatingSystem__m_toString_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1(l_osBuffer, jr_strOf(jm_getArch_0(this)));
+    jm_append_1__hO(l_osBuffer, jm_getArch_0(this));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -167,7 +167,7 @@ func GenericOperatingSystem__m_toString_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1(l_osBuffer, jr_strOf(jm_getVersion_0(this)));
+    jm_append_1__hO(l_osBuffer, jm_getVersion_0(this));
     if (jexc != 0s64) {
         return 0s64;
     }

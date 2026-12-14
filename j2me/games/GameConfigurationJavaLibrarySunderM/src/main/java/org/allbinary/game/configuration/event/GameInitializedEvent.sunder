@@ -69,7 +69,7 @@ func GameInitializedEvent__m_getLevel_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameInitializedEvent__m_setResourceLoadingLevel_1__pO(this: s64, p_resourceLoadingLevel: s64) s64 {
+func GameInitializedEvent__m_setResourceLoadingLevel_1__pO__xResourceLoadingLevel(this: s64, p_resourceLoadingLevel: s64) s64 {
     var l_resourceLoadingLevel: s64 = p_resourceLoadingLevel;
     GameInitializedEvent__uset_resourceLoadingLevel(this, l_resourceLoadingLevel);
     GameInitializedEvent__uset_level(this, jm_getLevel_0(GameInitializedEvent__uget_resourceLoadingLevel(this)));

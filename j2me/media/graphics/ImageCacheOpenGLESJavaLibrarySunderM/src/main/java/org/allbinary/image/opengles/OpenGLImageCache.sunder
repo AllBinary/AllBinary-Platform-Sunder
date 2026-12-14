@@ -73,24 +73,24 @@ func OpenGLImageCache__new_0() s64 {
     return this;
     return 0s64;
 }
-func OpenGLImageCache__m_addListener_1__pO(this: s64, p_renderer: s64) s64 {
+func OpenGLImageCache__m_addListener_1__pO__xAny(this: s64, p_renderer: s64) s64 {
     var l_renderer: s64 = p_renderer;
     OpenGLImageCache__uset_renderer(this, l_renderer);
     return 0s64;
     return 0s64;
 }
-func OpenGLImageCache__m_update_1__pO(this: s64, p_gl: s64) s64 {
+func OpenGLImageCache__m_update_1__pO__xGL10(this: s64, p_gl: s64) s64 {
     var l_gl: s64 = p_gl;
     OpenGLImageCache__uset_gl(this, l_gl);
     if true {
         if true {
             var l_index: s64 = ji((jm_size_0(OpenGLImageCache__uget_list(this)) -% 1s64));
-            var jfirst_N77576: bool = true;
+            var jfirst_N74097: bool = true;
             for true {
-                if (not jfirst_N77576) {
+                if (not jfirst_N74097) {
                     l_index = ji((l_index -% 1s64));
                 }
-                jfirst_N77576 = false;
+                jfirst_N74097 = false;
                 if (not jt(jb((l_index >= 0s64)))) {
                     break;
                 }
@@ -146,7 +146,7 @@ func OpenGLImageCache__m_createImage_3__pSII(this: s64, p_caller: s64, p_width: 
     return 0s64;
     return 0s64;
 }
-func OpenGLImageCache__m_createImageFromInputStream_2__pOO(this: s64, p_key: s64, p_inputStream: s64) s64 {
+func OpenGLImageCache__m_createImageFromInputStream_2__pOO__xAny_InputStream(this: s64, p_key: s64, p_inputStream: s64) s64 {
     var l_key: s64 = p_key;
     var l_inputStream: s64 = p_inputStream;
     var l_cachedImage: s64 = jm_getWithKey_1__hO__xAny(OpenGLImageCache__uget_imageCache(this), l_key);
@@ -174,7 +174,7 @@ func OpenGLImageCache__m_getGlP_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func OpenGLImageCache__m_init_1__pO(this: s64, p_image: s64) s64 {
+func OpenGLImageCache__m_init_1__pO__xImage(this: s64, p_image: s64) s64 {
     var l_image: s64 = p_image;
     for true {
         if true {

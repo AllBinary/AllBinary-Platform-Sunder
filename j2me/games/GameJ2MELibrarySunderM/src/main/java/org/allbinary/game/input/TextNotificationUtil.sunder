@@ -81,7 +81,7 @@ func TextNotificationUtil__s_getInstance_0() s64 {
 }
 func TextNotificationUtil__m_fireError_1__pS(this: s64, p_message: s64) s64 {
     var l_message: s64 = p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), ErrorSound__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -94,7 +94,7 @@ func TextNotificationUtil__m_fireError_1__pS(this: s64, p_message: s64) s64 {
 }
 func TextNotificationUtil__m_fireNew_1__pS(this: s64, p_message: s64) s64 {
     var l_message: s64 = p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -107,7 +107,7 @@ func TextNotificationUtil__m_fireNew_1__pS(this: s64, p_message: s64) s64 {
 }
 func TextNotificationUtil__m_fireSuccess_1__pS(this: s64, p_message: s64) s64 {
     var l_message: s64 = p_message;
-    jm_add_1__hU(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
+    jm_add_1__hU__xSound(PrimaryPlayerQueueFactory__s_getInstance_0(), SelectSound__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }

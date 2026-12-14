@@ -112,7 +112,7 @@ func StartIntermissionPaintable__new_4(p_gameCanvas: s64, p_stringArray: s64, p_
     return this;
     return 0s64;
 }
-func StartIntermissionPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func StartIntermissionPaintable__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -129,7 +129,7 @@ func StartIntermissionPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics
     return 0s64;
     return 0s64;
 }
-func StartIntermissionPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func StartIntermissionPaintable__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_process_1__hO__xGraphics(StartIntermissionPaintable__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
@@ -154,12 +154,12 @@ func StartIntermissionPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_beginWidth: s64 = 0s64;
     if true {
         var l_index: s64 = ji((jr_alen(StartIntermissionPaintable__uget_lineYOffsetArray(this)) -% 1s64));
-        var jfirst_N83800: bool = true;
+        var jfirst_N89673: bool = true;
         for true {
-            if (not jfirst_N83800) {
+            if (not jfirst_N89673) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N83800 = false;
+            jfirst_N89673 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -201,12 +201,12 @@ func StartIntermissionPaintable__m_update_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = ji((jr_alen(StartIntermissionPaintable__uget_stringArray(this)) -% 1s64));
-        var jfirst_N84546: bool = true;
+        var jfirst_N90419: bool = true;
         for true {
-            if (not jfirst_N84546) {
+            if (not jfirst_N90419) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N84546 = false;
+            jfirst_N90419 = false;
             if (not jt(jb((l_index >= 1s64)))) {
                 break;
             }
@@ -222,7 +222,7 @@ func StartIntermissionPaintable__m_update_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func StartIntermissionPaintable__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+func StartIntermissionPaintable__m_setBasicColorP_1__pO__xBasicColor(this: s64, p_basicColor: s64) s64 {
     var l_basicColor: s64 = p_basicColor;
     StartIntermissionPaintable__uset_basicColor(this, l_basicColor);
     return 0s64;

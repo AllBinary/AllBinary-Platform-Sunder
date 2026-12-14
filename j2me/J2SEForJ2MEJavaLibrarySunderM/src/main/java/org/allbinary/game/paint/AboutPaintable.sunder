@@ -89,7 +89,7 @@ func AboutPaintable__new_2(p_info: s64, p_developers: s64) s64 {
     return this;
     return 0s64;
 }
-func AboutPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func AboutPaintable__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -106,12 +106,12 @@ func AboutPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
     var l_infoSize: s64 = jr_alen(AboutPaintable__uget_info(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N70383: bool = true;
+        var jfirst_N69576: bool = true;
         for true {
-            if (not jfirst_N70383) {
+            if (not jfirst_N69576) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N70383 = false;
+            jfirst_N69576 = false;
             if (not jt(jb((l_index < l_infoSize)))) {
                 break;
             }
@@ -127,12 +127,12 @@ func AboutPaintable__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
     var l_size: s64 = jr_alen(AboutPaintable__uget_developers(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N70593: bool = true;
+        var jfirst_N69786: bool = true;
         for true {
-            if (not jfirst_N70593) {
+            if (not jfirst_N69786) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N70593 = false;
+            jfirst_N69786 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -157,7 +157,7 @@ func AboutPaintable__m_getPaintableArrayInstance_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func AboutPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func AboutPaintable__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_process_1__hO__xGraphics(AboutPaintable__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
@@ -174,12 +174,12 @@ func AboutPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_infoSize: s64 = jr_alen(AboutPaintable__uget_info(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N71124: bool = true;
+        var jfirst_N70317: bool = true;
         for true {
-            if (not jfirst_N71124) {
+            if (not jfirst_N70317) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N71124 = false;
+            jfirst_N70317 = false;
             if (not jt(jb((l_index < l_infoSize)))) {
                 break;
             }
@@ -195,12 +195,12 @@ func AboutPaintable__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     var l_size: s64 = jr_alen(AboutPaintable__uget_developers(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N71377: bool = true;
+        var jfirst_N70570: bool = true;
         for true {
-            if (not jfirst_N71377) {
+            if (not jfirst_N70570) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N71377 = false;
+            jfirst_N70570 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

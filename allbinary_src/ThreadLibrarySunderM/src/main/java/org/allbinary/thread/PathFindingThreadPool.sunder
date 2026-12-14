@@ -70,7 +70,7 @@ func PathFindingThreadPool__new_3(p_poolName: s64, p_numThreads: s64, p_priority
     return this;
     return 0s64;
 }
-func PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: s64, p_task: s64) s64 {
+func PathFindingThreadPool__m_runTaskWithPriority_1__pO__xPriorityRunnable(this: s64, p_task: s64) s64 {
     var l_task: s64 = p_task;
     ThreadPool__m_runTaskWithPriority_1__hO__xPriorityRunnable(this, l_task);
     if (jexc != 0s64) {
@@ -79,7 +79,7 @@ func PathFindingThreadPool__m_runTaskWithPriority_1__pO(this: s64, p_task: s64) 
     return 0s64;
     return 0s64;
 }
-func PathFindingThreadPool__m_runTask_1__pO(this: s64, p_task: s64) s64 {
+func PathFindingThreadPool__m_runTask_1__pO__xRunnable(this: s64, p_task: s64) s64 {
     var l_task: s64 = p_task;
     ThreadPool__m_runTask_1__hO__xRunnable(this, l_task);
     if (jexc != 0s64) {
@@ -88,12 +88,12 @@ func PathFindingThreadPool__m_runTask_1__pO(this: s64, p_task: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PathFindingThreadPool__m_startTask_1__pO(this: s64, p_task: s64) s64 {
+func PathFindingThreadPool__m_startTask_1__pO__xRunnable(this: s64, p_task: s64) s64 {
     var l_task: s64 = p_task;
     return 0s64;
     return 0s64;
 }
-func PathFindingThreadPool__m_completedTask_1__pO(this: s64, p_task: s64) s64 {
+func PathFindingThreadPool__m_completedTask_1__pO__xRunnable(this: s64, p_task: s64) s64 {
     var l_task: s64 = p_task;
     return 0s64;
     return 0s64;

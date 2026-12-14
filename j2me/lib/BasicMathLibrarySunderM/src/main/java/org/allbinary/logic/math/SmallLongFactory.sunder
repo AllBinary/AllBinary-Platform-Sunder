@@ -82,12 +82,12 @@ func SmallLongFactory__m_initWithRange_2__pII(this: s64, p_value: s64, p_negativ
     var l_negativeValue: s64 = p_negativeValue;
     if true {
         var l_index: s64 = ji((l_value -% 1s64));
-        var jfirst_N66454: bool = true;
+        var jfirst_N66110: bool = true;
         for true {
-            if (not jfirst_N66454) {
+            if (not jfirst_N66110) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N66454 = false;
+            jfirst_N66110 = false;
             if (not jt(jb((l_index >= SmallLongFactory__uget_lastMin(this))))) {
                 break;
             }
@@ -102,12 +102,12 @@ func SmallLongFactory__m_initWithRange_2__pII(this: s64, p_value: s64, p_negativ
     }
     if true {
         var l_index: s64 = ji((l_negativeValue -% 1s64));
-        var jfirst_N66615: bool = true;
+        var jfirst_N66271: bool = true;
         for true {
-            if (not jfirst_N66615) {
+            if (not jfirst_N66271) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N66615 = false;
+            jfirst_N66271 = false;
             if (not jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))) {
                 break;
             }
@@ -135,12 +135,12 @@ func SmallLongFactory__m_init_0(this: s64) s64 {
         if jt(jb((jt(jb((SmallLongFactory__uget_lastMin(this) < SmallLongFactory__uget_POSITIVE_MAX(this)))) or jt(jb((SmallLongFactory__uget_lastNegativeMin(this) < SmallLongFactory__uget_NEGATIVE_MAX(this))))))) {
             if true {
                 var l_index: s64 = ji((SmallLongFactory__uget_POSITIVE_MAX(this) -% 1s64));
-                var jfirst_N67075: bool = true;
+                var jfirst_N66731: bool = true;
                 for true {
-                    if (not jfirst_N67075) {
+                    if (not jfirst_N66731) {
                         l_index = ji((l_index -% 1s64));
                     }
-                    jfirst_N67075 = false;
+                    jfirst_N66731 = false;
                     if (not jt(jb((l_index >= SmallLongFactory__uget_lastMin(this))))) {
                         break;
                     }
@@ -155,12 +155,12 @@ func SmallLongFactory__m_init_0(this: s64) s64 {
             }
             if true {
                 var l_index: s64 = ji((SmallLongFactory__uget_NEGATIVE_MAX(this) -% 1s64));
-                var jfirst_N67239: bool = true;
+                var jfirst_N66895: bool = true;
                 for true {
-                    if (not jfirst_N67239) {
+                    if (not jfirst_N66895) {
                         l_index = ji((l_index -% 1s64));
                     }
-                    jfirst_N67239 = false;
+                    jfirst_N66895 = false;
                     if (not jt(jb((l_index >= SmallLongFactory__uget_lastNegativeMin(this))))) {
                         break;
                     }

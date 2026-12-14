@@ -55,7 +55,7 @@ func BasicGraphicsPipeline__new_1(p_points: s64) s64 {
     return this;
     return 0s64;
 }
-func BasicGraphicsPipeline__m_setInitMatrix_1__pO(this: s64, p_points: s64) s64 {
+func BasicGraphicsPipeline__m_setInitMatrix_1__pO__xBasicArrayList(this: s64, p_points: s64) s64 {
     var l_points: s64 = p_points;
     BasicGraphicsPipeline__uset_pointBasicArrayList(this, l_points);
     return 0s64;
@@ -83,12 +83,12 @@ func BasicGraphicsPipeline__m_translate_2__pII(this: s64, p_x: s64, p_y: s64) s6
     var l_secondPoint: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N67185: bool = true;
+        var jfirst_N66786: bool = true;
         for true {
-            if (not jfirst_N67185) {
+            if (not jfirst_N66786) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N67185 = false;
+            jfirst_N66786 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -97,7 +97,7 @@ func BasicGraphicsPipeline__m_translate_2__pII(this: s64, p_x: s64, p_y: s64) s6
                 break;
             }
             if jt(jb((jm_getX_0(l_secondPoint) != 1000s64))) {
-                jm_add_1__hU(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) +% l_x)), ji((jm_getY_0(l_secondPoint) +% l_y))));
+                jm_add_1__hU__xGPoint(l_newBasicArrayList, jm_createXY_2__hII(l_pointFactory, ji((jm_getX_0(l_secondPoint) +% l_x)), ji((jm_getY_0(l_secondPoint) +% l_y))));
                 if (jexc != 0s64) {
                     break;
                 }
@@ -116,7 +116,7 @@ func BasicGraphicsPipeline__m_translate_2__pII(this: s64, p_x: s64, p_y: s64) s6
     return 0s64;
     return 0s64;
 }
-func BasicGraphicsPipeline__m_rotateToAngle_1__pO(this: s64, p_angle: s64) s64 {
+func BasicGraphicsPipeline__m_rotateToAngle_1__pO__xAngle(this: s64, p_angle: s64) s64 {
     var l_angle: s64 = p_angle;
     jm_rotate_1__hI(this, jm_getValue_0(l_angle));
     if (jexc != 0s64) {
@@ -148,12 +148,12 @@ func BasicGraphicsPipeline__m_rotate_1__pI(this: s64, p_angle: s64) s64 {
     var l_cos: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N68031: bool = true;
+        var jfirst_N67632: bool = true;
         for true {
-            if (not jfirst_N68031) {
+            if (not jfirst_N67632) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N68031 = false;
+            jfirst_N67632 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -225,12 +225,12 @@ func BasicGraphicsPipeline__m_mirror_1__pI(this: s64, p_width: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69012: bool = true;
+        var jfirst_N68613: bool = true;
         for true {
-            if (not jfirst_N69012) {
+            if (not jfirst_N68613) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69012 = false;
+            jfirst_N68613 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

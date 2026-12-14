@@ -72,10 +72,14 @@ func HardwareFactory__new_0() s64 {
     return this;
     return 0s64;
 }
-func HardwareFactory__m_getInstance_1__pO(this: s64, p_os: s64) s64 {
+func HardwareFactory__m_getInstance_1__pO__xOperatingSystemInterface(this: s64, p_os: s64) s64 {
     var l_os: s64 = p_os;
     for true {
-        return HardwareFactory__uget_SINGLETON(this);
+        var jreturn_N66049: s64 = HardwareFactory__uget_SINGLETON(this);
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N66049;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {

@@ -49,7 +49,7 @@ func MultitouchReleaseHelper__new_1(p_touchButtonRecognizer: s64) s64 {
     return this;
     return 0s64;
 }
-func MultitouchReleaseHelper__m_release_2__pOI(this: s64, p_touchButtonInput: s64, p_deviceId: s64) s64 {
+func MultitouchReleaseHelper__m_release_2__pOI__xTouchButtonInput_int(this: s64, p_touchButtonInput: s64, p_deviceId: s64) s64 {
     var l_touchButtonInput: s64 = p_touchButtonInput;
     var l_deviceId: s64 = p_deviceId;
     var l_cancelTouchButtonInput: s64 = jm_getCancel_1__hO__xTouchButtonInput(CancelTouchButtonInputFactory__s_getInstance_0(), l_touchButtonInput);
@@ -60,12 +60,12 @@ func MultitouchReleaseHelper__m_release_2__pOI(this: s64, p_touchButtonInput: s6
     var l_gameKeyEvent: s64 = 0s64;
     if true {
         var l_index: s64 = ji((jm_size_0(jgetf_currentlyPressedTouchButtonSingleton(MultitouchReleaseHelper__uget_touchButtonRecognizer(this))) -% 1s64));
-        var jfirst_N67291: bool = true;
+        var jfirst_N66872: bool = true;
         for true {
-            if (not jfirst_N67291) {
+            if (not jfirst_N66872) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N67291 = false;
+            jfirst_N66872 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }

@@ -79,7 +79,7 @@ func TimeUtil__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func TimeUtil__m_setCalendar_5__pOSSSS(this: s64, p_calendar: s64, p_yearString: s64, p_monthString: s64, p_dayString: s64, p_hourString: s64) s64 {
+func TimeUtil__m_setCalendar_5__pOSSSS__xCalendar_String_String_String_String(this: s64, p_calendar: s64, p_yearString: s64, p_monthString: s64, p_dayString: s64, p_hourString: s64) s64 {
     var l_calendar: s64 = p_calendar;
     var l_yearString: s64 = p_yearString;
     var l_monthString: s64 = p_monthString;
@@ -108,7 +108,7 @@ func TimeUtil__m_setCalendar_5__pOSSSS(this: s64, p_calendar: s64, p_yearString:
     return 0s64;
     return 0s64;
 }
-func TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this: s64, p_calendar: s64, p_yearString: s64, p_monthString: s64, p_dayString: s64, p_hourString: s64, p_minuteString: s64, p_secondString: s64) s64 {
+func TimeUtil__m_setCalendarWithTime_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this: s64, p_calendar: s64, p_yearString: s64, p_monthString: s64, p_dayString: s64, p_hourString: s64, p_minuteString: s64, p_secondString: s64) s64 {
     var l_calendar: s64 = p_calendar;
     var l_yearString: s64 = p_yearString;
     var l_monthString: s64 = p_monthString;
@@ -147,7 +147,7 @@ func TimeUtil__m_setCalendarWithTime_7__pOSSSSSS(this: s64, p_calendar: s64, p_y
     return 0s64;
     return 0s64;
 }
-func TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this: s64, p_calendar: s64, p_yearsString: s64, p_monthsString: s64, p_daysString: s64, p_hoursString: s64, p_minutesString: s64, p_secondsString: s64) s64 {
+func TimeUtil__m_setExpirationCalendar_7__pOSSSSSS__xCalendar_String_String_String_String_String_String(this: s64, p_calendar: s64, p_yearsString: s64, p_monthsString: s64, p_daysString: s64, p_hoursString: s64, p_minutesString: s64, p_secondsString: s64) s64 {
     var l_calendar: s64 = p_calendar;
     var l_yearsString: s64 = p_yearsString;
     var l_monthsString: s64 = p_monthsString;
@@ -155,27 +155,27 @@ func TimeUtil__m_setExpirationCalendar_7__pOSSSSSS(this: s64, p_calendar: s64, p
     var l_hoursString: s64 = p_hoursString;
     var l_minutesString: s64 = p_minutesString;
     var l_secondsString: s64 = p_secondsString;
-    var l_year: s64 = ji((jm_get_1__hI(l_calendar, Calendar__sget_YEAR()) +% jm_intValue_0(Integer__new_1(l_yearsString))));
+    var l_year: s64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_YEAR()), jm_intValue_0(Integer__new_1(l_yearsString)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_month: s64 = ji((jm_get_1__hI(l_calendar, Calendar__sget_MONTH()) +% jm_intValue_0(Integer__new_1(l_monthsString))));
+    var l_month: s64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_MONTH()), jm_intValue_0(Integer__new_1(l_monthsString)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_day: s64 = ji((jm_get_1__hI(l_calendar, Calendar__sget_DAY_OF_MONTH()) +% jm_intValue_0(Integer__new_1(l_daysString))));
+    var l_day: s64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_DAY_OF_MONTH()), jm_intValue_0(Integer__new_1(l_daysString)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_hour: s64 = ji((jm_get_1__hI(l_calendar, Calendar__sget_HOUR()) +% jm_intValue_0(Integer__new_1(l_hoursString))));
+    var l_hour: s64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_HOUR()), jm_intValue_0(Integer__new_1(l_hoursString)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_minute: s64 = ji((jm_get_1__hI(l_calendar, Calendar__sget_MINUTE()) +% jm_intValue_0(Integer__new_1(l_minutesString))));
+    var l_minute: s64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_MINUTE()), jm_intValue_0(Integer__new_1(l_minutesString)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_second: s64 = ji((jm_get_1__hI(l_calendar, Calendar__sget_SECOND()) +% jm_intValue_0(Integer__new_1(l_secondsString))));
+    var l_second: s64 = jladd(jm_get_1__hU(l_calendar, Calendar__sget_SECOND()), jm_intValue_0(Integer__new_1(l_secondsString)));
     if (jexc != 0s64) {
         return 0s64;
     }

@@ -67,7 +67,7 @@ func PickupLayerCircularStaticPool__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this: s64, p_pickedUpLayerInterfaceFactoryInterface: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+func PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII__xPickedUpLayerInterfaceFactoryInterface_int_int_int(this: s64, p_pickedUpLayerInterfaceFactoryInterface: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
     var l_pickedUpLayerInterfaceFactoryInterface: s64 = p_pickedUpLayerInterfaceFactoryInterface;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -80,7 +80,7 @@ func PickupLayerCircularStaticPool__m_getInstanceXYZ_4__pOIII(this: s64, p_picke
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_init_2__hOU(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface));
+    jm_init_2__hOU__xPickedUpLayerInterfaceFactoryInterface_Animation(l_pickupLayer, l_pickedUpLayerInterfaceFactoryInterface, jm_getAnimationInterface_0(l_pickedUpLayerInterfaceFactoryInterface));
     if (jexc != 0s64) {
         return 0s64;
     }

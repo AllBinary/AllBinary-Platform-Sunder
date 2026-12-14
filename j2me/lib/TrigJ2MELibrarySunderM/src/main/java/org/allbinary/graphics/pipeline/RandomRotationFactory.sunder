@@ -75,7 +75,7 @@ func RandomRotationFactory__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func RandomRotationFactory__m_getInstanceList_2__pOI(this: s64, p_vector: s64, p_howMuch: s64) s64 {
+func RandomRotationFactory__m_getInstanceList_2__pOI__xBasicArrayList_int(this: s64, p_vector: s64, p_howMuch: s64) s64 {
     var l_vector: s64 = p_vector;
     var l_howMuch: s64 = p_howMuch;
     var l_graphicsPipe: s64 = BasicGraphicsPipeline__new_1(l_vector);
@@ -86,7 +86,7 @@ func RandomRotationFactory__m_getInstanceList_2__pOI(this: s64, p_vector: s64, p
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_rotateToAngle_1__hU(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)));
+    jm_rotateToAngle_1__hU__xAngle(l_graphicsPipe, jm_getAt_1__hI(RandomRotationFactory__uget_angleFactory(this), jm_getNextRandomAngle_1__hI(this, l_howMuch)));
     if (jexc != 0s64) {
         return 0s64;
     }

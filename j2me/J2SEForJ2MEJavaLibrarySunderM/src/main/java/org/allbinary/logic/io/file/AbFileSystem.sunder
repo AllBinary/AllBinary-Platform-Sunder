@@ -111,11 +111,11 @@ func AbFileSystem__m_readAsString_1__pS(this: s64, p_fileName: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    return jm_readAsString_2__hSA(this, l_fileName, l_bytes);
+    return jm_readAsString_2__hSA__xString_byteA(this, l_fileName, l_bytes);
     return 0s64;
     return 0s64;
 }
-func AbFileSystem__m_readAsString_2__pSA(this: s64, p_fileName: s64, p_bytes: s64) s64 {
+func AbFileSystem__m_readAsString_2__pSA__xString_byteA(this: s64, p_fileName: s64, p_bytes: s64) s64 {
     var l_fileName: s64 = p_fileName;
     var l_bytes: s64 = p_bytes;
     var l_closeable: s64 = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0());
@@ -128,12 +128,16 @@ func AbFileSystem__m_readAsString_2__pSA(this: s64, p_fileName: s64, p_bytes: s6
             break;
         }
         l_closeable = l_idFile;
-        var l_size: s64 = jm_read_1__hA(l_idFile, l_bytes);
+        var l_size: s64 = jm_read_1__hA__xbyteA(l_idFile, l_bytes);
         if (jexc != 0s64) {
             break;
         }
         if jt(jb((l_size > 0s64))) {
-            return jr_newString3(l_bytes, 0s64, l_size);
+            var jreturn_N68642: s64 = jr_newString3(l_bytes, 0s64, l_size);
+            if (jexc != 0s64) {
+                break;
+            }
+            return jreturn_N68642;
         }
         break;
     }
@@ -146,14 +150,14 @@ func AbFileSystem__m_readAsString_2__pSA(this: s64, p_fileName: s64, p_bytes: s6
         }
     }
     if true {
-        var jsave_N70581: s64 = jexc;
+        var jsave_N68437: s64 = jexc;
         jexc = 0s64;
         jm_close_1__hO__xAny(this, l_closeable);
         if (jexc != 0s64) {
             return 0s64;
         }
         if (jexc == 0s64) {
-            jexc = jsave_N70581;
+            jexc = jsave_N68437;
         }
     }
     if (jexc != 0s64) {
@@ -163,7 +167,7 @@ func AbFileSystem__m_readAsString_2__pSA(this: s64, p_fileName: s64, p_bytes: s6
     return 0s64;
     return 0s64;
 }
-func AbFileSystem__m_close_1__pO(this: s64, p_closeable: s64) s64 {
+func AbFileSystem__m_close_1__pO__xAny(this: s64, p_closeable: s64) s64 {
     var l_closeable: s64 = p_closeable;
     for true {
         if jt(jb((l_closeable != 0s64))) {
@@ -173,7 +177,11 @@ func AbFileSystem__m_close_1__pO(this: s64, p_closeable: s64) s64 {
                 break;
             }
         }
-        return 1s64;
+        var jreturn_N69009: s64 = 1s64;
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N69009;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {

@@ -104,12 +104,12 @@ func HealthHudWidget__m_update_0(this: s64) s64 {
     if jt(jb((HealthHudWidget__uget_xArray(this) != 0s64))) {
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N70183: bool = true;
+            var jfirst_N69592: bool = true;
             for true {
-                if (not jfirst_N70183) {
+                if (not jfirst_N69592) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N70183 = false;
+                jfirst_N69592 = false;
                 if (not jt(jb((l_index < jr_alen(HealthHudWidget__uget_xArray(this)))))) {
                     break;
                 }
@@ -158,7 +158,7 @@ func HealthHudWidget__m_onHealthChange_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HealthHudWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func HealthHudWidget__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_process_1__hO__xGraphics(HealthHudWidget__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
@@ -166,12 +166,12 @@ func HealthHudWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N71174: bool = true;
+        var jfirst_N70583: bool = true;
         for true {
-            if (not jfirst_N71174) {
+            if (not jfirst_N70583) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N71174 = false;
+            jfirst_N70583 = false;
             if (not jt(jb((l_index < HealthHudWidget__uget_max(this))))) {
                 break;
             }
@@ -189,7 +189,7 @@ func HealthHudWidget__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HealthHudWidget__m_paintThreed_1__pO(this: s64, p_graphics: s64) s64 {
+func HealthHudWidget__m_paintThreed_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     return 0s64;
     return 0s64;

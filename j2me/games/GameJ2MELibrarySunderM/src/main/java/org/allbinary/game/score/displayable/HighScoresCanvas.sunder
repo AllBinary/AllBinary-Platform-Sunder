@@ -90,15 +90,15 @@ func HighScoresCanvas__init_6(this: s64, p_commandListener: s64, p_allBinaryGame
         return 0s64;
     }
     HighScoresCanvas__uset_gameInfo(this, l_gameInfo);
-    jm_setBasicColorP_1__hU(HighScoresCanvas__uget_waitPaintable(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
+    jm_setBasicColorP_1__hU__xBasicColor(HighScoresCanvas__uget_waitPaintable(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setBasicColorP_1__hU(jm_getHighScoresPaintable_0(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
+    jm_setBasicColorP_1__hU__xBasicColor(jm_getHighScoresPaintable_0(this), jm_getForegroundBasicColor_0(l_allBinaryGameLayerManager));
     if (jexc != 0s64) {
         return 0s64;
     }
-    HighScoresCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0s64));
+    HighScoresCanvas__uset_colorFillPaintable(this, jm_getInstance_2__hUZ__xBasicColor_boolean(ColorFillPaintableFactory__s_getInstance_0(), jm_getBackgroundBasicColor_0(l_allBinaryGameLayerManager), 0s64));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -138,7 +138,7 @@ func HighScoresCanvas__new_6(p_commandListener: s64, p_allBinaryGameLayerManager
     return this;
     return 0s64;
 }
-func HighScoresCanvas__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
+func HighScoresCanvas__m_initCommands_1__pO__xCommandListener(this: s64, p_cmdListener: s64) s64 {
     var l_cmdListener: s64 = p_cmdListener;
     jm_removeAllCommands_0(this);
     if (jexc != 0s64) {
@@ -179,7 +179,7 @@ func HighScoresCanvas__m_close_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HighScoresCanvas__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func HighScoresCanvas__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_paint_1__hO__xGraphics(HighScoresCanvas__uget_colorFillPaintable(this), l_graphics);
     if (jexc != 0s64) {
@@ -230,7 +230,7 @@ func HighScoresCanvas__m_getHighScoresPaintable_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HighScoresCanvas__m_setHighScoresArray_1__pA(this: s64, p_highScoresArray: s64) s64 {
+func HighScoresCanvas__m_setHighScoresArray_1__pA__xHighScoresA(this: s64, p_highScoresArray: s64) s64 {
     var l_highScoresArray: s64 = p_highScoresArray;
     for true {
         if jt(jb((l_highScoresArray != 0s64))) {
@@ -244,7 +244,7 @@ func HighScoresCanvas__m_setHighScoresArray_1__pA(this: s64, p_highScoresArray: 
                 break;
             }
         }
-        jm_setHighScoresArray_1__hA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray);
+        jm_setHighScoresArray_1__hA__xHighScoresA(HighScoresCanvas__uget_highScoresHelper(this), l_highScoresArray);
         if (jexc != 0s64) {
             break;
         }
@@ -272,7 +272,7 @@ func HighScoresCanvas__m_setHighScoresArray_1__pA(this: s64, p_highScoresArray: 
     return 0s64;
     return 0s64;
 }
-func HighScoresCanvas__m_updateCommand_1__pO(this: s64, p_command: s64) s64 {
+func HighScoresCanvas__m_updateCommand_1__pO__xCommand(this: s64, p_command: s64) s64 {
     var l_command: s64 = p_command;
     jm_putF_3__hSOS(HighScoresCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(HighScoresCanvas__uget_commonStrings(this))), jm_toString_1__hO__xCommand(HighScoresCanvas__uget_stringUtil(this), l_command))), this, jgetf_UPDATE(HighScoresCanvas__uget_commonStrings(this)));
     if (jexc != 0s64) {
@@ -301,7 +301,7 @@ func HighScoresCanvas__m_updateCommand_1__pO(this: s64, p_command: s64) s64 {
                 return 0s64;
             }
         } else {
-            jm_setHighScores_1__hU(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0());
+            jm_setHighScores_1__hU__xHighScores(jm_getHighScoresPaintable_0(this), NullHighScoresSingletonFactory__s_getInstance_0());
             if (jexc != 0s64) {
                 return 0s64;
             }
@@ -346,7 +346,7 @@ func HighScoresCanvas__m_getGameInfo_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HighScoresCanvas__m_setPaintable_1__pO(this: s64, p_paintable: s64) s64 {
+func HighScoresCanvas__m_setPaintable_1__pO__xPaintable(this: s64, p_paintable: s64) s64 {
     var l_paintable: s64 = p_paintable;
     HighScoresCanvas__uset_paintable(this, l_paintable);
     jm_onChangeRepaint_1__hO(HighScoresCanvas__uget_repaintBehavior(this), this);

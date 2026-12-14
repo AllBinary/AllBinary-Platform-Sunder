@@ -55,7 +55,7 @@ func VectorRotationAnimation__new_3(p_currentPoints: s64, p_basicColor: s64, p_a
     return this;
     return 0s64;
 }
-func VectorRotationAnimation__m_setFrameByDirection_1__pO(this: s64, p_direction: s64) s64 {
+func VectorRotationAnimation__m_setFrameByDirection_1__pO__xDirection(this: s64, p_direction: s64) s64 {
     var l_direction: s64 = p_direction;
     var l_angle: s64 = jm_getFrameAngle_1__hO__xDirection(VectorRotationAnimation__uget_directionUtil(this), l_direction);
     if (jexc != 0s64) {
@@ -68,7 +68,7 @@ func VectorRotationAnimation__m_setFrameByDirection_1__pO(this: s64, p_direction
     return 0s64;
     return 0s64;
 }
-func VectorRotationAnimation__m_setFrameToAngle_1__pO(this: s64, p_angle: s64) s64 {
+func VectorRotationAnimation__m_setFrameToAngle_1__pO__xAngle(this: s64, p_angle: s64) s64 {
     var l_angle: s64 = p_angle;
     jm_adjustFrameToAngle_1__hO__xAngle(this, l_angle);
     if (jexc != 0s64) {
@@ -99,7 +99,7 @@ func VectorRotationAnimation__m_adjustFrame_1__pI(this: s64, p_newAngle: s64) s6
     return 0s64;
     return 0s64;
 }
-func VectorRotationAnimation__m_adjustFrameToAngle_1__pO(this: s64, p_newAngle: s64) s64 {
+func VectorRotationAnimation__m_adjustFrameToAngle_1__pO__xAngle(this: s64, p_newAngle: s64) s64 {
     var l_newAngle: s64 = p_newAngle;
     jm_adjustFrame_1__hI(this, jm_getValue_0(l_newAngle));
     if (jexc != 0s64) {

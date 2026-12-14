@@ -219,7 +219,7 @@ func AbFile__m_list_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func AbFile__m_listWithFilter_1__pO(this: s64, p_filter: s64) s64 {
+func AbFile__m_listWithFilter_1__pO__xFilenameFilter(this: s64, p_filter: s64) s64 {
     var l_filter: s64 = p_filter;
     return jm_list_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
     return 0s64;
@@ -230,13 +230,13 @@ func AbFile__m_listFiles_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func AbFile__m_listFilesFileNameFilter_1__pO(this: s64, p_filter: s64) s64 {
+func AbFile__m_listFilesFileNameFilter_1__pO__xFilenameFilter(this: s64, p_filter: s64) s64 {
     var l_filter: s64 = p_filter;
     return jm_listFiles_1__hO__xFilenameFilter(AbFile__uget_file(this), l_filter);
     return 0s64;
     return 0s64;
 }
-func AbFile__m_listFilesFileFilter_1__pO(this: s64, p_filter: s64) s64 {
+func AbFile__m_listFilesFileFilter_1__pO__xFileFilter(this: s64, p_filter: s64) s64 {
     var l_filter: s64 = p_filter;
     return jm_listFiles_1__hO__xFileFilter(AbFile__uget_file(this), l_filter);
     return 0s64;
@@ -252,9 +252,9 @@ func AbFile__m_mkdirs_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func AbFile__m_renameTo_1__pO(this: s64, p_dest: s64) s64 {
+func AbFile__m_renameTo_1__pO__xAbFile(this: s64, p_dest: s64) s64 {
     var l_dest: s64 = p_dest;
-    return jm_renameTo_1__hO(AbFile__uget_file(this), jm_getFile_0(l_dest));
+    return jm_renameTo_1__hO__xFile(AbFile__uget_file(this), jm_getFile_0(l_dest));
     return 0s64;
     return 0s64;
 }
@@ -328,13 +328,13 @@ func AbFile__m_getUsableSpace_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func AbFile__m_compareTo_1__pO(this: s64, p_pathname: s64) s64 {
+func AbFile__m_compareTo_1__pO__xFile(this: s64, p_pathname: s64) s64 {
     var l_pathname: s64 = p_pathname;
     return jm_compareTo_1__hO__xFile(AbFile__uget_file(this), l_pathname);
     return 0s64;
     return 0s64;
 }
-func AbFile__m_equals_1__pO(this: s64, p_obj: s64) s64 {
+func AbFile__m_equals_1__pO__xAny(this: s64, p_obj: s64) s64 {
     var l_obj: s64 = p_obj;
     return jm_equalsNotstring_2__hOO(TsUtil__s_getInstance_0(), AbFile__uget_file(this), l_obj);
     return 0s64;

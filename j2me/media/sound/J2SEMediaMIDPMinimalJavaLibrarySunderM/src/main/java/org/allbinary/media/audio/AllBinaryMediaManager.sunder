@@ -151,7 +151,11 @@ func AllBinaryMediaManager__s_createPlayer_1__pS(p_resource: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            return PCClipWavPlayer__new_1(l_bufferedInputStream);
+            var jreturn_N75066: s64 = PCClipWavPlayer__new_1(l_bufferedInputStream);
+            if (jexc != 0s64) {
+                break;
+            }
+            return jreturn_N75066;
             break;
         }
         if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {

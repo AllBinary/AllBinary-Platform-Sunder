@@ -121,7 +121,7 @@ func PlayerGameNotificationHud__new_4(p_location: s64, p_direction: s64, p_buffe
     return this;
     return 0s64;
 }
-func PlayerGameNotificationHud__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func PlayerGameNotificationHud__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     for true {
         GameNotificationHud__m_updateMeasurement_1__hO__xGraphics(this, l_graphics);
@@ -187,7 +187,7 @@ func PlayerGameNotificationHud__m_getPoint_2__pII(this: s64, p_x: s64, p_y: s64)
     return 0s64;
     return 0s64;
 }
-func PlayerGameNotificationHud__m_add_4__pSOOO(this: s64, p_string: s64, p_seconds: s64, p_basicColor: s64, p_permanent: s64) s64 {
+func PlayerGameNotificationHud__m_add_4__pSOOO__xString_Integer_BasicColor_Boolean(this: s64, p_string: s64, p_seconds: s64, p_basicColor: s64, p_permanent: s64) s64 {
     var l_string: s64 = p_string;
     var l_seconds: s64 = p_seconds;
     var l_basicColor: s64 = p_basicColor;
@@ -347,7 +347,7 @@ func PlayerGameNotificationHud__m_clear_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func PlayerGameNotificationHud__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func PlayerGameNotificationHud__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_process_1__hO__xGraphics(PlayerGameNotificationHud__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {

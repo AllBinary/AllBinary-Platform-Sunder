@@ -68,7 +68,7 @@ func AllBinaryVisualDebugVibration__new_0() s64 {
     return this;
     return 0s64;
 }
-func AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func AllBinaryVisualDebugVibration__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_font: s64 = jm_getFont_0(l_graphics);
     if (jexc != 0s64) {
@@ -93,7 +93,7 @@ func AllBinaryVisualDebugVibration__m_vibrate_3__pIII(this: s64, p_duration: s64
     return 0s64;
     return 0s64;
 }
-func AllBinaryVisualDebugVibration__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func AllBinaryVisualDebugVibration__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     if jt(jm_isTimeTNT_0(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this))) {
         jsetf_delay(AllBinaryVisualDebugVibration__uget_timeDelayHelper(this), Integer__sget_MAX_VALUE());

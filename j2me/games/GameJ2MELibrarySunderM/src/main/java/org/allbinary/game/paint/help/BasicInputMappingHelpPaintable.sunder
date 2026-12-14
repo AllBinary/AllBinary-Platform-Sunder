@@ -60,7 +60,7 @@ func BasicInputMappingHelpPaintable__new_2(p_gameInputMappingArray: s64, p_basic
     return this;
     return 0s64;
 }
-func BasicInputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKey: s64, p_selectedInput: s64) s64 {
+func BasicInputMappingHelpPaintable__m_update_2__pOO__xGameKey_Input(this: s64, p_selectedGameKey: s64, p_selectedInput: s64) s64 {
     var l_selectedGameKey: s64 = p_selectedGameKey;
     var l_selectedInput: s64 = p_selectedInput;
     var l_gameKeyMapping: s64 = jm_getPersistentInputMappingInstance_0(PlatformInputMappingFactory__s_getInstance_0());
@@ -82,12 +82,12 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKe
     var l_list: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69665: bool = true;
+        var jfirst_N69264: bool = true;
         for true {
-            if (not jfirst_N69665) {
+            if (not jfirst_N69264) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69665 = false;
+            jfirst_N69264 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -107,7 +107,7 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKe
             if (jexc != 0s64) {
                 break;
             }
-            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jr_strOf(jm_get_1__hO__xBasicArrayList(this, l_list)))));
+            jr_aset(l_keyInfo, l_index, jm_toString_0(jm_append_1__hO(jm_append_1__hS(jm_append_1__hS(l_stringMaker, jm_getName_0(l_gameInputMapping)), l_EQUAL), jm_get_1__hO__xBasicArrayList(this, l_list))));
             if (jexc != 0s64) {
                 break;
             }
@@ -116,14 +116,14 @@ func BasicInputMappingHelpPaintable__m_update_2__pOO(this: s64, p_selectedGameKe
     if (jexc != 0s64) {
         return 0s64;
     }
-    HelpPaintable__m_setInputInfoP_1__hA(this, l_keyInfo);
+    HelpPaintable__m_setInputInfoP_1__hA__xStringA(this, l_keyInfo);
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-func BasicInputMappingHelpPaintable__m_get_1__pO(this: s64, p_keyList: s64) s64 {
+func BasicInputMappingHelpPaintable__m_get_1__pO__xBasicArrayList(this: s64, p_keyList: s64) s64 {
     var l_keyList: s64 = p_keyList;
     var l_commonSeps: s64 = CommonSeps__s_getInstance_0();
     if (jexc != 0s64) {
@@ -141,12 +141,12 @@ func BasicInputMappingHelpPaintable__m_get_1__pO(this: s64, p_keyList: s64) s64 
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N70340: bool = true;
+        var jfirst_N69939: bool = true;
         for true {
-            if (not jfirst_N70340) {
+            if (not jfirst_N69939) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N70340 = false;
+            jfirst_N69939 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

@@ -79,12 +79,12 @@ func LocalPlayerInputIdFactory__init_0(this: s64) s64 {
     LocalPlayerInputIdFactory__initFields(this);
     if true {
         var l_index: s64 = ji((jr_alen(LocalPlayerInputIdFactory__uget_deviceIdToplayerId(this)) -% 1s64));
-        var jfirst_N67697: bool = true;
+        var jfirst_N66741: bool = true;
         for true {
-            if (not jfirst_N67697) {
+            if (not jfirst_N66741) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N67697 = false;
+            jfirst_N66741 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -136,12 +136,12 @@ func LocalPlayerInputIdFactory__m_getPlayerForDevice_1__pI(this: s64, p_deviceId
     } else {
         if true {
             l_index = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) -% 1s64));
-            var jfirst_N68032: bool = true;
+            var jfirst_N67076: bool = true;
             for true {
-                if (not jfirst_N68032) {
+                if (not jfirst_N67076) {
                     l_index = ji((l_index -% 1s64));
                 }
-                jfirst_N68032 = false;
+                jfirst_N67076 = false;
                 if (not jt(jb((l_index >= 0s64)))) {
                     break;
                 }
@@ -187,12 +187,12 @@ func LocalPlayerInputIdFactory__m_getTotalDevicesInPlay_0(this: s64) s64 {
     var l_total: s64 = 0s64;
     if true {
         var l_index: s64 = ji((LocalPlayerInputIdFactory__uget_totalDevicesMapped(this) -% 1s64));
-        var jfirst_N68841: bool = true;
+        var jfirst_N67885: bool = true;
         for true {
-            if (not jfirst_N68841) {
+            if (not jfirst_N67885) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N68841 = false;
+            jfirst_N67885 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }

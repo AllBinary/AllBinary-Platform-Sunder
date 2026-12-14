@@ -139,7 +139,7 @@ func BufferedWriterUtil__m_overwrite_2__pSS(this: s64, p_path: s64, p_data: s64)
     return 0s64;
     return 0s64;
 }
-func BufferedWriterUtil__m_overwrite_2__pOS(this: s64, p_abFile: s64, p_data: s64) s64 {
+func BufferedWriterUtil__m_overwrite_2__pOS__xAbFile_String(this: s64, p_abFile: s64, p_data: s64) s64 {
     var l_abFile: s64 = p_abFile;
     var l_data: s64 = p_data;
     if jt(jm_exists_0(l_abFile)) {
@@ -191,7 +191,7 @@ func BufferedWriterUtil__m_overwrite_2__pOS(this: s64, p_abFile: s64, p_data: s6
     return 0s64;
     return 0s64;
 }
-func BufferedWriterUtil__m_write_2__pOS(this: s64, p_abFile: s64, p_data: s64) s64 {
+func BufferedWriterUtil__m_write_2__pOS__xAbFile_String(this: s64, p_abFile: s64, p_data: s64) s64 {
     var l_abFile: s64 = p_abFile;
     var l_data: s64 = p_data;
     var l_fileOut: s64 = BufferedWriter__new_1(FileWriter__new_1(AbFileNativeUtil__s_get_1__hO__xAbFile(l_abFile)));

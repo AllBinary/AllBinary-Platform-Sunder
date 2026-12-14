@@ -166,7 +166,7 @@ func ClientInformation__m_toHashtable_0(this: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_put_2__hSU(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
+    jm_put_2__hSU__xString_String(l_clientInfoHashtable, jgetf_OSVERSION(l_abeClientInformationData), jm_getVersion_0(l_genericOperatingSystem));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -200,7 +200,7 @@ func ClientInformation__m_isSameId_1__pS(this: s64, p_alicenseId: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: s64, p_list: s64) s64 {
+func ClientInformation__m_isLargerOrDifferentServerList_1__pO__xBasicArrayList(this: s64, p_list: s64) s64 {
     var l_list: s64 = p_list;
     var l_size: s64 = ji((jm_size_0(l_list) -% 1s64));
     if (jexc != 0s64) {
@@ -215,12 +215,12 @@ func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: s64, p_list:
     }
     if true {
         var l_index: s64 = l_size;
-        var jfirst_N89949: bool = true;
+        var jfirst_N88327: bool = true;
         for true {
-            if (not jfirst_N89949) {
+            if (not jfirst_N88327) {
                 l_index = ji((l_index -% 1s64));
             }
-            jfirst_N89949 = false;
+            jfirst_N88327 = false;
             if (not jt(jb((l_index >= 0s64)))) {
                 break;
             }
@@ -230,12 +230,12 @@ func ClientInformation__m_isLargerOrDifferentServerList_1__pO(this: s64, p_list:
             }
             if true {
                 var l_index2: s64 = l_currentSize;
-                var jfirst_N90031: bool = true;
+                var jfirst_N88409: bool = true;
                 for true {
-                    if (not jfirst_N90031) {
+                    if (not jfirst_N88409) {
                         l_index2 = ji((l_index2 -% 1s64));
                     }
-                    jfirst_N90031 = false;
+                    jfirst_N88409 = false;
                     if (not jt(jb((l_index2 >= 0s64)))) {
                         break;
                     }
@@ -271,7 +271,7 @@ func ClientInformation__m_isHardSale_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ClientInformation__m_setOperatingSystemInterface_1__pO(this: s64, p_operatingSystemInterface: s64) s64 {
+func ClientInformation__m_setOperatingSystemInterface_1__pO__xGenericOperatingSystem(this: s64, p_operatingSystemInterface: s64) s64 {
     var l_operatingSystemInterface: s64 = p_operatingSystemInterface;
     ClientInformation__uset_operatingSystemInterface(this, l_operatingSystemInterface);
     return 0s64;
@@ -283,7 +283,7 @@ func ClientInformation__m_setLicenseId_1__pS(this: s64, p_licenseId: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func ClientInformation__m_setLicenseServers_1__pO(this: s64, p_licenseServers: s64) s64 {
+func ClientInformation__m_setLicenseServers_1__pO__xBasicArrayList(this: s64, p_licenseServers: s64) s64 {
     var l_licenseServers: s64 = p_licenseServers;
     ClientInformation__uset_licenseServers(this, l_licenseServers);
     return 0s64;

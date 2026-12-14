@@ -72,7 +72,7 @@ func StringMaker__m_appendchar_1__pC(this: s64, p_c: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func StringMaker__m_appendCharArray_3__pAII(this: s64, p_charArray: s64, p_start: s64, p_end: s64) s64 {
+func StringMaker__m_appendCharArray_3__pAII__xcharA_int_int(this: s64, p_charArray: s64, p_start: s64, p_end: s64) s64 {
     var l_charArray: s64 = p_charArray;
     var l_start: s64 = p_start;
     var l_end: s64 = p_end;
@@ -82,12 +82,12 @@ func StringMaker__m_appendCharArray_3__pAII(this: s64, p_charArray: s64, p_start
     }
     if true {
         var l_index: s64 = l_start;
-        var jfirst_N67312: bool = true;
+        var jfirst_N66354: bool = true;
         for true {
-            if (not jfirst_N67312) {
+            if (not jfirst_N66354) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N67312 = false;
+            jfirst_N66354 = false;
             if (not jt(jb((l_index < l_end)))) {
                 break;
             }

@@ -184,7 +184,7 @@ func GameKeyMappingFactory__m_getGameKey_1__pI(this: s64, p_key: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameKeyMappingFactory__m_setGameKey_1__pO(this: s64, p_gameKey: s64) s64 {
+func GameKeyMappingFactory__m_setGameKey_1__pO__xGameKey(this: s64, p_gameKey: s64) s64 {
     var l_gameKey: s64 = p_gameKey;
     jr_aset(GameKeyMappingFactory__uget_intKeyToGameKey(this), jm_getId_0(l_gameKey), l_gameKey);
     if (jexc != 0s64) {

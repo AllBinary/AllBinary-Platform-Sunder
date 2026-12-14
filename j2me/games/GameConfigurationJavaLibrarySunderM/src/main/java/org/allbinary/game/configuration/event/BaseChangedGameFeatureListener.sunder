@@ -64,7 +64,7 @@ func BaseChangedGameFeatureListener__new_0() s64 {
     return this;
     return 0s64;
 }
-func BaseChangedGameFeatureListener__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func BaseChangedGameFeatureListener__m_onEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_NOT_IMPLEMENTED(CommonStrings__s_getInstance_0()), this);
     if (jexc != 0s64) {
@@ -73,13 +73,13 @@ func BaseChangedGameFeatureListener__m_onEvent_1__pO(this: s64, p_eventObject: s
     return 0s64;
     return 0s64;
 }
-func BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: s64, p_gameFeatureEvent: s64) s64 {
+func BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO__xGameFeatureEvent(this: s64, p_gameFeatureEvent: s64) s64 {
     var l_gameFeatureEvent: s64 = p_gameFeatureEvent;
     jm_putF_3__hSOS(BaseChangedGameFeatureListener__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_GAME_FEATURE_CHANGED(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this))), jm_getWhatChanged_0(l_gameFeatureEvent))), this, jgetf_ON_GAME_FEATURE_CHANGE(BaseChangedGameFeatureListener__uget_gameFeatureUtil(this)));
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_add_1__hU(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent));
+    jm_add_1__hU__xAny(BaseChangedGameFeatureListener__uget_list(this), jm_getGameOption_0(l_gameFeatureEvent));
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -90,7 +90,7 @@ func BaseChangedGameFeatureListener__m_onGameFeatureChange_1__pO(this: s64, p_ga
     return 0s64;
     return 0s64;
 }
-func BaseChangedGameFeatureListener__m_add_1__pO(this: s64, p_gameFeature: s64) s64 {
+func BaseChangedGameFeatureListener__m_add_1__pO__xFeature(this: s64, p_gameFeature: s64) s64 {
     var l_gameFeature: s64 = p_gameFeature;
     jm_add_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     if (jexc != 0s64) {
@@ -99,7 +99,7 @@ func BaseChangedGameFeatureListener__m_add_1__pO(this: s64, p_gameFeature: s64) 
     return 0s64;
     return 0s64;
 }
-func BaseChangedGameFeatureListener__m_remove_1__pO(this: s64, p_gameFeature: s64) s64 {
+func BaseChangedGameFeatureListener__m_remove_1__pO__xFeature(this: s64, p_gameFeature: s64) s64 {
     var l_gameFeature: s64 = p_gameFeature;
     jm_remove_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     if (jexc != 0s64) {
@@ -120,7 +120,7 @@ func BaseChangedGameFeatureListener__m_setChanged_1__pZ(this: s64, p_initialized
     return 0s64;
     return 0s64;
 }
-func BaseChangedGameFeatureListener__m_isChangedFeature_1__pO(this: s64, p_gameFeature: s64) s64 {
+func BaseChangedGameFeatureListener__m_isChangedFeature_1__pO__xFeature(this: s64, p_gameFeature: s64) s64 {
     var l_gameFeature: s64 = p_gameFeature;
     var l_isChanged: s64 = jm_contains_1__hO__xFeature(BaseChangedGameFeatureListener__uget_list(this), l_gameFeature);
     if (jexc != 0s64) {

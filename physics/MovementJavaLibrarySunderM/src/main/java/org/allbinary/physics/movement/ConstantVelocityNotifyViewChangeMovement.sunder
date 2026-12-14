@@ -58,7 +58,7 @@ func ConstantVelocityNotifyViewChangeMovement__new_0() s64 {
     return this;
     return 0s64;
 }
-func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this: s64, p_speedBasicDecimal: s64, p_angle: s64, p_otherAngle: s64) s64 {
+func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII__xBasicDecimal_int_int(this: s64, p_speedBasicDecimal: s64, p_angle: s64, p_otherAngle: s64) s64 {
     var l_speedBasicDecimal: s64 = p_speedBasicDecimal;
     var l_angle: s64 = p_angle;
     var l_otherAngle: s64 = p_otherAngle;
@@ -67,14 +67,14 @@ func ConstantVelocityNotifyViewChangeMovement__m_init_3__pOII(this: s64, p_speed
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_setVelocityWithBigDecimal_3__hOUU(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
+    jm_setVelocityWithBigDecimal_3__hOUU__xBasicDecimal_Angle_Angle(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this), l_speedBasicDecimal, jm_getAt_1__hI(l_angleFactory, l_angle), jm_getAt_1__hI(l_angleFactory, l_otherAngle));
     if (jexc != 0s64) {
         return 0s64;
     }
     return 0s64;
     return 0s64;
 }
-func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this: s64, p_layer: s64, p_radius: s64, p_angle: s64, p_otherAngle: s64) s64 {
+func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII__xAllBinaryLayer_long_int_int(this: s64, p_layer: s64, p_radius: s64, p_angle: s64, p_otherAngle: s64) s64 {
     var l_layer: s64 = p_layer;
     var l_radius: s64 = p_radius;
     var l_angle: s64 = p_angle;
@@ -102,7 +102,7 @@ func ConstantVelocityNotifyViewChangeMovement__m_moveOutsideRadius_4__pOLII(this
     return 0s64;
     return 0s64;
 }
-func ConstantVelocityNotifyViewChangeMovement__m_process_1__pO(this: s64, p_layer: s64) s64 {
+func ConstantVelocityNotifyViewChangeMovement__m_process_1__pO__xAllBinaryGameLayer(this: s64, p_layer: s64) s64 {
     var l_layer: s64 = p_layer;
     var l_x: s64 = jm_getScaled_0(jm_getVelocityXBasicDecimalP_0(ConstantVelocityNotifyViewChangeMovement__uget_basicVelocityProperties(this)));
     if (jexc != 0s64) {

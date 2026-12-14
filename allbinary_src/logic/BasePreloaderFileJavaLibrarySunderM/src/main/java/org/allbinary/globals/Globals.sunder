@@ -72,7 +72,7 @@ func Globals__new_0() s64 {
     return this;
     return 0s64;
 }
-func Globals__m_init_2__pOS(this: s64, p_classLoader: s64, p_pathString: s64) s64 {
+func Globals__m_init_2__pOS__xClassLoader_String(this: s64, p_classLoader: s64, p_pathString: s64) s64 {
     var l_classLoader: s64 = p_classLoader;
     var l_pathString: s64 = p_pathString;
     var l_commonStrings: s64 = CommonStrings__s_getInstance_0();
@@ -111,7 +111,7 @@ func Globals__m_init_2__pOS(this: s64, p_classLoader: s64, p_pathString: s64) s6
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_append_1__hS(l_stringBuffer, jr_classNameOf(l_classLoader));
+    jm_append_1__hS(l_stringBuffer, jm_getName_0(jr_classOfObject(l_classLoader)));
     if (jexc != 0s64) {
         return 0s64;
     }

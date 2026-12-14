@@ -119,7 +119,7 @@ func BooleanUtil__m_isStringBoolean_1__pS(this: s64, p_booleanString: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BooleanUtil__m_toStringFromBooleanArray_1__pA(this: s64, p_booleanArray: s64) s64 {
+func BooleanUtil__m_toStringFromBooleanArray_1__pA__xbooleanA(this: s64, p_booleanArray: s64) s64 {
     var l_booleanArray: s64 = p_booleanArray;
     var l_stringMaker: s64 = StringMaker__new_0();
     if (jexc != 0s64) {
@@ -128,12 +128,12 @@ func BooleanUtil__m_toStringFromBooleanArray_1__pA(this: s64, p_booleanArray: s6
     var l_size: s64 = jr_alen(l_booleanArray);
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N67537: bool = true;
+        var jfirst_N67151: bool = true;
         for true {
-            if (not jfirst_N67537) {
+            if (not jfirst_N67151) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N67537 = false;
+            jfirst_N67151 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }

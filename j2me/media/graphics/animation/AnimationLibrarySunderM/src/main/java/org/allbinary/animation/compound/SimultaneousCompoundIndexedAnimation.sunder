@@ -57,9 +57,9 @@ func SimultaneousCompoundIndexedAnimation__m_setFrame_1__pI(this: s64, p_frameIn
     var l_indexedAnimation: s64 = 0s64;
     if true {
         var l_index: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-        var jfirst_N68138: bool = true;
+        var jfirst_N67547: bool = true;
         for true {
-            jfirst_N68138 = false;
+            jfirst_N67547 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -101,9 +101,9 @@ func SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this: s64) s64 {
     var l_indexedAnimation: s64 = 0s64;
     if true {
         var l_index: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-        var jfirst_N68625: bool = true;
+        var jfirst_N68034: bool = true;
         for true {
-            jfirst_N68625 = false;
+            jfirst_N68034 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -123,7 +123,7 @@ func SimultaneousCompoundIndexedAnimation__m_previousFrame_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+func SimultaneousCompoundIndexedAnimation__m_setSequence_1__pA__xintA(this: s64, p_sequence: s64) s64 {
     var l_sequence: s64 = p_sequence;
     return 0s64;
     return 0s64;
@@ -136,9 +136,9 @@ func SimultaneousCompoundIndexedAnimation__m_getSequence_0(this: s64) s64 {
 func SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this: s64) s64 {
     if true {
         var l_index: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
-        var jfirst_N68929: bool = true;
+        var jfirst_N68338: bool = true;
         for true {
-            jfirst_N68929 = false;
+            jfirst_N68338 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -154,19 +154,19 @@ func SimultaneousCompoundIndexedAnimation__m_nextFrame_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
     var l_size: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69127: bool = true;
+        var jfirst_N68536: bool = true;
         for true {
-            if (not jfirst_N69127) {
+            if (not jfirst_N68536) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69127 = false;
+            jfirst_N68536 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -182,7 +182,7 @@ func SimultaneousCompoundIndexedAnimation__m_paintXY_3__pOII(this: s64, p_graphi
     return 0s64;
     return 0s64;
 }
-func SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
+func SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII__xGraphics_int_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64, p_z: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -190,12 +190,12 @@ func SimultaneousCompoundIndexedAnimation__m_paintThreedXYZ_4__pOIII(this: s64, 
     var l_size: s64 = jr_alen(SimultaneousCompoundIndexedAnimation__uget_animationInterfaceArray(this));
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69408: bool = true;
+        var jfirst_N68817: bool = true;
         for true {
-            if (not jfirst_N69408) {
+            if (not jfirst_N68817) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69408 = false;
+            jfirst_N68817 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -216,7 +216,7 @@ func SimultaneousCompoundIndexedAnimation__m_getAnimationInterfaceArray_0(this: 
     return 0s64;
     return 0s64;
 }
-func SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA(this: s64, p_animationInterfaceArray: s64) s64 {
+func SimultaneousCompoundIndexedAnimation__m_setAnimationInterfaceArray_1__pA__xAnimationA(this: s64, p_animationInterfaceArray: s64) s64 {
     var l_animationInterfaceArray: s64 = p_animationInterfaceArray;
     SimultaneousCompoundIndexedAnimation__uset_animationInterfaceArray(this, l_animationInterfaceArray);
     return 0s64;

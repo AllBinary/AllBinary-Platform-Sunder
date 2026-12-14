@@ -93,7 +93,7 @@ func PartnerIdentifierFileUtil__m_get_0(this: s64) s64 {
         if (jexc != 0s64) {
             break;
         }
-        var l_size: s64 = jm_read_1__hA(l_inputStreamReader, l_chars);
+        var l_size: s64 = jm_read_1__hA__xcharA(l_inputStreamReader, l_chars);
         if (jexc != 0s64) {
             break;
         }
@@ -111,7 +111,11 @@ func PartnerIdentifierFileUtil__m_get_0(this: s64) s64 {
         if (jexc != 0s64) {
             break;
         }
-        return l_partnerString;
+        var jreturn_N68191: s64 = l_partnerString;
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N68191;
         break;
     }
     if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {

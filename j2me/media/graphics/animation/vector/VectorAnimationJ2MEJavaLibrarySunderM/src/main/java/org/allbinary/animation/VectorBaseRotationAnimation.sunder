@@ -44,7 +44,7 @@ func VectorBaseRotationAnimation__init_4(this: s64, p_angleInfo: s64, p_currentP
         return 0s64;
     }
     VectorBaseRotationAnimation__initFields(this);
-    jm_setPoints_1__hA(this, l_currentPoints);
+    jm_setPoints_1__hA__xintAAA(this, l_currentPoints);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -105,7 +105,7 @@ func VectorBaseRotationAnimation__m_getSize_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func VectorBaseRotationAnimation__m_setSequence_1__pA(this: s64, p_sequence: s64) s64 {
+func VectorBaseRotationAnimation__m_setSequence_1__pA__xintA(this: s64, p_sequence: s64) s64 {
     var l_sequence: s64 = p_sequence;
     return 0s64;
     return 0s64;
@@ -115,7 +115,7 @@ func VectorBaseRotationAnimation__m_getSequence_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func VectorBaseRotationAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func VectorBaseRotationAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -185,7 +185,7 @@ func VectorBaseRotationAnimation__m_getPoints_1__pI(this: s64, p_frame: s64) s64
     return 0s64;
     return 0s64;
 }
-func VectorBaseRotationAnimation__m_setPoints_1__pA(this: s64, p_currentPoints: s64) s64 {
+func VectorBaseRotationAnimation__m_setPoints_1__pA__xintAAA(this: s64, p_currentPoints: s64) s64 {
     var l_currentPoints: s64 = p_currentPoints;
     VectorBaseRotationAnimation__uset_currentPoints(this, l_currentPoints);
     VectorBaseRotationAnimation__uset_circularIndexUtil(this, CircularIndexUtil__s_createInstance_1__hI(jr_alen(VectorBaseRotationAnimation__uget_currentPoints(this))));
@@ -200,7 +200,7 @@ func VectorBaseRotationAnimation__m_getBasicColorP_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func VectorBaseRotationAnimation__m_setBasicColorP_1__pO(this: s64, p_basicColor: s64) s64 {
+func VectorBaseRotationAnimation__m_setBasicColorP_1__pO__xBasicColor(this: s64, p_basicColor: s64) s64 {
     var l_basicColor: s64 = p_basicColor;
     RotationAnimation__m_setBasicColorP_1__hO__xBasicColor(this, l_basicColor);
     if (jexc != 0s64) {

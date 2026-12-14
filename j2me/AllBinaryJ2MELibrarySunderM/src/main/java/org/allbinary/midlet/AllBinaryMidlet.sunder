@@ -106,7 +106,7 @@ func AllBinaryMidlet__new_0() s64 {
     return this;
     return 0s64;
 }
-func AllBinaryMidlet__m_setDisplay_1__pO(this: s64, p_newDisplay: s64) s64 {
+func AllBinaryMidlet__m_setDisplay_1__pO__xDisplayable(this: s64, p_newDisplay: s64) s64 {
     var l_newDisplay: s64 = p_newDisplay;
     var l_title: s64 = jgetf_EMPTY_STRING(StringUtil__s_getInstance_0());
     if (jexc != 0s64) {
@@ -208,7 +208,7 @@ func AllBinaryMidlet__m_destroyApp_1__pZ(this: s64, p_unconditional: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func AllBinaryMidlet__m_setStartStateHashtable_1__pO(this: s64, p_hashtable: s64) s64 {
+func AllBinaryMidlet__m_setStartStateHashtable_1__pO__xABHashtable(this: s64, p_hashtable: s64) s64 {
     var l_hashtable: s64 = p_hashtable;
     jm_putF_3__hSOS(AllBinaryMidlet__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START_LABEL(CommonLabels__s_getInstance_0())), jm_toString_1__hO__xABHashtable(StringUtil__s_getInstance_0(), l_hashtable))), this, jr_literal(&jls_a85160f9787f, startof("setStartStateHashtable\0"), 22s64));
     if (jexc != 0s64) {
@@ -236,7 +236,7 @@ func AllBinaryMidlet__m_getCurrentStateHashtable_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func AllBinaryMidlet__m_commandAction_2__pOO(this: s64, p_command: s64, p_displayable: s64) s64 {
+func AllBinaryMidlet__m_commandAction_2__pOO__xCommand_Displayable(this: s64, p_command: s64, p_displayable: s64) s64 {
     var l_command: s64 = p_command;
     var l_displayable: s64 = p_displayable;
     return 0s64;

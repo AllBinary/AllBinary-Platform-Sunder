@@ -79,7 +79,7 @@ func UpKeyEventHandlerBase__new_0() s64 {
     return this;
     return 0s64;
 }
-func UpKeyEventHandlerBase__m_addListener_1__pO(this: s64, p_playerGameInput: s64) s64 {
+func UpKeyEventHandlerBase__m_addListener_1__pO__xPlayerGameInput(this: s64, p_playerGameInput: s64) s64 {
     var l_playerGameInput: s64 = p_playerGameInput;
     if jt(jnot(jm_contains_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput))) {
         jm_add_1__hO__xPlayerGameInput(UpKeyEventHandlerBase__uget_list(this), l_playerGameInput);
@@ -102,7 +102,7 @@ func UpKeyEventHandlerBase__m_removeAllListeners_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+func UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO__xEventListenerInterface(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
@@ -115,7 +115,7 @@ func UpKeyEventHandlerBase__m_removeListenerSingleThreaded_1__pO(this: s64, p_ev
     return 0s64;
     return 0s64;
 }
-func UpKeyEventHandlerBase__m_removeListener_1__pO(this: s64, p_eventListenerInterface: s64) s64 {
+func UpKeyEventHandlerBase__m_removeListener_1__pO__xEventListenerInterface(this: s64, p_eventListenerInterface: s64) s64 {
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     jm_remove_1__hO__xEventListenerInterface(UpKeyEventHandlerBase__uget_list(this), l_eventListenerInterface);
     if (jexc != 0s64) {
@@ -128,13 +128,13 @@ func UpKeyEventHandlerBase__m_removeListener_1__pO(this: s64, p_eventListenerInt
     return 0s64;
     return 0s64;
 }
-func UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this: s64, p_eventObject: s64) s64 {
+func UpKeyEventHandlerBase__m_fireEventForInteger_1__pO__xInteger(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     if true {
         var l_index: s64 = jm_size_0(UpKeyEventHandlerBase__uget_list(this));
-        var jfirst_N68218: bool = true;
+        var jfirst_N67669: bool = true;
         for true {
-            jfirst_N68218 = false;
+            jfirst_N67669 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -198,7 +198,7 @@ func UpKeyEventHandlerBase__m_fireEventForInteger_1__pO(this: s64, p_eventObject
     return 0s64;
     return 0s64;
 }
-func UpKeyEventHandlerBase__m_processForInteger_2__pOO(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
+func UpKeyEventHandlerBase__m_processForInteger_2__pOO__xInteger_EventListenerInterface(this: s64, p_eventObject: s64, p_eventListenerInterface: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     var l_eventListenerInterface: s64 = p_eventListenerInterface;
     var l_upKeyEventListenerInterface: s64 = l_eventListenerInterface;
@@ -228,12 +228,12 @@ func UpKeyEventHandlerBase__m_toString_0(this: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N69328: bool = true;
+        var jfirst_N68779: bool = true;
         for true {
-            if (not jfirst_N69328) {
+            if (not jfirst_N68779) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N69328 = false;
+            jfirst_N68779 = false;
             if (not jt(jb((l_index < jm_size_0(UpKeyEventHandlerBase__uget_list(this)))))) {
                 break;
             }

@@ -56,7 +56,7 @@ func HighScoresHelper2__new_0() s64 {
     return this;
     return 0s64;
 }
-func HighScoresHelper2__m_setSelectedHighScores_1__pO(this: s64, p_selectedHighScores: s64) s64 {
+func HighScoresHelper2__m_setSelectedHighScores_1__pO__xHighScores(this: s64, p_selectedHighScores: s64) s64 {
     var l_selectedHighScores: s64 = p_selectedHighScores;
     HighScoresHelper2__uset_selectedHighScores(this, l_selectedHighScores);
     return 0s64;
@@ -67,9 +67,9 @@ func HighScoresHelper2__m_getSelectedHighScores_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HighScoresHelper2__m_setHighScoresArray_1__pA(this: s64, p_highScoresArrayP: s64) s64 {
+func HighScoresHelper2__m_setHighScoresArray_1__pA__xHighScoresA(this: s64, p_highScoresArrayP: s64) s64 {
     var l_highScoresArrayP: s64 = p_highScoresArrayP;
-    HighScoresHelperBase__m_setHighScoresArray_1__hA(this, l_highScoresArrayP);
+    HighScoresHelperBase__m_setHighScoresArray_1__hA__xHighScoresA(this, l_highScoresArrayP);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -86,7 +86,7 @@ func HighScoresHelper2__m_setHighScoresArray_1__pA(this: s64, p_highScoresArrayP
 }
 func HighScoresHelper2__m_selectHighScores_0(this: s64) s64 {
     if jt(jb((jr_alen(HighScoresHelper2__uget_highScoresArrayP(this)) == 0s64))) {
-        jm_setSelectedHighScores_1__hU(this, NullHighScoresSingletonFactory__s_getInstance_0());
+        jm_setSelectedHighScores_1__hU__xHighScores(this, NullHighScoresSingletonFactory__s_getInstance_0());
         if (jexc != 0s64) {
             return 0s64;
         }

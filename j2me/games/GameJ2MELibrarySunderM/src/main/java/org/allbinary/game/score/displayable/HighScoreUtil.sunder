@@ -90,7 +90,7 @@ func HighScoreUtil__new_7(p_highScoresFactoryInterface: s64, p_highScoresHelper:
     return this;
     return 0s64;
 }
-func HighScoreUtil__m_setHighScoresArray_1__pA(this: s64, p_highScoresArray: s64) s64 {
+func HighScoreUtil__m_setHighScoresArray_1__pA__xHighScoresA(this: s64, p_highScoresArray: s64) s64 {
     var l_highScoresArray: s64 = p_highScoresArray;
     HighScoreUtil__uset_highScoresArray(this, l_highScoresArray);
     HighScoreUtil__uset_firstTime(this, 0s64);
@@ -135,12 +135,12 @@ func HighScoreUtil__m_saveHighScore_0(this: s64) s64 {
     var l_highScoresAsString: s64 = 0s64;
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N80167: bool = true;
+        var jfirst_N84418: bool = true;
         for true {
-            if (not jfirst_N80167) {
+            if (not jfirst_N84418) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N80167 = false;
+            jfirst_N84418 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -172,7 +172,7 @@ func HighScoreUtil__m_saveHighScore_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func HighScoreUtil__m_submit_1__pO(this: s64, p_myCanvas: s64) s64 {
+func HighScoreUtil__m_submit_1__pO__xMyCanvas(this: s64, p_myCanvas: s64) s64 {
     var l_myCanvas: s64 = p_myCanvas;
     var l_commandListener: s64 = jm_getCustomCommandListener_0(l_myCanvas);
     if (jexc != 0s64) {

@@ -48,7 +48,7 @@ func J2MEGameInputMapping__new_0() s64 {
     return this;
     return 0s64;
 }
-func J2MEGameInputMapping__m_init_1__pO(this: s64, p_abeClientInformation: s64) s64 {
+func J2MEGameInputMapping__m_init_1__pO__xAbeClientInformationInterface(this: s64, p_abeClientInformation: s64) s64 {
     var l_abeClientInformation: s64 = p_abeClientInformation;
     jm_putF_3__hSOS(J2MEGameInputMapping__uget_logUtil(this), jgetf_START(J2MEGameInputMapping__uget_commonStrings(this)), this, jgetf_INIT(J2MEGameInputMapping__uget_commonStrings(this)));
     if (jexc != 0s64) {
@@ -75,7 +75,7 @@ func J2MEGameInputMapping__m_init_1__pO(this: s64, p_abeClientInformation: s64) 
     return 0s64;
     return 0s64;
 }
-func J2MEGameInputMapping__m_isDelete_1__pO(this: s64, p_input: s64) s64 {
+func J2MEGameInputMapping__m_isDelete_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     if jt(jb((l_input == jgetf_GAME_D(GameKeyFactory__s_getInstance_0())))) {
         return 1s64;
@@ -85,7 +85,7 @@ func J2MEGameInputMapping__m_isDelete_1__pO(this: s64, p_input: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func J2MEGameInputMapping__m_isSystemInput_1__pO(this: s64, p_input: s64) s64 {
+func J2MEGameInputMapping__m_isSystemInput_1__pO__xInput(this: s64, p_input: s64) s64 {
     var l_input: s64 = p_input;
     return 0s64;
     return 0s64;

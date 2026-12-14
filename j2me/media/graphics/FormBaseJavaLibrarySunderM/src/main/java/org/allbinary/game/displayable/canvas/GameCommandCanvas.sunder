@@ -164,7 +164,7 @@ func GameCommandCanvas__new_4(p_cmdListener: s64, p_name: s64, p_backgroundBasic
     return this;
     return 0s64;
 }
-func GameCommandCanvas__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s64 {
+func GameCommandCanvas__m_updateMeasurement_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     for true {
         var l_font: s64 = jm_getFont_0(l_graphics);
@@ -211,7 +211,7 @@ func GameCommandCanvas__m_updateMeasurement_1__pO(this: s64, p_graphics: s64) s6
     return 0s64;
     return 0s64;
 }
-func GameCommandCanvas__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func GameCommandCanvas__m_onEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
     if (jexc != 0s64) {
@@ -220,7 +220,7 @@ func GameCommandCanvas__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameCommandCanvas__m_onDisplayChangeEvent_1__pO(this: s64, p_displayChangeEvent: s64) s64 {
+func GameCommandCanvas__m_onDisplayChangeEvent_1__pO__xDisplayChangeEvent(this: s64, p_displayChangeEvent: s64) s64 {
     var l_displayChangeEvent: s64 = p_displayChangeEvent;
     jm_putF_3__hSOS(GameCommandCanvas__uget_logUtil(this), jm_toString_0(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), jgetf_START(GameCommandCanvas__uget_commonStrings(this))), jm_toString_0(DisplayInfoSingleton__s_getInstance_0()))), this, jgetf_ON_DISPLAY_CHANGE_EVENT(GameCommandCanvas__uget_canvasStrings(this)));
     if (jexc != 0s64) {
@@ -230,7 +230,7 @@ func GameCommandCanvas__m_onDisplayChangeEvent_1__pO(this: s64, p_displayChangeE
     return 0s64;
     return 0s64;
 }
-func GameCommandCanvas__m_initCommands_1__pO(this: s64, p_cmdListener: s64) s64 {
+func GameCommandCanvas__m_initCommands_1__pO__xCommandListener(this: s64, p_cmdListener: s64) s64 {
     var l_cmdListener: s64 = p_cmdListener;
     jm_removeAllCommands_0(this);
     if (jexc != 0s64) {
@@ -506,7 +506,7 @@ func GameCommandCanvas__m_removeGameKeyEvent_3__pIIZ(this: s64, p_keyCode: s64, 
     return 0s64;
     return 0s64;
 }
-func GameCommandCanvas__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func GameCommandCanvas__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_process_1__hO__xGraphics(GameCommandCanvas__uget_myFontProcessor(this), l_graphics);
     if (jexc != 0s64) {
@@ -523,7 +523,7 @@ func GameCommandCanvas__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameCommandCanvas__m_setMenuInputProcessor_1__pO(this: s64, p_menuInputProcessor: s64) s64 {
+func GameCommandCanvas__m_setMenuInputProcessor_1__pO__xBasicMenuInputProcessor(this: s64, p_menuInputProcessor: s64) s64 {
     var l_menuInputProcessor: s64 = p_menuInputProcessor;
     GameCommandCanvas__uset_menuInputProcessor(this, l_menuInputProcessor);
     return 0s64;

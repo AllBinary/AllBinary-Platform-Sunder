@@ -69,7 +69,7 @@ func CustomTextAnimation__new_3(p_text: s64, p_fontSize: s64, p_animationBehavio
     return this;
     return 0s64;
 }
-func CustomTextAnimation__m_paintXY_3__pOII(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
+func CustomTextAnimation__m_paintXY_3__pOII__xGraphics_int_int(this: s64, p_graphics: s64, p_x: s64, p_y: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_x: s64 = p_x;
     var l_y: s64 = p_y;
@@ -113,7 +113,7 @@ func CustomTextAnimation__m_setScale_2__pDD(this: s64, p_scaleX: s64, p_scaleY: 
     return 0s64;
     return 0s64;
 }
-func CustomTextAnimation__m_setTextWithOnMeasure_2__pSO(this: s64, p_text: s64, p_textChangeListener: s64) s64 {
+func CustomTextAnimation__m_setTextWithOnMeasure_2__pSO__xString_TextChangeListener(this: s64, p_text: s64, p_textChangeListener: s64) s64 {
     var l_text: s64 = p_text;
     var l_textChangeListener: s64 = p_textChangeListener;
     TextAnimation__m_setTextWithOnMeasure_2__hSO__xString_TextChangeListener(this, l_text, l_textChangeListener);

@@ -80,7 +80,7 @@ func ShaderManager__new_2(p_GL_VERTEX_SHADER: s64, p_GL_FRAGMENT_SHADER: s64) s6
     return this;
     return 0s64;
 }
-func ShaderManager__m_load_4__pOSAI(this: s64, p_gl: s64, p_resource: s64, p_shaderAsStringArray: s64, p_shaderType: s64) s64 {
+func ShaderManager__m_load_4__pOSAI__xGL10_String_StringA_int(this: s64, p_gl: s64, p_resource: s64, p_shaderAsStringArray: s64, p_shaderType: s64) s64 {
     var l_gl: s64 = p_gl;
     var l_resource: s64 = p_resource;
     var l_shaderAsStringArray: s64 = p_shaderAsStringArray;
@@ -89,7 +89,7 @@ func ShaderManager__m_load_4__pOSAI(this: s64, p_gl: s64, p_resource: s64, p_sha
     return 0s64;
     return 0s64;
 }
-func ShaderManager__m_loadShader_4__pOSOI(this: s64, p_gl: s64, p_resource: s64, p_stringList: s64, p_shaderType: s64) s64 {
+func ShaderManager__m_loadShader_4__pOSOI__xGL10_String_BasicArrayList_int(this: s64, p_gl: s64, p_resource: s64, p_stringList: s64, p_shaderType: s64) s64 {
     var l_gl: s64 = p_gl;
     var l_resource: s64 = p_resource;
     var l_stringList: s64 = p_stringList;

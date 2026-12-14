@@ -149,7 +149,7 @@ func GameMidlet__init_1(this: s64, p_clientInformationFactory: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    jm_addListenerInterface_1__hU(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
+    jm_addListenerInterface_1__hU__xChangedGameFeatureListener(GameFeatureEventHandler__s_getInstance_0(), ChangedGameFeatureListener__s_getInstance_0());
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -450,7 +450,7 @@ func GameMidlet__m_startApp_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameMidlet__m_commandAction_2__pOO(this: s64, p_command: s64, p_displayable: s64) s64 {
+func GameMidlet__m_commandAction_2__pOO__xCommand_Displayable(this: s64, p_command: s64, p_displayable: s64) s64 {
     var l_command: s64 = p_command;
     var l_displayable: s64 = p_displayable;
     for true {
@@ -902,7 +902,7 @@ func GameMidlet__m_commandAction_2__pOO(this: s64, p_command: s64, p_displayable
                 if (jexc != 0s64) {
                     break;
                 }
-                jm_setStartStateHashtable_1__hU(this, jm_get_1__hI(l_keyValuePersistance, l_index));
+                jm_setStartStateHashtable_1__hU__xABHashtable(this, jm_get_1__hI(l_keyValuePersistance, l_index));
                 if (jexc != 0s64) {
                     break;
                 }
@@ -1081,7 +1081,7 @@ func GameMidlet__m_updateFullScreen_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameMidlet__m_onEvent_1__pO(this: s64, p_eventObject: s64) s64 {
+func GameMidlet__m_onEvent_1__pO__xAllBinaryEventObject(this: s64, p_eventObject: s64) s64 {
     var l_eventObject: s64 = p_eventObject;
     ForcedLogUtil__s_log_2__hSO(jgetf_PERFORMANCE_MESSAGE(EventStrings__s_getInstance_0()), this);
     if (jexc != 0s64) {
@@ -1209,7 +1209,7 @@ func GameMidlet__m_getGameCanvasRunnableInterface_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameMidlet__m_setGameCanvasRunnableInterface_1__pO(this: s64, p_gameCanvasRunnableInterface: s64) s64 {
+func GameMidlet__m_setGameCanvasRunnableInterface_1__pO__xGameCanvasRunnableInterface(this: s64, p_gameCanvasRunnableInterface: s64) s64 {
     var l_gameCanvasRunnableInterface: s64 = p_gameCanvasRunnableInterface;
     GameMidlet__uset_allbinaryGameCanvasRunnableInterface(this, l_gameCanvasRunnableInterface);
     return 0s64;
@@ -1286,7 +1286,7 @@ func GameMidlet__m_getCurrentStateHashtable_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameMidlet__m_setLoadGameForm_1__pO(this: s64, p_loadGameForm: s64) s64 {
+func GameMidlet__m_setLoadGameForm_1__pO__xLoadGameForm(this: s64, p_loadGameForm: s64) s64 {
     var l_loadGameForm: s64 = p_loadGameForm;
     GameMidlet__uset_loadGameForm(this, l_loadGameForm);
     return 0s64;

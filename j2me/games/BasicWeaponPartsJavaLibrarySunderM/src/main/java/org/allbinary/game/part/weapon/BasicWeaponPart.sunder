@@ -102,7 +102,7 @@ func BasicWeaponPart__new_5(p_animationInterface: s64, p_sourceLayerInterface: s
     return this;
     return 0s64;
 }
-func BasicWeaponPart__m_init_4__pOOOO(this: s64, p_sourceLayerInterface: s64, p_weaponProperties: s64, p_scoreableInterface: s64, p_relativeRelationship: s64) s64 {
+func BasicWeaponPart__m_init_4__pOOOO__xAllBinaryLayer_WeaponProperties_ScoreableInterface_RelativeRelationship(this: s64, p_sourceLayerInterface: s64, p_weaponProperties: s64, p_scoreableInterface: s64, p_relativeRelationship: s64) s64 {
     var l_sourceLayerInterface: s64 = p_sourceLayerInterface;
     var l_weaponProperties: s64 = p_weaponProperties;
     var l_scoreableInterface: s64 = p_scoreableInterface;
@@ -120,7 +120,7 @@ func BasicWeaponPart__m_init_4__pOOOO(this: s64, p_sourceLayerInterface: s64, p_
     return 0s64;
     return 0s64;
 }
-func BasicWeaponPart__m_process_3__pOII(this: s64, p_allbinaryLayerManager: s64, p_angle: s64, p_otherAngle: s64) s64 {
+func BasicWeaponPart__m_process_3__pOII__xAllBinaryLayerManager_short_short(this: s64, p_allbinaryLayerManager: s64, p_angle: s64, p_otherAngle: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_angle: s64 = p_angle;
     var l_otherAngle: s64 = p_otherAngle;
@@ -131,7 +131,7 @@ func BasicWeaponPart__m_process_3__pOII(this: s64, p_allbinaryLayerManager: s64,
     return 0s64;
     return 0s64;
 }
-func BasicWeaponPart__m_processScore_5__pOIIOO(this: s64, p_allbinaryLayerManager: s64, p_angle: s64, p_otherAngle: s64, p_weaponProperties: s64, p_scoreableInterface: s64) s64 {
+func BasicWeaponPart__m_processScore_5__pOIIOO__xAllBinaryLayerManager_short_short_WeaponProperties_ScoreableInterface(this: s64, p_allbinaryLayerManager: s64, p_angle: s64, p_otherAngle: s64, p_weaponProperties: s64, p_scoreableInterface: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_angle: s64 = p_angle;
     var l_otherAngle: s64 = p_otherAngle;
@@ -149,7 +149,7 @@ func BasicWeaponPart__m_getOwnerLayerInterface_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicWeaponPart__m_setOwnerLayerInterface_1__pO(this: s64, p_ownerLayerInterface: s64) s64 {
+func BasicWeaponPart__m_setOwnerLayerInterface_1__pO__xAllBinaryLayer(this: s64, p_ownerLayerInterface: s64) s64 {
     var l_ownerLayerInterface: s64 = p_ownerLayerInterface;
     BasicWeaponPart__uset_ownerLayerInterface(this, l_ownerLayerInterface);
     return 0s64;
@@ -160,13 +160,13 @@ func BasicWeaponPart__m_getAnimationInterface_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicWeaponPart__m_setAnimationInterface_1__pO(this: s64, p_animationInterface: s64) s64 {
+func BasicWeaponPart__m_setAnimationInterface_1__pO__xAnimation(this: s64, p_animationInterface: s64) s64 {
     var l_animationInterface: s64 = p_animationInterface;
     BasicWeaponPart__uset_animationInterface(this, l_animationInterface);
     return 0s64;
     return 0s64;
 }
-func BasicWeaponPart__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func BasicWeaponPart__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     var l_viewPosition: s64 = jm_getViewPosition_0(jm_getOwnerLayerInterface_0(this));
     if (jexc != 0s64) {
@@ -187,7 +187,7 @@ func BasicWeaponPart__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicWeaponPart__m_paintThreed_1__pO(this: s64, p_graphics: s64) s64 {
+func BasicWeaponPart__m_paintThreed_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     return 0s64;
     return 0s64;
@@ -197,7 +197,7 @@ func BasicWeaponPart__m_getWeaponProperties_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func BasicWeaponPart__m_setWeaponProperties_1__pO(this: s64, p_weaponProperties: s64) s64 {
+func BasicWeaponPart__m_setWeaponProperties_1__pO__xWeaponProperties(this: s64, p_weaponProperties: s64) s64 {
     var l_weaponProperties: s64 = p_weaponProperties;
     BasicWeaponPart__uset_weaponProperties(this, l_weaponProperties);
     return 0s64;

@@ -87,7 +87,7 @@ func GameFeatureUtil__s_getInstance_0() s64 {
     return 0s64;
     return 0s64;
 }
-func GameFeatureUtil__m_setDefault_1__pO(this: s64, p_choiceGroup: s64) s64 {
+func GameFeatureUtil__m_setDefault_1__pO__xChoiceGroup(this: s64, p_choiceGroup: s64) s64 {
     var l_choiceGroup: s64 = p_choiceGroup;
     var l_stringBuffer: s64 = StringMaker__new_0();
     if (jexc != 0s64) {
@@ -100,7 +100,7 @@ func GameFeatureUtil__m_setDefault_1__pO(this: s64, p_choiceGroup: s64) s64 {
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_total: s64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+    var l_total: s64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -122,12 +122,12 @@ func GameFeatureUtil__m_setDefault_1__pO(this: s64, p_choiceGroup: s64) s64 {
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N75258: bool = true;
+        var jfirst_N78227: bool = true;
         for true {
-            if (not jfirst_N75258) {
+            if (not jfirst_N78227) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N75258 = false;
+            jfirst_N78227 = false;
             if (not jt(jb((l_index < jr_alen(l_selectedArray_return))))) {
                 break;
             }
@@ -194,7 +194,7 @@ func GameFeatureUtil__m_setDefault_1__pO(this: s64, p_choiceGroup: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func GameFeatureUtil__m_updateMultiple_1__pO(this: s64, p_choiceGroup: s64) s64 {
+func GameFeatureUtil__m_updateMultiple_1__pO__xChoiceGroup(this: s64, p_choiceGroup: s64) s64 {
     var l_choiceGroup: s64 = p_choiceGroup;
     var l_stringBuffer: s64 = StringMaker__new_0();
     if (jexc != 0s64) {
@@ -207,7 +207,7 @@ func GameFeatureUtil__m_updateMultiple_1__pO(this: s64, p_choiceGroup: s64) s64 
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_total: s64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+    var l_total: s64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -229,12 +229,12 @@ func GameFeatureUtil__m_updateMultiple_1__pO(this: s64, p_choiceGroup: s64) s64 
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N76360: bool = true;
+        var jfirst_N79329: bool = true;
         for true {
-            if (not jfirst_N76360) {
+            if (not jfirst_N79329) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N76360 = false;
+            jfirst_N79329 = false;
             if (not jt(jb((l_index < jr_alen(l_selectedArray_return))))) {
                 break;
             }
@@ -293,7 +293,7 @@ func GameFeatureUtil__m_updateMultiple_1__pO(this: s64, p_choiceGroup: s64) s64 
     return 0s64;
     return 0s64;
 }
-func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: s64, p_choiceGroup: s64) s64 {
+func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO__xChoiceGroup(this: s64, p_choiceGroup: s64) s64 {
     var l_choiceGroup: s64 = p_choiceGroup;
     var l_stringBuffer: s64 = StringMaker__new_0();
     if (jexc != 0s64) {
@@ -306,7 +306,7 @@ func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: s64, p_choiceG
     if (jexc != 0s64) {
         return 0s64;
     }
-    var l_total: s64 = jm_getSelectedFlags_1__hA(l_choiceGroup, l_selectedArray_return);
+    var l_total: s64 = jm_getSelectedFlags_1__hA__xbooleanA(l_choiceGroup, l_selectedArray_return);
     if (jexc != 0s64) {
         return 0s64;
     }
@@ -324,12 +324,12 @@ func GameFeatureUtil__m_updateExclusiveForChoiceGroup_1__pO(this: s64, p_choiceG
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N77416: bool = true;
+        var jfirst_N80385: bool = true;
         for true {
-            if (not jfirst_N77416) {
+            if (not jfirst_N80385) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N77416 = false;
+            jfirst_N80385 = false;
             if (not jt(jb((l_index < jr_alen(l_selectedArray_return))))) {
                 break;
             }
@@ -425,12 +425,12 @@ func GameFeatureUtil__m_updateExclusive_1__pS(this: s64, p_selectedChoiceLabel: 
     var l_size: s64 = jr_alen(l_objectArray);
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N78641: bool = true;
+        var jfirst_N81610: bool = true;
         for true {
-            if (not jfirst_N78641) {
+            if (not jfirst_N81610) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N78641 = false;
+            jfirst_N81610 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -454,7 +454,7 @@ func GameFeatureUtil__m_updateExclusive_1__pS(this: s64, p_selectedChoiceLabel: 
     return 0s64;
     return 0s64;
 }
-func GameFeatureUtil__m_updateExclusiveList_2__pOO(this: s64, p_gameFeature: s64, p_list: s64) s64 {
+func GameFeatureUtil__m_updateExclusiveList_2__pOO__xFeature_BasicArrayList(this: s64, p_gameFeature: s64, p_list: s64) s64 {
     var l_gameFeature: s64 = p_gameFeature;
     var l_list: s64 = p_list;
     if jt(jm_contains_1__hO__xFeature(l_list, l_gameFeature)) {
@@ -472,12 +472,12 @@ func GameFeatureUtil__m_updateExclusiveList_2__pOO(this: s64, p_gameFeature: s64
         }
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N79084: bool = true;
+            var jfirst_N82053: bool = true;
             for true {
-                if (not jfirst_N79084) {
+                if (not jfirst_N82053) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N79084 = false;
+                jfirst_N82053 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }

@@ -60,7 +60,7 @@ func Advertisements__new_0() s64 {
     return this;
     return 0s64;
 }
-func Advertisements__m_addPage_1__pO(this: s64, p_advertisementProcessorInterface: s64) s64 {
+func Advertisements__m_addPage_1__pO__xAdvertisementProcessorInterface(this: s64, p_advertisementProcessorInterface: s64) s64 {
     var l_advertisementProcessorInterface: s64 = p_advertisementProcessorInterface;
     if jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface))) {
         jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_pageList(this), l_advertisementProcessorInterface);
@@ -120,9 +120,9 @@ func Advertisements__m_processRandomPage_0(this: s64) s64 {
 func Advertisements__m_stopAllPage_0(this: s64) s64 {
     if true {
         var l_index: s64 = jm_size_0(Advertisements__uget_pageList(this));
-        var jfirst_N67521: bool = true;
+        var jfirst_N67133: bool = true;
         for true {
-            jfirst_N67521 = false;
+            jfirst_N67133 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -142,7 +142,7 @@ func Advertisements__m_stopAllPage_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func Advertisements__m_addBanner_1__pO(this: s64, p_advertisementProcessorInterface: s64) s64 {
+func Advertisements__m_addBanner_1__pO__xAdvertisementProcessorInterface(this: s64, p_advertisementProcessorInterface: s64) s64 {
     var l_advertisementProcessorInterface: s64 = p_advertisementProcessorInterface;
     if jt(jnot(jm_contains_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface))) {
         jm_add_1__hO__xAdvertisementProcessorInterface(Advertisements__uget_bannerList(this), l_advertisementProcessorInterface);
@@ -156,9 +156,9 @@ func Advertisements__m_addBanner_1__pO(this: s64, p_advertisementProcessorInterf
 func Advertisements__m_startAll_0(this: s64) s64 {
     if true {
         var l_index: s64 = jm_size_0(Advertisements__uget_bannerList(this));
-        var jfirst_N67835: bool = true;
+        var jfirst_N67447: bool = true;
         for true {
-            jfirst_N67835 = false;
+            jfirst_N67447 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }
@@ -181,9 +181,9 @@ func Advertisements__m_startAll_0(this: s64) s64 {
 func Advertisements__m_stopAllBanner_0(this: s64) s64 {
     if true {
         var l_index: s64 = jm_size_0(Advertisements__uget_bannerList(this));
-        var jfirst_N68024: bool = true;
+        var jfirst_N67636: bool = true;
         for true {
-            jfirst_N68024 = false;
+            jfirst_N67636 = false;
             if (not jt(jb((jr_predec(&l_index) >= 0s64)))) {
                 break;
             }

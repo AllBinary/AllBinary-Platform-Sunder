@@ -84,7 +84,7 @@ func TestingInputSingleton__m_initInputProcessors_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this: s64, p_aTestInputInterface: s64) s64 {
+func TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO__xTestInputInterface(this: s64, p_aTestInputInterface: s64) s64 {
     var l_aTestInputInterface: s64 = p_aTestInputInterface;
     var l_testInputInterface: s64 = l_aTestInputInterface;
     TestingInputSingleton__uset_testInputPaintable(this, l_testInputInterface);
@@ -119,7 +119,7 @@ func TestingInputSingleton__m_initInputProcessorsForTestInput_1__pO(this: s64, p
     return 0s64;
     return 0s64;
 }
-func TestingInputSingleton__m_processInputList_2__pOO(this: s64, p_allbinaryLayerManager: s64, p_list: s64) s64 {
+func TestingInputSingleton__m_processInputList_2__pOO__xAllBinaryLayerManager_BasicArrayList(this: s64, p_allbinaryLayerManager: s64, p_list: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_list: s64 = p_list;
     var l_key: s64 = 0s64;
@@ -130,12 +130,12 @@ func TestingInputSingleton__m_processInputList_2__pOO(this: s64, p_allbinaryLaye
     }
     if true {
         var l_index: s64 = 0s64;
-        var jfirst_N79235: bool = true;
+        var jfirst_N84374: bool = true;
         for true {
-            if (not jfirst_N79235) {
+            if (not jfirst_N84374) {
                 l_index = ji((l_index +% 1s64));
             }
-            jfirst_N79235 = false;
+            jfirst_N84374 = false;
             if (not jt(jb((l_index < l_size)))) {
                 break;
             }
@@ -159,7 +159,7 @@ func TestingInputSingleton__m_processInputList_2__pOO(this: s64, p_allbinaryLaye
     return 0s64;
     return 0s64;
 }
-func TestingInputSingleton__m_processInput_1__pO(this: s64, p_allbinaryLayerManager: s64) s64 {
+func TestingInputSingleton__m_processInput_1__pO__xAllBinaryLayerManager(this: s64, p_allbinaryLayerManager: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     jm_processInputList_2__hOU(this, l_allbinaryLayerManager, jm_getGameKeyEventList_0(this));
     if (jexc != 0s64) {
@@ -172,7 +172,7 @@ func TestingInputSingleton__m_processInput_1__pO(this: s64, p_allbinaryLayerMana
     return 0s64;
     return 0s64;
 }
-func TestingInputSingleton__m_paint_1__pO(this: s64, p_graphics: s64) s64 {
+func TestingInputSingleton__m_paint_1__pO__xGraphics(this: s64, p_graphics: s64) s64 {
     var l_graphics: s64 = p_graphics;
     jm_paint_1__hO__xGraphics(TestingInputSingleton__uget_testInputPaintable(this), l_graphics);
     if (jexc != 0s64) {
@@ -212,7 +212,7 @@ func TestingInputSingleton_1__new_2(p_jouter: s64, p_c_testInputInterface: s64) 
     return this;
     return 0s64;
 }
-func TestingInputSingleton_1__m_processEvent_2__pOO(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
+func TestingInputSingleton_1__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     jm_up_0(TestingInputSingleton_1__uget_c_testInputInterface(this));
@@ -248,7 +248,7 @@ func TestingInputSingleton_2__new_2(p_jouter: s64, p_c_testInputInterface: s64) 
     return this;
     return 0s64;
 }
-func TestingInputSingleton_2__m_processEvent_2__pOO(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
+func TestingInputSingleton_2__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     jm_down_0(TestingInputSingleton_2__uget_c_testInputInterface(this));
@@ -284,7 +284,7 @@ func TestingInputSingleton_3__new_2(p_jouter: s64, p_c_testInputInterface: s64) 
     return this;
     return 0s64;
 }
-func TestingInputSingleton_3__m_processEvent_2__pOO(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
+func TestingInputSingleton_3__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     jm_left_0(TestingInputSingleton_3__uget_c_testInputInterface(this));
@@ -320,7 +320,7 @@ func TestingInputSingleton_4__new_2(p_jouter: s64, p_c_testInputInterface: s64) 
     return this;
     return 0s64;
 }
-func TestingInputSingleton_4__m_processEvent_2__pOO(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
+func TestingInputSingleton_4__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     jm_right_0(TestingInputSingleton_4__uget_c_testInputInterface(this));
@@ -356,7 +356,7 @@ func TestingInputSingleton_5__new_2(p_jouter: s64, p_c_testInputInterface: s64) 
     return this;
     return 0s64;
 }
-func TestingInputSingleton_5__m_processEvent_2__pOO(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
+func TestingInputSingleton_5__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     jm_strafeLeft_0(TestingInputSingleton_5__uget_c_testInputInterface(this));
@@ -392,7 +392,7 @@ func TestingInputSingleton_6__new_2(p_jouter: s64, p_c_testInputInterface: s64) 
     return this;
     return 0s64;
 }
-func TestingInputSingleton_6__m_processEvent_2__pOO(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
+func TestingInputSingleton_6__m_processEvent_2__pOO__xAllBinaryLayerManager_GameKeyEvent(this: s64, p_allbinaryLayerManager: s64, p_gameKeyEvent: s64) s64 {
     var l_allbinaryLayerManager: s64 = p_allbinaryLayerManager;
     var l_gameKeyEvent: s64 = p_gameKeyEvent;
     jm_strafeRight_0(TestingInputSingleton_6__uget_c_testInputInterface(this));
