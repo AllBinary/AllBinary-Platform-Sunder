@@ -27,7 +27,8 @@
 #   (CR stripped, copied back by sunder_wsl_check.sh) must be exactly that key line and "Sunder static initializers run: N
 #   (K left an exception)" with K = the exception reports printed (a fake count line printed by converted code fails). The
 #   generator's exit status is checked, no retries, no sed/awk.
-# sunder-compile and the program run in WSL (wsl.exe -d Ubuntu-26.04, sunder_wsl_check.sh); the generator runs here
+# sunder-compile and the program run in WSL (wsl.exe -d Ubuntu-26.04, sunder_wsl_check.sh; since the Tier 2 filter fix s1 on
+# the remote PC fudd1 through sunder_wsl_remote.sh, SUNDER_WSL_HOST=local for this computer's WSL); the generator runs here
 # (Windows Java).
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
@@ -52,6 +53,13 @@ generator="G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/src/ma
 wsl_check="/mnt/g/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/sunder/sunder_wsl_check.sh"
 wsl="/cygdrive/c/Windows/System32/wsl.exe"
 distribution="${SUNDER_WSL_DISTRIBUTION:-Ubuntu-26.04}"
+# Sunder Tier 2 filter fix s1 (2026-12-17, Hare s1 / Mojo s4 / Hack s1 pattern): WSL runs on the remote Windows PC fudd1.
+# SUNDER_WSL_HOST (default fudd1) selects the transport of the same WSL call: sunder_wsl_remote.sh (SUNDER_WSL_REMOTE
+# overrides) copies the inputs to C:/allbinary_remote/sunder/build/<artifactId> there with scp, runs the call there through
+# ssh + wsl.exe, stops what is left of the module there when it did not pass, and copies sunder.log and run.out back, with the
+# remote exit status (a lost connection fails); SUNDER_WSL_HOST=local runs this computer's wsl.exe as before
+wsl_host="${SUNDER_WSL_HOST:-fudd1}"
+wsl_remote="$(cygpath -u "${SUNDER_WSL_REMOTE:-G:/mnt/bc/mydev/work/allbinary_src/JavaAsXmlToLanguageLibraryM/planned_language_build/sunder/sunder_wsl_remote.sh}")"
 
 if [ ! -d "$source_dir" ]; then
     echo "No Sunder sources: $source_dir"
@@ -160,8 +168,17 @@ fi
 # The run output the WSL half copies back (emptied first: an old one never counts)
 : > "$object_dir/run.out"
 # A bounded wait: a WSL that stops answering (its VM restarted) fails the module instead of blocking the build (Sunder integration s1 newt3: 2700 s, the 47700-function SWT program needs about 9 min of sunder-compile and more of gcc)
-timeout -k 30 "${SUNDER_WSL_TIMEOUT:-2700}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
-status=$?
+if [ "$wsl_host" = "local" ]; then
+    timeout -k 30 "${SUNDER_WSL_TIMEOUT:-2700}" "$wsl" -d "$distribution" -- bash "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+    status=$?
+else
+    timeout -k 30 "${SUNDER_WSL_TIMEOUT:-2700}" bash "$wsl_remote" "$distribution" "$wsl_check" "$wsl_object_dir" "$artifact" "$compiler" "${compiler_flags[@]}" > "$object_dir/wsl.out" 2>&1
+    status=$?
+    if [ "$status" = "124" ] || [ "$status" = "137" ]; then
+        # The transport itself was timed out or killed: stop what is left of this module on fudd1 (never a pass)
+        SUNDER_WSL_STOP_ONLY=1 bash "$wsl_remote" "$distribution" "$artifact" >> "$object_dir/wsl.out" 2>&1
+    fi
+fi
 tr -d '\000' < "$object_dir/wsl.out" | tr -d '\r' | grep -v -i -E 'hyper-v|mirrored|dns tunn|^wsl:|Falling back to NAT'
 errors=0
 if [ "$status" != "0" ]; then
