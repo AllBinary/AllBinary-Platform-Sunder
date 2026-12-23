@@ -173,7 +173,7 @@ func OpenGLCapabilities__m_requireInitialization_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
+func OpenGLCapabilities__m_initCapabilities_1__pO__xGL10(this: s64, p_gl: s64) s64 {
     var l_gl: s64 = p_gl;
     var l_METHOD_NAME: s64 = jr_literal(&jls_eac66ee9752f, startof("initGLCapabilities\0"), 18s64);
     for true {
@@ -198,7 +198,18 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
             break;
         }
         var l_GL_SHADING_LANGUAGE_VERSION: s64 = 35724s64;
-        OpenGLCapabilities__uset_glShaderVersionString(this, jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION));
+        var l_fixedES: s64 = jb((jt(jb((OpenGLCapabilities__uget_glVersionString(this) != 0s64))) and jt((jb((jt(jb((jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_f3bdb0de8186, startof("OpenGL ES-CM 1.\0"), 15s64))) or jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_326ef0141294, startof("OpenGL ES-CL 1.\0"), 15s64)))))) or jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_2dea9e5279aa, startof("OpenGL ES 1.\0"), 12s64)))))))));
+        if (jexc != 0s64) {
+            break;
+        }
+        var jtmp2: s64 = this;
+        var jif1: s64 = 0s64;
+        if jt(l_fixedES) {
+            jif1 = 0s64;
+        } else {
+            jif1 = jm_glGetString_1__hI(l_gl, l_GL_SHADING_LANGUAGE_VERSION);
+        }
+        OpenGLCapabilities__uset_glShaderVersionString(jtmp2, jif1);
         if (jexc != 0s64) {
             break;
         }
@@ -231,7 +242,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e);
+            jm_put_4__hSOSU__xString_0_String_0(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e);
             if (jexc != 0s64) {
                 break;
             }
@@ -279,6 +290,14 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
             OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_0(this));
         } elif jt(jb((jm_indexOf_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_dd43ffef5e96, startof(" 1.1\0"), 4s64)) >= 0s64))) {
             OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_1_1(this));
+        } elif jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_e50db398a868, startof("OpenGL ES 2.0\0"), 13s64))) {
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_2_0(this));
+        } elif jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_8f1897cc8ded, startof("OpenGL ES 3.0\0"), 13s64))) {
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_0(this));
+        } elif jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_4b1a5a7fe330, startof("OpenGL ES 3.1\0"), 13s64))) {
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_1(this));
+        } elif jt(jm_startsWith_1__hS(OpenGLCapabilities__uget_glVersionString(this), jr_literal(&jls_0e2f59b8e2ee, startof("OpenGL ES 3.2\0"), 13s64))) {
+            OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_3_2(this));
         } else {
             OpenGLCapabilities__uset_glVersion(this, OpenGLCapabilities__uget_VERSION_UNK(this));
         }
@@ -294,18 +313,18 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
             OpenGLCapabilities__uset_glExtensions(this, jgetf_EMPTY_STRING(OpenGLCapabilities__uget_stringUtil(this)));
         }
         if jt(OpenGLCapabilities__uget_possiblyAccelerated(this)) {
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_42678dba1304, startof("VBO:?\0"), 5s64)), (jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this))))), jr_literal(&jls_e05abf60ba4b, startof("||\0"), 2s64)), jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))), this, l_METHOD_NAME);
+            PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_42678dba1304, startof("VBO:?\0"), 5s64)), (jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this))))), jr_literal(&jls_e05abf60ba4b, startof("||\0"), 2s64)), jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory)))), this, l_METHOD_NAME);
             if (jexc != 0s64) {
                 break;
             }
             if jt((jb((jt(jb((OpenGLCapabilities__uget_glInstanceVersion(this) == OpenGLCapabilities__uget_VERSION_1_1(this)))) or jt(jm_isExtension_1__hU(this, jgetf_OPENGL_VERTEX_BUFFER_OBJECT(l_openGLFeatureFactory))))))) {
                 if jt(AndroidUtil__s_isAndroid_0()) {
-                    PreLogUtil__s_put_3__hSOS(jr_literal(&jls_f6db8fd2fce1, startof("VBO implementation was detected, but disabled by default for Android\0"), 68s64), this, l_METHOD_NAME);
+                    PreLogUtil__s_put_3__hSOS__xString_0_String(jr_literal(&jls_f6db8fd2fce1, startof("VBO implementation was detected, but disabled by default for Android\0"), 68s64), this, l_METHOD_NAME);
                     if (jexc != 0s64) {
                         break;
                     }
                 } else {
-                    PreLogUtil__s_put_3__hSOS(jr_literal(&jls_20ab323638d9, startof("VBO implementation was detected, but disabled for now\0"), 53s64), this, l_METHOD_NAME);
+                    PreLogUtil__s_put_3__hSOS__xString_0_String(jr_literal(&jls_20ab323638d9, startof("VBO implementation was detected, but disabled for now\0"), 53s64), this, l_METHOD_NAME);
                     if (jexc != 0s64) {
                         break;
                     }
@@ -335,7 +354,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
                 if (jexc != 0s64) {
                     break;
                 }
-                PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME);
+                PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME);
                 if (jexc != 0s64) {
                     break;
                 }
@@ -353,7 +372,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
             if (jexc != 0s64) {
                 break;
             }
-            PreLogUtil__s_put_3__hSOS(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME);
+            PreLogUtil__s_put_3__hSOS__xString_0_String(jm_toString_0(l_stringBuffer), this, l_METHOD_NAME);
             if (jexc != 0s64) {
                 break;
             }
@@ -366,7 +385,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
         if (jexc != 0s64) {
             break;
         }
-        jm_glGetIntegerv_3__hIAI(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0s64);
+        jm_glGetIntegerv_3__hIAI__xint_intA_int(l_gl, GL10__sget_GL_MAX_TEXTURE_SIZE(), l_maxTextureSizeArray, 0s64);
         if (jexc != 0s64) {
             break;
         }
@@ -384,7 +403,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
         if (jexc != 0s64) {
             return 0s64;
         }
-        jm_put_4__hSOSU(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e);
+        jm_put_4__hSOSU__xString_0_String_0(OpenGLCapabilities__uget_logUtil(this), jgetf_EXCEPTION(l_commonStrings), this, l_METHOD_NAME, l_e);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -395,7 +414,7 @@ func OpenGLCapabilities__m_initCapabilities_1__pO(this: s64, p_gl: s64) s64 {
     return 0s64;
     return 0s64;
 }
-func OpenGLCapabilities__m_isExtension_1__pO(this: s64, p_gameFeature: s64) s64 {
+func OpenGLCapabilities__m_isExtension_1__pO__xOpenGLFeature(this: s64, p_gameFeature: s64) s64 {
     var l_gameFeature: s64 = p_gameFeature;
     var l_index: s64 = jm_indexOf_1__hS(OpenGLCapabilities__uget_glExtensions(this), jm_getName_0(l_gameFeature));
     if (jexc != 0s64) {
@@ -599,12 +618,12 @@ func OpenGLCapabilities__m_toString_0(this: s64) s64 {
         }
         if true {
             var l_index: s64 = 0s64;
-            var jfirst_N80327: bool = true;
+            var jfirst_N77966: bool = true;
             for true {
-                if (not jfirst_N80327) {
+                if (not jfirst_N77966) {
                     l_index = ji((l_index +% 1s64));
                 }
-                jfirst_N80327 = false;
+                jfirst_N77966 = false;
                 if (not jt(jb((l_index < l_size)))) {
                     break;
                 }
@@ -630,7 +649,7 @@ func OpenGLCapabilities__m_toString_0(this: s64) s64 {
         if (jexc != 0s64) {
             return 0s64;
         }
-        PreLogUtil__s_putOE_4__hSOSU(jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e);
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(l_commonStrings), this, jgetf_TOSTRING(l_commonStrings), l_e);
         if (jexc != 0s64) {
             return 0s64;
         }
@@ -653,11 +672,18 @@ var jls_837d66376b8c: s64 = 0s64;
 var jls_d0c16c2202db: s64 = 0s64;
 var jls_df45841aabe9: s64 = 0s64;
 var jls_eac66ee9752f: s64 = 0s64;
+var jls_f3bdb0de8186: s64 = 0s64;
+var jls_326ef0141294: s64 = 0s64;
+var jls_2dea9e5279aa: s64 = 0s64;
 var jls_64eaec9c9b54: s64 = 0s64;
 var jls_29b353431632: s64 = 0s64;
 var jls_afcfc49bf3ea: s64 = 0s64;
 var jls_958c612f8ad7: s64 = 0s64;
 var jls_dd43ffef5e96: s64 = 0s64;
+var jls_e50db398a868: s64 = 0s64;
+var jls_8f1897cc8ded: s64 = 0s64;
+var jls_4b1a5a7fe330: s64 = 0s64;
+var jls_0e2f59b8e2ee: s64 = 0s64;
 var jls_42678dba1304: s64 = 0s64;
 var jls_e05abf60ba4b: s64 = 0s64;
 var jls_f6db8fd2fce1: s64 = 0s64;

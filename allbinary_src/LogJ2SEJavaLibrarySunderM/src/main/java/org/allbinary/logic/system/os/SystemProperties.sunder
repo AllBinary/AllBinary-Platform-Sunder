@@ -15,7 +15,7 @@
 # Generated Code Do Not Modify
 # jpackage org.allbinary.logic.system.os
 # jclass SystemProperties extends Object
-# jfield SystemProperties OS_NAME OS_ARCH OS_VERSION USER_HOME
+# jfield SystemProperties commonStrings OS_NAME OS_ARCH OS_VERSION USER_HOME
 var SystemProperties__sinit: s64 = 0s64;
 var SystemProperties__sv_instance: s64 = 0s64;
 func SystemProperties__sget_instance() s64 {
@@ -40,6 +40,10 @@ func SystemProperties__clinit() s64 {
     return 0s64;
 }
 func SystemProperties__initFields(this: s64) s64 {
+    SystemProperties__uset_commonStrings(this, CommonStrings__s_getInstance_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
     SystemProperties__uset_OS_NAME(this, jr_literal(&jls_1ff099a8ac03, startof("os.name\0"), 7s64));
     if (jexc != 0s64) {
         return 0s64;
@@ -104,8 +108,173 @@ func SystemProperties__m_getUserHomePath_0(this: s64) s64 {
     return 0s64;
     return 0s64;
 }
+func SystemProperties__m_getJavaHome_0(this: s64) s64 {
+    for true {
+        var jreturn_N67156: s64 = System__s_getProperty_1__hS(jr_literal(&jls_258a2bbf50a1, startof("java.java.home\0"), 14s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N67156;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(SystemProperties__uget_commonStrings(this)), this, jr_literal(&jls_f94ad63bb9eb, startof("getJavaHome()\0"), 13s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SystemProperties__m_getTempDir_0(this: s64) s64 {
+    for true {
+        var jreturn_N67357: s64 = System__s_getProperty_1__hS(jr_literal(&jls_2a9ea05c81bd, startof("java.io.tmpdir\0"), 14s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N67357;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(SystemProperties__uget_commonStrings(this)), this, jr_literal(&jls_a720bb2dd91b, startof("getTempDir()\0"), 12s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SystemProperties__m_getLibraryPath_0(this: s64) s64 {
+    for true {
+        var jreturn_N67545: s64 = System__s_getProperty_1__hS(jr_literal(&jls_03e845b0799e, startof("java.library.path\0"), 17s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N67545;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(SystemProperties__uget_commonStrings(this)), this, jr_literal(&jls_ce132b8e50d7, startof("getLibraryPath()\0"), 16s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SystemProperties__m_getClassPath_0(this: s64) s64 {
+    for true {
+        var jreturn_N67742: s64 = System__s_getProperty_1__hS(jr_literal(&jls_e6f42ac4d413, startof("java.class.path\0"), 15s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N67742;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(SystemProperties__uget_commonStrings(this)), this, jr_literal(&jls_5eccc702c0ce, startof("getClassPath()\0"), 14s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SystemProperties__m_getUserHome_0(this: s64) s64 {
+    for true {
+        var jreturn_N67935: s64 = System__s_getProperty_1__hS(jr_literal(&jls_c96774b4ae70, startof("user.home\0"), 9s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N67935;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(SystemProperties__uget_commonStrings(this)), this, jr_literal(&jls_13870821a8f7, startof("getUserHome()\0"), 13s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SystemProperties__m_getUserDir_0(this: s64) s64 {
+    for true {
+        var jreturn_N68132: s64 = System__s_getProperty_1__hS(jr_literal(&jls_54e9c538c622, startof("user.dir\0"), 8s64));
+        if (jexc != 0s64) {
+            break;
+        }
+        return jreturn_N68132;
+        break;
+    }
+    if ((jexc != 0s64) and (jr_catch(jcid_Exception))) {
+        var l_e: s64 = jexc;
+        jexc = 0s64;
+        PreLogUtil__s_putOE_4__hSOSU__xString_0_String_0(jgetf_EXCEPTION(SystemProperties__uget_commonStrings(this)), this, jr_literal(&jls_dff9c073de9b, startof("getUserDir()\0"), 12s64), l_e);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        return jgetf_NULL_STRING(StringUtil__s_getInstance_0());
+    }
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func SystemProperties__m_printUsage_1__pO__xAny(this: s64, p_anyType: s64) s64 {
+    var l_anyType: s64 = p_anyType;
+    jr_println(jm_toString_0(jm_append_1__hS(jm_append_1__hS(jm_append_1__hO(jm_append_1__hS(StringMaker__new_0(), jr_literal(&jls_6bdb54414fc9, startof("Usage: java -cp \0"), 16s64)), jm_getClassPath_0(this)), jgetf_SPACE(CommonSeps__s_getInstance_0())), jm_getName_0(jr_classOfObject(l_anyType)))));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
 var jls_1ff099a8ac03: s64 = 0s64;
 var jls_5963b7ad7aa0: s64 = 0s64;
 var jls_207214d600a1: s64 = 0s64;
 var jls_c96774b4ae70: s64 = 0s64;
+var jls_258a2bbf50a1: s64 = 0s64;
+var jls_f94ad63bb9eb: s64 = 0s64;
+var jls_2a9ea05c81bd: s64 = 0s64;
+var jls_a720bb2dd91b: s64 = 0s64;
+var jls_03e845b0799e: s64 = 0s64;
+var jls_ce132b8e50d7: s64 = 0s64;
+var jls_e6f42ac4d413: s64 = 0s64;
+var jls_5eccc702c0ce: s64 = 0s64;
+var jls_13870821a8f7: s64 = 0s64;
+var jls_54e9c538c622: s64 = 0s64;
+var jls_dff9c073de9b: s64 = 0s64;
+var jls_6bdb54414fc9: s64 = 0s64;
 

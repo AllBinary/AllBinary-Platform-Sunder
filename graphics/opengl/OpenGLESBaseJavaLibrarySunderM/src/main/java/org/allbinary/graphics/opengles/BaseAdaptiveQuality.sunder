@@ -1,0 +1,252 @@
+# Generated Code Do Not Modify
+# jpackage org.allbinary.graphics.opengles
+# jclass BaseAdaptiveQuality extends Object
+# jfield BaseAdaptiveQuality QUALITY CACHED START_METHOD MEASURED SCENE DEMO AVERAGE_MS TARGET_MS LATE_PERCENT STABLE NEXT_LAUNCH MEASURE_METHOD sampler source tag saved qualityLevel reportedStable lastScene pendingLegacy
+var BaseAdaptiveQuality__sinit: s64 = 0s64;
+func BaseAdaptiveQuality__clinit() s64 {
+    if (BaseAdaptiveQuality__sinit != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__sinit = 1s64;
+    Object__clinit();
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__initFields(this: s64) s64 {
+    BaseAdaptiveQuality__uset_QUALITY(this, jr_literal(&jls_0b2949366967, startof(" quality=\0"), 9s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_CACHED(this, jr_literal(&jls_8bef22d5b481, startof(" cached=\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_START_METHOD(this, jr_literal(&jls_e8e338756cd0, startof("start\0"), 5s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_MEASURED(this, jr_literal(&jls_3396b7e6d4e4, startof(" measured=\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_SCENE(this, jr_literal(&jls_47a0567a4da0, startof(" scene=\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_DEMO(this, jr_literal(&jls_fec82de265db, startof("demo\0"), 4s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_AVERAGE_MS(this, jr_literal(&jls_db9be05035b1, startof(" averageMs=\0"), 11s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_TARGET_MS(this, jr_literal(&jls_dafdcd080156, startof(" targetMs=\0"), 10s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_LATE_PERCENT(this, jr_literal(&jls_23a93fafe3ba, startof(" latePercent=\0"), 13s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_STABLE(this, jr_literal(&jls_0f646ffafdce, startof(" stable=\0"), 8s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_NEXT_LAUNCH(this, jr_literal(&jls_ca2f413e9268, startof(" nextLaunch=\0"), 12s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_MEASURE_METHOD(this, jr_literal(&jls_ae9b3d65960f, startof("measure\0"), 7s64));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_sampler(this, FrameQuality__new_0());
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__init_2(this: s64, p_source: s64, p_tag: s64) s64 {
+    var l_source: s64 = p_source;
+    var l_tag: s64 = p_tag;
+    Object__init_0(this);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__initFields(this);
+    BaseAdaptiveQuality__uset_source(this, l_source);
+    BaseAdaptiveQuality__uset_tag(this, l_tag);
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__new_2(p_source: s64, p_tag: s64) s64 {
+    BaseAdaptiveQuality__clinit();
+    var this: s64 = jnew(jcid_BaseAdaptiveQuality, jsize_BaseAdaptiveQuality);
+    BaseAdaptiveQuality__init_2(this, p_source, p_tag);
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return this;
+    return 0s64;
+}
+func BaseAdaptiveQuality__m_restore_1__pI(this: s64, p_saved: s64) s64 {
+    var l_saved: s64 = p_saved;
+    BaseAdaptiveQuality__uset_saved(this, l_saved);
+    var jtmp2: s64 = this;
+    var jif1: s64 = 0s64;
+    if jt(jb((jt(jb((l_saved >= FrameQuality__sget_LEGACY()))) and jt(jb((l_saved <= FrameQuality__sget_ULTRA())))))) {
+        jif1 = l_saved;
+    } else {
+        jif1 = FrameQuality__sget_ULTRA();
+    }
+    BaseAdaptiveQuality__uset_qualityLevel(jtmp2, jif1);
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__m_save_1__pI(this: s64, p_level: s64) s64 {
+    var l_level: s64 = p_level;
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__m_qualityLevel_0(this: s64) s64 {
+    return BaseAdaptiveQuality__uget_qualityLevel(this);
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__m_legacy_0(this: s64) s64 {
+    return jb((BaseAdaptiveQuality__uget_qualityLevel(this) == FrameQuality__sget_LEGACY()));
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__m_start_1__pI(this: s64, p_maximum: s64) s64 {
+    var l_maximum: s64 = p_maximum;
+    BaseAdaptiveQuality__uset_qualityLevel(this, jr_lmin(l_maximum, BaseAdaptiveQuality__uget_qualityLevel(this)));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    jm_reset_0(BaseAdaptiveQuality__uget_sampler(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_lastScene(this, FrameQuality__sget_NONE());
+    BaseAdaptiveQuality__uset_reportedStable(this, 0s64);
+    jm_putF_3__hSOS__xString_0_String(LogUtil__s_getInstance_0(), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseAdaptiveQuality__uget_tag(this)), BaseAdaptiveQuality__uget_QUALITY(this)), FrameQuality__s_name_1__hI(BaseAdaptiveQuality__uget_qualityLevel(this))), BaseAdaptiveQuality__uget_CACHED(this)), jb((BaseAdaptiveQuality__uget_saved(this) == BaseAdaptiveQuality__uget_qualityLevel(this))))), this, BaseAdaptiveQuality__uget_START_METHOD(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__m_samplingDemo_0(this: s64) s64 {
+    if jt(jb((jm_scene_0(BaseAdaptiveQuality__uget_source(this)) == FrameQuality__sget_DEMO()))) {
+        return 1s64;
+    }
+    if jt(jb((BaseAdaptiveQuality__uget_lastScene(this) != FrameQuality__sget_NONE()))) {
+        BaseAdaptiveQuality__uset_lastScene(this, FrameQuality__sget_NONE());
+        jm_reset_0(BaseAdaptiveQuality__uget_sampler(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        BaseAdaptiveQuality__uset_reportedStable(this, 0s64);
+    }
+    return 0s64;
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__m_measure_3__pLZZ(this: s64, p_now: s64, p_drewScene: s64, p_canRestartDemo: s64) s64 {
+    var l_now: s64 = p_now;
+    var l_drewScene: s64 = p_drewScene;
+    var l_canRestartDemo: s64 = p_canRestartDemo;
+    if jt(jb((jt(jm_legacy_0(this)) or jt(BaseAdaptiveQuality__uget_pendingLegacy(this))))) {
+        return 0s64;
+    }
+    var jif1: s64 = 0s64;
+    if jt(l_drewScene) {
+        jif1 = jm_scene_0(BaseAdaptiveQuality__uget_source(this));
+    } else {
+        jif1 = FrameQuality__sget_NONE();
+    }
+    var l_scene: s64 = jif1;
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_scene != BaseAdaptiveQuality__uget_lastScene(this)))) {
+        BaseAdaptiveQuality__uset_lastScene(this, l_scene);
+        BaseAdaptiveQuality__uset_reportedStable(this, 0s64);
+        jm_reset_0(BaseAdaptiveQuality__uget_sampler(this));
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+    }
+    if jt(jb((l_scene != FrameQuality__sget_DEMO()))) {
+        return 0s64;
+    }
+    var l_target: s64 = jm_targetMs_0(BaseAdaptiveQuality__uget_source(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    var l_result: s64 = jm_sample_4__hLIII(BaseAdaptiveQuality__uget_sampler(this), l_now, l_scene, l_target, BaseAdaptiveQuality__uget_qualityLevel(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_result < 0s64))) {
+        return 0s64;
+    }
+    var l_stable: s64 = jb((l_result == BaseAdaptiveQuality__uget_qualityLevel(this)));
+    if jt(jb((jt(l_stable) and jt(BaseAdaptiveQuality__uget_reportedStable(this))))) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_reportedStable(this, l_stable);
+    BaseAdaptiveQuality__uset_pendingLegacy(this, jb((jt(jb((l_result == FrameQuality__sget_LEGACY()))) and jt(jnot(l_canRestartDemo)))));
+    jm_putF_3__hSOS__xString_0_String(LogUtil__s_getInstance_0(), jm_toString_0(jm_appendboolean_1__hZ(jm_append_1__hS(jm_appendboolean_1__hZ(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_appendint_1__hI(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(jm_append_1__hS(StringMaker__new_0(), BaseAdaptiveQuality__uget_tag(this)), BaseAdaptiveQuality__uget_MEASURED(this)), FrameQuality__s_name_1__hI(BaseAdaptiveQuality__uget_qualityLevel(this))), BaseAdaptiveQuality__uget_SCENE(this)), BaseAdaptiveQuality__uget_DEMO(this)), BaseAdaptiveQuality__uget_AVERAGE_MS(this)), jm_averageMs_0(BaseAdaptiveQuality__uget_sampler(this))), BaseAdaptiveQuality__uget_TARGET_MS(this)), l_target), BaseAdaptiveQuality__uget_LATE_PERCENT(this)), jm_latePercent_0(BaseAdaptiveQuality__uget_sampler(this))), BaseAdaptiveQuality__uget_QUALITY(this)), FrameQuality__s_name_1__hI(l_result)), BaseAdaptiveQuality__uget_STABLE(this)), l_stable), BaseAdaptiveQuality__uget_NEXT_LAUNCH(this)), BaseAdaptiveQuality__uget_pendingLegacy(this))), this, BaseAdaptiveQuality__uget_MEASURE_METHOD(this));
+    if (jexc != 0s64) {
+        return 0s64;
+    }
+    if jt(jb((l_result != BaseAdaptiveQuality__uget_saved(this)))) {
+        jm_save_1__hI(this, l_result);
+        if (jexc != 0s64) {
+            return 0s64;
+        }
+        BaseAdaptiveQuality__uset_saved(this, l_result);
+    }
+    if jt(jb((jt(l_stable) or jt(BaseAdaptiveQuality__uget_pendingLegacy(this))))) {
+        return 0s64;
+    }
+    BaseAdaptiveQuality__uset_qualityLevel(this, l_result);
+    return 1s64;
+    return 0s64;
+    return 0s64;
+}
+func BaseAdaptiveQuality__s_scaledSize_2__pII(p_size: s64, p_level: s64) s64 {
+    BaseAdaptiveQuality__clinit();
+    var l_size: s64 = p_size;
+    var l_level: s64 = p_level;
+    if jt(jb((jt(jb((l_level == FrameQuality__sget_LOW()))) or jt(jb((l_level == FrameQuality__sget_MEDIUM())))))) {
+        var jtmp2: s64 = l_size;
+        var jif1: s64 = 0s64;
+        if jt(jb((l_level == FrameQuality__sget_MEDIUM()))) {
+            jif1 = 3s64;
+        } else {
+            jif1 = 2s64;
+        }
+        return jr_lmax(1s64, jidiv(ji((jtmp2 *% (jif1))), 4s64));
+    }
+    return l_size;
+    return 0s64;
+    return 0s64;
+}
+var jls_0b2949366967: s64 = 0s64;
+var jls_8bef22d5b481: s64 = 0s64;
+var jls_e8e338756cd0: s64 = 0s64;
+var jls_3396b7e6d4e4: s64 = 0s64;
+var jls_47a0567a4da0: s64 = 0s64;
+var jls_fec82de265db: s64 = 0s64;
+var jls_db9be05035b1: s64 = 0s64;
+var jls_dafdcd080156: s64 = 0s64;
+var jls_23a93fafe3ba: s64 = 0s64;
+var jls_0f646ffafdce: s64 = 0s64;
+var jls_ca2f413e9268: s64 = 0s64;
+var jls_ae9b3d65960f: s64 = 0s64;
+
